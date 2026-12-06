@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "96hcu_v1",
+  "et5fw_v3",
   "ps6vq_v1",
   "t8cm5_v1",
   "vdzwg_v1",
@@ -29,6 +30,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 7 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 6 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "et5fw_v3",
+   "title": "Data and Code Availability in Sports Science: A Registered Report",
+   "url": "https://osf.io/preprints/metaarxiv/et5fw_v3/",
+   "published": "2026-12-01T19:44:03.322837",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "-  We found 135 files in 1 repository.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We found 100 file naming problems to fix.",
    "findings": []
   }
  ]

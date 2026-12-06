@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-02T17:26:33.209459",
  "backfill_day": "2026-11-30",
- "backfill_sent": 6,
+ "backfill_sent": 7,
  "queue": [
-  {
-   "id": "et5fw_v3",
-   "published": "2026-12-01T19:44:03.322837",
-   "source": "older"
-  },
   {
    "id": "dv69t_v1",
    "published": "2026-12-01T19:43:12.411373",

@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "96hcu_v1",
+  "et5fw_v3",
   "ps6vq_v1",
   "t8cm5_v1",
   "vdzwg_v1",
@@ -431,6 +432,857 @@
      "column": "2025",
      "label": "Colliding column names",
      "detail": "Column name becomes \"2025\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    }
+   ]
+  },
+  {
+   "id": "et5fw_v3",
+   "title": "Data and Code Availability in Sports Science: A Registered Report",
+   "url": "https://osf.io/preprints/metaarxiv/et5fw_v3/",
+   "published": "2026-12-01T19:44:03.322837",
+   "report_page": false,
+   "light": "red",
+   "summary": "-  We classified 135 files: 38 data, 92 code, 4 documentation, 1 materials.\n-  We found 15 tabular data files and extracted 399 columns from 14 of them.\n-  We grouped the files into 2 study groups (pilot1, pilot2), plus 3 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 399 columns; 128 columns have at least one potential issue (75 columns with no observed values (entirely empty); 29 columns whose name contains file-illegal characters or is excessively long; 9 columns whose names become identical when special characters are removed; 9 columns whose name suggests personal information; 4 columns of free text that may contain personal detail; 3 columns with numeric values stored as text; 1 column with inconsistent category casing; 1 column whose values look like personal information).",
+   "findings": [
+    {
+     "file": "automated.csv",
+     "column": "statement_data_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 120 characters, 93% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "automated.csv",
+     "column": "software_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 145 characters, 99% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "manual.csv",
+     "column": "lisrel",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "manual.csv",
+     "column": "winbugs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "manual.csv",
+     "column": "bioestat",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "manual.csv",
+     "column": "stan",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "manual.csv",
+     "column": "pspp",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "manual.csv",
+     "column": "medcalc",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "Theodorakis, Nicholas D.",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ortiz, Jaelson Goncalves; De Lucas, Ricardo Dantas; Teixeira, Anderson Santiago; Mohr, Pedro Augusto; Guglielmo, Luiz Guilherme Antonacci/Ortiz, Jaelson Goncalves; de Lucas, Ricardo Dantas; Teixeira, Anderson Santiago; Mohr, Pedro Augusto; Guglielmo, Luiz Guilherm…"
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "What is sport service quality and how should it be specified?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V11",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V13",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V14",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V15",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V19",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V20",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V21",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "6",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"5-6\""
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V24",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V25",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "110",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"+\""
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "10.1108/IJSMS-05-2026-0304",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V30",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V31",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "Purpose-Despite its extensive use, the conceptual foundations and operationalization of service quality in sport remain insufficiently clarified. Therefore, the purpose of this study was to delineate the specific evaluative judgments that constitute sport service quality and clarify the construct boundaries separating service quality from related evaluative constructs. Design/methodology/approach-A critical review of 85 empirical studies in sport service quality research examined how the construct has been conceptualized, operationalized, and modeled in prior sport management and marketing literature. Studies were coded based on their definitions, measurement approaches, and model specifications. Findings-The review reveals that the label \"service quality\" has been used to refer to three distinct evaluative objects: attribute-level performance perceptions, transaction-specific overall quality judgments, and cumulative global attitudes, without consistently distinguishing among them. Controllable service system elements are also frequently mixed with core sport product evaluations, blurring construct boundaries. Advancing sport service quality theory therefore requires sharper theoretical specification of the judgment object, its temporal scope, and the boundaries of the evaluative construct. Originality/value-This study contributes to sport management and marketing literature by proposing a conceptual framework that distinguishes among attribute-level evaluations, transaction-specific overall service quality judgments, and cumulative global attitudes. By grounding service quality within the controllable service delivery system, the proposed framework establishes a clearer basis for the conceptualization and operationalization of service quality in sport.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"\"\", \":\"); a length of 1784 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and unde…"
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "Purpose-Despite its extensive use, the conceptual foundations and operationalization of service quality in sport remain insufficiently clarified. Therefore, the purpose of this study was to delineate the specific evaluative judgments that constitute sport service quality and clarify the construct boundaries separating service quality from related evaluative constructs. Design/methodology/approach-A critical review of 85 empirical studies in sport service quality research examined how the construct has been conceptualized, operationalized, and modeled in prior sport management and marketing literature. Studies were coded based on their definitions, measurement approaches, and model specifications. Findings-The review reveals that the label \"service quality\" has been used to refer to three distinct evaluative objects: attribute-level performance perceptions, transaction-specific overall quality judgments, and cumulative global attitudes, without consistently distinguishing among them. Controllable service system elements are also frequently mixed with core sport product evaluations, blurring construct boundaries. Advancing sport service quality theory therefore requires sharper theoretical specification of the judgment object, its temporal scope, and the boundaries of the evaluative construct. Originality/value-This study contributes to sport management and marketing literature by proposing a conceptual framework that distinguishes among attribute-level evaluations, transaction-specific overall service quality judgments, and cumulative global attitudes. By grounding service quality within the controllable service delivery system, the proposed framework establishes a clearer basis for the conceptualization and operationalization of service quality in sport.",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "Purpose-Despite its extensive use, the conceptual foundations and operationalization of service quality in sport remain insufficiently clarified. Therefore, the purpose of this study was to delineate the specific evaluative judgments that constitute sport service quality and clarify the construct boundaries separating service quality from related evaluative constructs. Design/methodology/approach-A critical review of 85 empirical studies in sport service quality research examined how the construct has been conceptualized, operationalized, and modeled in prior sport management and marketing literature. Studies were coded based on their definitions, measurement approaches, and model specifications. Findings-The review reveals that the label \"service quality\" has been used to refer to three distinct evaluative objects: attribute-level performance perceptions, transaction-specific overall quality judgments, and cumulative global attitudes, without consistently distinguishing among them. Controllable service system elements are also frequently mixed with core sport product evaluations, blurring construct boundaries. Advancing sport service quality theory therefore requires sharper theoretical specification of the judgment object, its temporal scope, and the boundaries of the evaluative construct. Originality/value-This study contributes to sport management and marketing literature by proposing a conceptual framework that distinguishes among attribute-level evaluations, transaction-specific overall service quality judgments, and cumulative global attitudes. By grounding service quality within the controllable service delivery system, the proposed framework establishes a clearer basis for the conceptualization and operationalization of service quality in sport.",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1469 characters, 100% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V35",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "[Theodorakis, Nicholas D.] Aristotle Univ Thessaloniki, Sch Phys Educ & Sport Sci Serres, Thessaloniki, Greece; [Theodorakis, Nicholas D.] Aristotle Univ Thessaloniki, Sch Phys Educ & Sport Sci Serres, Thessaloniki, Greece",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 222 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V37",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V38",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V39",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V40",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V41",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V42",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V43",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V45",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V46",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V47",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V48",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V49",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "V50",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4999 values are missing."
+    },
+    {
+     "file": "pilot1.txt",
+     "column": "WOS:001852564200001",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "Bermudez-Gonzalez, Guillermo; Maldonado Canca, Luis-Alfonso; Cabrera-Sanchez, Juan-Pedro; Cobo-Paz, Lucia",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 105 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V4",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "Symbols, sponsors and supporters: exploring the role of symbolic leadership and sponsorship congruence in fan behavior",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"); a length of 118 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V11",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V13",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V14",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V15",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V19",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V20",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V21",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "6",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"5-6\""
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V24",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V25",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "10.1108/IJSMS-09-2025-0459",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V30",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V31",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "PurposeThis study examines how symbolic leadership and sponsorship congruence jointly influence fan behavior in a high-identity associative sport context. Specifically, it analyzes how presidential authenticity and perceived sponsor-club fit shape pride of belonging, team identification, attitudes toward the sponsor, and purchase intention in FC Barcelona.Design/methodology/approachData were collected from 902 FC Barcelona members who voted in the 2021 presidential election. Using partial least squares structural equation modeling (PLS-SEM), the study tests a mediated symbolic model grounded in Social Identity Theory, the Meaning Transfer Model, and the Congruence Hypothesis. Multigroup analyses were conducted to explore heterogeneity by voting behavior and gender.FindingsPresidential authenticity positively influences meaning transfer and brand pride, while sponsor-club congruence enhances both pride and attitudes toward the sponsor. Brand pride strengthens team identification and sponsor attitudes, which in turn significantly predict purchase intention toward the sponsor. Pride operates primarily as an indirect mechanism rather than a direct behavioral driver. Multigroup results indicate that some symbolic effects vary according to voting behavior.Research limitations/implicationsThe study contributes to social identity theory, the congruence hypothesis and symbolic transfer theory by integrating emotional and symbolic variables into a unified framework for sports sponsorship management.Practical implicationsPractically, the results offer actionable insights for sports clubs and sponsoring brands on managing symbolic capital, establishing legitimacy, and achieving cultural alignment in strategic decisions.Originality/valueThe study integrates leadership symbolism and sponsorship congruence into a unified symbolic model, demonstrating how internal and external symbolic cues jointly shape fan responses in associative sport organizations.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 1971 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A…"
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "PurposeThis study examines how symbolic leadership and sponsorship congruence jointly influence fan behavior in a high-identity associative sport context. Specifically, it analyzes how presidential authenticity and perceived sponsor-club fit shape pride of belonging, team identification, attitudes toward the sponsor, and purchase intention in FC Barcelona.Design/methodology/approachData were collected from 902 FC Barcelona members who voted in the 2021 presidential election. Using partial least squares structural equation modeling (PLS-SEM), the study tests a mediated symbolic model grounded in Social Identity Theory, the Meaning Transfer Model, and the Congruence Hypothesis. Multigroup analyses were conducted to explore heterogeneity by voting behavior and gender.FindingsPresidential authenticity positively influences meaning transfer and brand pride, while sponsor-club congruence enhances both pride and attitudes toward the sponsor. Brand pride strengthens team identification and sponsor attitudes, which in turn significantly predict purchase intention toward the sponsor. Pride operates primarily as an indirect mechanism rather than a direct behavioral driver. Multigroup results indicate that some symbolic effects vary according to voting behavior.Research limitations/implicationsThe study contributes to social identity theory, the congruence hypothesis and symbolic transfer theory by integrating emotional and symbolic variables into a unified framework for sports sponsorship management.Practical implicationsPractically, the results offer actionable insights for sports clubs and sponsoring brands on managing symbolic capital, establishing legitimacy, and achieving cultural alignment in strategic decisions.Originality/valueThe study integrates leadership symbolism and sponsorship congruence into a unified symbolic model, demonstrating how internal and external symbolic cues jointly shape fan responses in associative sport organizations.",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1470 characters, 100% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V35",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "[Bermudez-Gonzalez, Guillermo; Maldonado Canca, Luis-Alfonso; Cabrera-Sanchez, Juan-Pedro] Univ Malaga, Dept Business Management & Mkt, Malaga, Spain; [Cobo-Paz, Lucia] Univ Malaga, Malaga, Spain; [Bermudez-Gonzalez, Guillermo] Univ Malaga, Dept Business Management & Mkt, Malaga, Spain",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 286 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V37",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V38",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V39",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V40",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V41",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V42",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V43",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V45",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V46",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V47",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V48",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V49",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "V50",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3191 values are missing."
+    },
+    {
+     "file": "pilot2.txt",
+     "column": "WOS:001719131900001",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2017.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "2017.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2017.csv",
+     "column": "Citations / Doc. (2years)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2017.csv",
+     "column": "Ref. / Doc.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2017.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2018.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "2018.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2018.csv",
+     "column": "Citations / Doc. (2years)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2018.csv",
+     "column": "Ref. / Doc.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2018.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2019.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "2019.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2019.csv",
+     "column": "Citations / Doc. (2years)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2019.csv",
+     "column": "Ref. / Doc.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2019.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2020.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "2020.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2020.csv",
+     "column": "Citations / Doc. (2years)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2020.csv",
+     "column": "Ref. / Doc.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2020.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2021.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "2021.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2021.csv",
+     "column": "Citations / Doc. (2years)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2021.csv",
+     "column": "Ref. / Doc.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2021.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2022.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "2022.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2022.csv",
+     "column": "Citations / Doc. (2years)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2022.csv",
+     "column": "Ref. / Doc.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2022.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2023.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "2023.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2023.csv",
+     "column": "Citations / Doc. (2years)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2023.csv",
+     "column": "Ref. / Doc.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2023.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2024.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "2024.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2024.csv",
+     "column": "Citations / Doc. (2years)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2024.csv",
+     "column": "Ref. / Doc.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2024.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2025.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "2025.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "2025.csv",
+     "column": "Citations / Doc. (2years)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2025.csv",
+     "column": "Ref. / Doc.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "2025.csv",
+     "column": "Publisher",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
     }
    ]
   }

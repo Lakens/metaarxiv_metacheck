@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "96hcu_v1",
+  "et5fw_v3",
   "ps6vq_v1",
   "t8cm5_v1",
   "vdzwg_v1",
@@ -40,6 +41,22 @@
      "reference": "Reese A. K. Richardson, Spencer S. Hong, Jennifer A. Byrne, Thomas Stoeger, Luís A. Nunes Amaral. (2025). The entities enabling scientific fraud at scale are large, resilient, and growing rapidly. Proceedings of the National Academy of Sciences, 122(32), e2420092122. https://doi.org/10.1073/pnas.2420092122",
      "link": "https://pubpeer.com/publications/B7C27CAE45979E9FF512E216C2D8DB",
      "note": "3 comments on PubPeer (by Reese Richardson, Herzogiella striatella, Cyclolabus nigricollis)"
+    }
+   ]
+  },
+  {
+   "id": "et5fw_v3",
+   "title": "Data and Code Availability in Sports Science: A Registered Report",
+   "url": "https://osf.io/preprints/metaarxiv/et5fw_v3/",
+   "published": "2026-12-01T19:44:03.322837",
+   "report_page": false,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Wilkinson, M. D., Dumontier, M., Aalbersberg, Ij. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., … Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3(1), 160018. https://doi.org/10.1038/sdata.2016.18",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   }

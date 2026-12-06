@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "96hcu_v1",
+  "et5fw_v3",
   "ps6vq_v1",
   "t8cm5_v1",
   "vdzwg_v1",
@@ -219,6 +220,51 @@
     }
    ],
    "scripts": 4
+  },
+  {
+   "id": "et5fw_v3",
+   "title": "Data and Code Availability in Sports Science: A Registered Report",
+   "url": "https://osf.io/preprints/metaarxiv/et5fw_v3/",
+   "published": "2026-12-01T19:44:03.322837",
+   "report_page": false,
+   "findings": [
+    {
+     "file": "01-stage1.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in file(file, \"rt\") : cannot open the connection to 'https://github.com/SciBorgo/Open-data-in-sports-science/raw/refs/heads/master/random-sample-400-data-extraction.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "02.3-pilot-extraction.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(metacheck) : there is no package called ‘metacheck’",
+     "missing_files": null
+    },
+    {
+     "file": "02.4-pilot-analysis.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `[.data.frame`(a, , 9:25) : undefined columns selected",
+     "missing_files": null
+    },
+    {
+     "file": "03-elsevier-comparison.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(metacheck) : there is no package called ‘metacheck’",
+     "missing_files": null
+    },
+    {
+     "file": "elsevier2tei.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": null,
+     "missing_files": null
+    }
+   ],
+   "scripts": 8
   }
  ]
 }

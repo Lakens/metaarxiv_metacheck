@@ -275,6 +275,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "et5fw_v3",
+   "base_id": "et5fw",
+   "version": 3,
+   "title": "Data and Code Availability in Sports Science: A Registered Report",
+   "authors": [
+    "Simon Nolte",
+    "Daniel Memmert",
+    "Robert Rein"
+   ],
+   "published": "2026-12-01T19:44:03.322837",
+   "url": "https://osf.io/preprints/metaarxiv/et5fw_v3/",
+   "checked": "2026-12-06T18:18:12+00:00",
+   "report_page": false,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "red",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
