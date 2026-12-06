@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "4wdg8_v1",
+  "96hcu_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "yqxmf_v1"
@@ -183,6 +184,251 @@
      "column": "OpenAlex",
      "label": "Whitespace",
      "detail": "1 value with leading/trailing whitespace: \"( (\"\"migraine\"\" OR \"\"chronic headache*\"\" OR \"\"headache disorder*\"\") AND (\"\"remote patient monitoring\"\" OR \"\"remote monitoring\"\" OR \"\"mhealth\"\" OR \"\"mobile health\"\" OR \"\"mobile application*\"\" OR \"\"electronic diar*\"\" OR \"\"eDiary\"\" OR \"\"headache diar*\"\" OR \"\"…"
+    }
+   ]
+  },
+  {
+   "id": "96hcu_v1",
+   "title": "What happens when you’re late to the party: An exploratory analysis of the effects of Transformative Agreements on a non-participant",
+   "url": "https://osf.io/preprints/metaarxiv/96hcu_v1/",
+   "published": "2026-12-01T20:35:28.677835",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 4 files: 3 data, 1 documentation.\n-  We found 3 tabular data files and extracted 45 columns from 3 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 45 columns; 16 columns have at least one potential issue (12 columns whose names become identical when special characters are removed; 12 columns with numeric values stored as text; 2 columns with no observed values (entirely empty); 1 column whose name contains file-illegal characters or is excessively long).",
+   "findings": [
+    {
+     "file": "GuelphQueensUSaskWorks_v2.csv",
+     "column": "Include/Exclude",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2020",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"66%\""
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2020",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2020\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2021",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"63%\""
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2021",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2021\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2022",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"64%\""
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2022",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2022\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2023",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"63%\""
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2023",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2023\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2024",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"54%\""
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2024",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2024\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2025",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"56%\""
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2025",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2025\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "TA",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2020",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2020\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2021",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2021\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2022",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2022\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2023",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2023\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2024",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2024\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "authorship_comparison.csv",
+     "column": "2025",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2025\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2020",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2020\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2021",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2021\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2022",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2022\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2023",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2023\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2024",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2024\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2025",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2025\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "Total",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \"Total\""
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "V9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 33 values are missing."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2020",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 3 values cannot be parsed: \"3.47%\", \"-10.18%\", \"-3.97%\""
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2020",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2020\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2021",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 3 values cannot be parsed: \"0.96%\", \"-10.84%\", \"-13.64%\""
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2021",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2021\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2022",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 3 values cannot be parsed: \"-2.84%\", \"-12.15%\", \"-13.88%\""
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2022",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2022\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2023",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 3 values cannot be parsed: \"4.88%\", \"21.38%\", \"13.89%\""
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2023",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2023\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2024",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 3 values cannot be parsed: \"7.44%\", \"3.63%\", \"16.10%\""
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2024",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2024\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "publication_summary.csv",
+     "column": "2025",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"2025\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
     }
    ]
   }

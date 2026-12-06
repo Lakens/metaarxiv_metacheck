@@ -3,6 +3,7 @@
  "module": "codebook_check",
  "looked_at": [
   "4wdg8_v1",
+  "96hcu_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "yqxmf_v1"
@@ -26,6 +27,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 15 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "96hcu_v1",
+   "title": "What happens when you’re late to the party: An exploratory analysis of the effects of Transformative Agreements on a non-participant",
+   "url": "https://osf.io/preprints/metaarxiv/96hcu_v1/",
+   "published": "2026-12-01T20:35:28.677835",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 45 extracted data columns.",
    "findings": []
   }
  ]
