@@ -406,6 +406,43 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "9kwnq_v2",
+   "base_id": "9kwnq",
+   "version": 2,
+   "title": "Planning and Agreement for Collaborative Teams (PACT): Introducing a Tool to Facilitate Research Collaboration",
+   "authors": [
+    "Bjørn Sætrevik",
+    "Jane Hergert",
+    "Mahmoud Elsherif",
+    "Sarah Kucker",
+    "Savannah C. Lewis",
+    "Priya Silverstein",
+    "Malgorzata Lagisz"
+   ],
+   "published": "2026-11-24T14:12:18.408216",
+   "url": "https://osf.io/preprints/metaarxiv/9kwnq_v2/",
+   "checked": "2026-12-06T21:47:12+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "96hcu_v1",
+  "9kwnq_v2",
   "dv69t_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -81,6 +82,27 @@
      "reference": "Collins, H. K., Whillans, A. V., & John, L. K. (2021). Joy and rigor in behavioral science. Organizational Behavior and Human Decision Processes, 164, 179-191. https://doi.org/10.1016/j.obhdp.2021.03.002",
      "link": "https://pubpeer.com/publications/6F2C835670898248EAEE62887483F6",
      "note": "2 comments on PubPeer (by Spiridens reinwardtii, Teia anartoides)"
+    }
+   ]
+  },
+  {
+   "id": "9kwnq_v2",
+   "title": "Planning and Agreement for Collaborative Teams (PACT): Introducing a Tool to Facilitate Research Collaboration",
+   "url": "https://osf.io/preprints/metaarxiv/9kwnq_v2/",
+   "published": "2026-11-24T14:12:18.408216",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Camerer, C. F., Dreber, A., Holzmeister, F., Ho, T.-H., Huber, J., Johannesson, M., Kirchler, M., Nave, G., Nosek, B. A., Pfeiffer, T., Altmejd, A., Buttrick, N., Chan, T., Chen, Y., Forsell, E., Gampa, A., Heikensten, E., Hummer, L., Imai, T., … Wu, H. (2018). Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour, 2(9), 637-644. https://doi.org/10.1038/s41562-018-0399-z",
+     "link": "https://pubpeer.com/publications/897A318DA219E2FBB083E2CEF9B334",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Lydia M. Maniatis)"
+    },
+    {
+     "reference": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
     }
    ]
   }
