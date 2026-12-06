@@ -9,6 +9,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
+  "qf9ze_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -1306,6 +1307,16 @@
      "detail": "Column is 99% numeric but 54 values cannot be parsed: \"2985213R\", \"2985091R\", \"17340520R\", \"2984816R\", \"14730560R\", \"2985120R\", \"2984705R\", \"2985214R\", \"2983306R\", \"2985194R\""
     }
    ]
+  },
+  {
+   "id": "qf9ze_v1",
+   "title": "Lost data, lost insights: A framework for preventing, handling, and reporting missing data in preclinical research",
+   "url": "https://osf.io/preprints/metaarxiv/qf9ze_v1/",
+   "published": "2026-11-24T14:11:53.368388",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/zukna (could not be listed: private).",
+   "findings": []
   }
  ]
 }

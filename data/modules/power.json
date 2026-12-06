@@ -9,11 +9,28 @@
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
+  "qf9ze_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
   "yqxmf_v1",
   "zjkd2_v3"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "qf9ze_v1",
+   "title": "Lost data, lost insights: A framework for preventing, handling, and reporting missing data in preclinical research",
+   "url": "https://osf.io/preprints/metaarxiv/qf9ze_v1/",
+   "published": "2026-11-24T14:11:53.368388",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Figure 3: Power curves for different effect sizes. The left y-axis shows statistical power for an independent two-sample t-test for balanced groups at a two-sided significance level of α = 0.05, and the right y-axis the corresponding type-II error. Effect sizes are reported as standardized mean differences (Cohen's d). Grey arrows illustrate a planned effect size of d = 1.2: With 12 animals per group, power is 80%, but loss of 2 (4) animals per group reduces power to approximately 70% (60%, respectively). Consequently, only larger effects of at least d ≥ 1.3 (d ≥ 1.5, respectively) remain det…",
+     "note": "Not found: the sample size, the power, the effect size, the software."
+    }
+   ]
+  }
+ ]
 }

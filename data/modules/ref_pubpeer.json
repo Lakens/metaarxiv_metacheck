@@ -9,6 +9,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
+  "qf9ze_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -103,6 +104,27 @@
      "reference": "Nosek, B. A., Ebersole, C. R., DeHaven, A. C., & Mellor, D. T. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114",
      "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
      "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    }
+   ]
+  },
+  {
+   "id": "qf9ze_v1",
+   "title": "Lost data, lost insights: A framework for preventing, handling, and reporting missing data in preclinical research",
+   "url": "https://osf.io/preprints/metaarxiv/qf9ze_v1/",
+   "published": "2026-11-24T14:11:53.368388",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "• Begley, C. Glenn, and Lee M. Ellis. 2012. \"Raise Standards for Preclinical Cancer Research.\" Nature 483 (7391): 7391. https://doi.org/10.1038/483531a.",
+     "link": "https://pubpeer.com/publications/B8424FEEC8B75D44CAAB6F9B272982",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Hoya telosmoides)"
+    },
+    {
+     "reference": "• Collins, Francis S., and Lawrence A. Tabak. 2014. \"Policy: NIH Plans to Enhance Reproducibility.\" Nature 505 (7485): 7485. https://doi.org/10.1038/505612a.",
+     "link": "https://pubpeer.com/publications/D4D91427690D30747F12E31CC662D1",
+     "note": "10 comments on PubPeer (by Peer 0, Peer 2, Peer 3, Peer 4, Unregistered Submission)"
     }
    ]
   }

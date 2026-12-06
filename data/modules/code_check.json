@@ -9,6 +9,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
+  "qf9ze_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -54,6 +55,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 5 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "qf9ze_v1",
+   "title": "Lost data, lost insights: A framework for preventing, handling, and reporting missing data in preclinical research",
+   "url": "https://osf.io/preprints/metaarxiv/qf9ze_v1/",
+   "published": "2026-11-24T14:11:53.368388",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/zukna (could not be listed: private).",
    "findings": []
   }
  ]

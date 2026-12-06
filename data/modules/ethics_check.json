@@ -9,6 +9,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
+  "qf9ze_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -24,6 +25,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "qf9ze_v1",
+   "title": "Lost data, lost insights: A framework for preventing, handling, and reporting missing data in preclinical research",
+   "url": "https://osf.io/preprints/metaarxiv/qf9ze_v1/",
+   "published": "2026-11-24T14:11:53.368388",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]

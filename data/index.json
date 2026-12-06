@@ -443,6 +443,49 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "qf9ze_v1",
+   "base_id": "qf9ze",
+   "version": 1,
+   "title": "Lost data, lost insights: A framework for preventing, handling, and reporting missing data in preclinical research",
+   "authors": [
+    "Clarissa França Dias Carneiro",
+    "María Arroyo-Araujo",
+    "Anja Collazo",
+    "Ulrich Dirnagl",
+    "Natascha Drude",
+    "Frank Konietschke",
+    "Sarah McCann",
+    "Torsten Rackoll",
+    "Lars Björn Riecken",
+    "Lina Maria Serna Higuita",
+    "Ulf Toelch",
+    "Juliane Wilcke",
+    "Sophie Piper"
+   ],
+   "published": "2026-11-24T14:11:53.368388",
+   "url": "https://osf.io/preprints/metaarxiv/qf9ze_v1/",
+   "checked": "2026-12-06T22:50:24+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

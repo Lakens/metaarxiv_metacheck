@@ -9,6 +9,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
+  "qf9ze_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -44,6 +45,16 @@
    "report_page": false,
    "light": "yellow",
    "summary": "-  We found 135 files in 1 repository.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We found 100 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "qf9ze_v1",
+   "title": "Lost data, lost insights: A framework for preventing, handling, and reporting missing data in preclinical research",
+   "url": "https://osf.io/preprints/metaarxiv/qf9ze_v1/",
+   "published": "2026-11-24T14:11:53.368388",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/zukna (private).\n-  We found 0 files in 1 repository.\n-  We did not check 2 linked deposits that are not this paper's own: https://CRAN.R-project.org/package=outliers (others' code); https://CRAN.R-project.org/package=univOutl (others' code).\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]
