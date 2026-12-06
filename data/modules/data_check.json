@@ -2,6 +2,7 @@
  "format": 2,
  "module": "data_check",
  "looked_at": [
+  "t8cm5_v1",
   "vdzwg_v1"
  ],
  "papers": [
@@ -151,6 +152,35 @@
      "column": "notes",
      "label": "Whitespace",
      "detail": "2 values with leading/trailing whitespace: \"\"\"However, progressive loss of GFR can occur in the absence of albuminuria\"\" caveat to a recommendation. Chosen background as does not influence recommendation. \", \"Table 10 \"\"DM develops at a lower lean body mass and at earlier ages\"\" \""
+    }
+   ]
+  },
+  {
+   "id": "t8cm5_v1",
+   "title": "From Screenathon to Knowledge Warehouse: Streamlining 13 simultaneous Medical Literature Reviews",
+   "url": "https://osf.io/preprints/metaarxiv/t8cm5_v1/",
+   "published": "2026-12-02T17:25:07.081532",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 7 files: 1 data, 4 code, 2 documentation.\n-  We found 1 tabular data file and extracted 15 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 15 columns; 3 columns have at least one potential issue (3 columns with leading/trailing whitespace).",
+   "findings": [
+    {
+     "file": "H@H_Search_Terms_And_Results.csv",
+     "column": "Pubmed",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"( ( \"\"hospital at home\"\"[tiab] OR \"\"hospital-at-home\"\"[tiab] OR \"\"virtual ward*\"\"[tiab] OR \"\"remote patient monitoring\"\"[tiab] OR \"\"telemedicine\"\"[tiab] OR \"\"telehealth\"\"[tiab] OR \"\"digital health\"\"[tiab] OR \"\"eHealth\"\"[tiab] OR \"\"mHealth\"\"[tiab] OR \"\"digi…"
+    },
+    {
+     "file": "H@H_Search_Terms_And_Results.csv",
+     "column": "EuropePMC",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"( (\"\"pulmonary fibrosis\"\" OR \"\"idiopathic pulmonary fibrosis\"\" OR \"\"interstitial lung disease\"\" OR \"\"interstitial lung diseases\"\" OR \"\"COPD\"\" OR \"\"chronic obstructive pulmonary disease\"\") ) AND ( (\"\"hospital at home\"\" OR \"\"hospital-at-home\"\" OR \"\"virtual …"
+    },
+    {
+     "file": "H@H_Search_Terms_And_Results.csv",
+     "column": "OpenAlex",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"( (\"\"migraine\"\" OR \"\"chronic headache*\"\" OR \"\"headache disorder*\"\") AND (\"\"remote patient monitoring\"\" OR \"\"remote monitoring\"\" OR \"\"mhealth\"\" OR \"\"mobile health\"\" OR \"\"mobile application*\"\" OR \"\"electronic diar*\"\" OR \"\"eDiary\"\" OR \"\"headache diar*\"\" OR \"\"…"
     }
    ]
   }

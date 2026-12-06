@@ -2,6 +2,7 @@
  "format": 2,
  "module": "reproducibility_check",
  "looked_at": [
+  "t8cm5_v1",
   "vdzwg_v1"
  ],
  "papers": [
@@ -175,6 +176,44 @@
     }
    ],
    "scripts": 42
+  },
+  {
+   "id": "t8cm5_v1",
+   "title": "From Screenathon to Knowledge Warehouse: Streamlining 13 simultaneous Medical Literature Reviews",
+   "url": "https://osf.io/preprints/metaarxiv/t8cm5_v1/",
+   "published": "2026-12-02T17:25:07.081532",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "H@H_Screenathon_Merge_Stream_B_C.py",
+     "outcome": "errored",
+     "reason": "platform",
+     "message": "ModuleNotFoundError: No module named 'google.colab'",
+     "missing_files": null
+    },
+    {
+     "file": "H@H_Screenathon_Prepare_Screening_Files.py",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "H@H_Screenathon_Stream_B_Script.py",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "H@H_Screenathon_Stream_C_Script.py",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    }
+   ],
+   "scripts": 4
   }
  ]
 }
