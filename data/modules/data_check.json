@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "96hcu_v1",
+  "dv69t_v1",
   "et5fw_v3",
   "ps6vq_v1",
   "t8cm5_v1",
@@ -1283,6 +1284,23 @@
      "column": "Publisher",
      "label": "Colliding column names",
      "detail": "Column name becomes \"Publisher\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    }
+   ]
+  },
+  {
+   "id": "dv69t_v1",
+   "title": "Removing institutional barriers for independent biomedical researchers",
+   "url": "https://osf.io/preprints/metaarxiv/dv69t_v1/",
+   "published": "2026-12-01T19:43:12.411373",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 15 files: 6 data, 6 code, 3 documentation.\n-  We found 5 tabular data files and extracted 35 columns from 5 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 35 columns; 1 column has at least one potential issue (1 column with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "articles_by_publisher.csv",
+     "column": "nlmid",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 54 values cannot be parsed: \"2985213R\", \"2985091R\", \"17340520R\", \"2984816R\", \"14730560R\", \"2985120R\", \"2984705R\", \"2985214R\", \"2983306R\", \"2985194R\""
     }
    ]
   }

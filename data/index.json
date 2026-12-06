@@ -308,6 +308,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "dv69t_v1",
+   "base_id": "dv69t",
+   "version": 1,
+   "title": "Removing institutional barriers for independent biomedical researchers",
+   "authors": [
+    "Alfredo Madrid-García",
+    "Beatriz Merino-Barbancho"
+   ],
+   "published": "2026-12-01T19:43:12.411373",
+   "url": "https://osf.io/preprints/metaarxiv/dv69t_v1/",
+   "checked": "2026-12-06T18:21:06+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

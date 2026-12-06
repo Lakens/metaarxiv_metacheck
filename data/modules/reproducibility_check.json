@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "96hcu_v1",
+  "dv69t_v1",
   "et5fw_v3",
   "ps6vq_v1",
   "t8cm5_v1",
@@ -265,6 +266,51 @@
     }
    ],
    "scripts": 8
+  },
+  {
+   "id": "dv69t_v1",
+   "title": "Removing institutional barriers for independent biomedical researchers",
+   "url": "https://osf.io/preprints/metaarxiv/dv69t_v1/",
+   "published": "2026-12-01T19:43:12.411373",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01_download.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "04_publishers.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "TypeError: main() missing 3 required positional arguments: 'xmldir', 'cachedir', and 'datadir'",
+     "missing_files": null
+    },
+    {
+     "file": "03_screen_authors.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "TypeError: main() missing 3 required positional arguments: 'jsonl', 'totals_path', and 'outdir'",
+     "missing_files": null
+    },
+    {
+     "file": "02_extract.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "05_figures.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    }
+   ],
+   "scripts": 5
   }
  ]
 }
