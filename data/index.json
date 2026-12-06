@@ -113,6 +113,43 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "4wdg8_v1",
+   "base_id": "4wdg8",
+   "version": 1,
+   "title": "Clinician Decline for Participation of Eligible Patient Enrolment in Randomized Clinical Trials in Critical Care Medicine: A Systematic Review",
+   "authors": [
+    "Joshua Butcher",
+    "Ruan Vlok",
+    "Janice Kung",
+    "Fernando Godinho Zampieri",
+    "Matthew Semler",
+    "Anthony Delaney",
+    "Sean Bagshaw"
+   ],
+   "published": "2026-12-02T17:24:13.565334",
+   "url": "https://osf.io/preprints/metaarxiv/4wdg8_v1/",
+   "checked": "2026-12-06T17:59:17+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
