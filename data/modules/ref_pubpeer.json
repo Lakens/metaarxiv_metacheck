@@ -6,6 +6,7 @@
   "96hcu_v1",
   "dv69t_v1",
   "et5fw_v3",
+  "fb2h6_v1",
   "ps6vq_v1",
   "t8cm5_v1",
   "vdzwg_v1",
@@ -58,6 +59,27 @@
      "reference": "Wilkinson, M. D., Dumontier, M., Aalbersberg, Ij. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., … Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3(1), 160018. https://doi.org/10.1038/sdata.2016.18",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "fb2h6_v1",
+   "title": "AI-Assisted Scholarship: A Two-Domain Model of Accountability and Production",
+   "url": "https://osf.io/preprints/metaarxiv/fb2h6_v1/",
+   "published": "2026-11-24T14:17:34.510899",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Andersen, J. P., Degn, L., Fishberg, R., Graversen, E. K., Horbach, S. P. J. M., Schmidt, E. K., Schneider, J. W., & Sørensen, M. P. (2025). Generative Artificial Intelligence (GenAI) in the research process -A survey of researchers' practices and perceptions. Technology in Society, 81, 102813. https://doi.org/10.1016/j.techsoc.2025.102813",
+     "link": "https://pubpeer.com/publications/2CCD3E6067D27ABEFA89595D1EF0EA",
+     "note": "2 comments on PubPeer (by Debora Weber-Wulff, Jens Peter Andersen)"
+    },
+    {
+     "reference": "Collins, H. K., Whillans, A. V., & John, L. K. (2021). Joy and rigor in behavioral science. Organizational Behavior and Human Decision Processes, 164, 179-191. https://doi.org/10.1016/j.obhdp.2021.03.002",
+     "link": "https://pubpeer.com/publications/6F2C835670898248EAEE62887483F6",
+     "note": "2 comments on PubPeer (by Spiridens reinwardtii, Teia anartoides)"
     }
    ]
   }
