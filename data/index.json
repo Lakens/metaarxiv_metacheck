@@ -486,6 +486,47 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "whm6a_v1",
+   "base_id": "whm6a",
+   "version": 1,
+   "title": "Employing the expertise of people with lived experience and other stakeholders in big data projects: Consultation methodology in a mental health research study",
+   "authors": [
+    "Cristina Douglas",
+    "Michelle Kamp",
+    "Cathryn Lewis",
+    "Matthew Henry Iveson",
+    "Matus Falis",
+    "Emily L. Ball",
+    "Arlene Casey",
+    "Iona Beange",
+    "Mark Somerville",
+    "Emer O'Leary",
+    "Sue Fletcher-Watson"
+   ],
+   "published": "2026-11-24T14:10:23.695544",
+   "url": "https://osf.io/preprints/metaarxiv/whm6a_v1/",
+   "checked": "2026-12-06T23:51:00+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
