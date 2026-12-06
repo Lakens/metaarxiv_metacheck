@@ -1,0 +1,158 @@
+{
+ "format": 2,
+ "module": "data_check",
+ "looked_at": [
+  "vdzwg_v1"
+ ],
+ "papers": [
+  {
+   "id": "vdzwg_v1",
+   "title": "Guideline citation and the growth of PubMed: a pre-registered cohort study, 2008–2024",
+   "url": "https://osf.io/preprints/metaarxiv/vdzwg_v1/",
+   "published": "2026-12-02T17:26:33.209459",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 465 files: 278 data, 82 code, 59 documentation, 39 materials, 6 output, 1 unknown.\n-  We found 270 tabular data files and extracted 1739 columns from 266 of them.\n-  We grouped the files into 4 study groups (ex1, ex2, pilot1, pilot20), plus 6 collection-level files (README/ro-crate metadata).\n-  4 files read as a table but are not a usable rectangular dataset (data/processed/analysis_log_dp.txt: 100% of columns are free text, not variables; data/processed/analysis_log_edat.txt: 100% of columns are free text, not variables; JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/processed/analysis_log_dp.txt: 100% of columns are free text, not variables; JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/processed/analysis_log_edat.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: data/processed/analysis_log_dp.txt, data/processed/analysis_log_edat.txt, JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/processed/analysis_log_dp.txt, JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/processed/analysis_log_edat.txt. We ran automated data-quality checks on 1739 columns; 21 columns have at least one potential issue (11 columns of free text that may contain personal detail; 6 columns with no observed values (entirely empty); 4 columns with leading/trailing whitespace; 2 columns with inconsistent category casing). We detected demographic column for Age.",
+   "findings": [
+    {
+     "file": "f2_reference_set_candidates.csv",
+     "column": "search",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 96 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data/gates/g3_nice_references.csv",
+     "column": "reference",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Booth A. Chapter 6: Formulating research questions. In: Booth A, Brice A, eds. Evidence based practice: A handbook for information professionals. London: Facet; 2003./Booth A. Chapter 6: Formulating research questions. In: Booth A, Brice A, eds. Evidence Based Pra…"
+    },
+    {
+     "file": "data/gates/g3_nice_references.csv",
+     "column": "reference",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 203 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data/gates/g4_context_recode.csv",
+     "column": "cited_title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 98 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data/gates/g4_context_recode.csv",
+     "column": "context",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "data/gates/g4_context_recode.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "data/gates/g4_context_sheet.csv",
+     "column": "notes",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"\"\"However, progressive loss of GFR can occur in the absence of albuminuria\"\" caveat to a recommendation. Chosen background as does not influence recommendation. \", \"Table 10 \"\"DM develops at a lower lean body mass and at earlier ages\"\" \""
+    },
+    {
+     "file": "data/gates/g4_recode_codes.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "data/processed/f2_reference_set.csv",
+     "column": "chosen_title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 96 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data/processed/f2_reference_set.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 97 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "manuscript/f2_reference_set_candidates.csv",
+     "column": "search",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 96 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/gates/g3_nice_references.csv",
+     "column": "reference",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Booth A. Chapter 6: Formulating research questions. In: Booth A, Brice A, eds. Evidence based practice: A handbook for information professionals. London: Facet; 2003./Booth A. Chapter 6: Formulating research questions. In: Booth A, Brice A, eds. Evidence Based Pra…"
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/gates/g3_nice_references.csv",
+     "column": "reference",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 203 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/gates/g4_context_recode.csv",
+     "column": "cited_title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 98 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/gates/g4_context_recode.csv",
+     "column": "context",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/gates/g4_context_recode.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/gates/g4_context_sheet.csv",
+     "column": "notes",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"\"\"However, progressive loss of GFR can occur in the absence of albuminuria\"\" caveat to a recommendation. Chosen background as does not influence recommendation. \", \"Table 10 \"\"DM develops at a lower lean body mass and at earlier ages\"\" \""
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/gates/g4_recode_codes.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 25 values are missing."
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/processed/f2_reference_set.csv",
+     "column": "chosen_title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 96 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/processed/f2_reference_set.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 97 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/manuscript/f2_reference_set_candidates.csv",
+     "column": "search",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 96 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data/gates/sealed/g4_first_pass_codes.csv.gz/g4_first_pass_codes.csv",
+     "column": "notes",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"\"\"However, progressive loss of GFR can occur in the absence of albuminuria\"\" caveat to a recommendation. Chosen background as does not influence recommendation. \", \"Table 10 \"\"DM develops at a lower lean body mass and at earlier ages\"\" \""
+    },
+    {
+     "file": "JFulcher74/guideline-cited-evidence-v1.0.0.zip/JFulcher74-guideline-cited-evidence-569fff7/data/gates/sealed/g4_first_pass_codes.csv.gz/g4_first_pass_codes.csv",
+     "column": "notes",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"\"\"However, progressive loss of GFR can occur in the absence of albuminuria\"\" caveat to a recommendation. Chosen background as does not influence recommendation. \", \"Table 10 \"\"DM develops at a lower lean body mass and at earlier ages\"\" \""
+    }
+   ]
+  }
+ ]
+}

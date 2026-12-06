@@ -1,0 +1,19 @@
+{
+ "format": 2,
+ "module": "codebook_check",
+ "looked_at": [
+  "vdzwg_v1"
+ ],
+ "papers": [
+  {
+   "id": "vdzwg_v1",
+   "title": "Guideline citation and the growth of PubMed: a pre-registered cohort study, 2008–2024",
+   "url": "https://osf.io/preprints/metaarxiv/vdzwg_v1/",
+   "published": "2026-12-02T17:26:33.209459",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 1739 extracted data columns.",
+   "findings": []
+  }
+ ]
+}

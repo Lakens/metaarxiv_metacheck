@@ -1,0 +1,180 @@
+{
+ "format": 2,
+ "module": "reproducibility_check",
+ "looked_at": [
+  "vdzwg_v1"
+ ],
+ "papers": [
+  {
+   "id": "vdzwg_v1",
+   "title": "Guideline citation and the growth of PubMed: a pre-registered cohort study, 2008–2024",
+   "url": "https://osf.io/preprints/metaarxiv/vdzwg_v1/",
+   "published": "2026-12-02T17:26:33.209459",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "01_extract_pubmed.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "03_gate_g1_coverage.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "04_lag_pilot.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/raw/f1_guidelines_icite.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "05_g2_sample.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "07_g4_context_sample.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "08_coverage_audit.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/raw/f1_guidelines_icite.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "09_gbd_exclusion_check.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": "f1_guidelines_icite.jsonl"
+    },
+    {
+     "file": "10_f2_draft_check.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "11_selected_design_breakdown.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": "f1_guidelines_icite.jsonl, f1_guideline_summaries.jsonl"
+    },
+    {
+     "file": "12_f2_eligibility_sample.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "13_g3_nice_pilot.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "14_extract.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "15_d_journals.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "16_fda_approvals.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": null
+    },
+    {
+     "file": "17_f2_clean_validation.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": "frame_f2.jsonl"
+    },
+    {
+     "file": "19_primary.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/raw/extract/frame_f1.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "20_design_arms.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "21_secondary.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/raw/extract/frame_f1.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "22_sensitivity.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/raw/extract/frame_f1.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "24_medline_extract.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "NCBI_EMAIL is not set. NCBI requires a contact address: export NCBI_EMAIL=you@example.com",
+     "missing_files": null
+    },
+    {
+     "file": "scripts/27_build_submission.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/manuscript/draft_manuscript.md'",
+     "missing_files": null
+    },
+    {
+     "file": "28_renumber_references.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/manuscript/draft_manuscript.md'",
+     "missing_files": null
+    },
+    {
+     "file": "JFulcher74/JFulcher74-guideline-cited-evidence-569fff7/scripts/27_build_submission.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/JFulcher74/JFulcher74-guideline-cited-evidence-569fff7/manuscript/draft_manuscript.md'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 42
+  }
+ ]
+}
