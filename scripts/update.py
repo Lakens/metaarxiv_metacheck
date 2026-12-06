@@ -1,5 +1,6 @@
-# The scheduled run: lists MetaArXiv preprints on the OSF, sends each one's file
-# to the SURF server for metacheck's checks, and saves the results in data/. GitHub runs it every hour (.github/workflows/update.yml).
+# The scheduled run: lists MetaArXiv preprints on the OSF, sends each one's
+# file to the SURF server for metacheck's checks, and saves the results in
+# data/. GitHub runs it every hour (.github/workflows/update.yml).
 # Uses only the Python standard library.
 #
 #   python scripts/update.py [--minutes 50] [--max 0] [--data-dir data] [--site-dir .]
