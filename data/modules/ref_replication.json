@@ -4,7 +4,25 @@
  "looked_at": [
   "4wdg8_v1",
   "t8cm5_v1",
-  "vdzwg_v1"
+  "vdzwg_v1",
+  "yqxmf_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "yqxmf_v1",
+   "title": "What May Reviewers See? Identification-Based Disclosure for Results-Blind Review of Observational Studies",
+   "url": "https://osf.io/preprints/metaarxiv/yqxmf_v1/",
+   "published": "2026-12-02T17:23:15.768242",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Barbara Mellers, Ralph Hertwig, and Daniel Kahneman. Do frequency representations eliminate conjunction effects? An exercise in adversarial collaboration. Psychological Science, 12(4):269-275, 2001. doi: 10.1111/1467-9280.00350.",
+     "link": "https://doi.org/10.15626/mp.2020.2474",
+     "note": "Replication, outcome: mixed. Chandrashekar, S., Cheng‎, Y. H., Fong‎, C. L., Leung‎, Y. C., Wong, Y. T., Cheng, B. L., & Feldman, G. (2021). Frequency estimation and semantic ambiguity do not eliminate ‎conjunction bias, when it ‎occurs: Replication and extension of ‎Mellers, Hertwig, and Kahneman (2001)‎. Meta-Psychology, 5."
+    }
+   ]
+  }
+ ]
 }

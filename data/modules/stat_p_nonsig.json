@@ -4,7 +4,19 @@
  "looked_at": [
   "4wdg8_v1",
   "t8cm5_v1",
-  "vdzwg_v1"
+  "vdzwg_v1",
+  "yqxmf_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "yqxmf_v1",
+   "title": "What May Reviewers See? Identification-Based Disclosure for Results-Blind Review of Observational Studies",
+   "url": "https://osf.io/preprints/metaarxiv/yqxmf_v1/",
+   "published": "2026-12-02T17:23:15.768242",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  }
+ ]
 }

@@ -4,7 +4,25 @@
  "looked_at": [
   "4wdg8_v1",
   "t8cm5_v1",
-  "vdzwg_v1"
+  "vdzwg_v1",
+  "yqxmf_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "yqxmf_v1",
+   "title": "What May Reviewers See? Identification-Based Disclosure for Results-Blind Review of Observational Studies",
+   "url": "https://osf.io/preprints/metaarxiv/yqxmf_v1/",
+   "published": "2026-12-02T17:23:15.768242",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Brian A. Nosek, Charles R. Ebersole, Alexander C. DeHaven, and David T. Mellor. The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11): 2600-2606, 2018. doi: 10.1073/pnas.1708274114.",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    }
+   ]
+  }
+ ]
 }
