@@ -371,6 +371,41 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "zjkd2_v3",
+   "base_id": "zjkd2",
+   "version": 3,
+   "title": "Using the “lead”, “equal”, “supporting” feature of CRediT",
+   "authors": [
+    "Rasmus Pedersen",
+    "Alex O. Holcombe",
+    "Anne Gärtner",
+    "Felix Schönbrodt",
+    "Marton Kovacs"
+   ],
+   "published": "2026-11-24T14:13:22.972011",
+   "url": "https://osf.io/preprints/metaarxiv/zjkd2_v3/",
+   "checked": "2026-12-06T20:45:44+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
