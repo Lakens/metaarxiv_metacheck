@@ -16,6 +16,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
   "s9fy5_v2",
@@ -137,6 +138,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 2711 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "nzyx4_v1",
+   "title": "Gate the claim, not the tool: verification for AI-accelerated research in nutrition",
+   "url": "https://osf.io/preprints/metaarxiv/nzyx4_v1/",
+   "published": "2026-11-10T01:00:56.372611",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 139 extracted data columns.",
    "findings": []
   }
  ]

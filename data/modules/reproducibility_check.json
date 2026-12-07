@@ -16,6 +16,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
   "s9fy5_v2",
@@ -1388,6 +1389,51 @@
     }
    ],
    "scripts": 42
+  },
+  {
+   "id": "nzyx4_v1",
+   "title": "Gate the claim, not the tool: verification for AI-accelerated research in nutrition",
+   "url": "https://osf.io/preprints/metaarxiv/nzyx4_v1/",
+   "published": "2026-11-10T01:00:56.372611",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "step1_01_pubmed_counts.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in `req_perform()`: ! Failed to perform HTTP request. Caused by error in `curl::curl_fetch_memory()`: ! Couldn't resolve host name [eutils.ncbi.nlm.nih.gov]: Could not resolve host: eutils.ncbi.nlm.nih.gov (http://conflicted.r-lib.org/)",
+     "missing_files": null
+    },
+    {
+     "file": "step1_02_trend_figure.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/sandbox/zenodo_deposit_08Nov26/data/spotcheck_nhanes_2025_sample.csv' does not exist.",
+     "missing_files": "spotcheck_nhanes_2025_sample.csv"
+    },
+    {
+     "file": "step5_publication_figures.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/sandbox/zenodo_deposit_08Nov26/output/step2_summary.csv' does not exist.",
+     "missing_files": "step2_summary.csv, step3_summary_to2035.csv, step2_breakeven_map.csv"
+    },
+    {
+     "file": "trace_numbers.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'analysis/output/step1_observed_expected.csv' does not exist in current working directory: '/sandbox/zenodo_deposit_08Nov26/checks'.",
+     "missing_files": null
+    },
+    {
+     "file": "extract_agent_logs.py",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    }
+   ],
+   "scripts": 11
   }
  ]
 }

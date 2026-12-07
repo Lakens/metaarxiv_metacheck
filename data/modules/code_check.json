@@ -16,6 +16,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
   "s9fy5_v2",
@@ -137,6 +138,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 42 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  18 code files (001_labeled_data_exploration_SPARK.ipynb, 003_language_model_features_preprocessing_SPARK.ipynb, mag_functions.py, arxiv.py, confidence.py, panel.py, score_file.py, students.py, teacher_arms.py, test_read.py, retriever.py, build_training_file.py, model.py, build_batches.py, collect.py, fallback.py, select_tail.py, submit_batches.py) had no comments.\n-  Libraries/imports were loaded in multiple places in 001_language_model.ipynb, 003_testing_full_model.ipynb, 005_testing_model_on_cpu.ipynb, make_charts.py, judge.py, jev_shortlist.py, retriever.py, model.py, score_vllm.py, fallback.py, teacher.py.\n-  A list of Python packages was found (requirements.txt, requirements.txt, requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "nzyx4_v1",
+   "title": "Gate the claim, not the tool: verification for AI-accelerated research in nutrition",
+   "url": "https://osf.io/preprints/metaarxiv/nzyx4_v1/",
+   "published": "2026-11-10T01:00:56.372611",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 11 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

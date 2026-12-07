@@ -897,6 +897,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "nzyx4_v1",
+   "base_id": "nzyx4",
+   "version": 1,
+   "title": "Gate the claim, not the tool: verification for AI-accelerated research in nutrition",
+   "authors": [
+    "Tauseef Ahmad Khan",
+    "Paraskevi Massara"
+   ],
+   "published": "2026-11-10T01:00:56.372611",
+   "url": "https://osf.io/preprints/metaarxiv/nzyx4_v1/",
+   "checked": "2026-12-07T13:18:37+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

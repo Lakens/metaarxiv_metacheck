@@ -16,6 +16,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
   "s9fy5_v2",
@@ -20124,6 +20125,41 @@
      "column": "display_name",
      "label": "Case issues",
      "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and…"
+    }
+   ]
+  },
+  {
+   "id": "nzyx4_v1",
+   "title": "Gate the claim, not the tool: verification for AI-accelerated research in nutrition",
+   "url": "https://osf.io/preprints/metaarxiv/nzyx4_v1/",
+   "published": "2026-11-10T01:00:56.372611",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 62 files: 25 data, 12 code, 13 documentation, 12 output.\n-  We found 25 tabular data files and extracted 139 columns from 22 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata).\n-  3 files read as a table but are not a usable rectangular dataset (nhanes_cumulative_count.csv: 80% of columns are free text, not variables; pubmed_query_log.csv: 80% of columns are free text, not variables; step1c_models.rds: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: nhanes_cumulative_count.csv, pubmed_query_log.csv, step1c_models.rds. We ran automated data-quality checks on 139 columns; 4 columns have at least one potential issue (2 columns with inconsistent category casing; 2 columns with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "nlm_journal_publishers.csv",
+     "column": "nlm_publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: DOVE Medical Press,/Dove Medical Press,"
+    },
+    {
+     "file": "step6_nhanes_records_2022_2026.csv",
+     "column": "nlm_id",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 9 values cannot be parsed: \"01510020R\", \"2985248R\", \"2985091R\", \"2985158R\", \"2984771R\", \"21620870R\", \"2985191R\", \"2985188R\", \"2983335R\""
+    },
+    {
+     "file": "step6_nlm_publishers_all.csv",
+     "column": "nlm_publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Sage Publications/SAGE Publications; Dove Medical Press,/DOVE Medical Press,; BioMed Central,/Biomed Central,; Sage Publications,/SAGE Publications,; BioMed Central/Biomed Central; Wiley-VCH,/WILEY-VCH,; Sage/SAGE; Minerva medica,/Minerva Medica,; e-Century Publis…"
+    },
+    {
+     "file": "step6_ukbiobank_records_2022_2026.csv",
+     "column": "nlm_id",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 17 values cannot be parsed: \"2985190R\", \"2985191R\", \"2985087R\", \"2984705R\", \"2985091R\", \"2985213R\", \"2985248R\", \"21620870R\", \"2985108R\", \"01510020R\""
     }
    ]
   }
