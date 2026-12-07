@@ -16,6 +16,7 @@
   "fb2h6_v1",
   "ps6vq_v1",
   "qf9ze_v1",
+  "s9fy5_v2",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -1081,6 +1082,23 @@
     }
    ],
    "scripts": 20
+  },
+  {
+   "id": "s9fy5_v2",
+   "title": "Paper I: A Funder-Driven Registered Report Initiative Compared with Standard Applications: A Study on Research Quality",
+   "url": "https://osf.io/preprints/metaarxiv/s9fy5_v2/",
+   "published": "2026-11-12T17:21:36.343256",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Appendix_G_linear_mixed_models_Paper_I_RQ2-RQ4_261111.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'Rscript'",
+     "missing_files": "lmm_fixed_excellence.csv, lmm_fixed_implementation.csv, lmm_rq3_total_fixed_excellence.csv, lmm_rq3_total_fixed_implementation.csv, lmm_registered_model_sensitivity.csv, lmm_icc_bootstrap_ci.csv, lmm_r2_excellence.csv, lmm_r2_implementation.csv, lmm_vc_excellence.csv, lmm_vc_implementation.csv, lmm_lrt_random_effects.csv, lmm_icc_by_group.csv, lmm_h4_lrt.csv, lmm_h4_bootstrap.csv, lmm_covariate_sensitivity.csv"
+    }
+   ],
+   "scripts": 2
   }
  ]
 }

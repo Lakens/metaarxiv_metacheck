@@ -16,6 +16,7 @@
   "fb2h6_v1",
   "ps6vq_v1",
   "qf9ze_v1",
+  "s9fy5_v2",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -79,6 +80,22 @@
     {
      "sentence": "It detects the header row, recognizes several hundred spellings of column names (for example Mean_Post_I, SD baseline control or N1), and parses text cells such as '12.3 (4.1)', '1.2 (0.8 to 1.6)', '10 [8-14]', '45%' and 'p<0.05'.",
      "mark": "p<0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "s9fy5_v2",
+   "title": "Paper I: A Funder-Driven Registered Report Initiative Compared with Standard Applications: A Study on Research Quality",
+   "url": "https://osf.io/preprints/metaarxiv/s9fy5_v2/",
+   "published": "2026-11-12T17:21:36.343256",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 20 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Likelihood ratio tests indicated that all three random effects contributed significantly to the total variance of both criteria (p<.05).",
+     "mark": "p<.05",
      "note": "imprecise"
     }
    ]

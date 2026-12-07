@@ -16,6 +16,7 @@
   "fb2h6_v1",
   "ps6vq_v1",
   "qf9ze_v1",
+  "s9fy5_v2",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -79,6 +80,25 @@
     {
      "sentence": "We pre-registered the hypothesis that researchers are pessimistic about knowledge revision in the three traditional public channels following replication failure. Their estimated revision rates would fall significantly below the observed rates. A power analysis indicated that 32 participants would be needed to detect a Cohen's d of 0.67 with 95% power.",
      "note": "Not found: the software."
+    }
+   ]
+  },
+  {
+   "id": "s9fy5_v2",
+   "title": "Paper I: A Funder-Driven Registered Report Initiative Compared with Standard Applications: A Study on Research Quality",
+   "url": "https://osf.io/preprints/metaarxiv/s9fy5_v2/",
+   "published": "2026-11-12T17:21:36.343256",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 2 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "To evaluate whether our study can detect this practical effect size, we conducted a pre-analysis sensitivity calculation to estimate the minimum detectable effect, which depends on the total sample size (N=1170), the group sample sizes (RR n=143, SA n=1027), and the variability of total scores. Since we did not yet know the standard deviation of scores, we used three possible ranges on the 1-7 scale (0.5, 0.7, 1.0). The minimum detectable effect was calculated by first calculating the power to detect a standardised effect Cohen's d, using the formula below:",
+     "note": "Not found: the alpha level, the power, the effect size, the software."
+    },
+    {
+     "sentence": "At 80% power and α = 0.05, this sample size yields 80% power to detect a standardised effect size of approximately Cohen's d = 0.25. Assuming plausible standard deviations of 0.5, 0.7, and 1.0 points on the 1–7 scale, the minimum detectable effects were approximately 0.13, 0.18, and 0.25 points, respectively. Thus, if the variability in total scores is low (SD ≤ 0.7), the design has adequate power to detect the pre-specified practically significant effect size of 0.15. If variability is high (SD ≥ 1.0), the study may lack sufficient power to detect such an effect. Although 0.15 represents a p…",
+     "note": "Not found: the sample size, the software."
     }
    ]
   }

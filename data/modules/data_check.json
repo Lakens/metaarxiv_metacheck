@@ -16,6 +16,7 @@
   "fb2h6_v1",
   "ps6vq_v1",
   "qf9ze_v1",
+  "s9fy5_v2",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -19397,6 +19398,29 @@
      "column": null,
      "label": "Beispiele",
      "detail": "23 fully empty rows inside the data range."
+    }
+   ]
+  },
+  {
+   "id": "s9fy5_v2",
+   "title": "Paper I: A Funder-Driven Registered Report Initiative Compared with Standard Applications: A Study on Research Quality",
+   "url": "https://osf.io/preprints/metaarxiv/s9fy5_v2/",
+   "published": "2026-11-12T17:21:36.343256",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/regis/dam (could not be listed: not found on the OSF (HTTP 404)).\n-  We classified 8 files: 4 data, 2 code, 2 documentation.\n-  We found 4 tabular data files and extracted 120 columns from 4 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 120 columns; 2 columns have at least one potential issue (2 columns with no observed values (entirely empty)).",
+   "findings": [
+    {
+     "file": "paper1_app_level_anon_261106.csv",
+     "column": "granted_amount",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1194 values are missing."
+    },
+    {
+     "file": "paper1_reproducibility_package_v2_261111.zip/data/paper1_app_level_anon_261106.csv",
+     "column": "granted_amount",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1194 values are missing."
     }
    ]
   }

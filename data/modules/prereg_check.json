@@ -16,6 +16,7 @@
   "fb2h6_v1",
   "ps6vq_v1",
   "qf9ze_v1",
+  "s9fy5_v2",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -61,6 +62,16 @@
    "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
    "published": "2026-11-12T17:22:25.420841",
    "report_page": false,
+   "light": "info",
+   "summary": "We found 2 preregistrations.",
+   "findings": []
+  },
+  {
+   "id": "s9fy5_v2",
+   "title": "Paper I: A Funder-Driven Registered Report Initiative Compared with Standard Applications: A Study on Research Quality",
+   "url": "https://osf.io/preprints/metaarxiv/s9fy5_v2/",
+   "published": "2026-11-12T17:21:36.343256",
+   "report_page": true,
    "light": "info",
    "summary": "We found 2 preregistrations.",
    "findings": []
