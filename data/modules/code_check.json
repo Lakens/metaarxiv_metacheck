@@ -12,6 +12,7 @@
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
+  "9wgpy_v2",
   "cz2tr_v1",
   "deg87_v1",
   "dntmq_v1",
@@ -163,6 +164,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 17 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 files could not be downloaded, so the checks did not see them.\n-  2 code files (RVcn_SM2.Rmd, RVcn_SM2.Rmd) had no comments.\n-  setwd() calls were found.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "9wgpy_v2",
+   "title": "Asking Retraction Watch Twice: Retraction Data Revise Their Own Past",
+   "url": "https://osf.io/preprints/metaarxiv/9wgpy_v2/",
+   "published": "2026-11-02T20:06:23.803515",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 50 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  7 files could not be downloaded, so the checks did not see them.\n-  10 code files (__init__.py, cli.py, conformance.py, budget.py, http.py, gold.py, results.py, pmc.py, __init__.py, export.py) had no comments.\n-  Libraries/imports were loaded in multiple places in audit.py, citances.py, cli.py, conformance.py, landing.py, export.py, findings.py, gold.py, session.py, silver.py, handler.py, export.py, main.py, build.py, test_audit.py, test_core.py, test_databricks.py, test_gold.py.\n-  A list of Python packages was found (pyproject.toml).",
    "findings": []
   }
  ]

@@ -12,6 +12,7 @@
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
+  "9wgpy_v2",
   "cz2tr_v1",
   "deg87_v1",
   "dntmq_v1",
@@ -1519,6 +1520,23 @@
     }
    ],
    "scripts": 9
+  },
+  {
+   "id": "9wgpy_v2",
+   "title": "Asking Retraction Watch Twice: Retraction Data Revise Their Own Past",
+   "url": "https://osf.io/preprints/metaarxiv/9wgpy_v2/",
+   "published": "2026-11-02T20:06:23.803515",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "paper/build.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'tectonic'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 50
   }
  ]
 }

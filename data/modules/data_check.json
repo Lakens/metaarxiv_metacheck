@@ -12,6 +12,7 @@
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
+  "9wgpy_v2",
   "cz2tr_v1",
   "deg87_v1",
   "dntmq_v1",
@@ -20584,6 +20585,149 @@
      "column": null,
      "label": "Un-inspectable (.xls)",
      "detail": "Legacy .xls format: colour, merged cells and empty rows/columns cannot be inspected. Convert to .xlsx or .ods for a full check."
+    }
+   ]
+  },
+  {
+   "id": "9wgpy_v2",
+   "title": "Asking Retraction Watch Twice: Retraction Data Revise Their Own Past",
+   "url": "https://osf.io/preprints/metaarxiv/9wgpy_v2/",
+   "published": "2026-11-02T20:06:23.803515",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  7 files could not be downloaded, so the checks did not see them.\n-  We classified 231 files: 88 data, 77 code, 27 documentation, 4 materials, 1 output, 34 unknown.\n-  We found 8 tabular data files and extracted 74 columns from 8 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, pilot1), plus 4 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 74 columns; 12 columns have at least one potential issue (4 columns with no observed values (entirely empty); 3 columns with inconsistent category casing; 2 columns with numeric values stored as text; 2 columns whose name contains file-illegal characters or is excessively long; 1 column whose values look like personal information). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "labels.csv",
+     "column": "label",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "labels.csv",
+     "column": "evidence_url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "labels.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    },
+    {
+     "file": "labels.xlsx",
+     "column": "Hand audit: has the publisher really retracted each paper?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "labels.xlsx",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"Year\""
+    },
+    {
+     "file": "labels_second.xlsx",
+     "column": "Hand audit: has the publisher really retracted each paper?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "labels_second.xlsx",
+     "column": "...3",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Year\""
+    },
+    {
+     "file": "leftover_notices.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Retraction/RETRACTION; Retraction notice/Retraction Notice/RETRACTION NOTICE; Statement of Retraction/Statement of retraction; Editorial Retraction/Editorial retraction"
+    },
+    {
+     "file": "new_flags_not_in_rw.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Retracted: Privacy Preserving Based Personal Health Records Sharing Using Rail Fence Data Encryption (RFDE) for Secure Cloud Environment/Retracted: Privacy Preserving based Personal Health Records Sharing Using Rail Fence Data Encryption (RFDE) for Secure Cloud En…"
+    },
+    {
+     "file": "withdrawn_typed_retraction.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: WITHDRAWN: Front matter/WITHDRAWN: Front Matter; WITHDRAWN: Publisher's Note/WITHDRAWN: Publisher's note; WITHDRAWN: A novel step function approach for reservoir operation to balance water storage and flood control during extreme rainfall events/Withdrawn: A novel…"
+    },
+    {
+     "file": "openalex_retraction_notices_flagged_retracted.csv",
+     "column": "notice_doi",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "pubmed_unlinked_retractions.csv",
+     "column": "other_pmids_for_doi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 31 values are missing."
+    },
+    {
+     "file": "labels.xlsx",
+     "column": null,
+     "label": "Label",
+     "detail": "599 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "labels.xlsx",
+     "column": null,
+     "label": "Label",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "labels.xlsx",
+     "column": null,
+     "label": "Label",
+     "detail": "10 columns are empty or have a blank header."
+    },
+    {
+     "file": "labels.xlsx",
+     "column": null,
+     "label": "Guide",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "labels.xlsx",
+     "column": null,
+     "label": "Guide",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "labels_second.xlsx",
+     "column": null,
+     "label": "Label",
+     "detail": "123 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "labels_second.xlsx",
+     "column": null,
+     "label": "Label",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "labels_second.xlsx",
+     "column": null,
+     "label": "Label",
+     "detail": "10 columns are empty or have a blank header."
+    },
+    {
+     "file": "labels_second.xlsx",
+     "column": null,
+     "label": "Guide",
+     "detail": "5 fully empty rows inside the data range."
+    },
+    {
+     "file": "labels_second.xlsx",
+     "column": null,
+     "label": "Guide",
+     "detail": "1 column is empty or has a blank header."
     }
    ]
   }
