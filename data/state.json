@@ -1,8 +1,14 @@
 {
  "newest": "2026-12-02T17:26:33.209459",
- "backfill_day": "2026-11-09",
+ "backfill_day": "2026-11-05",
  "backfill_sent": 25,
- "queue": [],
+ "queue": [
+  {
+   "id": "knjea_v2",
+   "published": "2026-11-06T23:43:10.776515",
+   "source": "older"
+  }
+ ],
  "tries": {},
  "skipped": {},
  "failed": {},
