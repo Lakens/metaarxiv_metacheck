@@ -9,6 +9,7 @@
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
+  "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
@@ -74,6 +75,32 @@
      "sentence": "Because the implausible claims are near zero, where a probability has little room to fall, the test was repeated on the log odds, which have no floor: the mean change was +1.500 against +0.188 (interaction +1.312, t(6) = 2.96, p = 0.025).",
      "mark": "t(6) = 2.96",
      "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "esw4c_v1",
+   "title": "Learning from comics versus non-comics material in education: Systematic review and meta-analysis",
+   "url": "https://osf.io/preprints/metaarxiv/esw4c_v1/",
+   "published": "2026-11-17T18:37:30.852316",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "However, visual inspection of the Funnel plot's symmetry (Figure 8A) indicated potential small-study bias, which was also confirmed by Egger's test (t(27) = 4.22, p < .001).",
+     "mark": "t(27) = 4.22",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The Paule-Mandel model yielded a positive pooled effect, d=0.81, 95% CI [0.55,1.09], t(28)=6.25, p<.001.",
+     "mark": "t(28) = 6.25",
+     "note": "The effect size d = 0.81 does not fit the test. No match under tested assumptions (paired dz, independent equal-n, independent unequal-n range, each also with Hedges' small-sample correction). Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
+    },
+    {
+     "sentence": "effect (g = 0.82, 95% CI [0.45, 1.20], t(27) = 4.49, p < .001). Similarly, studies with a pre-post design also demonstrated a large, significant effect (g = 0.79, 95% CI [0.49, 1.09], t(27) = 5.44, p < .001). Pre-post design did not significantly moderate the effect (b = -0.03, 95% CI [-0.49, 0.43], t(27) = -0.13, p = .89). The model accounted for 0% of the between-study heterogeneity, and residual heterogeneity remained large (Qe(27) = 203.43, p < .001). Thus, the advantage of comics over text did not differ meaningfully between studies with and without a pre-post design.Taken together, these analyses indicate a large, reliable advantage of comics over text that is not moderated by pre-post design and remains robust after adjusting for potential publication bias.",
+     "mark": "t(27) = 5.44",
+     "note": "The effect size g = 0.79 does not fit the test. No match under tested assumptions (paired dz, independent equal-n, independent unequal-n range, each also with Hedges' small-sample correction). Tolerance = 0.01. A no-match can occur when fewer than 2 decimal places are reported."
     }
    ]
   }

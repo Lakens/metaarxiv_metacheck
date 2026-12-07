@@ -9,6 +9,7 @@
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
+  "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
@@ -43,6 +44,22 @@
     {
      "sentence": "Only studies that found a significant e\"ect in the predicted direction (p < 0.05, two-sided) are published.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "esw4c_v1",
+   "title": "Learning from comics versus non-comics material in education: Systematic review and meta-analysis",
+   "url": "https://osf.io/preprints/metaarxiv/esw4c_v1/",
+   "published": "2026-11-17T18:37:30.852316",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 37 detected *p* values.",
+   "findings": [
+    {
+     "sentence": ") provide a comprehensive summary for how Cohen's d, tau 2, Q, and I² are formulated. If heterogeneity is suspected, as reflected through significant heterogeneity (I², p < .05), high heterogeneity variance (I² > 25%;Higgins et al., 2003), or prediction regions broader than the overall p-curve in the drapery plot(Rücker & Schwarzer, 2021), then we conducted moderator analyses. To proceed with moderator analyses, we required at least five data points per level of each categorical variable, or at least five data points (i.e., five studies) per continuous variable. We used forest plots for data visualization.",
+     "mark": "p < .05",
      "note": "imprecise"
     }
    ]

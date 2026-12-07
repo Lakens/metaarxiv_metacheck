@@ -9,6 +9,7 @@
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
+  "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
@@ -39,6 +40,16 @@
    "report_page": false,
    "light": "yellow",
    "summary": "We found 10 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "esw4c_v1",
+   "title": "Learning from comics versus non-comics material in education: Systematic review and meta-analysis",
+   "url": "https://osf.io/preprints/metaarxiv/esw4c_v1/",
+   "published": "2026-11-17T18:37:30.852316",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 9 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

@@ -9,6 +9,7 @@
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
+  "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
   "ps6vq_v1",
@@ -170,6 +171,32 @@
      "reference": "• Collins, Francis S., and Lawrence A. Tabak. 2014. \"Policy: NIH Plans to Enhance Reproducibility.\" Nature 505 (7485): 7485. https://doi.org/10.1038/505612a.",
      "link": "https://pubpeer.com/publications/D4D91427690D30747F12E31CC662D1",
      "note": "10 comments on PubPeer (by Peer 0, Peer 2, Peer 3, Peer 4, Unregistered Submission)"
+    }
+   ]
+  },
+  {
+   "id": "esw4c_v1",
+   "title": "Learning from comics versus non-comics material in education: Systematic review and meta-analysis",
+   "url": "https://osf.io/preprints/metaarxiv/esw4c_v1/",
+   "published": "2026-11-17T18:37:30.852316",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "*Leung, M. M., Tripicchio, G., Agaronov, A., & Hou, N. (2014). Manga comic influences snack selection in Black and Hispanic New York City youth. Journal of Nutrition Education and Behavior, 46(2), 142-147.",
+     "link": "https://pubpeer.com/publications/B622791A175785F13E7AEFA89C4200",
+     "note": "1 comment on PubPeer (by Unregistered Submission)"
+    },
+    {
+     "reference": "*Rodriguez, L., & Lin, X. (2016). The impact of comics on knowledge, attitude and behavioural intentions related to wind energy. Journal of Visual Literacy, 35(4), 237- 252. https://doi.org/10.1080/1051144X.2016.1278090",
+     "link": "https://pubpeer.com/publications/44529DFA5DFE74DBA8F41BFB7A006D",
+     "note": "2 comments on PubPeer (by Oestophorella buvinieri, Lulu Rodriguez)"
+    },
+    {
+     "reference": "Simonsohn, U., Simmons, J. P., & Nelson, L. D. (2020). Specification curve analysis. Nature Human Behaviour, 4(11), 1208-1214. https://doi.org/10.1038/s41562-020-0912-z *Sipayung, T. N., Simanjuntak, S. D., Wijaya, A., & Sugiman, S. (2020). The effect of comic-based realistic mathematics approach on students' learning motivation and conceptual understanding. In Journal of Physics: Conference Series (Vol. 1538, No. 1, p. 012111). IOP Publishing.",
+     "link": "https://pubpeer.com/publications/AE9D07D2DB42CDDECCF0A66A0A882B",
+     "note": "1 comment on PubPeer (by Anemia elaphoglossoides)"
     }
    ]
   }
