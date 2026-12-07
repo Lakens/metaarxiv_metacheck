@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "63qwr_v1",
+  "6wj82_v3",
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
@@ -65,6 +66,22 @@
    "findings": [
     {
      "reference": "Camerer, C. F., Dreber, A., Holzmeister, F., Ho, T.-H., Huber, J., Johannesson, M., Kirchler, M., Nave, G., Nosek, B. A., Pfeiffer, T., Altmejd, A., Buttrick, N., Chan, T., Chen, Y., Forsell, E., Gampa, A., Heikensten, E., Hummer, L., Imai, T., … Wu, H. (2018). Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour, 2(9), 637-644. https://doi.org/10.1038/s41562-018-0399-z",
+     "link": "https://doi.org/10.1073/pnas.2103313118",
+     "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
+    }
+   ]
+  },
+  {
+   "id": "6wj82_v3",
+   "title": "COmplete Reporting for Transparent Reproducibility Efforts (CORTRE): a reporting guideline [Stage 1 Registered Report]",
+   "url": "https://osf.io/preprints/metaarxiv/6wj82_v3/",
+   "published": "2026-11-17T18:36:23.401536",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "C. F. Camerer et al. \"Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015\". In: Nature Human Behaviour 2.9 (2018). Number: 9, pp. 637-644. doi: 10.1038/s41562-018-0399-z.",
      "link": "https://doi.org/10.1073/pnas.2103313118",
      "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
     }

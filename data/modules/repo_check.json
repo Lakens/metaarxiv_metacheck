@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "63qwr_v1",
+  "6wj82_v3",
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
@@ -70,6 +71,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://osf.io/zukna (private).\n-  We found 0 files in 1 repository.\n-  We did not check 2 linked deposits that are not this paper's own: https://CRAN.R-project.org/package=outliers (others' code); https://CRAN.R-project.org/package=univOutl (others' code).\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "6wj82_v3",
+   "title": "COmplete Reporting for Transparent Reproducibility Efforts (CORTRE): a reporting guideline [Stage 1 Registered Report]",
+   "url": "https://osf.io/preprints/metaarxiv/6wj82_v3/",
+   "published": "2026-11-17T18:36:23.401536",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 10 files in 3 repositories.\n-  We found 0 README files and 3 repositories without READMEs.\n-  We found 5 file naming problems to fix.",
    "findings": []
   }
  ]

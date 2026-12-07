@@ -664,6 +664,43 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "6wj82_v3",
+   "base_id": "6wj82",
+   "version": 3,
+   "title": "COmplete Reporting for Transparent Reproducibility Efforts (CORTRE): a reporting guideline [Stage 1 Registered Report]",
+   "authors": [
+    "Rachel Heyard",
+    "Merle-Marie Pittelkow",
+    "Priya Silverstein",
+    "Olavo Bohrer Amaral",
+    "Samuel Gordon",
+    "Mateusz Wasylewski",
+    "Fabio Molo"
+   ],
+   "published": "2026-11-17T18:36:23.401536",
+   "url": "https://osf.io/preprints/metaarxiv/6wj82_v3/",
+   "checked": "2026-12-07T05:33:46+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "yellow",
+    "reproducibility_check": "green",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

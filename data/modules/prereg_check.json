@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "63qwr_v1",
+  "6wj82_v3",
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
@@ -40,6 +41,16 @@
    "report_page": false,
    "light": "info",
    "summary": "We found 1 preregistration.",
+   "findings": []
+  },
+  {
+   "id": "6wj82_v3",
+   "title": "COmplete Reporting for Transparent Reproducibility Efforts (CORTRE): a reporting guideline [Stage 1 Registered Report]",
+   "url": "https://osf.io/preprints/metaarxiv/6wj82_v3/",
+   "published": "2026-11-17T18:36:23.401536",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 OSF link, but no registrations.",
    "findings": []
   }
  ]

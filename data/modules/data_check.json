@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "63qwr_v1",
+  "6wj82_v3",
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
@@ -1572,6 +1573,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/zukna (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "6wj82_v3",
+   "title": "COmplete Reporting for Transparent Reproducibility Efforts (CORTRE): a reporting guideline [Stage 1 Registered Report]",
+   "url": "https://osf.io/preprints/metaarxiv/6wj82_v3/",
+   "published": "2026-11-17T18:36:23.401536",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 10 files: 2 data, 2 code, 6 documentation.\n-  We found 2 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3).\n-  2 files read as a table but are not a usable rectangular dataset (zenodo.21774063: Reproducibility_Efforts.csv: 83% of columns are free text, not variables; zenodo.21774064: Reproducibility_Efforts.csv: 83% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: zenodo.21774063: Reproducibility_Efforts.csv, zenodo.21774064: Reproducibility_Efforts.csv. We found no readable tabular data files to validate.",
    "findings": []
   }
  ]
