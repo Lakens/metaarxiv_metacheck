@@ -19,6 +19,7 @@
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
+  "wfbd9_v2",
   "whm6a_v1",
   "yqxmf_v1",
   "zjkd2_v3"
@@ -92,6 +93,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 2 R, 145 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  26 code files (__init__.py, __init__.py, __init__.py, __init__.py, __init__.py, __main__.py, sensitivity.py, ui.py, workflow.py, __main__.py, conftest.py, make_rules_doc.py, make_worked_example.py, __init__.py, __init__.py, __init__.py, __init__.py, __init__.py, __main__.py, sensitivity.py, ui.py, workflow.py, __main__.py, conftest.py, make_rules_doc.py, make_worked_example.py) had no comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in MetaPy_v5.ipynb, researcher_review_app.py, single_workbook_workflow.py, advanced.py, app.py, export.py, feedback.py, fields.py, figures.py, io.py, nma.py, session.py, streamlit_app.py, fake_streamlit.py, test_metapy.py, test_r_reference.py, test_streamlit.py, test_v5.py, test_v51.py, independent.py, make_figures.py, compare_with_r.py, run_derivation_validation.py, run_reference_checks.py, run_validation.py, run_worked_example.py, MetaPy_v5.ipynb, app.py, researcher_review_app.py, single_workbook_workflow.py, advanced.py, app.py, export.py, feedback.py, fields.py, figures.py, io.py, nma.py, session.py, streamlit_app.py, fake_streamlit.py, test_metapy.py, test_r_reference.py, test_streamlit.py, test_v5.py, test_v51.py, independent.py, make_figures.py, compare_with_r.py, run_derivation_validation.py, run_reference_checks.py, run_validation.py, run_worked_example.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  A list of Python packages was found (pyproject.toml, requirements.txt, requirements.txt, pyproject.toml, requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "wfbd9_v2",
+   "title": "Are replication failures reflected in public knowledge?",
+   "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
+   "published": "2026-11-12T17:22:25.420841",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "-  We found 20 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file was not checked; the report names it and says why.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in analyses_final.R.\n-  A pinned R/package environment was found (groundhog).",
    "findings": []
   }
  ]

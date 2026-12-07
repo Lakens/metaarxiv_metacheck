@@ -19,6 +19,7 @@
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
+  "wfbd9_v2",
   "whm6a_v1",
   "yqxmf_v1",
   "zjkd2_v3"
@@ -62,6 +63,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "wfbd9_v2",
+   "title": "Are replication failures reflected in public knowledge?",
+   "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
+   "published": "2026-11-12T17:22:25.420841",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

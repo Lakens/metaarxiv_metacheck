@@ -19,6 +19,7 @@
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
+  "wfbd9_v2",
   "whm6a_v1",
   "yqxmf_v1",
   "zjkd2_v3"
@@ -944,6 +945,142 @@
     }
    ],
    "scripts": 77
+  },
+  {
+   "id": "wfbd9_v2",
+   "title": "Are replication failures reflected in public knowledge?",
+   "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
+   "published": "2026-11-12T17:22:25.420841",
+   "report_page": false,
+   "findings": [
+    {
+     "file": "replications_over_time.qmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(FReD) : there is no package called ‘FReD’",
+     "missing_files": null
+    },
+    {
+     "file": "app.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "pubpeer.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(url = xlsxFile, destfile = tmpFile, cacheOK = FALSE, : cannot open URL 'https://osf.io/z5u9b/download'",
+     "missing_files": null
+    },
+    {
+     "file": "final_code.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(url = xlsxFile, destfile = tmpFile, cacheOK = FALSE, : cannot open URL 'https://osf.io/jvrd8/download'",
+     "missing_files": null
+    },
+    {
+     "file": "preregistered_code.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(url = xlsxFile, destfile = tmpFile, cacheOK = FALSE, : cannot open URL 'https://osf.io/jvrd8/download'",
+     "missing_files": null
+    },
+    {
+     "file": "datasetpublication_analyses.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(url = xlsxFile, destfile = tmpFile, cacheOK = FALSE, : cannot open URL 'https://osf.io/cq3uh/download'",
+     "missing_files": null
+    },
+    {
+     "file": "zcurve_validity_parallel_systematic.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(url = xlsxFile, destfile = tmpFile, cacheOK = FALSE, : cannot open URL 'https://osf.io/bvezm/download/'",
+     "missing_files": null
+    },
+    {
+     "file": "red_sotola.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in file(file, \"rt\") : cannot open the connection to 'https://osf.io/e8mrh/download/'",
+     "missing_files": null
+    },
+    {
+     "file": "analyses_prereg.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in source_url(\"https://raw.githubusercontent.com/FredHasselman/toolboxR/master/C-3PR.R\") : could not find function \"source_url\"",
+     "missing_files": null
+    },
+    {
+     "file": "analyses_final.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in source_url(\"https://raw.githubusercontent.com/FredHasselman/toolboxR/master/C-3PR.R\") : could not find function \"source_url\"",
+     "missing_files": null
+    },
+    {
+     "file": "rr_scraper_links.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘RR_URLs.xlsx’",
+     "missing_files": "rr_urls.xlsx"
+    },
+    {
+     "file": "red_processing.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'red_feldman' not found",
+     "missing_files": null
+    },
+    {
+     "file": "red_forrt_synthesis.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in read.xlsx.default(\"ReD_temp.xlsx\", sheet = \"Data\") : File does not exist.",
+     "missing_files": "red_temp.xlsx, merged_data_augmented.xlsx"
+    },
+    {
+     "file": "process_camereretal2018.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in open.connection(con, \"rb\") : cannot open the connection (https://osf.io/6swhf/download/)",
+     "missing_files": null
+    },
+    {
+     "file": "process_experimentalphilosophy.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in file(file, \"rt\") : cannot open the connection to 'https://osf.io/download/4ewkh'",
+     "missing_files": null
+    },
+    {
+     "file": "process_core.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in read.xlsx.default(\"CORE_metadata.xlsx\", sheet = \"test_entries\") : File does not exist.",
+     "missing_files": "core_metadata.xlsx"
+    },
+    {
+     "file": "soscisubmissions.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in file(file, \"rt\") : cannot open the connection to 'https://www.soscisurvey.de/replicate/?act=NixvQs8dEbDECeRk71sJ2ZNx'",
+     "missing_files": null
+    },
+    {
+     "file": "soscisubmissions_formodifiedxlsx.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in read.xlsx.default(filename, sheet = \"replicate\") : File does not exist.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 20
   }
  ]
 }

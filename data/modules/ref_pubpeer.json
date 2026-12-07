@@ -19,6 +19,7 @@
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
+  "wfbd9_v2",
   "whm6a_v1",
   "yqxmf_v1",
   "zjkd2_v3"
@@ -235,6 +236,32 @@
      "reference": "T. C. Hoffmann et al. \"Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide\". In: BMJ 348.mar07 3 (2014), g1687-g1687. doi: 10.1136/bmj.g1687.",
      "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
      "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
+    }
+   ]
+  },
+  {
+   "id": "wfbd9_v2",
+   "title": "Are replication failures reflected in public knowledge?",
+   "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
+   "published": "2026-11-12T17:22:25.420841",
+   "report_page": false,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Schafmeister, F. (2021). The Effect of Replications on Citation Patterns: Evidence From a Large-Scale Reproducibility Project. Psychological Science, 32(10), 1537-1548. https://doi.org/10.1177/09567976211005767",
+     "link": "https://pubpeer.com/publications/99AEDDF0718AF0BC3ACC3D87A21804",
+     "note": "1 comment on PubPeer (by Teia anartoides)"
+    },
+    {
+     "reference": "Serra-Garcia, M., & Gneezy, U. (2021). Nonreplicable publications are cited more than replicable ones. Science Advances, 7(21), eabd1705. https://doi.org/10.1126/sciadv.abd1705",
+     "link": "https://pubpeer.com/publications/ECEA0C3C17023D07ACBCE492ADBEE4",
+     "note": "2 comments on PubPeer (by Teia anartoides, Zygiella x-notata)"
+    },
+    {
+     "reference": "Hippel, P. T. (2022). Is psychological science self-correcting? Citations before and after successful and failed replications. Perspectives on Psychological Science, 17(6), 1556- 1565. Reference osc2015 Open Science Collaboration (2015). Estimating the reproducibility of psychological science. Science, 349(6251). https://doi.org/10.1126/science.aac4716",
+     "link": "https://pubpeer.com/publications/897A318DA219E2FBB083E2CEF9B334",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Lydia M. Maniatis)"
     }
    ]
   }

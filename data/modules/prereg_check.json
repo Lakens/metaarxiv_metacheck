@@ -19,6 +19,7 @@
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
+  "wfbd9_v2",
   "whm6a_v1",
   "yqxmf_v1",
   "zjkd2_v3"
@@ -52,6 +53,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 1 OSF link, but no registrations.",
+   "findings": []
+  },
+  {
+   "id": "wfbd9_v2",
+   "title": "Are replication failures reflected in public knowledge?",
+   "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
+   "published": "2026-11-12T17:22:25.420841",
+   "report_page": false,
+   "light": "info",
+   "summary": "We found 2 preregistrations.",
    "findings": []
   }
  ]
