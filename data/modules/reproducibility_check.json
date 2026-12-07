@@ -18,6 +18,7 @@
   "ps6vq_v1",
   "qf9ze_v1",
   "s9fy5_v2",
+  "syfkn_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -1124,6 +1125,268 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "syfkn_v1",
+   "title": "From Document Classification to Scholar Shortlists: An Audit of Shortlist Sensitivity to OpenAlex's Topic-Classifier Update",
+   "url": "https://osf.io/preprints/metaarxiv/syfkn_v1/",
+   "published": "2026-11-10T21:04:57.610556",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "001_labeled_data_exploration_SPARK.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pyspark'",
+     "missing_files": null
+    },
+    {
+     "file": "002_additional_exploration_SPARK.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pyspark'",
+     "missing_files": null
+    },
+    {
+     "file": "003_language_model_features_preprocessing_SPARK.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pyspark'",
+     "missing_files": null
+    },
+    {
+     "file": "004_full_model_feature_preprocessing_SPARK.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'pyspark'",
+     "missing_files": null
+    },
+    {
+     "file": "005_getting_journal_embeddings.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'sentence_transformers'",
+     "missing_files": null
+    },
+    {
+     "file": "001_language_model.ipynb",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'transformers.keras_callbacks'",
+     "missing_files": null
+    },
+    {
+     "file": "002_full_topics_model.ipynb",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'transformers.keras_callbacks'",
+     "missing_files": null
+    },
+    {
+     "file": "003_testing_full_model.ipynb",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'transformers.keras_callbacks'",
+     "missing_files": null
+    },
+    {
+     "file": "004_creating_gold_citation_objects_for_production.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '<direct-gold-citations>'",
+     "missing_files": null
+    },
+    {
+     "file": "005_testing_model_on_cpu.ipynb",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "wsgi.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'sentence_transformers'",
+     "missing_files": null
+    },
+    {
+     "file": "app.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "botocore.exceptions.NoRegionError: You must specify a region.",
+     "missing_files": null
+    },
+    {
+     "file": "testing_API_topic_classifier.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'api_key.json'",
+     "missing_files": null
+    },
+    {
+     "file": "make_charts.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/v2/data/shortlist/test_jev_k255.jsonl.gz'",
+     "missing_files": "arxiv_works.jsonl.gz"
+    },
+    {
+     "file": "arxiv.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/v2/data/arxiv/arxiv_works.jsonl.gz'",
+     "missing_files": "arxiv_works.jsonl.gz"
+    },
+    {
+     "file": "confidence.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/v2/data/shortlist/test_jev_k255.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "score_file.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "students.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/v2/data/student_outputs/heldout/e5_full_e3.jsonl.gz'",
+     "missing_files": "q8b_2m.jsonl.gz"
+    },
+    {
+     "file": "teacher_arms.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/v2/data/teacher_arms/dev'",
+     "missing_files": null
+    },
+    {
+     "file": "test_read.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/v2/data/shortlist/test_jev_k255.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "build_gold.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "build_gold.py: error: the following arguments are required: --split",
+     "missing_files": "dev_fable.jsonl.gz"
+    },
+    {
+     "file": "judge.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "judge.py: error: the following arguments are required: --judge, --works, --gold-works, --out",
+     "missing_files": null
+    },
+    {
+     "file": "jev_shortlist.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "jev_shortlist.py: error: the following arguments are required: --works, --cands, --out",
+     "missing_files": null
+    },
+    {
+     "file": "retriever.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "retriever.py: error: the following arguments are required: --works",
+     "missing_files": null
+    },
+    {
+     "file": "build_training_file.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "build_training_file.py: error: the following arguments are required: --labels, --texts, --out",
+     "missing_files": null
+    },
+    {
+     "file": "infer.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "infer.py: error: the following arguments are required: --model, --input, --out",
+     "missing_files": null
+    },
+    {
+     "file": "score_vllm.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "score_vllm.py: error: the following arguments are required: --model, --input, --out",
+     "missing_files": null
+    },
+    {
+     "file": "train.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'accelerate'",
+     "missing_files": null
+    },
+    {
+     "file": "build_batches.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "build_batches.py: error: the following arguments are required: --works, --labels, --out",
+     "missing_files": null
+    },
+    {
+     "file": "collect.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "collect.py: error: the following arguments are required: --dir",
+     "missing_files": null
+    },
+    {
+     "file": "fallback.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "fallback.py: error: the following arguments are required: --dir",
+     "missing_files": null
+    },
+    {
+     "file": "select_tail.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "select_tail.py: error: the following arguments are required: --scored, --out",
+     "missing_files": null
+    },
+    {
+     "file": "submit_batches.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "submit_batches.py: error: the following arguments are required: --dir",
+     "missing_files": null
+    },
+    {
+     "file": "teacher.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "teacher.py: error: the following arguments are required: --teacher, --arm, --works, --out",
+     "missing_files": null
+    },
+    {
+     "file": "download.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "download.py: error: the following arguments are required: what",
+     "missing_files": null
+    },
+    {
+     "file": "fetch_works.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "fetch_works.py: error: the following arguments are required: --ids, --out",
+     "missing_files": null
+    }
+   ],
+   "scripts": 42
   }
  ]
 }

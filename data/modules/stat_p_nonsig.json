@@ -18,6 +18,7 @@
   "ps6vq_v1",
   "qf9ze_v1",
   "s9fy5_v2",
+  "syfkn_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -85,6 +86,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 14 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "syfkn_v1",
+   "title": "From Document Classification to Scholar Shortlists: An Audit of Shortlist Sensitivity to OpenAlex's Topic-Classifier Update",
+   "url": "https://osf.io/preprints/metaarxiv/syfkn_v1/",
+   "published": "2026-11-10T21:04:57.610556",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

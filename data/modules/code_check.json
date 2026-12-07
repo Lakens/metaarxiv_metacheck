@@ -18,6 +18,7 @@
   "ps6vq_v1",
   "qf9ze_v1",
   "s9fy5_v2",
+  "syfkn_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -125,6 +126,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 3 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (drift.py, floor.py) had no comments.\n-  Libraries/imports were loaded in multiple places in to_deepseek.py.\n-  A list of Python packages was found (pyproject.toml, uv.lock).",
+   "findings": []
+  },
+  {
+   "id": "syfkn_v1",
+   "title": "From Document Classification to Scholar Shortlists: An Audit of Shortlist Sensitivity to OpenAlex's Topic-Classifier Update",
+   "url": "https://osf.io/preprints/metaarxiv/syfkn_v1/",
+   "published": "2026-11-10T21:04:57.610556",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 42 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  18 code files (001_labeled_data_exploration_SPARK.ipynb, 003_language_model_features_preprocessing_SPARK.ipynb, mag_functions.py, arxiv.py, confidence.py, panel.py, score_file.py, students.py, teacher_arms.py, test_read.py, retriever.py, build_training_file.py, model.py, build_batches.py, collect.py, fallback.py, select_tail.py, submit_batches.py) had no comments.\n-  Libraries/imports were loaded in multiple places in 001_language_model.ipynb, 003_testing_full_model.ipynb, 005_testing_model_on_cpu.ipynb, make_charts.py, judge.py, jev_shortlist.py, retriever.py, model.py, score_vllm.py, fallback.py, teacher.py.\n-  A list of Python packages was found (requirements.txt, requirements.txt, requirements.txt).",
    "findings": []
   }
  ]

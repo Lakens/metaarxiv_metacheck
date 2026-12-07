@@ -18,6 +18,7 @@
   "ps6vq_v1",
   "qf9ze_v1",
   "s9fy5_v2",
+  "syfkn_v1",
   "t8cm5_v1",
   "vdzwg_v1",
   "vh2jz_v1",
@@ -19487,6 +19488,641 @@
      "column": null,
      "label": "temp_ci",
      "detail": "7 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "syfkn_v1",
+   "title": "From Document Classification to Scholar Shortlists: An Audit of Shortlist Sensitivity to OpenAlex's Topic-Classifier Update",
+   "url": "https://osf.io/preprints/metaarxiv/syfkn_v1/",
+   "published": "2026-11-10T21:04:57.610556",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 534 files: 353 data, 49 code, 125 documentation, 6 materials, 1 unknown.\n-  We found 337 tabular data files and extracted 2711 columns from 337 of them.\n-  We grouped the files into 1 study group (ex1), plus 121 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 2711 columns; 104 columns have at least one potential issue (102 columns with inconsistent category casing; 2 columns with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "field_transitions.csv",
+     "column": "new_field_id",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"(other)\""
+    },
+    {
+     "file": "v2/changes/institutions/autonomous-university-of-barcelona/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Advanced battery technologies research/Advanced Battery Technologies Research; Synthesis and biological activity/Synthesis and…"
+    },
+    {
+     "file": "v2/changes/institutions/boston-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Marine and coastal ecosystems/Marine and Coastal Ecosystems; advanced mathematical theories/Advanced Mathematical Theo…"
+    },
+    {
+     "file": "v2/changes/institutions/cardiff-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced Mathematical Theories; Advanced Battery Technologies Research/Advanced battery…"
+    },
+    {
+     "file": "v2/changes/institutions/carnegie-mellon-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; advanced mathematical theories/Advanced Mathematical Theories; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and Biological Activity/Synthesis a…"
+    },
+    {
+     "file": "v2/changes/institutions/cirad/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments"
+    },
+    {
+     "file": "v2/changes/institutions/colorado-state-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Synthesis and Biological Activity/Synthesis and biological activity; Advanced Battery Technologies Research/Advanced battery technologies research; advanced mathematical theories/Advanced Mathematical Theories; Marine and coastal ecosystems/Marine and Coastal Ecos…"
+    },
+    {
+     "file": "v2/changes/institutions/curtin-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; Medical research and treatments/Medical Researc…"
+    },
+    {
+     "file": "v2/changes/institutions/defence-science-and-technology-laboratory-dstl/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research"
+    },
+    {
+     "file": "v2/changes/institutions/delft-university-of-technology/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and Biological Activity/Synthesis and biological activity; advanced mathematical theories/Advanced Mathematical Theories; Marine and coastal ecosystems/Marine and Coastal Ecos…"
+    },
+    {
+     "file": "v2/changes/institutions/dutch-research-council-nwo/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; advanced mathematical theories/Advanced Mathematical Theories; Marine and coastal ecosystems/Marine and Coastal Ecosystems"
+    },
+    {
+     "file": "v2/changes/institutions/ecole-normale-superieure-de-lyon/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: advanced mathematical theories/Advanced Mathematical Theories; Synthesis and biological activity/Synthesis and Biological Activity; Medical research and treatments/Medical Research and Treatments; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurol…"
+    },
+    {
+     "file": "v2/changes/institutions/epfl/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/eth-zurich/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Synthesis and biological activity/Synthesis and Biological Activity; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/french-ministry-of-higher-education-research-and-space/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Marine and coastal ecosystems/Marine and Coastal Ecosystems; Synthesis and biological activity/Synthesis and Biological Activity; Advanced Battery Technologies Research/Advanced battery technologies research; Neurological disorders and treatments/Neurological Diso…"
+    },
+    {
+     "file": "v2/changes/institutions/fundacao-para-a-ciencia-e-a-tecnologia/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Marine and coastal ecosystems/Marine and Coastal Ecosystems"
+    },
+    {
+     "file": "v2/changes/institutions/georgia-institute-of-technology/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; advanced mathematical theories/Advanced Mathematical Theories; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis a…"
+    },
+    {
+     "file": "v2/changes/institutions/hong-kong-university-of-science-and-technology/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological Disorders and Treatments/Neurological disorders and treatments; Synthesis and biological activity/Synthesis and Biological Activity; Marine and coastal ecosystems/Marine an…"
+    },
+    {
+     "file": "v2/changes/institutions/howard-hughes-medical-institute/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Synthesis and biological activity/Synthesis and Biological Activity; Neurological disorders and treatments/Neurological Disorders and Treatments"
+    },
+    {
+     "file": "v2/changes/institutions/imperial-college-london/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/indiana-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/inist-cnrs/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; Neurological disorders and treatments/Neurological Disorders and Treatments; Marine and coastal ecosystems/Marine an…"
+    },
+    {
+     "file": "v2/changes/institutions/inrae/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced Battery Technologies Research/Advanced battery technologies research; Medical research and treatments/Medical Researc…"
+    },
+    {
+     "file": "v2/changes/institutions/inria/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: advanced mathematical theories/Advanced Mathematical Theories; Advanced Battery Technologies Research/Advanced battery technologies research; Neurological disorders and treatments/Neurological Disorders and Treatments; Marine and coastal ecosystems/Marine and Coas…"
+    },
+    {
+     "file": "v2/changes/institutions/inserm/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Medical research and treatments/Medical Research and Treatments; Advanced Battery Technologies Research/Advanced batte…"
+    },
+    {
+     "file": "v2/changes/institutions/james-madison-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: advanced mathematical theories/Advanced Mathematical Theories"
+    },
+    {
+     "file": "v2/changes/institutions/korea-institute-of-science-and-technology-information/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research"
+    },
+    {
+     "file": "v2/changes/institutions/kth-royal-institute-of-technology/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; Marine and coastal ecosystems/Marine and Coastal Ecosystems; advanced mathematical theories/Advanced Mathematical Th…"
+    },
+    {
+     "file": "v2/changes/institutions/kyoto-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Synthesis and biological activity/Synthesis and Biological Activity; Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; Marine and coastal ecosystems/Marine an…"
+    },
+    {
+     "file": "v2/changes/institutions/lehigh-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; advanced mathematical theories/Advanced Mathematical Theories; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Synthesis and biological activity/Synthesis and Biological Ac…"
+    },
+    {
+     "file": "v2/changes/institutions/loughborough-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and Biological Activity/Synthesis and biological activity; Medical research and treatments/Medical Research and Treatments; Marine and coastal ecosystems/Marine and Coastal Ec…"
+    },
+    {
+     "file": "v2/changes/institutions/maastricht-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Medical research and treatments/Medical Research and Treatments; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Synthesis and biological activity/Synthesis and Biological Ac…"
+    },
+    {
+     "file": "v2/changes/institutions/mit/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced Mathematical Theories; Synthesis and biological activity/Synthesis a…"
+    },
+    {
+     "file": "v2/changes/institutions/nantes-universite/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and…"
+    },
+    {
+     "file": "v2/changes/institutions/national-institute-for-materials-science/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research"
+    },
+    {
+     "file": "v2/changes/institutions/newcastle-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Neurological disorders and treatments/Neurological Disorders and Treatments; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Synthesis and biological activity/Synthesis and…"
+    },
+    {
+     "file": "v2/changes/institutions/north-carolina-state-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced Mathematical Theories; Marine and coastal ecosystems/Marine and Coastal Ecos…"
+    },
+    {
+     "file": "v2/changes/institutions/old-dominion-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Synthesis and Biological Activity/Synthesis and biological activity; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Medical Research and Treatments/Medical research and treatments"
+    },
+    {
+     "file": "v2/changes/institutions/polytechnique-montreal/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; advanced mathematical theories/Advanced Mathematical Theories; Marine and coastal ecosystems/Marine and Coastal Ecosystems"
+    },
+    {
+     "file": "v2/changes/institutions/sorbonne-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Synthesis and biological activity/Synthesis and…"
+    },
+    {
+     "file": "v2/changes/institutions/stanford-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/technische-universitat-dresden/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Medical research and treatments/Medical…"
+    },
+    {
+     "file": "v2/changes/institutions/the-open-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Mathematical Theories/advanced mathematical theories; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Synthesis and biological activity/Synthesis and Biological Activity"
+    },
+    {
+     "file": "v2/changes/institutions/universita-degli-studi-di-milano/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Advanced Battery Technologies Research/Advanced battery technologies research; Medical research and treatments/Medical…"
+    },
+    {
+     "file": "v2/changes/institutions/universitat-duisburg-essen/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity"
+    },
+    {
+     "file": "v2/changes/institutions/universite-d-angers/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Synthesis and biological activity/Synthesis and Biological Activity; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Diso…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-de-limoges/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced Mathematical Theories; Medical research and treatments/Medical Resea…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-de-lorraine/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced Mathematical Theories; Synthesis and biological activity/Synthesis a…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-de-montpellier/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-de-montreal/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Advanced battery technologies research/Advanced Battery Technologies Research; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-de-picardie-jules-verne/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; Neurological disorders and treatments/Neurological Disorders and Treatments; Medical research and treatments/Medical…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-de-sherbrooke/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced Mathematical Theories; Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis a…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-de-toulouse/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced Mathematical Theories; Neurological disorders and treatments/Neurological Di…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-grenoble-alpes/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; advanced mathematical theories/Advanced Mathematical Theories; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis a…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-paris-cite/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Advanced battery technologies research/Advanced Battery Technologies Research; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/universite-paris-saclay/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Synthesis and biological activity/Synthesis and Biological Activity; Advanced Battery Technologies Research/Advanced battery technologies research; advanced mathematical theories/Advanced Mathematical Theories; Neurological disorders and treatments/Neurological Di…"
+    },
+    {
+     "file": "v2/changes/institutions/university-college-london/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Medical research and treatments/Medical…"
+    },
+    {
+     "file": "v2/changes/institutions/university-hospital-carl-gustav-carus/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments"
+    },
+    {
+     "file": "v2/changes/institutions/university-hospitals-sussex-nhs-foundation-trust/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments"
+    },
+    {
+     "file": "v2/changes/institutions/university-medical-centre-groningen/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Medical research and treatments/Medical Research and Treatments"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-amsterdam/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and Biological Activity/Synthesis and biological activity; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Advanced Battery Technologies Research/Advanced battery t…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-arizona/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-birmingham/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced Battery Technologies Research/Advanced battery technologies research; advanced mathematical theories/Advanced Mathematical Theories; Medical research and treatments/Medical Resea…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-bristol/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Synthesis and biological activity/Synthesis and Biological Activity; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced Mathematical Theories; Advanced Battery Technologies Research/Advanced battery…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-berkeley/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; advanced mathematical theories/Advanced Mathematical Theories; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis a…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-davis/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Synthesis and Biological Activity/Synthesis and biological activity; Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced Battery Technologies Research/Advanced battery technologies research; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-irvine/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced battery technologies research/Advanced Battery Technologies Research; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-los-angeles/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced battery technologies research/Advanced Battery Technologies Research; advanced mathematical theories/Advanced Mathematical Theories; Medical research and treatments/Medical Resea…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-merced/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-riverside/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Marine and coastal ecosystems/Marine an…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-san-diego/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; Marine and coastal ecosystems/Marine an…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-san-francisco/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Medical research and treatments/Medical Research and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Advanced Battery Technologies Research/Advanced batte…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-santa-barbara/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced Mathematical Th…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-santa-cruz/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Marine and coastal ecosystems/Marine and Coastal Ecosystems; Synthesis and Biological Activity/Synthesis and biological activity; Advanced battery technologies research/Advanced Battery Technologies Research; advanced mathematical theories/Advanced Mathematical Th…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-california-system/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: advanced mathematical theories/Advanced Mathematical Theories; Medical research and treatments/Medical Research and Treatments; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-cambridge/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced Mathematical Theories; Synthesis and biological activity/Synthesis a…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-dundee/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Medical research and treatments/Medical Research and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Advanced Battery Technologies Research/Advanced batte…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-gottingen/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and Biological Activity/Synthesis and biological activity; Advanced battery technologies research/Advanced Battery Technologies Research; Medical research and treatments/Medical…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-groningen/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced battery technologies research/Advanced Battery Technologies Research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Synthesis and biological activity/Synthesis and…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-kentucky/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced battery technologies research/Advanced Battery Technologies Research; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-leeds/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Advanced Battery Technologies Research/Advanced battery technologies research; Marine and coastal ecosystems/Marine an…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-liverpool/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced Mathematical Theories; Medical research and treatments/Medical Resea…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-manchester/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Synthesis and biological activity/Synthesis and Biological Activity; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-minnesota/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-ottawa/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; Medical research and treatments/Medical…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-plymouth/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Marine and coastal ecosystems/Marine and Coastal Ecosystems; advanced mathematical theories/Advanced Mathematical Theories"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-queensland/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-rennes/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Synthesis and biological activity/Synthesis and Biological Activity; Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; Marine and coastal ecosystems/Marine an…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-sheffield/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced Mathematical Theories; Synthesis and biological activity/Synthesis a…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-south-carolina/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Neurological disorders and treatments/Neurological Disorders and Treatments; Marine and coastal ecosystems/Marine and Coastal Ecosystems; advanced mathematical theories/Advanced Mathema…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-southampton/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Synthesis and biological activity/Synthesis and Biological Activity; Medical Research and Treatments/Medical research and treatments; Neurological disorders and treatments/Neurological …"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-strathclyde/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Diso…"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-victoria/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; advanced mathematical theories/Advanced Mathematical Theories; Neurological disorders and treatments/Neurological Disorders …"
+    },
+    {
+     "file": "v2/changes/institutions/university-of-york/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Synthesis and Biological Activity/Synthesis and biological activity; Marine and coastal ecosystems/Marine and Coastal Ecosystems; advanced mathematical theories/Advanced Mathematical Theories; Neurological disorders and treatments/Neurological Disorders and Treatm…"
+    },
+    {
+     "file": "v2/changes/institutions/utrecht-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Advanced Battery Technologies Research/Advanced battery t…"
+    },
+    {
+     "file": "v2/changes/institutions/virginia-commonwealth-university/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Advanced battery technologies research/Advanced Battery Technologies Research; Synthesis and biological activity/Synthesis and Biological Activity; Medical research and treatments/Medical…"
+    },
+    {
+     "file": "v2/changes/institutions/virginia-tech/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Synthesis and biological activity/Synthesis and Biological Activity; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced…"
+    },
+    {
+     "file": "v2/changes/institutions/wellcome-trust/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and Biological Activity; Medical research and treatments/Medical Research and Treatments; Marine and coastal ecosystems/Marine and Coastal Ecos…"
+    },
+    {
+     "file": "v2/changes/institutions/william-mary/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; advanced mathematical theories/Advanced Mathematical Theories"
+    },
+    {
+     "file": "subfield_transitions.csv",
+     "column": "new_subfield_id",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"(other)\""
+    },
+    {
+     "file": "topic_transitions.csv",
+     "column": "old_display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and…"
+    },
+    {
+     "file": "topic_transitions.csv",
+     "column": "new_display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced battery technologies research/Advanced Battery Technologies Research; Neurological disorders and treatments/Neurological Disorders and Treatments; Medical research and treatments/Medical Research and Treatments; Synthesis and biological activity/Synthesis…"
+    },
+    {
+     "file": "v2/changes/topics.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and…"
+    },
+    {
+     "file": "topic_counts.csv",
+     "column": "display_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Advanced Battery Technologies Research/Advanced battery technologies research; Marine and coastal ecosystems/Marine and Coastal Ecosystems; Neurological disorders and treatments/Neurological Disorders and Treatments; Synthesis and biological activity/Synthesis and…"
     }
    ]
   }
