@@ -16,6 +16,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "knjea_v2",
   "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
@@ -1434,6 +1435,23 @@
     }
    ],
    "scripts": 11
+  },
+  {
+   "id": "knjea_v2",
+   "title": "Replication value as a function of citation impact and sample size",
+   "url": "https://osf.io/preprints/metaarxiv/knjea_v2/",
+   "published": "2026-11-06T23:43:10.776515",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Final_Analsis_Code_Modified.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error: object 'locationData' not found",
+     "missing_files": null
+    }
+   ],
+   "scripts": 9
   }
  ]
 }

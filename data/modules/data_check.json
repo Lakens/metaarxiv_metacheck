@@ -16,6 +16,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "knjea_v2",
   "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
@@ -20160,6 +20161,425 @@
      "column": "nlm_id",
      "label": "Numeric as text",
      "detail": "Column is 98% numeric but 17 values cannot be parsed: \"2985190R\", \"2985191R\", \"2985087R\", \"2984705R\", \"2985091R\", \"2985213R\", \"2985248R\", \"21620870R\", \"2985108R\", \"01510020R\""
+    }
+   ]
+  },
+  {
+   "id": "knjea_v2",
+   "title": "Replication value as a function of citation impact and sample size",
+   "url": "https://osf.io/preprints/metaarxiv/knjea_v2/",
+   "published": "2026-11-06T23:43:10.776515",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  2 files could not be downloaded, so the checks did not see them.\n-  We classified 840 files: 653 data, 17 code, 147 documentation, 23 materials.\n-  We found 441 tabular data files and extracted 11655 columns from 434 of them.\n-  We grouped the files into 6 study groups (ex1, ex2, ex3, ex4, ex5, ex6).\n-  2 files read as a table but are not a usable rectangular dataset (meta-psychology_submission/COI_editorial_team.xlsx: 100% of columns are free text, not variables; RVcn_supplementary_Github_files_backup.zip/meta-psychology_submission/COI_editorial_team.xlsx: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: meta-psychology_submission/COI_editorial_team.xlsx, RVcn_supplementary_Github_files_backup.zip/meta-psychology_submission/COI_editorial_team.xlsx. We ran automated data-quality checks on 11655 columns; 57 columns have at least one potential issue (24 columns with leading/trailing whitespace; 12 columns with inconsistent category casing; 12 columns with no observed values (entirely empty); 12 columns with numeric values stored as text). 4 of 6 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "orig.study.number",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Eyal, Liberman, & Trope (2008) Study 3 \", \"Eyal, Liberman, & Trope (2008) Study 4 \", \"Szymkow, Chandler, IJzerman et al. (2013) Study1 \""
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "rep.study.number",
+     "label": "Whitespace",
+     "detail": "18 values with leading/trailing whitespace: \"Bonfiglio et al. (2016, Ashland) \", \"Hermann et al. (2016, Bradley) \", \"Capaldi et al. (2016, Carleton) \", \"Vaughn (2016, Ithaca) \", \"Belanger et al. (2016, Miami) \", \"Johnson et al. (2016, MichiganSU) \", \"Allen (2016, MontanaSU) \", \"Banks et al. (2016, …"
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "orig.ES",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"NR\", \"-22%\", \"-25%\", \"8.58%\", \"13.20%\", \"84%\", \"60%\", \"2.3%\", \"4.2%\""
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "orig.ES.CI",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 11 values cannot be parsed: \"[4.26,13.86]\", \"[1.06,11.73]\", \"22%\", \"20%\", \"10.42%\", \"18%\", \"30%\", \"2.3%\", \"3.0%\", \"[.94,10.4]\""
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "rep.ES",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 89 values cannot be parsed: \"?\", \"-18%\", \"-16%\", \"-15%\", \"-13%\", \"-12%\", \"-9%\", \"-8%\", \"-7%\", \"-5%\""
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "rep.ES.CI",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 78 values cannot be parsed: \"[.69,2.29]\", \"[.8,2.5]\", \"[1.51,9.4]\", \"[0.38, 0.98]\", \"[0.56, 1.53]\", \"[0.47, 1.26]\", \"19%\", \"20%\", \"18%\", \"16%\""
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "IVs",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"recalling unethical vs. ethical behaviors \""
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "DVs",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Attentional breadth (Navon, 1977 letter task RTs) \""
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "rep.method.differences",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"mTurk (with no age restrictions) rather than student participants \""
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "rep.active.sample.evidence",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"decision time manipulation check; DV comprehension questions (2-items) \""
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "orig.pre.reg.URL",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "rep.population",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "reporting.standard.used",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "effect.description",
+     "label": "Whitespace",
+     "detail": "24 values with leading/trailing whitespace: \"Action-word primed Ps completing an inactive task generated a greater number of thoughts compared to inaction-primed Ps completing an active task, with no difference in thoughts in control conditions. \", \"Action-oriented mindset caused attitude changes f…"
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "design",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: partial correlation/Partial correlation"
+    },
+    {
+     "file": "curate_science_study/curate_science.csv",
+     "column": "rep.outcome.bayesian",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "curate_science_study/psybull_meta_data.rds",
+     "column": "x_study",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: van den Bos et al. (2009)/Van den Bos et al. (2009)"
+    },
+    {
+     "file": "curate_science_study/psybull_meta_data.rds",
+     "column": "x_study",
+     "label": "Whitespace",
+     "detail": "536 values with leading/trailing whitespace: \"Dornic, Ekehammar, & Laaksonen (199 I \", \"Salthouse (1991b, \", \"SaIthouse (1991b, \", \"Salthouse (1991b, \", \"Salthouse & Babcock (1991, \", \"Salthouse & Babcock (1991, \", \"Salthouse & Hancock (1995, \", \"Salthouse et al. (1994, \", \"Baltes & Lindenberger (1…"
+    },
+    {
+     "file": "curate_science_study/psybull_meta_data.rds",
+     "column": "x_doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1016/0092-6566(92)90065-c/10.1016/0092-6566(92)90065-C; 10.1037/0893-164X.20.3.225/10.1037/0893-164x.20.3.225; 10.1016/s0165-0327(01)00370-6/10.1016/S0165-0327(01)00370-6; 10.1007/bf02229241/10.1007/BF02229241; 10.1016/s0306-4530(01)00025-7/10.1016/S0306-4530(0…"
+    },
+    {
+     "file": "curate_science_study/psych_bulletin_crossref_citation_count_downloaded_2020-10-20.Rds",
+     "column": "doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1016/0092-6566(92)90065-c/10.1016/0092-6566(92)90065-C; 10.1037/0893-164X.20.3.225/10.1037/0893-164x.20.3.225; 10.1016/s0165-0327(01)00370-6/10.1016/S0165-0327(01)00370-6; 10.1007/bf02229241/10.1007/BF02229241; 10.1016/s0306-4530(01)00025-7/10.1016/S0306-4530(0…"
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "orig.study.number",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Eyal, Liberman, & Trope (2008) Study 3 \", \"Eyal, Liberman, & Trope (2008) Study 4 \", \"Szymkow, Chandler, IJzerman et al. (2013) Study1 \""
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "rep.study.number",
+     "label": "Whitespace",
+     "detail": "18 values with leading/trailing whitespace: \"Bonfiglio et al. (2016, Ashland) \", \"Hermann et al. (2016, Bradley) \", \"Capaldi et al. (2016, Carleton) \", \"Vaughn (2016, Ithaca) \", \"Belanger et al. (2016, Miami) \", \"Johnson et al. (2016, MichiganSU) \", \"Allen (2016, MontanaSU) \", \"Banks et al. (2016, …"
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "orig.ES",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"NR\", \"-22%\", \"-25%\", \"8.58%\", \"13.20%\", \"84%\", \"60%\", \"2.3%\", \"4.2%\""
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "orig.ES.CI",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 11 values cannot be parsed: \"[4.26,13.86]\", \"[1.06,11.73]\", \"22%\", \"20%\", \"10.42%\", \"18%\", \"30%\", \"2.3%\", \"3.0%\", \"[.94,10.4]\""
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "rep.ES",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 89 values cannot be parsed: \"?\", \"-18%\", \"-16%\", \"-15%\", \"-13%\", \"-12%\", \"-9%\", \"-8%\", \"-7%\", \"-5%\""
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "rep.ES.CI",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 78 values cannot be parsed: \"[.69,2.29]\", \"[.8,2.5]\", \"[1.51,9.4]\", \"[0.38, 0.98]\", \"[0.56, 1.53]\", \"[0.47, 1.26]\", \"19%\", \"20%\", \"18%\", \"16%\""
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "IVs",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"recalling unethical vs. ethical behaviors \""
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "DVs",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Attentional breadth (Navon, 1977 letter task RTs) \""
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "rep.method.differences",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"mTurk (with no age restrictions) rather than student participants \""
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "rep.active.sample.evidence",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"decision time manipulation check; DV comprehension questions (2-items) \""
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "orig.pre.reg.URL",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "rep.population",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "reporting.standard.used",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "effect.description",
+     "label": "Whitespace",
+     "detail": "24 values with leading/trailing whitespace: \"Action-word primed Ps completing an inactive task generated a greater number of thoughts compared to inaction-primed Ps completing an active task, with no difference in thoughts in control conditions. \", \"Action-oriented mindset caused attitude changes f…"
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "design",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: partial correlation/Partial correlation"
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/curate_science.csv",
+     "column": "rep.outcome.bayesian",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/psybull_meta_data.rds",
+     "column": "x_study",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: van den Bos et al. (2009)/Van den Bos et al. (2009)"
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/psybull_meta_data.rds",
+     "column": "x_study",
+     "label": "Whitespace",
+     "detail": "536 values with leading/trailing whitespace: \"Dornic, Ekehammar, & Laaksonen (199 I \", \"Salthouse (1991b, \", \"SaIthouse (1991b, \", \"Salthouse (1991b, \", \"Salthouse & Babcock (1991, \", \"Salthouse & Babcock (1991, \", \"Salthouse & Hancock (1995, \", \"Salthouse et al. (1994, \", \"Baltes & Lindenberger (1…"
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/psybull_meta_data.rds",
+     "column": "x_doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1016/0092-6566(92)90065-c/10.1016/0092-6566(92)90065-C; 10.1037/0893-164X.20.3.225/10.1037/0893-164x.20.3.225; 10.1016/s0165-0327(01)00370-6/10.1016/S0165-0327(01)00370-6; 10.1007/bf02229241/10.1007/BF02229241; 10.1016/s0306-4530(01)00025-7/10.1016/S0306-4530(0…"
+    },
+    {
+     "file": "Supplementary files for Meta-Psychology rejoinder/psych_bulletin_crossref_citation_count_downloaded_2020-10-20.Rds",
+     "column": "doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1016/0092-6566(92)90065-c/10.1016/0092-6566(92)90065-C; 10.1037/0893-164X.20.3.225/10.1037/0893-164x.20.3.225; 10.1016/s0165-0327(01)00370-6/10.1016/S0165-0327(01)00370-6; 10.1007/bf02229241/10.1007/BF02229241; 10.1016/s0306-4530(01)00025-7/10.1016/S0306-4530(0…"
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "orig.study.number",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Eyal, Liberman, & Trope (2008) Study 3 \", \"Eyal, Liberman, & Trope (2008) Study 4 \", \"Szymkow, Chandler, IJzerman et al. (2013) Study1 \""
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "rep.study.number",
+     "label": "Whitespace",
+     "detail": "18 values with leading/trailing whitespace: \"Bonfiglio et al. (2016, Ashland) \", \"Hermann et al. (2016, Bradley) \", \"Capaldi et al. (2016, Carleton) \", \"Vaughn (2016, Ithaca) \", \"Belanger et al. (2016, Miami) \", \"Johnson et al. (2016, MichiganSU) \", \"Allen (2016, MontanaSU) \", \"Banks et al. (2016, …"
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "orig.ES",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 9 values cannot be parsed: \"NR\", \"-22%\", \"-25%\", \"8.58%\", \"13.20%\", \"84%\", \"60%\", \"2.3%\", \"4.2%\""
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "orig.ES.CI",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 11 values cannot be parsed: \"[4.26,13.86]\", \"[1.06,11.73]\", \"22%\", \"20%\", \"10.42%\", \"18%\", \"30%\", \"2.3%\", \"3.0%\", \"[.94,10.4]\""
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "rep.ES",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 89 values cannot be parsed: \"?\", \"-18%\", \"-16%\", \"-15%\", \"-13%\", \"-12%\", \"-9%\", \"-8%\", \"-7%\", \"-5%\""
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "rep.ES.CI",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 78 values cannot be parsed: \"[.69,2.29]\", \"[.8,2.5]\", \"[1.51,9.4]\", \"[0.38, 0.98]\", \"[0.56, 1.53]\", \"[0.47, 1.26]\", \"19%\", \"20%\", \"18%\", \"16%\""
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "IVs",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"recalling unethical vs. ethical behaviors \""
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "DVs",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Attentional breadth (Navon, 1977 letter task RTs) \""
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "rep.method.differences",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"mTurk (with no age restrictions) rather than student participants \""
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "rep.active.sample.evidence",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"decision time manipulation check; DV comprehension questions (2-items) \""
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "orig.pre.reg.URL",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "rep.population",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "reporting.standard.used",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "effect.description",
+     "label": "Whitespace",
+     "detail": "24 values with leading/trailing whitespace: \"Action-word primed Ps completing an inactive task generated a greater number of thoughts compared to inaction-primed Ps completing an active task, with no difference in thoughts in control conditions. \", \"Action-oriented mindset caused attitude changes f…"
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "design",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: partial correlation/Partial correlation"
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/curate_science.csv",
+     "column": "rep.outcome.bayesian",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1127 values are missing."
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/psybull_meta_data.rds",
+     "column": "x_study",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: van den Bos et al. (2009)/Van den Bos et al. (2009)"
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/psybull_meta_data.rds",
+     "column": "x_study",
+     "label": "Whitespace",
+     "detail": "536 values with leading/trailing whitespace: \"Dornic, Ekehammar, & Laaksonen (199 I \", \"Salthouse (1991b, \", \"SaIthouse (1991b, \", \"Salthouse (1991b, \", \"Salthouse & Babcock (1991, \", \"Salthouse & Babcock (1991, \", \"Salthouse & Hancock (1995, \", \"Salthouse et al. (1994, \", \"Baltes & Lindenberger (1…"
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/psybull_meta_data.rds",
+     "column": "x_doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1016/0092-6566(92)90065-c/10.1016/0092-6566(92)90065-C; 10.1037/0893-164X.20.3.225/10.1037/0893-164x.20.3.225; 10.1016/s0165-0327(01)00370-6/10.1016/S0165-0327(01)00370-6; 10.1007/bf02229241/10.1007/BF02229241; 10.1016/s0306-4530(01)00025-7/10.1016/S0306-4530(0…"
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/curate_science_study/psych_bulletin_crossref_citation_count_downloaded_2020-10-20.Rds",
+     "column": "doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1016/0092-6566(92)90065-c/10.1016/0092-6566(92)90065-C; 10.1037/0893-164X.20.3.225/10.1037/0893-164x.20.3.225; 10.1016/s0165-0327(01)00370-6/10.1016/S0165-0327(01)00370-6; 10.1007/bf02229241/10.1007/BF02229241; 10.1016/s0306-4530(01)00025-7/10.1016/S0306-4530(0…"
+    },
+    {
+     "file": "meta-psychology_submission/COI_editorial_team.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (100% of columns are free text, not variables). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "meta-psychology_submission/COI_editorial_team.xlsx",
+     "column": null,
+     "label": "Ark1",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "meta-psychology_submission/COI_editorial_team.xlsx",
+     "column": null,
+     "label": "Ark1",
+     "detail": "4 fully empty rows inside the data range."
+    },
+    {
+     "file": "Burns_et_al_data.zip/Data/Location1/results.xls",
+     "column": null,
+     "label": "Un-inspectable (.xls)",
+     "detail": "Legacy .xls format: colour, merged cells and empty rows/columns cannot be inspected. Convert to .xlsx or .ods for a full check."
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/meta-psychology_submission/COI_editorial_team.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (100% of columns are free text, not variables). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/meta-psychology_submission/COI_editorial_team.xlsx",
+     "column": null,
+     "label": "Ark1",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/meta-psychology_submission/COI_editorial_team.xlsx",
+     "column": null,
+     "label": "Ark1",
+     "detail": "4 fully empty rows inside the data range."
+    },
+    {
+     "file": "RVcn_supplementary_Github_files_backup.zip/sm1_stroop_example/Burns_etal_data/Burns_et_al_data.zip/Data/Location1/results.xls",
+     "column": null,
+     "label": "Un-inspectable (.xls)",
+     "detail": "Legacy .xls format: colour, merged cells and empty rows/columns cannot be inspected. Convert to .xlsx or .ods for a full check."
     }
    ]
   }

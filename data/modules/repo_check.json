@@ -16,6 +16,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "knjea_v2",
   "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
@@ -118,6 +119,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 71 files in 1 repository.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We left out 1 file that does not belong in a repository: open-document lock files (1). Remove it from the repository.",
+   "findings": []
+  },
+  {
+   "id": "knjea_v2",
+   "title": "Replication value as a function of citation impact and sample size",
+   "url": "https://osf.io/preprints/metaarxiv/knjea_v2/",
+   "published": "2026-11-06T23:43:10.776515",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 526 files in 6 repositories.\n-  We found 0 README files and 6 repositories without READMEs.\n-  We found 1 archive file.\n-  We found 5 file naming problems to fix.\n-  We left out 365 files that do not belong in a repository: open-document lock files (2), operating system (363). Remove them from the repository.",
    "findings": []
   }
  ]

@@ -16,6 +16,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "knjea_v2",
   "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
@@ -299,6 +300,47 @@
      "reference": "Ioannidis, J. P. A. et al. (2019) A standardized citation metrics author database annotated for scientific field. PLOS Biology, 17(8), pp. e3000384. doi: 10.1371/journal.pbio.3000384.",
      "link": "https://pubpeer.com/publications/ABEBF7367F0AD87288AA7CED97A303",
      "note": "3 comments on PubPeer (by M.V. Simkin, Caladium bicolor)"
+    }
+   ]
+  },
+  {
+   "id": "knjea_v2",
+   "title": "Replication value as a function of citation impact and sample size",
+   "url": "https://osf.io/preprints/metaarxiv/knjea_v2/",
+   "published": "2026-11-06T23:43:10.776515",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 6 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Button, K. S., Ioannidis, J. P. A., Mokrysz, C., Nosek, B. A., Flint, J., Robinson, E. S. J., & Munafò, M. R. (2013). Power failure: Why small sample size undermines the reliability of neuroscience. Nature Reviews Neuroscience, 14 (5), 365-376. https://doi.org/10.1038/nrn3475",
+     "link": "https://pubpeer.com/publications/1A49C6B369AF016708117C098A0E52",
+     "note": "5 comments on PubPeer (by Epilachna gedeensis, Peer 2, Unregistered Submission, Peer 4, Peer 1)"
+    },
+    {
+     "reference": "Ioannidis, J. P. A., Boyack, K. W., Small, H., Sorensen, A. A., & Klavans, R. (2014). Bibliometrics: Is your most cited work your best? Nature News, 514 (7524), 561. https://doi.org/10.1038/514561a",
+     "link": "https://pubpeer.com/publications/30E2CFB28DCEDE8A993CC22033987F",
+     "note": "7 comments on PubPeer (by Unregistered Submission PMC: Joshua L Cherry, John P A Ioannidis, John P A Ioannidis, Joshua L Cherry, John P A Ioannidis, Joshua L Cherry)"
+    },
+    {
+     "reference": "Meehl, P. E. (1997). The Problem Is Epistemology, Not Statistics: Replace Significance Tests by Confidence Intervals and Quantify Accuracy of Risky Numerical Predictions. In L. L. Harlow, S. A. Mulaik, & J. H. Steiger (Eds.), What If There Were No Significance Tests? Mueller-Langer, F., Fecher, B., Harhoff, D., & Wagner, G. G. (2019). Replication studies in economics-How many and which papers are chosen for replication, and why? Research Policy, 48 (1), 62-83. https://doi.org/10.1016/j.respol.2018.07.019",
+     "link": "https://pubpeer.com/publications/AA26DC7B584971013975FB2B940ECB",
+     "note": "1 comment on PubPeer (by Ophrys x)"
+    },
+    {
+     "reference": "Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. Science, 349 (6251), aac4716-aac4716. https://doi.org/10.1126/science.aac4716",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Heterorhabditis megidis, Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro)"
+    },
+    {
+     "reference": "Serra-Garcia, M., & Gneezy, U. (2021). Nonreplicable publications are cited more than replicable ones. Science Advances, 7 (21), eabd1705. RV Cn https://doi.org/10.1126/sciadv.abd1705",
+     "link": "https://pubpeer.com/publications/ECEA0C3C17023D07ACBCE492ADBEE4",
+     "note": "2 comments on PubPeer (by Teia anartoides, Zygiella x-notata)"
+    },
+    {
+     "reference": "Yang, Y., Wu, Y., & Uzzi, B. (2020). Estimating the deep replicability of scientific findings using human and artificial intelligence. Proceedings of the National Academy of Sciences, 117 (20), 10762-10768.",
+     "link": "https://pubpeer.com/publications/2299A7BA8F11667252657764CC6686",
+     "note": "1 comment on PubPeer (by Trapelus mutabilis)"
     }
    ]
   }
