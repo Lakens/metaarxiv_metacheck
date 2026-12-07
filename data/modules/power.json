@@ -30,6 +30,7 @@
   "wfbd9_v2",
   "whm6a_v1",
   "yqxmf_v1",
+  "zfw8n_v1",
   "zjkd2_v3"
  ],
  "papers": [
@@ -106,6 +107,21 @@
     {
      "sentence": "At 80% power and α = 0.05, this sample size yields 80% power to detect a standardised effect size of approximately Cohen's d = 0.25. Assuming plausible standard deviations of 0.5, 0.7, and 1.0 points on the 1–7 scale, the minimum detectable effects were approximately 0.13, 0.18, and 0.25 points, respectively. Thus, if the variability in total scores is low (SD ≤ 0.7), the design has adequate power to detect the pre-specified practically significant effect size of 0.15. If variability is high (SD ≥ 1.0), the study may lack sufficient power to detect such an effect. Although 0.15 represents a p…",
      "note": "Not found: the sample size, the software."
+    }
+   ]
+  },
+  {
+   "id": "zfw8n_v1",
+   "title": "Six years of unacknowledged citation of a retracted meta-analysis on physician burnout and patient safety: a cross-sectional citation-context study",
+   "url": "https://osf.io/preprints/metaarxiv/zfw8n_v1/",
+   "published": "2026-11-02T20:07:34.981390",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Six of 266 text-available works (2.3%; 95% CI 1.0-4.8) acknowledged the retraction in any author-visible form, and one (0.4%; 0.1-2.1) did so in body text (Table 1). By year, acknowledgement over text-available works was 1/80 (2021), 1/67 (2022), 3/42 (2023), 1/38 (2024), 0/24 (2025) and 0/15 (2026) (Fig. 1b), with no trend (Cochran-Armitage z = 0.04, p = 0.96); with six events the test has little power, but in 2025-2026 the rate was 0 of 39 (upper 95% limit 9.0%). Counting works rather than database records gives 6 of 265 (2.3%). The euphemism screen found no further acknowledgements.",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   }

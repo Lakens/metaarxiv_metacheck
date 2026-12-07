@@ -30,7 +30,48 @@
   "wfbd9_v2",
   "whm6a_v1",
   "yqxmf_v1",
+  "zfw8n_v1",
   "zjkd2_v3"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "zfw8n_v1",
+   "title": "Six years of unacknowledged citation of a retracted meta-analysis on physician burnout and patient safety: a cross-sectional citation-context study",
+   "url": "https://osf.io/preprints/metaarxiv/zfw8n_v1/",
+   "published": "2026-11-02T20:07:34.981390",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 7 articles in the RetractionWatch database.",
+   "findings": [
+    {
+     "reference": "Panagioti M, Geraghty K, Johnson J, Zhou A, Panagopoulou E, Chew-Graham C, et al. Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction. JAMA Intern Med. 2018;178(10):1317-1331. doi:10.1001/jamainternmed.2018.3713. Retraction in: JAMA Intern Med. 2020;180(7):931.",
+     "note": "In the RetractionWatch database: Correction;Retraction"
+    },
+    {
+     "reference": "Dyrbye LN, Burke SE, Hardeman RR, Herrin J, Wittlin NM, Yeazel M, et al. Association of Clinical Specialty With Symptoms of Burnout and Career Choice Regret Among US Resident Physicians. JAMA. 2018;320(11):1114. doi:10.1001/jama.2018.12615. Retraction and replacement in: JAMA. 2019;321(12):1220.",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "Davis KAS, Coleman JRI, Adams M, Allen N, Breen G, Cullen B, et al. Mental health in UK Biobank: development, implementation and results from an online questionnaire completed by 157 366 participants. BJPsych Open. 2018;4(3):83-90. doi:10.1192/bjo.2018.12. Retraction in: BJPsych Open. 2019;5(4):e56.",
+     "note": "In the RetractionWatch database: Correction;Retraction"
+    },
+    {
+     "reference": "Banegas JR, Ruilope LM, de la Sierra A, Vinyoles E, Gorostidi M, de la Cruz JJ, et al. Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality.",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "N Engl J Med. 2018;378(16):1509-1520. doi:10.1056/nejmoa1712231. Retraction in: N Engl J Med. 2020;382(8):786.",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "Azuma K, Izumi R, Osaki T, Ifuku S, Morimoto M, Saimoto H, et al. Chitin, Chitosan, and Its Derivatives for Wound Healing: Old and New Materials. J Funct Biomater. 2015;6(1):104-142. doi:10.3390/jfb6010104. Retraction in: J Funct Biomater. 2018;9(2):38.",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "Fougère B, Boulanger E, Nourhashémi F, Guyonnet S, Cesari M. Chronic Inflammation: Accelerator of Biological Aging. J Gerontol A Biol Sci Med Sci. 2017;72(9):1218-1225. doi:10.1093/gerona/glw240. Retraction in: J Gerontol A Biol Sci Med Sci. 2019;74(3):431.",
+     "note": "In the RetractionWatch database: Retraction"
+    }
+   ]
+  }
+ ]
 }

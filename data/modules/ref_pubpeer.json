@@ -30,6 +30,7 @@
   "wfbd9_v2",
   "whm6a_v1",
   "yqxmf_v1",
+  "zfw8n_v1",
   "zjkd2_v3"
  ],
  "papers": [
@@ -369,6 +370,57 @@
      "reference": "Munafò MR, Nosek BA, Bishop DVM, et al. A manifesto for reproducible science. Nat Hum Behav. Jan 10 2017;1(1):0021. doi:10.1038/s41562-016-0021",
      "link": "https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320",
      "note": "3 comments on PubPeer (by Saara asmussi, Peer 1)"
+    }
+   ]
+  },
+  {
+   "id": "zfw8n_v1",
+   "title": "Six years of unacknowledged citation of a retracted meta-analysis on physician burnout and patient safety: a cross-sectional citation-context study",
+   "url": "https://osf.io/preprints/metaarxiv/zfw8n_v1/",
+   "published": "2026-11-02T20:07:34.981390",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 8 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Barbour V, Kleinert S, Wager E, Yentis S. Guidelines for retracting articles. Committee on Publication Ethics; 2009. doi:10.24318/cope.2019.1.4.",
+     "link": "https://pubpeer.com/publications/F679079322AC3CF0CD3A2EDD82CD63",
+     "note": "6 comments on PubPeer (by Dorothy V.M. Bishop, Virginia Barbour, Colocasia esculenta, Guillaume Cabanac, Paralabrax clathratus)"
+    },
+    {
+     "reference": "Panagioti M, Geraghty K, Johnson J, Zhou A, Panagopoulou E, Chew-Graham C, et al. Association Between Physician Burnout and Patient Safety, Professionalism, and Patient Satisfaction. JAMA Intern Med. 2018;178(10):1317-1331. doi:10.1001/jamainternmed.2018.3713. Retraction in: JAMA Intern Med. 2020;180(7):931.",
+     "link": "https://pubpeer.com/publications/55E9625558837B0325735E65AFDD04",
+     "note": "1 comment on PubPeer (by Gerris caucasicus)"
+    },
+    {
+     "reference": "Dyrbye LN, Burke SE, Hardeman RR, Herrin J, Wittlin NM, Yeazel M, et al. Association of Clinical Specialty With Symptoms of Burnout and Career Choice Regret Among US Resident Physicians. JAMA. 2018;320(11):1114. doi:10.1001/jama.2018.12615. Retraction and replacement in: JAMA. 2019;321(12):1220.",
+     "link": "https://pubpeer.com/publications/4876C758F0925676E59FDC537E1B70",
+     "note": "1 comment on PubPeer (by Gerris caucasicus)"
+    },
+    {
+     "reference": "Anjum K, Shagufta BI, Abbas SQ, Patel S, Khan I, Shah SAA, et al. Current status and future therapeutic perspectives of glioblastoma multiforme (GBM) therapy: A review. Biomed Pharmacother. 2017;92:681-689. doi:10.1016/j.biopha.2017.05.125. Retraction in: Biomed Pharmacother. 2026;197:119164.",
+     "link": "https://pubpeer.com/publications/AE513F71F0267CAAB43096C1DDF7CC",
+     "note": "1 comment on PubPeer (by Hoya camphorifolia)"
+    },
+    {
+     "reference": "Davis KAS, Coleman JRI, Adams M, Allen N, Breen G, Cullen B, et al. Mental health in UK Biobank: development, implementation and results from an online questionnaire completed by 157 366 participants. BJPsych Open. 2018;4(3):83-90. doi:10.1192/bjo.2018.12. Retraction in: BJPsych Open. 2019;5(4):e56.",
+     "link": "https://pubpeer.com/publications/F91A1FEA0484071F311332D397683E",
+     "note": "1 comment on PubPeer (by Guillaume Cabanac)"
+    },
+    {
+     "reference": "Banegas JR, Ruilope LM, de la Sierra A, Vinyoles E, Gorostidi M, de la Cruz JJ, et al. Relationship between Clinic and Ambulatory Blood-Pressure Measurements and Mortality.",
+     "link": "https://pubpeer.com/publications/12917661B7C1A8C479E114222A5979",
+     "note": "2 comments on PubPeer (by Alvaro Alonso, Hydrophis spiralis)"
+    },
+    {
+     "reference": "Azuma K, Izumi R, Osaki T, Ifuku S, Morimoto M, Saimoto H, et al. Chitin, Chitosan, and Its Derivatives for Wound Healing: Old and New Materials. J Funct Biomater. 2015;6(1):104-142. doi:10.3390/jfb6010104. Retraction in: J Funct Biomater. 2018;9(2):38.",
+     "link": "https://pubpeer.com/publications/2264A32601E1508B0EFC25C3D31F1C",
+     "note": "1 comment on PubPeer (by Gerris caucasicus)"
+    },
+    {
+     "reference": "Fougère B, Boulanger E, Nourhashémi F, Guyonnet S, Cesari M. Chronic Inflammation: Accelerator of Biological Aging. J Gerontol A Biol Sci Med Sci. 2017;72(9):1218-1225. doi:10.1093/gerona/glw240. Retraction in: J Gerontol A Biol Sci Med Sci. 2019;74(3):431.",
+     "link": "https://pubpeer.com/publications/4F2221659F1B9D269A7B32276B16E4",
+     "note": "1 comment on PubPeer (by Araniella proxima)"
     }
    ]
   }
