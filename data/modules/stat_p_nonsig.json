@@ -3,6 +3,7 @@
  "module": "stat_p_nonsig",
  "looked_at": [
   "4wdg8_v1",
+  "5nf6m_v1",
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
@@ -100,6 +101,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "5nf6m_v1",
+   "title": "Publication priorities in pharmaceutical journals on epidemics planned to end according to the Sustainable Development Goals",
+   "url": "https://osf.io/preprints/metaarxiv/5nf6m_v1/",
+   "published": "2026-11-02T20:09:00.731664",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

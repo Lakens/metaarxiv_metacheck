@@ -3,6 +3,7 @@
  "module": "stat_p_exact",
  "looked_at": [
   "4wdg8_v1",
+  "5nf6m_v1",
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
@@ -102,6 +103,42 @@
     {
      "sentence": "Likelihood ratio tests indicated that all three random effects contributed significantly to the total variance of both criteria (p<.05).",
      "mark": "p<.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "5nf6m_v1",
+   "title": "Publication priorities in pharmaceutical journals on epidemics planned to end according to the Sustainable Development Goals",
+   "url": "https://osf.io/preprints/metaarxiv/5nf6m_v1/",
+   "published": "2026-11-02T20:09:00.731664",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 imprecise *p* values out of 8 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Priority of SDG target 3.3 publications was observed in 63.6% of journals, the majority of which were led by editors-in-chief mostly from low and middle-income countries (85.7%, p < 0.001) and were males (64.2%, p > 0.05), yet predominantly featuring gender-equitable editorial boards (71.7%, p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Priority of SDG target 3.3 publications was observed in 63.6% of journals, the majority of which were led by editors-in-chief mostly from low and middle-income countries (85.7%, p < 0.001) and were males (64.2%, p > 0.05), yet predominantly featuring gender-equitable editorial boards (71.7%, p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The editors-in-chief of these journals were mostly affiliated with institutions in Africa and South America (87.5%, p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Journals that prioritized SDG target 3.3 were mostly established between 1991-2010 (69.3%) and 2011 onwards (73.5%, p < 0.001), belonged to the ESCI edition (68.8%, p > 0.05) and were open access (71.9%, p = 0.015). 2).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Higher probability of publication priority on SDG target 3.3 was found in pharmaceutical journals with editors-in-chief from low-and middle-income countries (PR = 1.44; 95% CI: 1.05, 1.99). This trend was also observed in journals established between 1991-2010 (PR = 1.58; 95% CI: 1.10, 2.27) and from 2011 onwards (PR = 1.68; 95% CI: 1.16, 2.43) in comparison to those established in 1990 or earlier. No association was observed between the outcome and gender of editors-in-chief, editorial board gender ratio, journal edition, journal impact factor quartile, publishing model, and continent (p > 0.05) (Table",
+     "mark": "p > 0.05",
      "note": "imprecise"
     }
    ]
