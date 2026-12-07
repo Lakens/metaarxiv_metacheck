@@ -2,20 +2,12 @@
  "newest": "2026-12-02T17:26:33.209459",
  "backfill_day": "2026-11-23",
  "backfill_sent": 15,
- "queue": [
-  {
-   "id": "dntmq_v1",
-   "published": "2026-11-24T14:19:33.267319",
-   "source": "older"
-  }
- ],
- "tries": {
-  "dntmq_v1": 1
- },
+ "queue": [],
+ "tries": {},
  "skipped": {},
  "failed": {},
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-07T00:52:08+00:00"
+ "older_sent_at": "2026-12-07T02:28:07+00:00"
 }

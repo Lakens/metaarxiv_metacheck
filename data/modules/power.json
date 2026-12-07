@@ -6,6 +6,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
+  "dntmq_v1",
   "dv69t_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -19,6 +20,33 @@
   "zjkd2_v3"
  ],
  "papers": [
+  {
+   "id": "dntmq_v1",
+   "title": "Large language models predict which studies replicate by pattern recognition",
+   "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
+   "published": "2026-11-24T14:19:33.267319",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "We detected 4 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Human forecasts (the human set) are available for 135 of the 274 replicated claims. Of these, a subset of 57 (the high-power set) were replicated with high statistical power: at least 80% power to detect half the original e! ect, the definition used by the forecasting teams, comprising 37 new data and 20 secondary data replications 15 . I treat the high-power set as the primary test, because it matches the question the forecasters answered, about a high-powered replication, and because low-powered replications add noise to the outcome itself. I measure prediction by the area under the receive…",
+     "note": "Not found: the statistical test, the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Human accuracy can be measured on the 135 rated claims that were replicated (the human set; 66 succeeded) and the 57 of these replicated with at least 80% power to detect half the original e! ect at ε = 0.05 (the high-power set; 25 succeeded), following Mody et al. 15 . For individual forecasts I used each repliCATS participant's private best estimate before discussion (Round 1; 3 to 13 raters per claim, median 5) and each Replication Markets participant's survey estimate (7 to 38 raters per claim, median 15 on the human set and 17 on the high-power set; available for 133 of the 135 human-set…",
+     "note": "Not found: the sample size, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "The comparison with human forecasters favoured the humans in one respect: they had more information. The repliCATS participants were given the original paper to read 11, and Replication Markets forecasters saw claim summaries with key statistics and could open the full text 45, whereas the model saw only the abstract, the claim and one sentence of results. That sentence usually reports the test statistic, its degrees of freedom and the p-value, which are known to predict replication, but it omits other relevant cues, such as whether the study was preregistered, details of its design and how m…",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Qwen3.8's token score ranked every obvious claim reported at p = 0.030 above every implausible claim reported at p = 0.001 (16 of 16 pairs), with a mean token score of 0.269 against 0.013. The p-value was not ignored. For the obvious claims, the mean token score was 0.598 at p = 0.001 and 0.269 at p = 0.030, whereas the implausible claims stayed near zero at both (0.013 and 0.007). This interaction between plausibility and p-value was significant: the fall in token score from p = 0.001 to p = 0.030 was larger for every obvious paper than for any implausible paper (mean fall 0.329 against 0.00…",
+     "note": "Not found: the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
   {
    "id": "qf9ze_v1",
    "title": "Lost data, lost insights: A framework for preventing, handling, and reporting missing data in preclinical research",

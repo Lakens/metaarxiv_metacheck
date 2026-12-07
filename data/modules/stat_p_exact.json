@@ -6,6 +6,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
+  "dntmq_v1",
   "dv69t_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -18,5 +19,32 @@
   "yqxmf_v1",
   "zjkd2_v3"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "dntmq_v1",
+   "title": "Large language models predict which studies replicate by pattern recognition",
+   "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
+   "published": "2026-11-24T14:19:33.267319",
+   "report_page": false,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 79 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Values reported as inequalities were scored at their bound (for example, p < 0.05 as 0.05), and no p-value was derived from other reported statistics.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Each market opened at a price set from the original p-value (0.8 for p → .001, 0.4 for .001 < p → .01, 0.3 for p > .01, 0.5 if none).",
+     "mark": "p > .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Only studies that found a significant e\"ect in the predicted direction (p < 0.05, two-sided) are published.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  }
+ ]
 }

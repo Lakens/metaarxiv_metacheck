@@ -6,6 +6,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
+  "dntmq_v1",
   "dv69t_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -1307,6 +1308,257 @@
      "column": "nlmid",
      "label": "Numeric as text",
      "detail": "Column is 99% numeric but 54 values cannot be parsed: \"2985213R\", \"2985091R\", \"17340520R\", \"2984816R\", \"14730560R\", \"2985120R\", \"2984705R\", \"2985214R\", \"2983306R\", \"2985194R\""
+    }
+   ]
+  },
+  {
+   "id": "dntmq_v1",
+   "title": "Large language models predict which studies replicate by pattern recognition",
+   "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
+   "published": "2026-11-24T14:19:33.267319",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/g5sny (listed in part: the request limit was reached).\n-  We classified 243 files: 49 data, 110 code, 36 documentation, 39 materials, 8 output, 1 unknown.\n-  We found 45 tabular data files and extracted 8304 columns from 40 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 3 collection-level files (README/ro-crate metadata).\n-  2 tabular data files could not be read because they were not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  2 files read as a table but are not a usable rectangular dataset (replication_effects_key.csv: 80% of columns are free text, not variables; original_effects_key.csv: 80% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: replication_effects_key.csv, original_effects_key.csv. We ran automated data-quality checks on 8304 columns; 35 columns have at least one potential issue (18 columns with no observed values (entirely empty); 9 columns with inconsistent category casing; 5 columns with numeric values stored as text; 5 columns with leading/trailing whitespace; 2 columns of free text that may contain personal detail). 2054 survey respondents were flagged for possible careless responding (1804 of them only via short-scale straightlining, which can be normal answering). We detected demographic columns for Age, Gender. 3 files are a Qualtrics survey export (215 rows look like previews/unfinished responses to review). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "McCarter_OrgBehavior_2010_pILK data CLEAN.csv",
+     "column": "payment1playercountry_of_resi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: UK/uk/Uk; England/england; India/india; Singapore/singapore; United Kingdom/united kingdom; China/china; Spain/spain"
+    },
+    {
+     "file": "2kgg2_data.csv",
+     "column": "Gender_3_TEXT",
+     "label": "Export machinery / paradata column (not a measured variable).",
+     "detail": "Categories differing only by case: Non-Binary/non-binary; Non binary/non binary"
+    },
+    {
+     "file": "2kgg2_data.csv",
+     "column": "Age",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"19years\""
+    },
+    {
+     "file": "2kgg2_data.csv",
+     "column": "Discipline_Report",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Finance/finance; Economics/economics; English Language and Literature/English language and literature; Communication and media/Communication and Media; Law/law/LAW; Accounting/ACCOUNTING/accounting; Business/BUSINESS/business; Management/management; Graphic design…"
+    },
+    {
+     "file": "2kgg2_data.csv",
+     "column": "Discipline_Report",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Psychology, Philosophy \""
+    },
+    {
+     "file": "Bhattacharjee_JournPerSocPsy_Br0x_2017_data FINAL.dta",
+     "column": "Gender_3_TEXT",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: non binary/Non binary; Non-Binary/non-binary"
+    },
+    {
+     "file": "Bhattacharjee_JournPerSocPsy_Br0x_2017_data FINAL.dta",
+     "column": "Age",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"19years\""
+    },
+    {
+     "file": "Bhattacharjee_JournPerSocPsy_Br0x_2017_data FINAL.dta",
+     "column": "Discipline_Report",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Law/law/LAW; English literature/English Literature/english literature; History/history; English/english; philosophy/Philosophy; Graphic design/Graphic Design/graphic design; Communication/communication; Film/FILM; art/Art; English language and literature/English L…"
+    },
+    {
+     "file": "Bhattacharjee_JournPerSocPsy_Br0x_2017_data FINAL.dta",
+     "column": "Discipline_Report",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \" Journalism\", \" Do honest and beneficial business\", \" Information Systems\""
+    },
+    {
+     "file": "Score.Replication.579.clean.csv",
+     "column": "StartDate",
+     "label": "fecha y hora de la primera vez que la entrevista inició",
+     "detail": "Column is empty: all 750 values are missing."
+    },
+    {
+     "file": "Score.Replication.579.clean.csv",
+     "column": "Q24",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: None/none; no/No/NO; no./No.; n/a/N/A/N/a; nope/Nope; thanks/Thanks; Nothing/nothing; No thanks/no thanks; thank you /Thank you"
+    },
+    {
+     "file": "Score.Replication.579.clean.csv",
+     "column": "Q24",
+     "label": "Whitespace",
+     "detail": "18 values with leading/trailing whitespace: \"The \"\"marlene sandersfield\"\" is a weird one because it was hard to tell if it was an attention check or not. I chose 3 because if they were real, I might like them. I don't DISLIKE something that i don't know anything about, I'm neutral about it. \", \"nop…"
+    },
+    {
+     "file": "241473079UnitedStates LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "wealthscores",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1500 values are missing."
+    },
+    {
+     "file": "1076064826DomRep LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "domsec",
+     "label": "Sector",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1126250629ElSalvador LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "pdaintid",
+     "label": "Trick in PDA to remember interviewer ID collecting data in this cluster",
+     "detail": "Column is empty: all 1497 values are missing."
+    },
+    {
+     "file": "1126250629ElSalvador LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "pdacolori",
+     "label": "Truco para recordar el color de piel del entrevistador",
+     "detail": "Column is empty: all 1497 values are missing."
+    },
+    {
+     "file": "1240357522Argentina LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "argegmento",
+     "label": "SEGMENTO CENSAL:",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1240357522Argentina LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "argsec",
+     "label": "Sector:",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1240357522Argentina LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "argprot7c",
+     "label": "¿Quién lo presionó u obligó a participar en protestas o manifestaciones?",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1553850479Colombia LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "pdaintid",
+     "label": "Trick in PDA to remember interviewer ID collecting data in this cluster",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1553850479Colombia LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "pdacolori",
+     "label": "Truco para recordar el color de piel del entrevistador",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1553850479Colombia LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "pdasexi",
+     "label": "truco para recordar el sexo el entrevistador",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1553850479Colombia LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "estratopri2",
+     "label": "[elija la región]",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1553850479Colombia LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "colestsoc2",
+     "label": "estrato socioeconómico",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1553850479Colombia LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "annotations",
+     "label": "Anotaciones hechas por los enumeradores",
+     "detail": "Column is empty: all 1512 values are missing."
+    },
+    {
+     "file": "1921596816Canada LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "ab2006m5",
+     "label": "14. In a few words, what does 'democracy' mean to you?",
+     "detail": "Column is empty: all 1501 values are missing."
+    },
+    {
+     "file": "2054788361CostaRica LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "pdaintid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1498 values are missing."
+    },
+    {
+     "file": "2054788361CostaRica LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "pdacolori",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1498 values are missing."
+    },
+    {
+     "file": "2054788361CostaRica LAPOP AmericasBarometer 2012 Rev1_W.dta",
+     "column": "pdasexi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1498 values are missing."
+    },
+    {
+     "file": "SCORE_replicated_claims.csv",
+     "column": "Replication p",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"test not run\""
+    },
+    {
+     "file": "SCORE_replicated_claims.csv",
+     "column": "Original N",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"not reported\", \"n/a: meta-analysis\""
+    },
+    {
+     "file": "SCORE_replicated_claims.csv",
+     "column": "Replication N",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"n/a: meta-analysis\""
+    },
+    {
+     "file": "SCORE_replicated_claims.csv",
+     "column": "Claim ID",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: RJb_single-trace/rjb_single-trace"
+    },
+    {
+     "file": "SCORE_replicated_claims.csv",
+     "column": "Abstract",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Misinformation can be very difficult to correct and may have lasting effects even after it is discredited. One reason for this persistence is the manner in which people make causal inferences based on available information about a given event or outcome. …"
+    },
+    {
+     "file": "SCORE_replicated_claims.csv",
+     "column": "Original finding",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 317 characters, 100% distinct, 23% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "SCORE_replicated_claims.csv",
+     "column": "Replication finding",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \" pattern of means in the strong ties group was not consistent but the pattern of means in the weak ties group was consistent\", \"Prevalence of emigration to the West coefficient is -0.4696670 but statistically not significant at p = 0.1329075 and within 15…"
+    },
+    {
+     "file": "SCORE_replicated_claims.csv",
+     "column": "Replication finding",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 202 characters, 99% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "individual_estimates.csv",
+     "column": "claim_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: RJb_single-trace/rjb_single-trace"
+    },
+    {
+     "file": "analyst data.RData",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PKK/PkK; q5z/q5Z; 0A1/0a1; bQJ/bqJ/Bqj; D22/d22; AgO/aGO/agO; aDR/ADr/adR; lyw/Lyw; bYA/byA; qQ2/qq2; 2R7/2r7; DaR/DAr; Oeb/OEb; KbJ/kbj; LLz/lLZ; 0XZ/0xZ; bDX/Bdx; yqR/YQR; 5Lz/5lz; yrG/yRG; Kjx/kjX; VQD/VqD; YGK/ygk; ZDK/Zdk; eaP/eAp; r5e/R5E; Ax9/aX9; PxZ/PXz; …"
+    },
+    {
+     "file": "data-dictionary_replications.xlsx",
+     "column": null,
+     "label": "repli_all_cases",
+     "detail": "1 column is empty or has a blank header."
     }
    ]
   },

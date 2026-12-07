@@ -6,6 +6,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
+  "dntmq_v1",
   "dv69t_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -64,6 +65,47 @@
      "reference": "Wilkinson, M. D., Dumontier, M., Aalbersberg, Ij. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., da Silva Santos, L. B., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., … Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3(1), 160018. https://doi.org/10.1038/sdata.2016.18",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "dntmq_v1",
+   "title": "Large language models predict which studies replicate by pattern recognition",
+   "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
+   "published": "2026-11-24T14:19:33.267319",
+   "report_page": false,
+   "light": "info",
+   "summary": "You cited 6 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "John P. A. Ioannidis. Why most published research findings are false. PLOS Medicine, 2(8): e124, 2005. doi: 10.1371/journal.pmed.0020124.",
+     "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
+     "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
+    },
+    {
+     "reference": "Open Science Collaboration. Estimating the reproducibility of psychological science. Science, 349(6251):aac4716, 2015. doi: 10.1126/science.aac4716.",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Heterorhabditis megidis, Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro)"
+    },
+    {
+     "reference": "Colin F. Camerer, Anna Dreber, Felix Holzmeister, Teck-Hua Ho, Jürgen Huber, Magnus Johannesson, Michael Kirchler, Gideon Nave, Brian A. Nosek, Thomas Pfei!er, Adam Altmejd, Nick Buttrick, Taizan Chan, Yiling Chen, Eskil Forsell, Anup Gampa, Emma Heikensten, Lily Hummer, Taisuke Imai, Siri Isaksson, Dylan Manfredi, Julia Rose, Eric-Jan Wagenmakers, and Hang Wu. Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour, 2(9):637-644, 2018. doi: 10.1038/s41562-018-0399-z.",
+     "link": "https://pubpeer.com/publications/897A318DA219E2FBB083E2CEF9B334",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Lydia M. Maniatis)"
+    },
+    {
+     "reference": "Anna Dreber, Thomas Pfei!er, Johan Almenberg, Siri Isaksson, Brad Wilson, Yiling Chen, Brian A. Nosek, and Magnus Johannesson. Using prediction markets to estimate the repro- ducibility of scientific research. Proceedings of the National Academy of Sciences, 112(50): 15343-15347, 2015. doi: 10.1073/pnas.1516179112.",
+     "link": "https://pubpeer.com/publications/6CB793CC1127A4313C278C5C9EBFCE",
+     "note": "2 comments on PubPeer (by Ulrich Schimmack, Ana Paula Wasilewska-Sampaio)"
+    },
+    {
+     "reference": "Yang Yang, Wu Youyou, and Brian Uzzi. Estimating the deep replicability of scientific findings using human and artificial intelligence. Proceedings of the National Academy of Sciences, 117 (20):10762-10768, 2020. doi: 10.1073/pnas.1909046117.",
+     "link": "https://pubpeer.com/publications/2299A7BA8F11667252657764CC6686",
+     "note": "1 comment on PubPeer (by Trapelus mutabilis)"
+    },
+    {
+     "reference": "Wu Youyou, Yang Yang, and Brian Uzzi. A discipline-wide investigation of the replicability of psychology papers over the past two decades. Proceedings of the National Academy of Sciences, 120(6):e2208863120, 2023. doi: 10.1073/pnas.2208863120.",
+     "link": "https://pubpeer.com/publications/2EFEEFD89C7465A82D25F668A00732",
+     "note": "1 comment on PubPeer (by Tsaiorchis neottianthoides)"
     }
    ]
   },

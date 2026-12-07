@@ -6,6 +6,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
+  "dntmq_v1",
   "dv69t_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -27,6 +28,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "dntmq_v1",
+   "title": "Large language models predict which studies replicate by pattern recognition",
+   "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
+   "published": "2026-11-24T14:19:33.267319",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "We found 10 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

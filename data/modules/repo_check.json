@@ -6,6 +6,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
+  "dntmq_v1",
   "dv69t_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -47,6 +48,16 @@
    "report_page": false,
    "light": "yellow",
    "summary": "-  We found 135 files in 1 repository.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We found 100 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "dntmq_v1",
+   "title": "Large language models predict which studies replicate by pattern recognition",
+   "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
+   "published": "2026-11-24T14:19:33.267319",
+   "report_page": false,
+   "light": "red",
+   "summary": "-  We listed only part of 1 OSF project (the request limit was reached).\n-  We found 243 files in 2 repositories.\n-  We did not check 3 linked deposits that are not this paper's own: https://osf.io/dax9j (others' data); https://github.com/metamelb-repliCATS/repliCATS (others' code); 10.5281/zenodo.18870926 (others' code).\n-  We found 3 README files and 0 repositories without READMEs.\n-  The manuscript's studies and the repository's file groups do not match.\n-  We found 33 file naming problems to fix.\n-  We left out 66 files that do not belong in a repository: operating system (66). Remove them from the repository.",
    "findings": []
   },
   {

@@ -6,6 +6,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
+  "dntmq_v1",
   "dv69t_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -67,6 +68,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 35 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "dntmq_v1",
+   "title": "Large language models predict which studies replicate by pattern recognition",
+   "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
+   "published": "2026-11-24T14:19:33.267319",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "-  We parsed 3427 variable definitions from codebook/README files.\n-  6631 of 6938 data columns (96%) are documented in a codebook; 307 are not.\n-  9 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   }
  ]
