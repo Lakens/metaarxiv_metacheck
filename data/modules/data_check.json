@@ -1344,49 +1344,49 @@
     {
      "file": "2kgg2_data.csv",
      "column": "Gender_3_TEXT",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Gender_3_TEXT",
      "detail": "Categories differing only by case: Non-Binary/non-binary; Non binary/non binary"
     },
     {
      "file": "2kgg2_data.csv",
      "column": "Age",
-     "label": "Numeric as text",
+     "label": "Age",
      "detail": "Column is 100% numeric but 1 value cannot be parsed: \"19years\""
     },
     {
      "file": "2kgg2_data.csv",
      "column": "Discipline_Report",
-     "label": "Case issues",
+     "label": "Discipline_Report",
      "detail": "Categories differing only by case: Finance/finance; Economics/economics; English Language and Literature/English language and literature; Communication and media/Communication and Media; Law/law/LAW; Accounting/ACCOUNTING/accounting; Business/BUSINESS/business; Management/management; Graphic design…"
     },
     {
      "file": "2kgg2_data.csv",
      "column": "Discipline_Report",
-     "label": "Whitespace",
+     "label": "Discipline_Report",
      "detail": "1 value with leading/trailing whitespace: \"Psychology, Philosophy \""
     },
     {
      "file": "Bhattacharjee_JournPerSocPsy_Br0x_2017_data FINAL.dta",
      "column": "Gender_3_TEXT",
-     "label": "Case issues",
+     "label": "Gender_3_TEXT",
      "detail": "Categories differing only by case: non binary/Non binary; Non-Binary/non-binary"
     },
     {
      "file": "Bhattacharjee_JournPerSocPsy_Br0x_2017_data FINAL.dta",
      "column": "Age",
-     "label": "Numeric as text",
+     "label": "Age",
      "detail": "Column is 100% numeric but 1 value cannot be parsed: \"19years\""
     },
     {
      "file": "Bhattacharjee_JournPerSocPsy_Br0x_2017_data FINAL.dta",
      "column": "Discipline_Report",
-     "label": "Case issues",
+     "label": "Discipline_Report",
      "detail": "Categories differing only by case: Law/law/LAW; English literature/English Literature/english literature; History/history; English/english; philosophy/Philosophy; Graphic design/Graphic Design/graphic design; Communication/communication; Film/FILM; art/Art; English language and literature/English L…"
     },
     {
      "file": "Bhattacharjee_JournPerSocPsy_Br0x_2017_data FINAL.dta",
      "column": "Discipline_Report",
-     "label": "Whitespace",
+     "label": "Discipline_Report",
      "detail": "3 values with leading/trailing whitespace: \" Journalism\", \" Do honest and beneficial business\", \" Information Systems\""
     },
     {
@@ -1494,19 +1494,19 @@
     {
      "file": "2054788361CostaRica LAPOP AmericasBarometer 2012 Rev1_W.dta",
      "column": "pdaintid",
-     "label": "Empty column",
+     "label": "Trick in PDA to remember interviewer ID collecting data in this cluster",
      "detail": "Column is empty: all 1498 values are missing."
     },
     {
      "file": "2054788361CostaRica LAPOP AmericasBarometer 2012 Rev1_W.dta",
      "column": "pdacolori",
-     "label": "Empty column",
+     "label": "Truco para recordar el color de piel del entrevistador",
      "detail": "Column is empty: all 1498 values are missing."
     },
     {
      "file": "2054788361CostaRica LAPOP AmericasBarometer 2012 Rev1_W.dta",
      "column": "pdasexi",
-     "label": "Empty column",
+     "label": "truco para recordar el sexo el entrevistador",
      "detail": "Column is empty: all 1498 values are missing."
     },
     {

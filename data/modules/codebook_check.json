@@ -92,7 +92,7 @@
    "published": "2026-11-24T14:19:33.267319",
    "report_page": false,
    "light": "yellow",
-   "summary": "-  We parsed 3427 variable definitions from codebook/README files.\n-  6631 of 6938 data columns (96%) are documented in a codebook; 307 are not.\n-  9 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "summary": "-  We parsed 3992 variable definitions from codebook/README files.\n-  8067 of 8304 data columns (97%) are documented in a codebook; 237 are not.\n-  9 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   },
   {

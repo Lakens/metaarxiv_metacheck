@@ -82,7 +82,7 @@
    "published": "2026-11-24T14:19:33.267319",
    "report_page": false,
    "light": "yellow",
-   "summary": "-  We found 84 R, 18 Python, 0 SAS, 0 SPSS, 2 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  3 files could not be downloaded, so the checks did not see them.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/g5sny (listed in part: the request limit was reached).\n-  4 code files (openalex.py, recall_probe.py, serving.py, test_gemini_stated.py) had no comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in 6ow46_replication.R, 2kgg2_replication.R, analysis.py, gemini.py, test_gemini_stated.py, test_score.py, common functions.R, analysis and knit.R.\n-  A pinned R/package environment was found (renv.lock, sessionInfo).\n-  A list of Python packages was found (pyproject.toml, uv.lock).",
+   "summary": "-  We found 84 R, 18 Python, 0 SAS, 0 SPSS, 2 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/g5sny (listed in part: the request limit was reached).\n-  4 code files (openalex.py, recall_probe.py, serving.py, test_gemini_stated.py) had no comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in 6ow46_replication.R, 2kgg2_replication.R, analysis.py, gemini.py, test_gemini_stated.py, test_score.py, common functions.R, analysis and knit.R.\n-  A pinned R/package environment was found (renv.lock, sessionInfo).\n-  A list of Python packages was found (pyproject.toml, uv.lock).",
    "findings": []
   },
   {
