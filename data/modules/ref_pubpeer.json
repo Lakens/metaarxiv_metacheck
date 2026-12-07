@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "4vsny_v1",
   "4wdg8_v1",
   "5nf6m_v1",
   "63qwr_v1",
@@ -421,6 +422,37 @@
      "reference": "Fougère B, Boulanger E, Nourhashémi F, Guyonnet S, Cesari M. Chronic Inflammation: Accelerator of Biological Aging. J Gerontol A Biol Sci Med Sci. 2017;72(9):1218-1225. doi:10.1093/gerona/glw240. Retraction in: J Gerontol A Biol Sci Med Sci. 2019;74(3):431.",
      "link": "https://pubpeer.com/publications/4F2221659F1B9D269A7B32276B16E4",
      "note": "1 comment on PubPeer (by Araniella proxima)"
+    }
+   ]
+  },
+  {
+   "id": "4vsny_v1",
+   "title": "Preventing Visibility and Metadata from Substituting for Evidence in AI-Assisted Scholarship",
+   "url": "https://osf.io/preprints/metaarxiv/4vsny_v1/",
+   "published": "2026-11-02T20:06:58.482071",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 4 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Ng, J.Y., Krishnamurthy, M., Deol, G., Al-Khafaji, W.A.Z., Balaji, V., Abebe, M., Adhvaryu, J., Karrthik, T., Mohanakanthan, P., Vellaparam- bil, A., Bouter, L.M., Haynes, R.B., Iorio, A., Lokker, C., Maisonneuve, H., Marušić, A., Moher, D.: Attitudes and perceptions of biomedical journal edi- tors in chief towards the use of artificial intelligence chatbots in the scholarly publishing process: a cross-sectional survey. Research Integrity and Peer Re- view 10(1) (September 2025). https://doi.org/10.1186/s41073-025-0 0178-8, http://dx.doi.org/10.1186/s41073-025-00178-8",
+     "link": "https://pubpeer.com/publications/D8A574F04B2148DD9B545C4BA3489D",
+     "note": "2 comments on PubPeer (by Xylocopa collaris, Axiocteta oenoplex)"
+    },
+    {
+     "reference": "Nosek, B.A., Ebersole, C.R., DeHaven, A.C., Mellor, D.T.: The preregistra- tion revolution. Proceedings of the National Academy of Sciences 115(11), 2600-2606 (March 2018). https://doi.org/10.1073/pnas.1708274114, http://dx.doi.org/10.1073/pnas.1708274114",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    },
+    {
+     "reference": "Peroni, S., Dutton, A., Gray, T., Shotton, D.: Setting our bibliographic references free: towards open citation data. Journal of Documentation 71(2), 253-277 (March 2015). https://doi.org/10.1108/jd-12-2013-0166, http://dx.doi.org/10.1108/jd-12-2013-0166",
+     "link": "https://pubpeer.com/publications/5DC66B666808C6AD710193E8BAE775",
+     "note": "1 comment on PubPeer (by Percina rex)"
+    },
+    {
+     "reference": "Wilkinson, M.D., Dumontier, M., Aalbersberg, I.J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.W., da Silva Santos, L.B., Bourne, P.E., Bouwman, J., Brookes, A.J., Clark, T., Crosas, M., Dillo, I., Du- mon, O., Edmunds, S., Evelo, C.T., Finkers, R., Gonzalez-Beltran, A., Gray, A.J., Groth, P., Goble, C., Grethe, J.S., Heringa, J., 't Hoen, P.A., Hooft, R., Kuhn, T., Kok, R., Kok, J., Lusher, S.J., Martone, M.E., Mons, A., Packer, A.L., Persson, B., Rocca-Serra, P., Roos, M., van Schaik, R., San- sone, S.A., Schultes, E., Sengstag, T., Slater, T., Strawn, G., Swertz, M.A., Thompson, M., van der Lei, J., van Mulligen, E., Velterop, J., Waagmeester, A., Wittenburg, P., Wolstencroft, K., Zhao, J., Mons, B.: The fair guid- ing principles for scientific data management and stewardship. Scientific Data 3(1) (March 2016). https://doi.org/10.1038/sdata.2016.18, http://dx.doi.org/10.1038/sdata.2016.18",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   }

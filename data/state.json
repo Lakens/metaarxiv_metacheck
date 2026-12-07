@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-02T17:26:33.209459",
  "backfill_day": "2026-11-01",
- "backfill_sent": 29,
+ "backfill_sent": 30,
  "queue": [
-  {
-   "id": "4vsny_v1",
-   "published": "2026-11-02T20:06:58.482071",
-   "source": "older"
-  },
   {
    "id": "9wgpy_v2",
    "published": "2026-11-02T20:06:23.803515",
@@ -50,5 +45,5 @@
  "rerun_failed": {},
  "again": {},
  "again_search": 2,
- "older_sent_at": "2026-12-07T17:34:50+00:00"
+ "older_sent_at": "2026-12-07T18:35:43+00:00"
 }
