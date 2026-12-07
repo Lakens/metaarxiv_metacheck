@@ -527,6 +527,43 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "deg87_v1",
+   "base_id": "deg87",
+   "version": 1,
+   "title": "“Not a matter of not wanting, but of not knowing how”: researchers' perspectives on patient engagement in infectious diseases and immunity research",
+   "authors": [
+    "Paula E. Wasner",
+    "Dörte Hamann",
+    "Jovanka Bestebroer",
+    "Patricia Bruijning-Verhagen",
+    "Kim van der Sanden",
+    "Sarah E. Stutterheim",
+    "Kim AGJ Romijnders"
+   ],
+   "published": "2026-11-24T14:06:03.519283",
+   "url": "https://osf.io/preprints/metaarxiv/deg87_v1/",
+   "checked": "2026-12-07T00:52:09+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
