@@ -84,13 +84,8 @@
    "published": "2026-11-12T17:22:25.420841",
    "report_page": false,
    "light": "yellow",
-   "summary": "We detected 1 potential power analysis.",
-   "findings": [
-    {
-     "sentence": "We pre-registered the hypothesis that researchers are pessimistic about knowledge revision in the three traditional public channels following replication failure. Their estimated revision rates would fall significantly below the observed rates. A power analysis indicated that 32 participants would be needed to detect a Cohen's d of 0.67 with 95% power.",
-     "note": "Not found: the software."
-    }
-   ]
+   "summary": "No power analyses were detected. 1 of 4 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "findings": []
   },
   {
    "id": "s9fy5_v2",
