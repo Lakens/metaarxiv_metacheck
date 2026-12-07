@@ -6,6 +6,7 @@
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "8cws4_v1",
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
@@ -64,6 +65,16 @@
    "report_page": false,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "8cws4_v1",
+   "title": "Can an LLM Agree with Itself? Repeatability and Reproducibility in Grant Screening",
+   "url": "https://osf.io/preprints/metaarxiv/8cws4_v1/",
+   "published": "2026-11-12T17:21:11.623927",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]

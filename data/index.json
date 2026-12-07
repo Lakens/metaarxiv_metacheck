@@ -796,6 +796,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "8cws4_v1",
+   "base_id": "8cws4",
+   "version": 1,
+   "title": "Can an LLM Agree with Itself? Repeatability and Reproducibility in Grant Screening",
+   "authors": [
+    "Andrei Lymar"
+   ],
+   "published": "2026-11-12T17:21:11.623927",
+   "url": "https://osf.io/preprints/metaarxiv/8cws4_v1/",
+   "checked": "2026-12-07T10:06:22+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "red",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

@@ -6,6 +6,7 @@
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "8cws4_v1",
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
@@ -19421,6 +19422,71 @@
      "column": "granted_amount",
      "label": "Empty column",
      "detail": "Column is empty: all 1194 values are missing."
+    }
+   ]
+  },
+  {
+   "id": "8cws4_v1",
+   "title": "Can an LLM Agree with Itself? Repeatability and Reproducibility in Grant Screening",
+   "url": "https://osf.io/preprints/metaarxiv/8cws4_v1/",
+   "published": "2026-11-12T17:21:11.623927",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 71 files: 58 data, 5 code, 7 documentation, 1 materials.\n-  We found 58 tabular data files and extracted 303 columns from 58 of them.\n-  We grouped the files into 1 study group (ex1), plus 3 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 303 columns; 8 columns have at least one potential issue (8 columns with no observed values (entirely empty)). 1 of 58 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "drift_results.xlsx [temp_ci]",
+     "column": "response1_sig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "drift_results.xlsx [temp_ci]",
+     "column": "response2_sig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "drift_results.xlsx [temp_ci]",
+     "column": "response4_sig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "drift_results.xlsx [temp_ci]",
+     "column": "response5_sig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "drift_results.xlsx [temp_ci]",
+     "column": "response6_sig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "drift_results.xlsx [temp_ci]",
+     "column": "response7_sig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "drift_results.xlsx [temp_ci]",
+     "column": "mean_sig",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "invalid_outputs.xlsx",
+     "column": "...6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 42 values are missing."
+    },
+    {
+     "file": "drift_results.xlsx",
+     "column": null,
+     "label": "temp_ci",
+     "detail": "7 columns are empty or have a blank header."
     }
    ]
   }

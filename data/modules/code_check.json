@@ -6,6 +6,7 @@
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "8cws4_v1",
   "96hcu_v1",
   "9kwnq_v2",
   "deg87_v1",
@@ -114,6 +115,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/regis/dam (could not be listed: not found on the OSF (HTTP 404)).\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "8cws4_v1",
+   "title": "Can an LLM Agree with Itself? Repeatability and Reproducibility in Grant Screening",
+   "url": "https://osf.io/preprints/metaarxiv/8cws4_v1/",
+   "published": "2026-11-12T17:21:11.623927",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 3 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (drift.py, floor.py) had no comments.\n-  Libraries/imports were loaded in multiple places in to_deepseek.py.\n-  A list of Python packages was found (pyproject.toml, uv.lock).",
    "findings": []
   }
  ]
