@@ -10,6 +10,7 @@
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
+  "cz2tr_v1",
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
@@ -129,6 +130,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 526 files in 6 repositories.\n-  We found 0 README files and 6 repositories without READMEs.\n-  We found 1 archive file.\n-  We found 5 file naming problems to fix.\n-  We left out 365 files that do not belong in a repository: open-document lock files (2), operating system (363). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "cz2tr_v1",
+   "title": "The Good Research Practice Roadmap: a guide to research improvement",
+   "url": "https://osf.io/preprints/metaarxiv/cz2tr_v1/",
+   "published": "2026-11-04T17:14:32.193759",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 2123 files in 1 repository.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We could not classify 1 file.\n-  We found 2 file naming problems to fix.",
    "findings": []
   }
  ]

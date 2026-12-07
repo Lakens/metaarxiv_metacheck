@@ -10,6 +10,7 @@
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
+  "cz2tr_v1",
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
@@ -341,6 +342,32 @@
      "reference": "Yang, Y., Wu, Y., & Uzzi, B. (2020). Estimating the deep replicability of scientific findings using human and artificial intelligence. Proceedings of the National Academy of Sciences, 117 (20), 10762-10768.",
      "link": "https://pubpeer.com/publications/2299A7BA8F11667252657764CC6686",
      "note": "1 comment on PubPeer (by Trapelus mutabilis)"
+    }
+   ]
+  },
+  {
+   "id": "cz2tr_v1",
+   "title": "The Good Research Practice Roadmap: a guide to research improvement",
+   "url": "https://osf.io/preprints/metaarxiv/cz2tr_v1/",
+   "published": "2026-11-04T17:14:32.193759",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Ioannidis JP. Why most published research findings are false. PLoS Med. Aug 2005;2(8):e124. doi:10.1371/journal.pmed.0020124",
+     "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
+     "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
+    },
+    {
+     "reference": "Begley CG, Ellis LM. Drug development: Raise standards for preclinical cancer research. Nature. Mar 28 2012;483(7391):531-3. doi:10.1038/483531a",
+     "link": "https://pubpeer.com/publications/B8424FEEC8B75D44CAAB6F9B272982",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Hoya telosmoides)"
+    },
+    {
+     "reference": "Munafò MR, Nosek BA, Bishop DVM, et al. A manifesto for reproducible science. Nat Hum Behav. Jan 10 2017;1(1):0021. doi:10.1038/s41562-016-0021",
+     "link": "https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320",
+     "note": "3 comments on PubPeer (by Saara asmussi, Peer 1)"
     }
    ]
   }
