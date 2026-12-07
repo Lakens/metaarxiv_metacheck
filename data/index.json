@@ -595,6 +595,40 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "63qwr_v1",
+   "base_id": "63qwr",
+   "version": 1,
+   "title": "The effect of protocol preregistration on study replicability, reproducibility and recognition: a systematic review and meta-analysis",
+   "authors": [
+    "Kimberley Wever",
+    "Cristina Priboi",
+    "Stephanie Zellers",
+    "Hanno Würbel"
+   ],
+   "published": "2026-11-17T18:53:03.653522",
+   "url": "https://osf.io/preprints/metaarxiv/63qwr_v1/",
+   "checked": "2026-12-07T03:30:02+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
