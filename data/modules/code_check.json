@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "63qwr_v1",
+  "6r24v_v1",
   "6wj82_v3",
   "96hcu_v1",
   "9kwnq_v2",
@@ -81,6 +82,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/zukna (could not be listed: private).",
+   "findings": []
+  },
+  {
+   "id": "6r24v_v1",
+   "title": "MetaPy: an open-source Python tool for transparent, provenance-tracked preparation of heterogeneously reported data and meta-analysis",
+   "url": "https://osf.io/preprints/metaarxiv/6r24v_v1/",
+   "published": "2026-11-17T18:31:29.296558",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 2 R, 145 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  26 code files (__init__.py, __init__.py, __init__.py, __init__.py, __init__.py, __main__.py, sensitivity.py, ui.py, workflow.py, __main__.py, conftest.py, make_rules_doc.py, make_worked_example.py, __init__.py, __init__.py, __init__.py, __init__.py, __init__.py, __main__.py, sensitivity.py, ui.py, workflow.py, __main__.py, conftest.py, make_rules_doc.py, make_worked_example.py) had no comments.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in MetaPy_v5.ipynb, researcher_review_app.py, single_workbook_workflow.py, advanced.py, app.py, export.py, feedback.py, fields.py, figures.py, io.py, nma.py, session.py, streamlit_app.py, fake_streamlit.py, test_metapy.py, test_r_reference.py, test_streamlit.py, test_v5.py, test_v51.py, independent.py, make_figures.py, compare_with_r.py, run_derivation_validation.py, run_reference_checks.py, run_validation.py, run_worked_example.py, MetaPy_v5.ipynb, app.py, researcher_review_app.py, single_workbook_workflow.py, advanced.py, app.py, export.py, feedback.py, fields.py, figures.py, io.py, nma.py, session.py, streamlit_app.py, fake_streamlit.py, test_metapy.py, test_r_reference.py, test_streamlit.py, test_v5.py, test_v51.py, independent.py, make_figures.py, compare_with_r.py, run_derivation_validation.py, run_reference_checks.py, run_validation.py, run_worked_example.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  A list of Python packages was found (pyproject.toml, requirements.txt, requirements.txt, pyproject.toml, requirements.txt).",
    "findings": []
   }
  ]

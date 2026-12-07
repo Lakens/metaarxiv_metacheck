@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "63qwr_v1",
+  "6r24v_v1",
   "6wj82_v3",
   "96hcu_v1",
   "9kwnq_v2",
@@ -61,6 +62,22 @@
     {
      "sentence": ") provide a comprehensive summary for how Cohen's d, tau 2, Q, and I² are formulated. If heterogeneity is suspected, as reflected through significant heterogeneity (I², p < .05), high heterogeneity variance (I² > 25%;Higgins et al., 2003), or prediction regions broader than the overall p-curve in the drapery plot(Rücker & Schwarzer, 2021), then we conducted moderator analyses. To proceed with moderator analyses, we required at least five data points per level of each categorical variable, or at least five data points (i.e., five studies) per continuous variable. We used forest plots for data visualization.",
      "mark": "p < .05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "6r24v_v1",
+   "title": "MetaPy: an open-source Python tool for transparent, provenance-tracked preparation of heterogeneously reported data and meta-analysis",
+   "url": "https://osf.io/preprints/metaarxiv/6r24v_v1/",
+   "published": "2026-11-17T18:31:29.296558",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 2 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "It detects the header row, recognizes several hundred spellings of column names (for example Mean_Post_I, SD baseline control or N1), and parses text cells such as '12.3 (4.1)', '1.2 (0.8 to 1.6)', '10 [8-14]', '45%' and 'p<0.05'.",
+     "mark": "p<0.05",
      "note": "imprecise"
     }
    ]

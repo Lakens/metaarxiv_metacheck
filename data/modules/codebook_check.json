@@ -4,6 +4,7 @@
  "looked_at": [
   "4wdg8_v1",
   "63qwr_v1",
+  "6r24v_v1",
   "6wj82_v3",
   "96hcu_v1",
   "9kwnq_v2",
@@ -81,6 +82,16 @@
    "report_page": false,
    "light": "yellow",
    "summary": "-  We parsed 3427 variable definitions from codebook/README files.\n-  6631 of 6938 data columns (96%) are documented in a codebook; 307 are not.\n-  9 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "findings": []
+  },
+  {
+   "id": "6r24v_v1",
+   "title": "MetaPy: an open-source Python tool for transparent, provenance-tracked preparation of heterogeneously reported data and meta-analysis",
+   "url": "https://osf.io/preprints/metaarxiv/6r24v_v1/",
+   "published": "2026-11-17T18:31:29.296558",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 330 extracted data columns.",
    "findings": []
   }
  ]

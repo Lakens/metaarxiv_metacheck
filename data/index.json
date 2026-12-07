@@ -701,6 +701,37 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "6r24v_v1",
+   "base_id": "6r24v",
+   "version": 1,
+   "title": "MetaPy: an open-source Python tool for transparent, provenance-tracked preparation of heterogeneously reported data and meta-analysis",
+   "authors": [
+    "Sadia Nadeem"
+   ],
+   "published": "2026-11-17T18:31:29.296558",
+   "url": "https://osf.io/preprints/metaarxiv/6r24v_v1/",
+   "checked": "2026-12-07T06:42:28+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "green",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
