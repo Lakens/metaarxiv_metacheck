@@ -22,6 +22,7 @@
   "fb2h6_v1",
   "gqdcb_v1",
   "knjea_v2",
+  "krdpw_v1",
   "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
@@ -509,6 +510,22 @@
      "reference": "Klaus Oberauer and Stephan Lewandowsky. \"Addressing the theory crisis in psychology\". In: Psychonomic Bulletin & Review 26 (2019), pp. 1596-1618. issn: 1069-9384. doi: 10.3758/s13423-019-01645-2.",
      "link": "https://pubpeer.com/publications/48025989A8FA26342D91D254C74240",
      "note": "7 comments on PubPeer (by Lydia M. Maniatis, Monophyllaea horsfieldii, Klaus Oberauer)"
+    }
+   ]
+  },
+  {
+   "id": "krdpw_v1",
+   "title": "Editorial policies and experiences with PRISMA-P 2015: a cross-sectional study",
+   "url": "https://osf.io/preprints/metaarxiv/krdpw_v1/",
+   "published": "2026-11-02T19:58:14.460982",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Moher D, Galipeau J, Alam S, et al. Core competencies for scientific editors of biomedical journals: consensus statement. BMC Med. 2017;15(1):167 https://doi.org/10.1186/s12916-017-0927-0",
+     "link": "https://pubpeer.com/publications/49AE23AF7ABF995A4AF46FF58605CD",
+     "note": "2 comments on PubPeer (by Barybela chionostigma PMC: Valerie Matarese)"
     }
    ]
   }

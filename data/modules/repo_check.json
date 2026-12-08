@@ -22,6 +22,7 @@
   "fb2h6_v1",
   "gqdcb_v1",
   "knjea_v2",
+  "krdpw_v1",
   "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
@@ -157,6 +158,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 229 files in 2 repositories.\n-  We found 4 README files and 0 repositories without READMEs.\n-  We found 2 archive files.\n-  We could not classify 28 files.",
+   "findings": []
+  },
+  {
+   "id": "krdpw_v1",
+   "title": "Editorial policies and experiences with PRISMA-P 2015: a cross-sectional study",
+   "url": "https://osf.io/preprints/metaarxiv/krdpw_v1/",
+   "published": "2026-11-02T19:58:14.460982",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 15 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 24 file naming problems to fix.",
    "findings": []
   }
  ]

@@ -1226,6 +1226,47 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "krdpw_v1",
+   "base_id": "krdpw",
+   "version": 1,
+   "title": "Editorial policies and experiences with PRISMA-P 2015: a cross-sectional study",
+   "authors": [
+    "Mette Bangshof Engmose",
+    "Mihaela Ivosevic Broager",
+    "An-Wen Chan",
+    "Kerry Dwan",
+    "Carsten Hinrichsen",
+    "Asbjørn Hróbjartsson",
+    "David Moher",
+    "Matthew James Page",
+    "Larissa Shamseer",
+    "Lesley Stewart",
+    "Camilla Hansen Nejstgaard"
+   ],
+   "published": "2026-11-02T19:58:14.460982",
+   "url": "https://osf.io/preprints/metaarxiv/krdpw_v1/",
+   "checked": "2026-12-08T05:57:25+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "red",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

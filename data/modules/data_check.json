@@ -22,6 +22,7 @@
   "fb2h6_v1",
   "gqdcb_v1",
   "knjea_v2",
+  "krdpw_v1",
   "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
@@ -20731,6 +20732,281 @@
      "column": null,
      "label": "Guide",
      "detail": "1 column is empty or has a blank header."
+    }
+   ]
+  },
+  {
+   "id": "krdpw_v1",
+   "title": "Editorial policies and experiences with PRISMA-P 2015: a cross-sectional study",
+   "url": "https://osf.io/preprints/metaarxiv/krdpw_v1/",
+   "published": "2026-11-02T19:58:14.460982",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 15 files: 3 data, 11 documentation, 1 output.\n-  We found 3 tabular data files and extracted 64 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1).\n-  1 file read as a table but is not a usable rectangular dataset (Data for supporting project 1.xlsx: 70% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Data for supporting project 1.xlsx. We ran automated data-quality checks on 64 columns; 33 columns have at least one potential issue (28 columns whose name contains file-illegal characters or is excessively long; 4 columns with leading/trailing whitespace; 3 columns of free text that may contain personal detail; 2 columns with inconsistent category casing; 1 column with numeric values stored as text). 3 of 3 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Basic characteristics]",
+     "column": "Journal/Registry",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Systematic Reviews/Systematic reviews"
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Basic characteristics]",
+     "column": "Journal/Registry",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Basic characteristics]",
+     "column": "Filled PRISMA-P 2015 checklist available?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "1. a: Identification",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "1. b: Update",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "2: Registration",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "3. a: Contact",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "3. b: Contributions",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "4: Amendments",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "5. a: Sources",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "5. b: Sponsor",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "5. c: Role of sponsor",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "6: Rationale",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "7: Objectives",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "8: Eligibility criteria",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "9: Information sources",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "10: Search strategy",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "11. a: Data management",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Partially reported/partially reported"
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "11. a: Data management",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "11. b: Selection process",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "11. c: Data collection process",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "12: Data items",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "13: Outcomes and prioritization",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "14: Risk of bias in individual studies",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "15. a: Data synthesis",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "15. b: Data synthesis",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "15. c: Data synthesis",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "15. d: Data synthesis",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "16: Meta-bias(es)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx [Adherence]",
+     "column": "17: Confidence in cumulative evidence",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data for supporting project 2 - journal policies and reporting instructions.xlsx [Basic characteristics]",
+     "column": "Journal impact factor",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"Not indexed\""
+    },
+    {
+     "file": "Data for supporting project 2 - journal policies and reporting instructions.xlsx [General reporting instructions]",
+     "column": "Verbatim quote",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Study Protocols must also comply with general PLOS ONE criteria for publication and in addition you should:[...] - we encourage authors you to register with OSF and provide the your registration number in the Materials and Methods section. This is optiona…"
+    },
+    {
+     "file": "Data for supporting project 2 - journal policies and reporting instructions.xlsx [General reporting instructions]",
+     "column": "Verbatim quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 246 characters, 97% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Data for supporting project 2 - journal policies and reporting instructions.xlsx [PRISMA-P reporting instructions]",
+     "column": "Verbatim quote",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Submission and format requirements for Registered Report Protocols and Registered Reports are similar to those for a regular submission and may be specific to your study type. For instance, if your Registered Report Protocol submission is about a Clinical…"
+    },
+    {
+     "file": "Data for supporting project 2 - journal policies and reporting instructions.xlsx [PRISMA-P reporting instructions]",
+     "column": "Verbatim quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 195 characters, 93% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Data for supporting project 2 - journal policies and reporting instructions.xlsx [Journal policies]",
+     "column": "Verbatim quote",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Note that the protocol must be unpublished - simultaneous publication in the Cochrane Library is not permitted. \""
+    },
+    {
+     "file": "Data for supporting project 2 - journal policies and reporting instructions.xlsx [Journal policies]",
+     "column": "Verbatim quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 222 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Data for supporting project 2 - journal policies and reporting instructions.xlsx [Journal policies]",
+     "column": "Souce of information (URL)",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"https://bjgpopen.org/page/peer-review \""
+    },
+    {
+     "file": "Data for supporting project 1.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (70% of columns are free text, not variables). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "Data for supporting project 1.xlsx",
+     "column": null,
+     "label": "Data",
+     "detail": "12 merged ranges (F1:F2, A1:A2, I1:N1, Q1:V1, Y1:AD1) break the rectangular grid."
+    },
+    {
+     "file": "Data for supporting project 1.xlsx",
+     "column": null,
+     "label": "Data",
+     "detail": "28 columns are empty or have a blank header."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx",
+     "column": null,
+     "label": "Adherence",
+     "detail": "27 merged ranges (Y1:Y2, Z1:Z2, AA1:AA2, V1:V2, W1:W2) break the rectangular grid."
+    },
+    {
+     "file": "Data for supporting project 2 - protocol adherence.xlsx",
+     "column": null,
+     "label": "Adherence",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "Data for supporting project 2 - journal policies and reporting instructions.xlsx",
+     "column": null,
+     "label": "Basic characteristics",
+     "detail": "2 fully empty rows inside the data range."
     }
    ]
   }
