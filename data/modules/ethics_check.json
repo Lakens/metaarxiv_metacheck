@@ -32,6 +32,7 @@
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
+  "xr6ds_v1",
   "yqxmf_v1",
   "zfw8n_v1",
   "zjkd2_v3"
@@ -112,6 +113,16 @@
    "title": "Asking Retraction Watch Twice: Retraction Data Revise Their Own Past",
    "url": "https://osf.io/preprints/metaarxiv/9wgpy_v2/",
    "published": "2026-11-02T20:06:23.803515",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "xr6ds_v1",
+   "title": "Timing Evidence Checks for LLM-Assisted Academic Work: A Protocol and Synthetic Scenario Analysis",
+   "url": "https://osf.io/preprints/metaarxiv/xr6ds_v1/",
+   "published": "2026-11-02T20:01:01.102677",
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",

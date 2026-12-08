@@ -1158,6 +1158,40 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "xr6ds_v1",
+   "base_id": "xr6ds",
+   "version": 1,
+   "title": "Timing Evidence Checks for LLM-Assisted Academic Work: A Protocol and Synthetic Scenario Analysis",
+   "authors": [
+    "Lauren Mercer",
+    "Maya Kalyani Reed",
+    "Hoang Justin Tran",
+    "Alexander J. Garnier"
+   ],
+   "published": "2026-11-02T20:01:01.102677",
+   "url": "https://osf.io/preprints/metaarxiv/xr6ds_v1/",
+   "checked": "2026-12-08T03:54:10+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
