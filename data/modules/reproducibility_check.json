@@ -37,6 +37,7 @@
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
+  "x64tn_v2",
   "xr6ds_v1",
   "yqxmf_v1",
   "zfw8n_v1",
@@ -1568,6 +1569,23 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "x64tn_v2",
+   "title": "Neurobagel: building an international network for distributed data discovery",
+   "url": "https://osf.io/preprints/metaarxiv/x64tn_v2/",
+   "published": "2026-10-27T20:10:31.198305",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "create_term_vocab_from_gsheet.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "google.auth.exceptions.InvalidValue: Token must be a non-empty API key string",
+     "missing_files": null
+    }
+   ],
+   "scripts": 4
   }
  ]
 }
