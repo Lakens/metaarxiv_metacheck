@@ -1,8 +1,24 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
- "backfill_day": "2026-10-20",
+ "backfill_day": "2026-10-18",
  "backfill_sent": 47,
- "queue": [],
+ "queue": [
+  {
+   "id": "4qk3v_v1",
+   "published": "2026-10-19T21:19:46.201985",
+   "source": "older"
+  },
+  {
+   "id": "9ntxg_v4",
+   "published": "2026-10-19T21:17:17.658769",
+   "source": "older"
+  },
+  {
+   "id": "58yda_v2",
+   "published": "2026-10-19T21:10:34.278181",
+   "source": "older"
+  }
+ ],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn"
