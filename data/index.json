@@ -1,6 +1,37 @@
 {
  "papers": [
   {
+   "id": "5qbxe_v1",
+   "base_id": "5qbxe",
+   "version": 1,
+   "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",
+   "authors": [
+    "Carlos Eduardo Ravello Joo"
+   ],
+   "published": "2026-12-08T19:33:56.868644",
+   "url": "https://osf.io/preprints/metaarxiv/5qbxe_v1/",
+   "checked": "2026-12-08T19:38:29+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
+  },
+  {
    "id": "vdzwg_v1",
    "base_id": "vdzwg",
    "version": 1,

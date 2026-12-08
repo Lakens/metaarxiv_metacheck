@@ -6,6 +6,7 @@
   "4vsny_v1",
   "4wdg8_v1",
   "5nf6m_v1",
+  "5qbxe_v1",
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
@@ -50,6 +51,317 @@
   "zjkd2_v3"
  ],
  "papers": [
+  {
+   "id": "5qbxe_v1",
+   "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",
+   "url": "https://osf.io/preprints/metaarxiv/5qbxe_v1/",
+   "published": "2026-12-08T19:33:56.868644",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/download (could not be listed: not a valid OSF link).\n-  We classified 61 files: 16 data, 8 code, 17 documentation, 1 materials, 13 output, 6 unknown.\n-  We found 16 tabular data files and extracted 232 columns from 16 of them.\n-  We grouped the files into 2 study groups (ex0, ex59), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 232 columns; 36 columns have at least one potential issue (14 columns with values in a legacy (non-UTF-8) encoding; 12 columns with numeric values stored as text; 6 columns with inconsistent category casing; 5 columns with no observed values (entirely empty); 2 columns whose names become identical when special characters are removed; 2 columns of free text that may contain personal detail; 2 columns with leading/trailing whitespace; 1 column whose name suggests personal information).",
+   "findings": [
+    {
+     "file": "rpp_data.csv",
+     "column": "Study Title (O)",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Authors (O)",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "1st author (O)",
+     "label": "Mixed encoding",
+     "detail": "4 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Senior author (O)",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Institution senior author (O)",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "1st author (R)",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Institution 1st author (R)",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Senior author (R)",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Institution senior author (R)",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Surprising result (O)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"Slightly surprising\", \"Moderately surprising\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Exciting result (O)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"Somewhat exciting and important\", \"Very exciting and important\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Coder's email (R)",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Replicated study number (R)",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 3 values cannot be parsed: \"4b\", \"5a\", \"X\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "N (O)",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 2 values cannot be parsed: \"42 couples\", \"X\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Calculated P-value (O)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 168 values are missing."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "# Tails (O)",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"two\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (O)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: partial correlation/Partial correlation"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (O)",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Type_of_analysis__O_\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (O)",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Description of effect (O)",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" composite ratings of both power and leadership correlated with company profits, even after controlling for CEO age, CEO attractiveness, and the affect CEOs were displaying in the pictures\", \"interaction between information qulity and information selectio…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Description of effect (O)",
+     "label": "Mixed encoding",
+     "detail": "14 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "80% power",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "90% power",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "95% power",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Planned Power",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Original Author's Assessment",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"X\", \"see notes\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "P-value (R)",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"2.2 x 10-16\", \"prep > .99\", \"< .0001\", \"X\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (R)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: partial correlation/Partial correlation"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (R)",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Type_of_analysis__R_\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (R)",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Replicate (R)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: no/No"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Power (R)",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Notes (R)",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Notes (R)",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 114 characters, 91% distinct, 18% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Method expertise (R)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Moderate Expertise/Moderate expertise"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Differences (R)",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"some novel stimuli to be time and location appropriate, different scan parameters, slight different task timing \""
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Differences (R)",
+     "label": "Mixed encoding",
+     "detail": "5 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Differences (R)",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 154 characters, 88% distinct, 36% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Area of expertise (R)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Cognitive neuroscience/Cognitive Neuroscience"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "T_Test.Statistic..O.",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: B/b; t/T"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "T_sign..O.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 168 values are missing."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "T_sign..R.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 168 values are missing."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "T_Comparison.effects..R.O.",
+     "label": "Empty column",
+     "detail": "Column is empty: all 168 values are missing."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (O)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: partial correlation/Partial correlation"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (O)",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Type_of_analysis__O_\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (O)",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (R)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: within 2X2 ANOVA/within 2x2 ANOVA; Repeated measures ANOVA/repeated measures anova/Repeated Measures ANOVA/repeated measures ANOVA; repeated measures 2x2 anova/repeated measures 2x2 ANOVA; Independent samples t-test/independent samples t-test; 2x2x2 ANOVA/2X2X2 AN…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (R)",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Type_of_analysis__R_\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "Type of analysis (R)",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "rpp_data.csv",
+     "column": "V130",
+     "label": "Empty column",
+     "detail": "Column is empty: all 168 values are missing."
+    }
+   ]
+  },
   {
    "id": "vdzwg_v1",
    "title": "Guideline citation and the growth of PubMed: a pre-registered cohort study, 2008–2024",

@@ -6,6 +6,7 @@
   "4vsny_v1",
   "4wdg8_v1",
   "5nf6m_v1",
+  "5qbxe_v1",
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
@@ -50,6 +51,42 @@
   "zjkd2_v3"
  ],
  "papers": [
+  {
+   "id": "5qbxe_v1",
+   "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",
+   "url": "https://osf.io/preprints/metaarxiv/5qbxe_v1/",
+   "published": "2026-12-08T19:33:56.868644",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 5 imprecise *p* values out of 9 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Indicator Recalculation Published (OSC, 2015) Replications with p < .05, among originals with recalculated p ≤ .05 34 of 92 (37.0%) 36% Same, with OSC's denominator (originals reported as significant) 34 of 97 (35.1%) 36% (35 of 97) Replication teams' subjective judgment: replicated 39 of 100 (39.0%) 39% Original effect within the replication's 95% CI 44 of 94 (46.8%) 47% Mean r, original / replication (97 pairs) 0.396 / 0.197 0.403 (SD 0.188) / 0.197 (SD 0.257) Median of the replication r / original r ratio, per study 0.43",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Indicator Recalculation Published (OSC, 2015) Replications with p < .05, among originals with recalculated p ≤ .05 34 of 92 (37.0%) 36% Same, with OSC's denominator (originals reported as significant) 34 of 97 (35.1%) 36% (35 of 97) Replication teams' subjective judgment: replicated 39 of 100 (39.0%) 39% Original effect within the replication's 95% CI 44 of 94 (46.8%) 47% Mean r, original / replication (97 pairs) 0.396 / 0.197 0.403 (SD 0.188) / 0.197 (SD 0.257) Median of the replication r / original r ratio, per study 0.43",
+     "mark": "p ≤ .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The article counts 97 significant originals; the strict criterion (recalculated p ≤ .05) counts 92.",
+     "mark": "p ≤ .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The diagnostic identifies the 8 cases left out: • Three originals with a non-significant reported p: p > .1, p = .48 and p_rep = .18.",
+     "mark": "p > .1",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "None of those five replications has p < .05 in the file.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    }
+   ]
+  },
   {
    "id": "dntmq_v1",
    "title": "Large language models predict which studies replicate by pattern recognition",

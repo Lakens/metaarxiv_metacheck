@@ -6,6 +6,7 @@
   "4vsny_v1",
   "4wdg8_v1",
   "5nf6m_v1",
+  "5qbxe_v1",
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
@@ -50,6 +51,16 @@
   "zjkd2_v3"
  ],
  "papers": [
+  {
+   "id": "5qbxe_v1",
+   "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",
+   "url": "https://osf.io/preprints/metaarxiv/5qbxe_v1/",
+   "published": "2026-12-08T19:33:56.868644",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 232 extracted data columns.",
+   "findings": []
+  },
   {
    "id": "vdzwg_v1",
    "title": "Guideline citation and the growth of PubMed: a pre-registered cohort study, 2008–2024",

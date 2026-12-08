@@ -6,6 +6,7 @@
   "4vsny_v1",
   "4wdg8_v1",
   "5nf6m_v1",
+  "5qbxe_v1",
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
@@ -50,6 +51,51 @@
   "zjkd2_v3"
  ],
  "papers": [
+  {
+   "id": "5qbxe_v1",
+   "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",
+   "url": "https://osf.io/preprints/metaarxiv/5qbxe_v1/",
+   "published": "2026-12-08T19:33:56.868644",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "correr_relevo.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Si acabas de usar setx, cierra todas las ventanas de la terminal y abre una nueva.",
+     "missing_files": null
+    },
+    {
+     "file": "prueba_conexion.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "revision_extra.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ALTO: ya existe /sandbox/results/codificacion/revision2.txt. No se sobrescribe.",
+     "missing_files": null
+    },
+    {
+     "file": "rpp_reanalisis.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Uso: python rpp_reanalisis.py rpp_data.csv",
+     "missing_files": null
+    },
+    {
+     "file": "diag_p.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Uso: python diag_p.py rpp_data.csv",
+     "missing_files": null
+    }
+   ],
+   "scripts": 8
+  },
   {
    "id": "vdzwg_v1",
    "title": "Guideline citation and the growth of PubMed: a pre-registered cohort study, 2008–2024",
