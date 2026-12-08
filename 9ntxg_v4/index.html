@@ -1,0 +1,1684 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Academic novels on research integrity</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style></head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Academic novels on research integrity
+</p>
+<p class="meta">
+2026-12-08 · Metacheck 0.5.2.3 · DOI 10.31222/osf.io/9ntxg
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to fix</span></span><span class="count improve zero"><b>0</b><span>to check</span></span><span class="count decide zero"><b>0</b><span>to decide by
+hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>16</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="na">Not applicable <span class="n">(16)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Repository Check</p>
+</div>
+<div class="d">
+<p>We found no links to repositories on the Open Science Framework,
+Github, GitLab, ResearchBox, DSpace, EPrints (ReShare and others),
+Invenio (Zenodo and others), Dataverse, Figshare, Dryad,
+4TU.ResearchData, Mendeley Data, DataONE, LDbase, CKAN data portals,
+GEO, SRA, ENA, DDBJ, ArrayExpress, CRAN, or ICPSR (openICPSR, AEA Data
+and Code Repository), and no link to or name of another repository
+registered at re3data.org.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found no method part, no sample description and no
+statistical results, and at most one sign that the authors collected
+data), so we do not expect an ethics statement.</p>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 13 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 13 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 13 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (Stevens:
+nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+studies in the FLoRA (FORRT Library of Replication Attempts) database
+based on the DOI. If a study in the database is found, a reminder is
+provided that a replication or reproduction of the original study
+exists, and should be cited. No reminder is given when the paper already
+cites that replication or reproduction (matched by its DOI).</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Disclaimer: I&#x27;m merely an amateur reader of fiction and I have no skills in comparative analysis of novels. This preprint consists of my personal impressions of the books that came to my attention and I judged to fit in the collection.</p>
+<h3>Introduction</h3>
+<p>To understand how academia works and how research is done, one can consult a variety of sources. One could look at the normative writings by philosophers of science and ethicists explaining how things should be (e.g. Popper, 1963; Merton, 1942). Codes conduct and guidelines have the purpose to make these academic norms clear. Another option is to consult anthropological studies describing the actual day-to-day practices in research institutes (e.g. Latour, 1987; Latour and Woolgar, 1979). Thirdly we can read the biographies and autobiographies of famous scholars (e.g. Desmond and More, 1991; Watson, 1968) or the narratives written by scholars who have committed research misconduct (e.g. Stapel, 2012). A completely different approach to explore the inside workings of academia is through novels in which scholars and their work play a leading role. These academic novels are often compelling and can be remarkably revealing (Showalter, 2005). Novelists go one step further than biographers by creating their own reality, which is often intriguing and sometimes enthralling. On top of that, the development of the storyline and the characters are not hindered by a need to describe real people or actual events in a historically reliable manner. Novelists can make things up, while scholars should not. The academic novel is a very interesting genre of literature. It reflects on what it means to be an academic scholar in fiction form.</p>
+<p>Being a researcher has a distinctive moral aspect, which roughly consists of three partly overlapping domains: research integrity, research ethics, and responsible research. These can be characterised as follows. Research integrity concerns individual or collective behaviours of researchers that determine the validity (truth) of research or trust in science and between scientists. Research integrity is about doing research well and not being distracted by other interests. How to behave with integrity is spelled out in codes of conduct and in some countries in a legal framework as well. The second domain is research ethics and concerns the ethical considerations of research with humans and animals. In other words: research ethics is about what you are and are not allowed to do to the humans and animals participating in your research. It often has a legal foundation and a strong regulatory framework to ensure compliance. The third domain is responsible research, which concerns the benefits and harms of research for society and the environment. What responsible research entails to a large extent depends on personal, political and religious convictions, which may vary substantially between different individuals and different cultures. Consequently it is difficult to codify responsible research and innovation, or to contain it in a legal framework.</p>
+<p>The moral aspect of being a researcher deserves attention in academic education and the training of researchers. This article departs from the idea that besides textbooks, case histories and codes of conduct, fiction can play an important role in that education. Fiction can be more realistic than textbooks or case histories, because a good novel sketches credible human characters with all their complexities and weaknesses. This can help readers to reflect both intellectually and emotionally on the dilemmas of being an academic researcher. This argument has been made earlier by others and a number of examples of suitable novels have been presented for research ethics and responsible research and innovation (e.g. Dilevko and Barton, 2014; Dresser, 2017; Dalton-Brown, 2022). In this article we focus on the usefulness of novels on research integrity for self-reflection of academic scholars and for courses on research integrity. Obviously, there is a substantial overlap between research integrity, research ethics and responsible research, and that overlap is also evident in a number of the novels featured below. The trust in and the trustworthiness of research and researchers suffer from violations in all three domains. Fiction also underlines that the drivers of research integrity, research ethics and responsible research are similar to a large extent: the individual virtuousness, the research climate in the lab, and the systematic incentives shaping an academic career (Bouter, 2024a). Violations of research integrity may concern fabrication, falsification, or plagiarism at the severe side of the spectrum and a wide range of questionable research practices at the other end. Arguably these form a continuum, and many codes of conduct also label gross neglect as research misconduct, and operationalise it as frequent engagement in the more serious questionable research practices (Bouter, 2024b (Bouter, , 2024c)).</p>
+<p>Below 40 novels on research integrity from the last 100 years are presented in inverse chronological order, with a short personal review of each of them that also specifies which aspect of research integrity is at issue, whether also elements of research ethics and responsible research and innovation are included, and which drivers of the depicted problems are mentioned or suggested in the narrative.</p>
+<h3>Marijke Schermer -In het oog (2024 -in Dutch)</h3>
+<p>This is a book about research misconduct which provides little detail about the offence, but succeeds in suggesting it with great power. At issue are two instances of data falsification in biomedical lab research. The first instance had occurred during the Covid pandemic, when other research teams fortunately were able to confirm quickly the wild guess made by the perpetrator. In the second instance the main character Nicola performed a pilot study when her grant application for a large-scale investigation was rejected. Subsequently, she manipulated the pilot findings and published them as preprint. Due to the fact that it suggests a promising avenue to the production of artificial meat, the publication quickly attracted attention. This time she might not to get away with her cooked results, but the narrative provides no clarity on this. What is detailed convincingly, however, is the scholar behind this. Nicola is an intelligent person with an inclination to ruthless observations, secondary responses, and self-reflection. In that sense the novel explores the personal drivers of research misconduct. An anchor in her life is her daughter Maria, but she and her mother are not very good at understanding each other. Nicola finds it difficult to satisfy partners who expect her to be open about her emotions, which she hardly understands herself. After two failed relationships with respectively a male and a female partner, she finds someone she is able to open up to. The reader might doubt how stable this new arrangement will be, as it seems to be a relation between two troubled persons.</p>
+<h3>John Dale: The faculty (2022)</h3>
+<p>Sarah Dixon is a somewhat shy Australian scholar on anxiety disorder medication who just finished her PhD on the beach as a site of sexual transgression. She gets her first temporary teaching job in a humanities faculty in Sydney, where she has to teach memoir classes while replacing a best-selling novelist on sabbatical leave. The experience fuels Sarah&#x27;s imposter syndrome and she wonders if she&#x27;ll ever succeed to become a tenured academic. Working among scholars turns out to be very different from what Sarah had expected. The faculty is going through difficult times, because it falls short of the prevailing norms for productivity and the number of full-fee paying foreign students is dropping rapidly. The leadership appoints a new dean who reigns by shock and terror, invests heavily in more administrators and diversity officers, and cuts costs by decreasing teaching staff. Sarah finds it very difficult to navigate her toxic workplace and is fired prematurely. Up to that point the novel is a well-written, funny and quite recognisable satire of modern academia. The narrative explores how perverse incentives and research culture drive research behaviour. In the final chapters research misconduct and crime creep in. Sarah discovers that the new dean is guilty of identity theft and turns out to be not at all the scholar the university believed to have recruited. She informs the provost. The next day the dean falls from her French balcony on the 12 th floor. Is this suicide or murder? The university panics and tries to hide the fact that they hired a fake dean. Sarah is offered a position as senior lecturer on the condition that she keeps the truth to herself. She accepts.</p>
+<h3>Marc Swerts: Dekker -Een campusroman (2021 -in Dutch)</h3>
+<p>This is a tragicomic narrative of a bullying department head with an oversized ego, but limited academic talent. The story describes in backward perspective one crucially disastrous week in the life of Professor Dekker. The opening of the novel relates about his hasty flight from the campus of his university in what had promised to be his finest hour. The thing is that he has been unmasked publicly as someone who has stolen an idea and claimed it as brilliant finding of his own in a prestigious lecture. The occasion is an academic session with many important invitees, in with Professor Dekker will receive a prize that his university awards only once every five years. During the lecture Dekker introduces his field of social psycholinguistics and then unveils his recent insight that one simple mathematical formula can describe the extent individuals adapt the language they use to the environment in which they find themselves. Then a Belgian colleague rises and explains that he has introduced that formula in a book a few years ago with a view to illustrate how ridiculous it is to try to mimic physics in psycholinguistics. Dekker had picked up the formula from a presentation of his PhD student and plagiarised it in his lecture, without having realised its ironic meaning. Along the way the book shows a pattern of plagiarism and power abuse, illustrating how much damage leaders giving the wrong example can inflict.</p>
+<p>Paul John Scott -Malcharist (2020) Shivani is a very clever ghostwriter of medal research papers. She uses her skills in applying the whole toolkit of questionable research practices (p-hacking, harking, spin, outcome reporting bias, etc.) to get worthless drugs with alarmingly serious side effects accepted by top journals, the FDA, and in the prescription habits of medical doctors. Once a drug is registered for a specific indication, off-label use for other indications can make it a cash-cow for the company. Shivani also writes the keynote lectures of excessively paid academic celebrities that are crucial marketing tools. In the story a drug for treating stress fractures in triathlon athletes is plugged for preventive off-label use among amateur athletes. Unfortunately, some users of the drug commit suicide. Shivani increasing worries about her work, which has made her very wealthy. She suspects that in the data sets she gets from the company, serious side effects are selectively underreported for the group getting the drug at issue. Some suicides are recoded as accidents in the active treatment group, but not in the control group. The company blurs its deadly side effect further by financially supporting self-help groups for partners and relatives, who effectively are brainwashed that their beloved suffered from an undiagnosed depression. No one wonders whether the suicides could be due to the drug, except a second-rate journalist called Griffin. Shivani joins forces with Griffin and he goes into print. The company ruins their lives and sacrifices the career of their most important celebrity academic as well. The tipping point of the narrative comes at the end, when the widow of one of the victims of the drug exposes the scandal during a high-level conference where she is expected to confirm the depression delusion and to thank the company for helping the spouses and relatives of the victims so well. Unfortunately, this is the least convincing part of the narrative. The power of big pharma can crush whistleblowers. We don&#x27;t know how often this happens, but this novel sketches how it could be done.</p>
+<h3>Mika Bindura -Animal university (2019)</h3>
+<p>This is a satire inspired by George Orwell&#x27;s Animal farm (Orwell 1946). The Arabian colt Rembrandt is a Master student at the Prestigious University for Animals (PUFA) when he discovers that his supervisor has given him a fabricated data set to work on for his thesis. This prompts him to dig deeper in the oeuvre of the wise pig at issue, professor Nash. Rembrandt discovers a wide range of detrimental research practices, including more fabrication, gift authorships, plagiarism, cooked peer review, massive conflicts of interest, and journals refusing to retract fraudulent papers. He also finds out that the Swine &amp; Hog Agency in Mockingham (SHAM), where Nash claims that his data have been collected, actually does not exist. Gradually Rembrandt becomes a whistleblower and, in the end, he files a formal research misconduct complaint. The story is sad and funny at the same time, all too recognizable, and contains examples of power abuse, unjustified appeals to confidentiality, legalistic tricks, and severe intimidation. Both the Diederik Stapel case (Levelt, Noort and Drenth Committees 2012; Sijtsma 2023) and the blacklist of predatory journals by Jeffrey Beall (Beall 2012; Silver 2017) seem to have inspired the author. The reaction to Rembrandt&#x27;s complaints is clearly driven by fear of institutional and individual reputation loss. Both the PUFA president Bacon and its Research Integrity Officer (RIO) Stone do everything they can to downplay and cover up the research misconduct. A tribunal chaired by Bacon is held on the case, but despite the overwhelming evidence justice is not done. As so often in real life, the worst consequences are suffered by the whistleblower. This book zooms in on fabrication, various breaches of publication ethics and abuse of hierarchical power. It also points out that the fear for reputation damage can be a strong driver both for institutions and individuals. Animal university emphasizes the importance of fair procedures and of protecting whistleblowers well.</p>
+<h3>Hub van Wersch -Grijpen naar lucht (2019) -in Dutch)</h3>
+<p>The story concerns competition for a tenured professorship and breaches of research integrity in anthropology. The background narrative is the fascinating history of the biggest strike ever: more than 250,000 textile workers in Mumbai refused to work for 18 months. Th strike was unsuccessful and it ended the industry locally. Academic intrigue and animosity between colleagues active in the same field of inquiry are at the heart of the narrative which is spelled out with many recognisable details. The main character stumbles over information that his competitor for a professorship has committed plagiarism and has advised his students to engage in data fabrication. The plot consists of an entertaining mix of the complications of conducting anthropological research in India, attempts to influence the decision on the tenured chair, and instances of adultery. Time pressure, sloppy data management, and a crashed computer lead to a fabricated research report. Now both competitors have engaged in research misconduct. This turbulent novel illustrates how dilemmas in both academic and personal life can be mishandled under the influence of external pressures and character flaws. This narrative on fabrication and plagiarism in anthropological research also contains many questionable research practices due to time pressure and data collection under difficult circumstances. Oversized ambition and fierce competition are credibly depicted as likely causes of the wrong decisions made.</p>
+<h3>Lucy Atkins -The night visitor (2017)</h3>
+<p>This is a well-written narrative of an intellectual theft followed by two instances of fabrication. That becomes clear only in the final part of this intriguing novel. The plot is developed in a superb way and readers are kept in suspense until the very end. Maybe you should stop here and first read the book yourself. Vivian was a graduate student of Olivia&#x27;s father, who didn&#x27;t treat Vivian well and got his tenure by claiming her research on Archeocopris Olivia as his own. Much later, to assure continuation of her job as Oxford professor, Vivian fabricates a Nature paper that posthumously destroys the reputation of Olivia&#x27;s father by maliciously unmasking him as a data fabricator (which he was not, he &#x27;just&#x27; stole Vivian&#x27;s discovery). Subsequently Olivia produces convincing evidence that shows that Vivian committed fraud, leading to Vivian&#x27;s downfall and a forced early retirement. Vivian quite obsessively wants to demonstrate that scholars can easily become frauds when wronged severely. She fabricates a spectacular diary and contacts Olivia, who recently became a professor of history. Olivia has no idea that Vivian, whom she never met and is now using another name, is the former graduate student of her father, and writes a bestselling book based on the fake diary. After the festive launch of the book Olivia&#x27;s world falls apart, when it becomes clear that she had ignored all signals of the diary being fabricated. She had completely underestimated Vivian and was unaware of her malicious intentions. She&#x27;s feels forced to follow the whims of Vivian, who already has the joint production of a next fake book in mind. Olivia tries to solve the issue by pushing Vivian to her death from the cellar stairs, but the police detectives are suspicious and discover Vivian&#x27;s diary in which she explains how she has set her trap for Olivia.</p>
+<h3>Helene Uri -De besten onder ons (2012 -translated from Norwegian to Dutch)</h3>
+<p>A sad epic about a departmrnt of linguistics. About vanity, gossip and the sexual drivers of the dubious behaviour of some of the main characters. Thanks to intellectual theft, an ambitious young researcher quickly gains fame in her field. Using all her charm and attractiveness, she secures the assistance of a colleague to complete the stolen work. That colleague unknowingly ensures that the real originator of the ideas is accused of plagiarism and loses her job. In a shocking manner, the narrative reveals how little scientists understand their own motives and those of others. Testosterone-fuelled naivety can do little in the face of unscrupulous strategic planning. This is also a disconcerting example of how incompetently suspected breaches of scientific integrity are often dealt with: by accepting unfounded opinions, rather than investigating the facts thoroughly. In this case with a career wrongfully destroyed as its end result. Besides pointing out the need for a fair investigation when allegations of a research integrity breach are made, the book makes one wonder whether competent confidential counsellors for both the accused and the whistleblower, could possible have avoided the collateral damage described in this novel.</p>
+<h3>Ian McEwan -Solar (2011)</h3>
+<p>A Nobel Prize winner with a number of disturbing personality traits is put in charge of a prestigious sustainable energy project. By chance, he comes into possession of an important discovery made by a younger colleague who has recently died. He is unable to resist the temptation to present this as his own idea, and thus to fulfil the high expectations the world has of him -and he has of himself. But the deceit is detected and much more goes wrong in his personal and professional life. By sketching a narcissistic scholar and the temptations of achieving success through deception so well, McEwan provides the reader with a humorous insight into the dilemmas at work on the knife-edge between acceptable and unacceptable behaviour in science. Everything is so absurd and unrealistic that it seems to be a made-up story. Which it is, of course, but soon you start to realize that the plot has disturbing parallels with a number of real research misconduct cases that have come to light in recent years.</p>
+<p>Solar focuses on the most caustic form of plagiarism, namely theft of ideas. It also provides colourful insight in how character flaws can lead to a sequence of wrong decisions in both academic and personal life.</p>
+<p>Jennifer Rohn -The honest look (2010) The narrative takes the perspective of a young postdoc called Claire in her first job at a pharmaceutical start-up company. It&#x27;s a big leap from her PhD in cell biology and she got the job because she did her thesis on a very complex machine for studying in vivo biochemical interactions in cells. The company has only one promising lead: a possible drug for Alzheimer&#x27;s disease, which works in a mouse model and is about to be tested in a phase 1 clinical trial in humans. Claire is hired to help filling the pipeline of the company with a new lead for Parkinson&#x27;s disease, but she ends up doing almost all her work in the Alzheimer group. She has alarming results, suggesting that the Alzheimer drug works indeed in mice but not in humans. She postpones conveying the message, that might very well end the company, until it&#x27;s too late. Meanwhile she starts an affair with Allen, who is one of the founders of the company, and she also develops amorous feelings for the chief bioinformatics Joshua. She tells him about her secret. Claire gets a second chance when another issue with the drug pops up. This provides the opportunity to redo her experiment, now with Allen present in the room. The results are the same, but now the awful news will immediately be conveyed by Allen to the institutional leaders and the shareholders. That is at least what Claire is made to believe. Instead Alan lets the evidence disappear, sells the complex machine overnight, and gets Claire fired. Then she finds the courage to become a whistleblower, with the help of the chief bioinformatics and her PhD supervisor. This ends the career of Allan and the company goes down. Claire moves in with Joshua and decides to become a poet. The book provides a lively sketch of the personal and professional dilemmas a young postdoc may encounter.</p>
+<p>Jem Vanston -Crumb (2010) Crumb is teaching English literature at a low ranking university in London on a temporary contract. He is a first generation student of a mining family from Wales, who is quite clumsy in navigating his life and not managing his alcohol intake very well. Within a few weeks after the start of his job Crumb gets two formal unjustified warnings for racism due to his inability to understand the social codes of modern academia. The book is a tragicomic and quite cynical description of the current British higher education system with its strong preference of quantity over quality and a lot of window-dressing about equity, diversity and inclusion. Male white staff members are guilty of being racist and sexists by default, no matter how ridiculous the accusation. Crumb&#x27;s university is very keen on recruiting donors from the Middle-East and foreign students paying high fees. These &#x27;customers&#x27; are crucial for the financial survival of the university and letting them fail an exam, no matter how poorly they do, is not an option. The consequence is that students who are barely able to speak the language at a basic level graduate as teachers of English. Crumb is hating himself for not speaking up against the lowering of academic standards and the many foolish decisions made by the incompetent management. Also in his research he compromises his ideals and starts playing the game of &#x27;publish or perish&#x27;. A senior colleague named Sandy advises him to present his work at a conference and kindly comments on a draft. Crumb is accused of plagiarizing his own work and has to leave the conference, because it turns out that Sandy has stolen his work and already published it. When confronted, Sandy reveals that he became wealthy by running a paper mill and a scam university in Liberia that offers PhD degrees for a fee. Some of the colleagues and managers of his university have bought their degree there as well. Crumb discovers that he&#x27;s replacing a colleague that committed suicide and one of his room mates attempts one, both because of their profound disappointment about fraud the UK higher education system came to be. He publishes a scalding anonymous article in the Guardian, is quickly unmasked as its writer, and accepts a substantial bribe to leave his university silently. Crumb travels to Crete to teach English to kids, where he keeps drinking too much.</p>
+<h3>Paul Brand -Impact factor (2009 -in Dutch)</h3>
+<p>An exciting thriller about breaches of research integrity in their extreme form. It&#x27;s a well-written, recognizable sketch of the tensions and competition pervading the practice of science. But the story is also depicting the intrinsic motivation and the pleasure of working on relevant puzzles with clever colleagues, that characterize most academic scholars. The main character is a talented PhD student, whom we follow from her first international conference. This book reveals painfully what criminal excesses are possible when huge financial interests are at stake, as in pharmaceutical research. And how vulnerable a culture of trust and collaboration is to the theft of ideas by intelligent sociopaths. In passing, the reader also gains an insight into how leading journals sometimes deal with fraud, or rather not deal with it. It all ends well, but you are left with the uneasy feeling that things could have gone off in a completely different direction. The detrimental consequences of the understandable naivety of the main character, who is not yet seasoned in steering free from the cliffs in academic life, form a strong argument for mentoring early career researchers well. Obviously this will only work when mentors are hand-picked experienced scholars with a balanced character, who have no hierarchical relation to the mentee and work in another (sub-)discipline.</p>
+<h3>William Boyd -Brazzaville Beach (2009)</h3>
+<p>A failed marriage inspires the main character named Hope to accept a job as researcher in a chimpanzee project in Mozambique. The principal investigator (PI) has been running the project for 25 years and has become one the leading experts on chimpanzee behaviour. Hope joins the team in a difficult episode when funding is at a low tide and a civil war is raging nearby. The story neatly illustrates how strong convictions and vested interests can drive research misconduct. Hope discovers that one group of chimpanzees is attacking and murdering the members of another group, starting with babies, moving on to the elderly, and finally confronting the leader. The PI has built his career on empirical research that shows how peaceful chimpanzees are. He vehemently denies that Hope could have observed this level of aggression, sets fire on her tent to destroy her field notes, and finally attacks her physically when he finds out that Hope already has submitted a manuscript on her findings. During her flight to the capital a group of youngsters of the UNAMO rebel army take her as a hostage. The kidnapping ends well for Hope, but it turns out that meanwhile the PI of the project has decided to claim that he discovered the &#x27;chimpanzee wars&#x27; and is revising his well-known textbook accordingly. Hope is fired and forced to withdraw her manuscript due to a clause in the contract she signed when accepting the job. Consequently all evidence showing that she made the discovery has disappeared. The PI becomes even more famous and the project again gains momentum, albeit without Hope. Honesty in research doesn&#x27;t always win.</p>
+<h3>Zadie Smith -On beauty (2006)</h3>
+<p>A sparkling epic on the rivalry between two families whose fathers and daughters are both tutors and students, respectively, at the same New England college. The two fathers are engaged in a long and fierce academic battle about attribution of works of the Dutch painter Rembrandt van Rijn. The one family is black, conservative and Christian, and comes from London. Its intimidatingly attractive teenage daughter carves a trail of destruction by her amorous adventures with both the son from the other family and his father. The latter is a white butcher&#x27;s son, also from London, married to a black woman from the American South. The storyline is both tragic and comic, the dialogues are superb and perfectly encapsulate the disruptive influence of racist, conservative and liberal standpoints in the academic debate. But above all this book is about the turbulent rites of passage in life. The teenagers are desperate to break away from their parents and to find their own identity, whilst the adults are finding it difficult to make the transition to a more reflective phase of life and to keep the relationship with their partner alive. This book sketches a scene in which a fierce academic debate and intense competition between scholars can lead to false allegations of breaches of research integrity. The narrative also provides an insight in how confusing the mix of factors that drive the behaviour of academics can be.</p>
+<h3>Allegra Goodman -Intuition (2006)</h3>
+<p>A junior researcher produces spectacular results, leading to a publication in Nature, a huge grant for further research, and plenty of publicity. The whole laboratory throws itself on the topic, but a colleague is unable to reproduce the original results and finds indications that data was selectively omitted from the first paper. She gradually assumes the role of whistleblower. The USA Office for Research Integrity concludes that there has been research misconduct, but on appeal this verdict is overturned due to a legal technicality. Meanwhile, a senator has taken up the case as part of his crusade against science. Right up until the last page, the reader does not know what really happened. An impressive book. The story shows how ambition, outside pressure, sloppiness, and lack of supervision can tempt scientists into irresponsible behaviour. And also that there are many shades of grey in the spectrum between responsible research practices and full-blown research misconduct. Under a magnifying glass, it is all too easy to find irregularities in day-to-day research practice. But interpreting them correctly is difficult. The clever thing about this novel is that the author is able to describe the motives and emotions of the researcher, the whistleblower and their supervisors in a credible manner.</p>
+<p>In the end there are only losers and no winners, but the harm done to their reputations has little to do with the facts of the case. This novel about alleged falsification stands out especially by showing how legalistic tricks and political motives can obscure the sight on what actually happened, which subsequently can lead to substantial collateral damage. It also exemplifies how much clearer, more attractive and more instructive a novel can be compared to a description of a real case (e.g. Kevles 1998; Reich 2009; Freckelton 2016).</p>
+<h3>Miquel Bulnes -Lab (2005 -in Dutch)</h3>
+<p>A sad and hilarious account of daily life in a lab. The story shows how moral shortcomings and external pressure can lead to sloppy science and results that are not replicable. The main character is a PhD student in the rush hour of life, trying to sort out how to survive in biomedical research and which course to steer with his girlfriend. The rest of the cast consists of a narcissistic and overambitious head of department and various alarmingly recognizable colleagues. Things go wrong when a letter to the editor suggests research misconduct in a paper of the PhD student with a bunch of honorary co-authors. In the turbulence that follows some of the uglier characters grasp the opportunity to shift the power balance in their advantage. Likely everyone with hands-on experience in investigating allegations of research misconduct knows, a substantial proportion of the accusations made are incorrect. Whistleblowers can have many motives, including labour disputes, professional jealousy, and the wish to obstruct a competitor. When the investigation substantiates the allegation these motives don&#x27;t matter, but they do when the allegation is shown to be wrong (Bouter and Hendrix 2017).</p>
+<h3>Harry Thompson -This thing of darkness (2005)</h3>
+<p>A novel about the young Charles Darwin as an amateur geologist joining the crew of the Beagle. The ship&#x27;s long journey takes him to Patagonia, Tierra del Fuego, along the Chilean west coast, and finally to the Galapagos Islands. This is science in action in the age of the great voyages of discovery. Darwin&#x27;s blossoming friendship with the Beagle&#x27;s captain, Robert FitzRoy, and its later disintegration, is the main thread running through the book. Their debates are fascinating and reveal how personal character and social position can make their stamp on the research process. The conflict between his religious view of the world and his observations, made that it took decades before Darwin dared to publish his theory of evolution (Darwin 1859). The turning point came when he realized that another scientist was on the same track and close to publication. It is fascinating to read about the personal and integrity dilemmas behind the birth of what is perhaps the most important scientific theory in history. This mesmerizing book shows how already in the era of the great discovery expeditions, scholars struggled with distractions from a singular focus on truth-finding. For Darwin these were his religious convictions, his craving for recognition, and his fear of rejection by the narrow-minded British society.</p>
+<h3>Philip Roth -The human stain (2005)</h3>
+<p>A probing story about the fall of a professor of classics. After a long and successful term as dean, he returns to his old department to take up teaching again. Following a bizarre accusation of racism, it turns out that some of his colleagues have an old score to settle. Amidst all this turbulence, his wife dies and he decides to take early retirement. He begins an affair with a cleaner half his age and clashes with his children about it. Finally, the couple is killed in a car crash in which the cleaner&#x27;s ex-husband may have played a role. This is a tragedy without winners, meticulously reconstructing how the main characters engage in destructive behaviour. The professor turns out to be a light-skinned African American who decided as young man to break with his family and go through life as white person. The cleaner was abused by her stepfather and ended up marrying a Vietnam veteran with post-traumatic stress disorder. The young head of department fled her dominant mother, a French aristocrat, only to find herself in an alienated and embittered life at a second-rate US college. All in all, these personal histories paint a dismal picture of how things can go wrong in life. The narrative is well-written and makes one think how thin the ice is on which we all walk. And about how easily things can take a wrong turn, also in the life of a scholar with a solid reputation and a great career. A few toxic colleagues, loss of a beloved partner and a few bad decisions, in this case started the downfall.</p>
+<h3>Alex Brett -Cold dark matter (2005)</h3>
+<p>When you&#x27;re interested in an exciting detective novel with multiple murders, this is a book you should consider to read. It&#x27;s the second Morgan O&#x27;Brian mystery. The plot is ingenious and only on the very last pages it becomes clear that research misconduct is at its heart. Maybe stop reading here if you want to be surprised by the narrative. The case originates in the sixties during the Cold War and the witch-hunt on homosexual men, and concerns a case of falsification in astrophysics. A young talented and ambitious scientist finds highly improbable results and decides to bend them in the direction of the dominant Keplerian paradigm. In hindsight, by doing so he misses the opportunity to be the first to publish clear evidence on the existence of dark matter. This means that he misses a good opportunity to become Nobel laureate. A clever colleague detects his fraud and exposes it in a draft article. The fraudulent scholar cunningly arranges that the whistleblower is falsely accused of espionage for Russia, is forced into a secret life in another country, and is completely erased from all records. With the exception of the few articles he had published and were already archived in libraries all over the world. Many decades later the culprit is about to be unmasked by a much younger colleague researching dark matter, who wondered what happened to a brilliant author (the whistleblower) who had disappeared without a trace after publishing a few groundbreaking articles. His investigations lead him to someone who had commented on the draft article of the whistleblower and had kept that draft safely stored for many years. This is when the murders and the slow unveiling of the past start.</p>
+<p>Alex Brett -Dead water creek (2005) This is a well-written detective novel on a complex case of research fraud. Morgan, O&#x27;Brian a research misconduct investigator at the Canadian Council for Science and Technology, is assigned to sort out an allegation which has been kept dormant for more than a year. Morgan investigates the case initially in an undercover role and by asking favours from friends. At issue is a potential immense leap forward in our knowledge on how salmons find back the place where they were born. The initial investigation brings to light many surprising facts, including a murder on a young researcher.</p>
+<p>Connecting the dots turns out to be far from easy and Morgan&#x27;s attempts at it make exciting reading. I should not spoil the fun of potential readers by summarizing the complex plot. Let me just say that all ingredients for an engaging story are there: toxic leaders, secret amorous relationships, power abuse, and disturbing personality treats. Above all, solving the riddle of salmon migration has immense potential for both illegally fishery and scientific fame. The narrative gets a bit hefty towards the end, with a total body count of five. The story makes clear that awful things can happen in academia when the financial stakes are immense and &#x27;real criminals&#x27; get involved.</p>
+<h3>René Appel -Spanning (1998 -in Dutch)</h3>
+<p>Amsterdam 1980. A PhD student with a manipulative supervisor. After more than four years and many changes of tack due to the whims of his supervisor, the end of the trajectory is nowhere sight. Then a vacancy occurs in the department and the PhD student is put under pressure to finish his thesis quickly when he wants to be considered for the available position. To make matters worse, he gets involved in a steamy affair with his research assistant. His steady girlfriend and future spouse discovers it and forces him to make a choice. Brussel 1995. The rejected research assistant stumbles upon a talk show on TV in which her former lover features as professor. That night she opens his PhD thesis for the first time and notices that the reported findings differ substantially from the disappointing results she remembers. She decides to blackmail him, as she still has a copy of the data files. The narrative combines elements from classic fraud cases and sketches a background of a toxic research culture and perverse incentives, but above all it&#x27;s a well-written thriller with a surprising ending.</p>
+<p>Han Voskuil -Het Bureau (1996 -2000 -in Dutch) Seven multipage volumes follow the career of a scholar who, despite his persistent efforts to avoid it, ends up in an academic leadership position. The task is far beyond his capacities and he ends up being entangled in his own fears and uncertainties. He can see that his staff is producing nothing of much use, but the only response he can come up with is to work harder and harder himself. The frank introspection with which the main character reviews his own shortcomings, is both very perceptive and surprisingly ruthless. This is a disturbingly recognizable epic about what -and how much -can go wrong with leadership in an academic environment. At the same time the narrative provides an insightful description of the evolution of the humanities between the 1960s and the 1980s. Above all, though, it are the dialogues which make this cycle a masterpiece. There is also an excellent dramatization made for Dutch radio consisting of 475 fifteen-minute episodes, which were later reissued as podcasts (NPO Luister 2024a , 2024b). The honest introspection of the main character throughout his career raises many recognizable insights and emotions, for both early career researchers and senior scholars. The novels were based on the diaries the author filled during his academic career. Especially Voskuil&#x27;s humoristic descriptions of academic conferences are painfully accurate and show what an excellent observer he was.</p>
+<p>Pascal Mercier -Perlmann&#x27;s Schweigen (1995 -translated from German to Dutch) This is a disturbing story of a renowned, prize-winning scholar who has lost touch with his field. An invitational conference has been organized in his honour, at which he is to deliver the closing address himself. Much is expected of him, but despite working on his contribution for months he has so far not been able to put anything down on paper. However, it is too late to pull out now. He is unable to acknowledge his problem and to admit that he is no longer at the front line of his discipline. Trapped in his own reputation, he finds himself engaged in a lonely struggle and his panic increases as the conference goes on. In the end he bases his paper on the one submitted by a Russian scholar, who had withdrawn his attendance. But then the Russian colleague unexpectedly turns up at the conference… This book reveals the tragedy of a scientist with his best work behind him, who has also missed his opportunity to move on to a role more suited to his new situation. It also explores some harmful aspects of meritocracy and the often oversized egos of successful academics.</p>
+<p>Mercier&#x27;s novel provides an impressive and frightening insight in how strong the temptation to cheat can become for scholars, when they can no longer live up to the expectations of their peers.</p>
+<p>Carl Djerassi -Cantor&#x27;s dilemma (1991) Cantor has a brilliant theory about how cancer develops. His best research assistant is assigned to provide the experimental proof and succeeds, resulting in a quick publication in Nature. But other scientists are unable to replicate his findings. It turns out that the assistant had given nature a helping hand, and may well also have done so on two other occasions. Cantor no longer trusts him and devises a second experiment which he carries out himself, alone, with success. Later he and his research assistant are jointly awarded the Nobel prize. The director of another laboratory, which was only able to replicate the earlier experiment once Cantor&#x27;s former research assistant starts working there, realizes what has happened and blackmails Cantor to secure a Nobel Prize nomination for himself. Cantor&#x27;s dilemma is that he is no longer able to reveal the misconduct by the research assistant in the first experiment without losing face -and the Nobel prize. Moreover, the results of the second experiment he conducted himself support his theory. Meanwhile, the research assistant blames himself for bowing to the enormous pressure he was under and wrestles with the undeserved honour of being a Nobel laureate. The story presents the dilemmas facing the main characters in a credible manner and shows how ambition in an overcompetitive academic environment can result in &#x27;industrial accidents&#x27;. In an afterword, the author suggests that manipulating the data to fit the theory is a regular occurrence, typically preceding a paradigm shift of the kind described by Thomas Kuhn (Kuhn 1962). Even Sir Isaac Newton and Gregor Mendel have most likely been guilty of it. This novel is not only about fabrication and its underlying drivers, like external pressure and a strong wish to succeed. It also sketches how complex cases of research misconduct can be and how whistleblowers can suffer from their actions. The temptation to look the other way and not blow the whistle is depicted realistically (Bouter and Hendrix 2017).</p>
+<h3>John Kenneth Galbraith -A tenured professor (1990)</h3>
+<p>Thanks to his Index of Irrational Expectations, a Harvard professor is able to identify companies whose share price is either too high or too low due to unfounded optimism or pessimism (Galbraith 1990). Instead of publishing his findings, he uses his model to amass a vast fortune. As agreed with his wife, this wealth is used to fund good causes. For example, a campaign for more women in senior academic positions, chairs of Peace studies at military academies, and initiatives to counter the huge corporate influence in the political process. By taking over a major company, &#x27;Specific Electrics&#x27;, the professor is even able to impact the defence industry. Naturally, all of this provokes a backlash in the form of accusations of insider trading and dubious political motives. The Securities and Exchange Commission (SEC) and the Central Intelligence Agency (CIA) become more and more intrusive in their interest. There are hearings on Capitol Hill and legal battles. The professor eventually throws in the towel and settles all the allegations against him, before going back to the study of refrigerator pricing, albeit as a very rich academic. A wonderful satire, written with restrained humour and plenty of inside information. The novel makes one think about intellectual property and the use of research funded by public means for private gains. The decision not to publish the findings is a clear example of a questionable research practice and the philanthropical use of the profits does not seem to change that. Besides being a narrative about research integrity, this novel clearly also concerns responsible research.</p>
+<h3>David Lodge -The campus trilogy (2011)</h3>
+<p>With its recurring characters, this trilogy provides a splendid depiction of academic developments in the 1960s, 70s and 80s, humorous in tone and full of accurate observations (Lodge 2011). In the first book, Changing places, a British literary scientist and an American colleague take part in an exchange programme. It is 1969 and students on both sides of the Atlantic are livening things up in their own way. Inevitably, staff members are affected, too. In drily comic fashion, Lodge illustrates the huge differences between universities in the old and new worlds, where both main characters have lost their anchors. Emergent feminism and changing intergenerational relationships play their part, too. The theme of Small world is the international congress circuit, homing in on the way academics use this travelling circus to advance their professional and more personal ambitions. And how those ambitions increasingly become intertwined. Meanwhile, a subplot raises the topic of plagiarism -in this case by a reviewer of a draft publication -and the inadequate response to it. But the main focus is on the tension between romance and sexuality. Which, amongst the literary scholars of the 1970s, translates into a fierce debate on structuralism versus Freudian symbolism. Yet despite the weighty subject matter, this is an entertaining and, in parts, intriguing book. The final part of the trilogy, Nice work, brings us to the 1980s. Here the narrative explores the difference between businesses and universities, again through an exchange programme. When a tutor of feminist literary studies and the director of an engineering factory swap places, the cultural divide and mutual preconceptions bring turbulence to both their lives. The attempt to run universities as businesses casts a shadow forward into an age when even the humanities are expected to be entrepreneurial and to valorise their work. With all the benefits and drawbacks it entails. This trilogy shows how universities and scholars are deeply influenced by political and societal trends of the time and place in which they find themselves. Only one of the three volumes describes a research integrity issue, a case of plagiarism of ideas, but all three cover a wide range of perverse incentives and non-financial conflicts of interest due to strong convictions.</p>
+<h3>Saul Bellow -The dean&#x27;s December (1982)</h3>
+<p>An investigative journalist becomes professor and dean, but comes under heavy criticism for his recent articles about corruption in Chicago and the racial basis of social inequality in the United States. Then he openly takes sides in a controversial court case concerning the violent death of a white student. He is accused of racism, and the university authorities try to limit the damage to the institutional reputation. When it becomes clear that the dean now intends to turn his attention to the destructive and widespread impact of lead poisoning, he comes under pressure to avoid another scandal. This book highlights the difficulties of academic citizenship and shows how thin the line can be between objective criticism and ideologically motivated activism. Science is not value-free. The story is told from Cold War Romania, which the dean is visiting because his mother-in-law has reached the end of her life. That perspective creates a distance from the daily grind of the workplace, and also reveals how the individual&#x27;s behaviour is shaped by aspects of the society he lives in -a theme further developed by exploring the different ways in which the dean and his childhood friend from the white underclass, now a prominent newspaper columnist, look at the events of the story. Bellow uses his impressive story-telling skills to make the reader feel how difficult it is to recognize and handle non-financial conflicts of interest due to strong personal, political and religious convictions. In the melee of these internal pressures, combined with reputational considerations by academic leaders and racial tensions, academic freedom and research integrity are under strong pressure.</p>
+<h3>Willem Frederik Hermans -Onder Professoren (1975 -in Dutch)</h3>
+<p>A humorous portrait of Dutch university life in the 1970s, full of fanatical Marxists and Marcusians, and suffering from the excesses of democratization. A shocking sketch of stupid students, vain academics and imperious university leadership. All provincial to the bone. The main protagonist wins a Nobel prize, but is amazed to discover that the media are more interested in a student occupation of his laboratory. The details are very much determined by time and place, but the characters are timeless and disturbingly recognizable. The Dutch novelist Willem Frederik Hermans was a lecturer at Groningen University for a while, and to some extent this novel is a product of his frustration and rancour prompted by that experience. But this is also a majestic book containing some viciously realistic observations. The dialogues between the Nobel laureate and his wife very much resemble those between Maarten and Nicolien in Han Voskuil&#x27;s Het Bureau. The novel underlines that what really happens in universities often differs substantially from meritocratic and Popperian ideals. It also suggests that academic leaders set the tone, for better and for worse, which determines the local research culture. That culture should first and foremost foster responsible research practices. However, getting it right is not easy and also dependent of circumstances that are beyond control of universities and their leaders.</p>
+<h3>John Williams -Stoner (1965)</h3>
+<p>A farmer&#x27;s son goes to university to study agricultural sciences. But, once there, he becomes fascinated by linguistics, gains his doctorate in that subject, and finds a job as a lecturer. Outgrowing his own family background along the way, he marries the wrong woman. At work he proves no match for his sophisticated colleagues and his career is unspectacular. But he believes in the importance of his subject and endears himself to his students. Those around him barely acknowledge that, however, and he leads a lonely life. This book provides a revealing insight into the important role of intrinsic motivation in academia. That can make people extraordinarily single-minded, to the extent that they sublimate their own interests. This may appear admirable to outsiders, but it may be merely due to having a personality bordering on the autistic. This book points out in a powerful way that a well-functioning university needs not only brilliant researchers, but also great teachers. Arguably, being a good role model for Bachelor, Master and PhD students is one of the most important tasks of an academic scholar. It&#x27;s a sad story about the consequences of the lack of recognition of the things in Academia that matters most.</p>
+<h3>Charles Percy Snow -The affair (1960)</h3>
+<p>The narrative concerns research fraud in the form of image manipulation long before the digital era. The alleged perpetrator is a young research fellow of an imaginary college in Cambridge. The close college community forces the fellow to leave and succeeds in keeping the incident out of publicity. When his supervisor passes away, among the documents he leaves behind a similar instance of image manipulation is found, although the evidence quickly disappears. Due to the doubts this raises the case is re-opened twice, but the fellows of the college are deeply divided. Long-lasting friendships are tested and some fall apart. The complex characters in the story are sketched quite credibly. Although the amount of action is limited, the reader gets hooked by the suspense and the excellent writing style. For those who are not a native speaker of English, the subtle indirectness of the dialogues might be somewhat intimidating, because it&#x27;s likely they will never master the language at that level of perfection.</p>
+<p>The story concerns a relatively straightforward case of fabrication and falsification, but the most revealing aspect is how poorly a closed academic community responds to it. One cannot help wondering whether scholars should handle cases of research misconduct completely within their own community or need more societal oversight.</p>
+<h3>Charles Percy Snow -The search (1934)</h3>
+<p>A penetrating epic from the 1930s. Fascinated by science since childhood, the main character grows up to become a promising researcher. He puts his career before the love of his life. Nevertheless, a highly prestigious job slips out of his grasp when it is discovered that, in his haste to reveal his findings, he has unintentionally made a painful error. Despite being entirely rehabilitated, he withdraws from science disillusioned. When his great love&#x27;s far less talented husband secures a fantastic academic position thanks to deliberate falsification of data, he decides not to reveal the fraud. Although written almost a century ago, this story still resonates with its depiction of the pressure to perform and the uncertainties scientists face in their professional and personal lives. Science is a profession practised by ordinary people striving for success, recognition, social status, and a good income. But in a hard world in which only spectacular results count, the temptation to cut corners can become too large to withstand. The protagonist&#x27;s doubts and anxieties will be depressingly familiar to many academics in this day and age. This novel describes an instance of intentional falsification and a painful case of unintentional error followed by author-initiated retraction. Although that&#x27;s the right thing to do once the error is identified, it yields no praise but leads to reputational damage and loss of self-esteem. Another theme is that of the misguided personal sacrifices some scholars engage in in their attempt to optimize their career as researcher.</p>
+<p>Sinclair Lewis -Arrowsmith (1924) Martin Arrowsmith studies medicine in the twenties of the last century, but gets hooked to doing lab research (Lewis 1924). His role model and mentor is the German exile bacteriologist Max Gottlieb, from whom he learns the trade of rigorous experimentation. Martin gets less interested in becoming a physician and criticises medicine to be largely unscientific. His dilemma is that he wants to marry and has to face the fact that doctors earn much more than scientists. Arrowsmith becomes a country physician and develops a passion for public health. He fails in bothmainly because he lacks the necessary interpersonal and political skills -and becomes a pathologist. He still does some scientific research and switches to being a fulltime scientist when Gottlieb offers the option. Martin is the first to describe bacteriophages, but a French colleague publishes first. Then a plague strikes in the Caribbean. Martin struggles with making a choice between compassionate care and rigorous experimentation. His beloved wife Leora dies from the plague and our hero falls apart. Martin gets more isolated and ends up as a weird scientist in the woods of Vermont. The narrative focusses on the differences between being a good physician and a good medical researcher. It provides insight in the personality characteristics that makes one suitable for these different professions. Both worlds come together when an epidemic hits and research comes under huge pressure to cut corners and to compromise research ethics. The similarities with the recent Covid pandemic are clear.</p>
+<h3>Final remarks</h3>
+<p>In a way all these novels sing the same song. Being an academic scholar entails dealing with internal drives, external pressures, and navigating dilemmas. The plots make clear that next to the moral character of the individual scholar, there is a profound influence from both the local research culture and the often perverse incentives which determine the career of a scholar. A research climate that invites to be open about doubts and dilemmas, to admit errors, and is characterized by lack of bullying, inspiring role models and good supervision, seems to be crucial. Increasingly we have come to realize that research concerns the work of collectives, not of isolated individuals. Slowly we are learning that it makes sense to hand out &#x27;career points&#x27; for being a constructive and useful team member and for engaging in responsible research practices that will not make one famous, like engaging open methods, open data and open codes, which is essential for accountability. And of course also for helping others, being a great teacher, a constructive peer reviewer, an excellent mentor, and an inspiring supervisor. Clearly academic institutes have the duty to optimize the research climate and to minimize perverse incentives by overhauling the assessment criteria for research and researchers. But they also need to provide training and facilities that empower researchers to behave well, organize constructive audits, and have fair procedures for handling allegations of research misconduct (Mejlgaard, et al. 2020; Bouter, et al. 2025).</p>
+<p>The novels discussed in this compilation provide powerful insights in the dilemmas researchers have to navigate in their work. Readers can relate to both the cognitive and the emotional aspects of the narratives and this will likely help them to reflect on how to be a responsible researcher and how to help others to steer free from the cliffs of falsification, fabrication and plagiarism, as well as questionable research practices. Novels can play various roles in research integrity training, ranging from strongly recommending them as a good way to reflect individually on what it means to behave with integrity as a researcher, to making parts of these books an assignment for group discussions. Arguably novels on research integrity can be a powerful educational tool, which would fit well in research integrity training structured according to recent guidelines (Labib et al. 2023).</p>
+<p>No funding is associated with the work featured in this article.</p>
+<h3>References</h3>
+<p>Novels Appel, R. (1998). Spanning. Amsterdam: Uitgeverij Contact.</p>
+<p>Atkins, L. (2017). The night visitor. London: Quercus Editions.</p>
+<p>Bellow, S. (1982). The dean&#x27;s December. London: Penguin Books.</p>
+<p>Boyd, W, (2009). Brazzaville beach. London: Sinclair-Stevenson.</p>
+<p>Bindura, M. (2019). Animal university: how to get away with scientific misconduct. Chennai: Notion Press.</p>
+<p>Brand, P. (2009). Impact factor. Amsterdam: Nieuw Amsterdam Uitgevers.</p>
+<p>Brett, A. (2003). Dead water creek: a Morgan O&#x27;Brien mystery. Toronto: Dundurn Press.</p>
+<p>Brett A. (2005) Cold dark matter: a Morgan O&#x27;Brien mystery. Toronto: Dundurn Press.</p>
+<p>Bulnes, M. (2005). Lab. Amsterdam: Prometheus.</p>
+<p>Dale, J. (2022). The faculty. Sydney: Brio Books.</p>
+<p>Djerassi, C. (1991). Cantor&#x27;s dilemma. London: Penguin Books.</p>
+<p>Gailbraith, J. K. (1990). A tenured professor. Boston: Houghton Mifflin Company Goodman, A. (2006). Intuition. New York: The dial Press.</p>
+<p>Hermans, W. F. (1975). Onder professoren. Amsterdam: De Bezige Bij.</p>
+<p>Lewis, S. (1924). Arrowsmith. New York: Signet Classics.</p>
+<p>Lodge, D. (2011). The campus trilogy. London: Vintage Books. Volume 1: Changing places Volume 2: Small world Volume 3: Nice work</p>
+<p>McEwan, I. (2011). Solar. London: Vintage Books.</p>
+<p>Mercier, P. (1995). Perlmanns Schweigen. München: Albrecht Knaus.</p>
+<p>Rohn, J. (2010). The honest look. New York: Cold Spring Harbor Laboratories Press.</p>
+<p>Roth, P. (2005). The human stain. London: Vintage Books.</p>
+<p>Schermer, M. (2024) In het oog. Amsterdam: Uitgeverij Van Oorschot.</p>
+<p>Scott, P.J.(2020). Malcharist. Samizdat Health Writer&#x27;s Co-operative Inc.</p>
+<p>Smith, Z. (2006). On beauty. London: Penguin Books.</p>
+<p>Snow, C. P. (1934). The search. Kelly Bray: House of Stratus.</p>
+<p>Snow, C. P. (1960). The affair. Looe: House of Stratus.</p>
+<p>Swerts, M. (2021). Dekker: een campusroman. Gent: Beefcake Publishing.</p>
+<p>Thompson, H. (2006). This thing of darkness. London: Headline Book Publishing.</p>
+<p>Uri, H. (2012). De besten onder ons. Breda: De Geus.</p>
+<p>Vanston PJ. (2010) Crump. Leicester: Matador.</p>
+<p>van Wersch, H. (2019). Grijpen naar lucht: fraude, moord en wetenschap.</p>
+<p>Voskuil, J.J. (1996 -2000). Het bureau. Amsterdam: Uitgeverij G.A. van Oorschot. Volume 1: Meneer Beerta Volume 2: Vuile handen Volume 3: Plankton Volume 4: Het A.P. Beerta-Instituut Volume 5: En ook weemoedigheid Volume 6: Afgang Volume 7: De dood van Maarten Koning Williams, J. (1965). Stoner. New York : Viking Press. Other references</p>
+<p>Beall, J. (2012). Predatory publishers are corrupting open access. Nature 489: 179.</p>
+<p>Bouter L, Hendrix S. (2017). Both whistle blowers and the scientists they accuse are vulnerable and deserve protection. Accountability in Research 24: 359-66.</p>
+<p>Bouter, L. (2024a). Why research integrity matters and how it can be improved. Accountability in Research 31: 1277-1286.</p>
+<p>Bouter, L. (2024b). Research misconduct and questionable research practices form a continuum. Accountability in Research 31; 1255-1259.</p>
+<p>Bouter, L. (2024c). Tackling research misconduct. British Medical Journal 386: q1595.</p>
+<p>Bouter, L., Sham, M.H., Kleinert, S. (2025). The Lancet and World Conferences on Research Integrity Foundation Commission on Research Integrity. Lancet 406: 896-897.</p>
+<p>Dalton-Brown, S. (2022). Personalizing the dilemma: research ethics in fiction. Research Ethics 18(2): 114-125.</p>
+<p>Darwin, C. (1859). On the origin of species. London: John Murray.</p>
+<p>Desmond, A., J. More, J. (1991). Darwin. London: Penguin Books.</p>
+<p>Dilevko,J., Barton, R. (2014). Teaching the ethics of scientific research through novels. Journal of Information Ethics 23(1): 65-82.</p>
+<p>Dresser, R. (2017). Insights from fictional research subjects. Clinical Trials &amp; Research Ethics, Hastings Bioethics Forum. January 11, 2027. https://shorturl.at/drCN3.</p>
+<p>Freckelton, I. (2016). Scholarly misconduct: law, regulation and practice. Oxford: Oxford University Press.</p>
+<p>Kevles, D. J. (1998). The Baltimore case: a trial of politics, science and character. New York: WW Norton &amp; Company.</p>
+<p>Kuhn, T. (1962). The structure of scientific revolutions. Chicago: University of Chicago Press.</p>
+<p>Latour, B. (1987). Science in action. Cambridge MA: Harvard University Press.</p>
+<p>Latour, B., Woolgar, S. (1979). Laboratory life: the deconstruction of scientific facts. Princeton: Princeton University Press.</p>
+<p>Labib, K., Evans, N, Pizzolato, D., Aubert Bonn N., Widdershoven G., Bouter, L., Konach, T., et al. (2023). Co-creating research integrity education guidelines for research institutions. Journal of Science and Engineering Ethics 29: 28.</p>
+<p>Levelt, Noort and Drenth Committees. (2012). Flawed science: the fraudulent research practices of social psychologist Diederik Stapel. Tilburg: Tilburg University. https://www.tilburguniversity.edu/sites/default/files/download/Final%20report%20Flawed%20Science_2.pdf Mejlgaard, N., Bouter LM., Gaskell G., Kavouras P., Allum, N., Bendtsen, A.,K., Charitidis C., A., et al. (2020). Research integrity: nine ways to move from talk to walk. Nature586: 358-60.</p>
+<p>Merton, R. (1942). Science and technology in a democratic order. Journal of Legal and Political Sociology 1: 115-126.</p>
+<p>NPO Luister. Het Bureau (deel 1 van 2). Accessed September 16, 2024. https://www.nporadio5.nl/podcasts/het-bureau-deel-1-van-2 NPO Luister. Het Bureau (deel 2 van 2). Accessed September 16, 2024. https://www.nporadio5.nl/podcasts/het-bureau-deel-2-van-2</p>
+<p>Orwell, G. (1946). Animal farm. New York: The New American Library.</p>
+<p>Popper, K. (1963). Conjectures and refutations: the growth of scientific knowledge. London: Routledge.</p>
+<p>Reich, E. S. (2009). Plastic fantastic: how the biggest fraud in physics shook the scientific world. New York: Palgrave and Macmillan.</p>
+<p>Showalter, E. (2005). Faculty towers: the academic novel and its discontents. Philadelphia: University of Pennsylvania Press.</p>
+<p>Sijtsma K. (2023). Never waste a good crisis: lessons learned from data fraud and questionable research practices. Boca Raton: CRC Press.</p>
+<p>Silver, A. 2017. Controversial website that lists &#x27;predatory&#x27; publishers shuts down. Nature News, January 18, 2017. https://www.nature.com/articles/nature.2017.21328</p>
+<p>Stapel, D. (2012). Ontsporing [derailment]. Amsterdam: Prometheus. 1</p>
+<p>Watson, J. (1968). The double helix: a personal account of the discovery of the structure of DNA. London: Weidenfeld &amp; Nicolson.</p>
+<p>A translation by Nicholas J. L. Brown of the autobiography of Diederik Stapel is available without costs at: http://nick.brown.free.fr/stapel.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
