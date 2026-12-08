@@ -1755,6 +1755,42 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "58yda_v2",
+   "base_id": "58yda",
+   "version": 2,
+   "title": "Eclipse plot: a graphical visualization for risk of bias assessments in two steps",
+   "authors": [
+    "Pedro Rodrigues Vidor",
+    "Yohan Casiraghi",
+    "Sofia Simoni Rossi Fermo",
+    "Adolfo Moraes de Souza",
+    "Maicon Falavigna",
+    "Patricia Klarmann Ziegelmann"
+   ],
+   "published": "2026-10-19T21:10:34.278181",
+   "url": "https://osf.io/preprints/metaarxiv/58yda_v2/",
+   "checked": "2026-12-08T21:49:15+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

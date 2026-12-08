@@ -5,6 +5,7 @@
   "3gd2x_v1",
   "4vsny_v1",
   "4wdg8_v1",
+  "58yda_v2",
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
@@ -706,6 +707,27 @@
      "reference": "de Viron S, Trotta L, Schumacher H, Lomp H, Höppner S, Young S, et al. Detection of fraud in a clinical trial using unsupervised statistical monitoring. Ther Innov Regul Sci. 2022 Jan;56(1):130- 136. https://doi.org/10.1007/s43441-021-00341-5.",
      "link": "https://pubpeer.com/publications/6B84E3F50058D1AA94A99A925DAFA9",
      "note": "2 comments on PubPeer (by Sylviane de Viron, Atheropla decaspila)"
+    }
+   ]
+  },
+  {
+   "id": "58yda_v2",
+   "title": "Eclipse plot: a graphical visualization for risk of bias assessments in two steps",
+   "url": "https://osf.io/preprints/metaarxiv/58yda_v2/",
+   "published": "2026-10-19T21:10:34.278181",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Chalder T, Goldsmith KA, White PD, Sharpe M, Pickles AR. Rehabilitative therapies for chronic fatigue syndrome: a secondary mediation analysis of the PACE trial. Lancet Psychiatry 2015;2:141-52. https://doi.org/10.1016/S2215-0366(14)00069-8.",
+     "link": "https://pubpeer.com/publications/2A1DECF372E891487C3435A1677042",
+     "note": "4 comments on PubPeer (by Tom Kindlon PMC: Tom Kindlon, Tom Kindlon, Robert Courtney)"
+    },
+    {
+     "reference": "Boutron I, Ravaud P. Misrepresentation and distortion of research in biomedical literature. Proc Natl Acad Sci U S A 2018;115:2613-9. https://doi.org/10.1073/pnas.1710755115.",
+     "link": "https://pubpeer.com/publications/2384A1434ADA16622CCA4CF7D751CE",
+     "note": "1 comment on PubPeer (by Wytske M. Hepkema)"
     }
    ]
   }
