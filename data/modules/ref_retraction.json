@@ -17,6 +17,7 @@
   "9wgpy_v2",
   "aynh6_v2",
   "cz2tr_v1",
+  "d5hsu_v1",
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
@@ -84,6 +85,25 @@
     },
     {
      "reference": "Fougère B, Boulanger E, Nourhashémi F, Guyonnet S, Cesari M. Chronic Inflammation: Accelerator of Biological Aging. J Gerontol A Biol Sci Med Sci. 2017;72(9):1218-1225. doi:10.1093/gerona/glw240. Retraction in: J Gerontol A Biol Sci Med Sci. 2019;74(3):431.",
+     "note": "In the RetractionWatch database: Retraction"
+    }
+   ]
+  },
+  {
+   "id": "d5hsu_v1",
+   "title": "Identifying questionable research practices during the planning phase of clinical trials: A rapid review and expert survey",
+   "url": "https://osf.io/preprints/metaarxiv/d5hsu_v1/",
+   "published": "2026-10-21T18:45:31.496913",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 articles in the RetractionWatch database.",
+   "findings": [
+    {
+     "reference": "Etrusco A, Agrifoglio V, Chiantera V, D'Amato A, Russo G, Golia D'Augè T, et al. RETRACTED: The use of oral nomegestrol acetate/estradiol in rapid and random start preparation of endometrium before office hysteroscopic polypectomies: a multicenter, prospective, randomized controlled trial. Eur J Obstet Gynecol Reprod Biol. 2024 Aug;299:213-218. https://doi.org/10.1016/j.ejogrb.2024.06.019.",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "Etrusco A, Agrifoglio V, Chiantera V, D'Amato A, Russo G, Golia D'Augè T, et al. RETRACTED: The use of oral nomegestrol acetate/estradiol in rapid and random start preparation of endometrium before office hysteroscopic polypectomies: a multicenter, prospective, randomized controlled trial. Eur J Obstet Gynecol Reprod Biol. 2024 Aug;299:213-218. https://doi.org/10.1016/j.ejogrb.2024.06.019.",
      "note": "In the RetractionWatch database: Retraction"
     }
    ]

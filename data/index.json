@@ -1591,6 +1591,42 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "d5hsu_v1",
+   "base_id": "d5hsu",
+   "version": 1,
+   "title": "Identifying questionable research practices during the planning phase of clinical trials: A rapid review and expert survey",
+   "authors": [
+    "Rachel Heyard",
+    "Alfonso Rojas Mora",
+    "Hillary Wnfried Ramirez",
+    "Peter Methys Degen",
+    "Ulrike Held",
+    "Leonhard Held"
+   ],
+   "published": "2026-10-21T18:45:31.496913",
+   "url": "https://osf.io/preprints/metaarxiv/d5hsu_v1/",
+   "checked": "2026-12-08T18:41:25+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "red",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "info",
+    "ref_replication": "na"
+   }
   }
  ]
 }

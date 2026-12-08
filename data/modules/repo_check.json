@@ -17,6 +17,7 @@
   "9wgpy_v2",
   "aynh6_v2",
   "cz2tr_v1",
+  "d5hsu_v1",
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
@@ -207,6 +208,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 8 repositories: conceptual/position (invalid or inaccessible GitHub repository); n/a (invalid or inaccessible GitHub repository); benchmark/evaluation (invalid or inaccessible GitHub repository); policy/guidance (invalid or inaccessible GitHub repository); grey/news (invalid or inaccessible GitHub repository); simulation/modelling (invalid or inaccessible GitHub repository); AI/NLP (invalid or inaccessible GitHub repository); ketamine/neuroimagi (invalid or inaccessible GitHub repository).\n-  We found 187 files in 9 repositories.\n-  We did not check 1 linked deposit that is not this paper's own: work/fulltext (others' code).\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/mnrp9.\n-  We found 1 README file and 0 repositories without READMEs.\n-  The manuscript's studies and the repository's file groups do not match.\n-  We found 9 files with a naming suggestion.",
+   "findings": []
+  },
+  {
+   "id": "d5hsu_v1",
+   "title": "Identifying questionable research practices during the planning phase of clinical trials: A rapid review and expert survey",
+   "url": "https://osf.io/preprints/metaarxiv/d5hsu_v1/",
+   "published": "2026-10-21T18:45:31.496913",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 2 repositories: https://osf.io/6jxdz (private); gitlab.uzh.ch/crsuzh (invalid or inaccessible GitLab repository).\n-  We found 71 files in 5 repositories. The paper cites https://doi.org/10.5281/zenodo.23161967, https://doi.org/10.5281/zenodo.23237492 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We did not check 9 linked deposits that are not this paper's own: https://github.com/chartgerink/ddfab (others' code); https://github.com/jdwren/ASEC (others' code); https://github.com/PamelaShaw/FraudRCT (others' code); https://zenodo.org/records/6647853 (others' code); https://CRAN.R-project.org/package=simdistr (others' code); https://CRAN.R-project.org/package=scrutiny (others' code); https://CRAN.R-project.org/package=reappraised (others' code); https://CRAN.R-project.org/package=statcheck (others' code); https://CRAN.R-project.org/package=rsprite2 (others' code).\n-  We did not check 2 linked preregistrations or protocols as a deposit of data and code: https://osf.io/ha2jg; https://osf.io/uzayf.\n-  We found 6 README files and 1 repository without READMEs.\n-  We found 1 registration-linked OSF project that is closed; its files were retrieved from the OSF registration instead.\n-  We found 3 file naming problems to fix.",
    "findings": []
   }
  ]

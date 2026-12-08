@@ -17,6 +17,7 @@
   "9wgpy_v2",
   "aynh6_v2",
   "cz2tr_v1",
+  "d5hsu_v1",
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
@@ -21655,6 +21656,833 @@
      "column": "fulltext_access",
      "label": "Case issues",
      "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
+    }
+   ]
+  },
+  {
+   "id": "d5hsu_v1",
+   "title": "Identifying questionable research practices during the planning phase of clinical trials: A rapid review and expert survey",
+   "url": "https://osf.io/preprints/metaarxiv/d5hsu_v1/",
+   "published": "2026-10-21T18:45:31.496913",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We could not list every file of 2 repositories, so the checks did not see all their files: https://osf.io/6jxdz (could not be listed: private); gitlab.uzh.ch/crsuzh (could not be listed: invalid or inaccessible GitLab repository).\n-  We classified 71 files: 35 data, 12 code, 16 documentation, 6 materials, 2 output.\n-  We found 35 tabular data files and extracted 324 columns from 31 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 6 collection-level files (README/ro-crate metadata).\n-  4 files read as a table but are not a usable rectangular dataset (qrp_rename_dictionary.csv: 100% of columns are free text, not variables; Map_postreview.csv: 75% of columns are free text, not variables; qrp_rename_postreview.csv: 100% of columns are free text, not variables; PRISMA_INSPECT.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: qrp_rename_dictionary.csv, Map_postreview.csv, qrp_rename_postreview.csv, PRISMA_INSPECT.csv. We ran automated data-quality checks on 324 columns; 98 columns have at least one potential issue (49 columns whose name contains file-illegal characters or is excessively long; 28 columns with leading/trailing whitespace; 24 columns of free text that may contain personal detail; 19 columns with no observed values (entirely empty); 7 columns with inconsistent category casing; 1 column whose names become identical when special characters are removed). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Archive of OSF Storage/data_extraction_sources.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 62 characters, 99% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Archive of OSF Storage/data_extraction_sources.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 173 values are missing."
+    },
+    {
+     "file": "Archive of OSF Storage/data_extraction_sources.csv",
+     "column": "abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 173 values are missing."
+    },
+    {
+     "file": "Archive of OSF Storage/data_extraction_sources.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 173 values are missing."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Sources]",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Sources]",
+     "column": "abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Sources]",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 10 values are missing."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Name of QRP that is mentioned/documented?",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Data falsification/data falsification; Selective reporting/selective reporting"
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Name of QRP that is mentioned/documented?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Is the QRP described in the text?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Description of QRP that is mentioned/documented",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Can it be inferred or is it explicitly stated during what stage of the clinical trial the QRP occurred?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 103 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "At what stage(s) did the QRP(s) happen?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Is(are) there any mention(s) of detectability of the QRP?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "How could the QRP be detected?",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"statistical test based on the sum of squared z-scores of baseline covariates that can be used to determine whether further investigation of fraud is warranted. \""
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "How could the QRP be detected?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "How could the QRP be detected?",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 87 characters, 82% distinct, 18% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Could the QRP be detected (in the same way as described in the previous question) in the planning stage of a clinical trial (e.g., in protocol and/ SAP)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\"); a length of 153 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Are there any mentions of checklists or tools (existing or in development) that can be used for the detection of the QRP?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 121 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "What checklists or tools are mentioned?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "What is(are) the reference(s) to the mentioned checklist or tool?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 65 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Can this tool also be used for detection in protocols and/or SAPs?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx [Extraction]",
+     "column": "Additional comments",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 98 characters, 92% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "We appreciate your willingness to contribute to the project. In the following sections of this survey, we invite you to respond to four open questions (the last one being optional).   You will have the possibility to go back to previous questions. You are also given the possibility of pausing and resuming the survey at any moment. Responses are automatically saved when you go to the next question, however to save ongoing answers you would need to select “Resume later”.  Note that there is no limit on the length or format of your answer, and hence you can answer each question as continuous text and/or bullet points.   Importantly, to protect the confidentiality and image of any potential researcher, regulator, company, or sponsoring institution, please avoid using names that can be directly linked to any of those entities in your answers.  As a starting point, we would like you to visit our catalogue of questionable research practices and types of misconduct. We invite you to think out-of-the-box while providing your answers, as we are aware that some questionable research practices and types of misconduct might not be documented in the literature. ",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "We appreciate your willingness to contribute to the project. In the following sections of this survey, we invite you to respond to four open questions (the last one being optional).   You will have the possibility to go back to previous questions. You are also given the possibility of pausing and resuming the survey at any moment. Responses are automatically saved when you go to the next question, however to save ongoing answers you would need to select “Resume later”.  Note that there is no limit on the length or format of your answer, and hence you can answer each question as continuous text and/or bullet points.   Importantly, to protect the confidentiality and image of any potential researcher, regulator, company, or sponsoring institution, please avoid using names that can be directly linked to any of those entities in your answers.  As a starting point, we would like you to visit our catalogue of questionable research practices and types of misconduct. We invite you to think out-of-the-box while providing your answers, as we are aware that some questionable research practices and types of misconduct might not be documented in the literature. ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); leading/trailing whitespace; a length of 1166 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of lette…"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "1. Based on your experience developing, reviewing, and/or evaluating clinical trial protocols and statistical analysis plans, can you tell us about any untrustworthy behaviors (i.e. questionable research practices and/or types of misconduct) that you or a colleague have encountered? Please elaborate on what and how you identified the untrustworthy behavior(s). ",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \"Some observed incomplete or questionable research practices are listed below. They tend to fall in three domains: statistics, clinical pharmacology, and regulatory. The team responsible for the research proposal or protocol may not have depth on the bench…"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "1. Based on your experience developing, reviewing, and/or evaluating clinical trial protocols and statistical analysis plans, can you tell us about any untrustworthy behaviors (i.e. questionable research practices and/or types of misconduct) that you or a colleague have encountered? Please elaborate on what and how you identified the untrustworthy behavior(s). ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\"); leading/trailing whitespace; a length of 363 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of l…"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "1. Based on your experience developing, reviewing, and/or evaluating clinical trial protocols and statistical analysis plans, can you tell us about any untrustworthy behaviors (i.e. questionable research practices and/or types of misconduct) that you or a colleague have encountered? Please elaborate on what and how you identified the untrustworthy behavior(s). ",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 679 characters, 100% distinct, 62% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "2. Based on your experience evaluating clinical trial protocols and statistical analysis plans, could you tell us of any untrustworthy behaviors that you actively search for during your protocol and SAP evaluations, even if you have not encountered it yet? Why do you expect those QRPs or types of misconduct, and what tools, guidelines, or checklists do you use for potential detection? ",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"Based on my experience, I use Funder DAC best practices to assess study proposals for informativeness and integrity: Informativeness Profile RISK INDEX AND BEST PRACTICES FOR INFORMATIVENESS 1. Prioritize disease burden and epidemiology as criteria for st…"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "2. Based on your experience evaluating clinical trial protocols and statistical analysis plans, could you tell us of any untrustworthy behaviors that you actively search for during your protocol and SAP evaluations, even if you have not encountered it yet? Why do you expect those QRPs or types of misconduct, and what tools, guidelines, or checklists do you use for potential detection? ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); leading/trailing whitespace; a length of 388 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letter…"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "2. Based on your experience evaluating clinical trial protocols and statistical analysis plans, could you tell us of any untrustworthy behaviors that you actively search for during your protocol and SAP evaluations, even if you have not encountered it yet? Why do you expect those QRPs or types of misconduct, and what tools, guidelines, or checklists do you use for potential detection? ",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 331 characters, 100% distinct, 67% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "3. During a protocol and analysis plan review, how would you assess trustworthiness if you had unlimited access to review tools and time. What items of a protocol and/or statistical analysis plan would you prioritize for checking, and why? Please describe your approach: ",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"During a protocol and analysis plan review, how would you assess trustworthiness if you had unlimited access to review tools and time.: 1. I would first begin by checking that the protocol defined objectives, endpoints and analysis are aligned with the SA…"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "3. During a protocol and analysis plan review, how would you assess trustworthiness if you had unlimited access to review tools and time. What items of a protocol and/or statistical analysis plan would you prioritize for checking, and why? Please describe your approach: ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\", \":\"); leading/trailing whitespace; a length of 271 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names…"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "3. During a protocol and analysis plan review, how would you assess trustworthiness if you had unlimited access to review tools and time. What items of a protocol and/or statistical analysis plan would you prioritize for checking, and why? Please describe your approach: ",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 450 characters, 100% distinct, 55% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "4. Now we would like to invite you to think out-of-the-box. Here https://crsuzh.pages.uzh.ch/inspect/Resources/catalogue.html you can find the catalogue of questionable research practices and types of misconduct that we documented in our rapid review. Based on your extensive experience working with clinical trial protocols, is there any untrustworthy behavior missing in the catalogue that has not been mentioned in your previous answers? If yes, please let us know about it and how you encountered or detected it. ",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"The link shared i.e https://crsuzh.pages.uzh.ch/inspect/Resources/catalogue.html is not accessible. I have attempted a few times without success. Without it, I am unable to proceed with this question. I will keep trying to see what is contained. \", \"Even …"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "4. Now we would like to invite you to think out-of-the-box. Here https://crsuzh.pages.uzh.ch/inspect/Resources/catalogue.html you can find the catalogue of questionable research practices and types of misconduct that we documented in our rapid review. Based on your extensive experience working with clinical trial protocols, is there any untrustworthy behavior missing in the catalogue that has not been mentioned in your previous answers? If yes, please let us know about it and how you encountered or detected it. ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\", \"?\"); leading/trailing whitespace; a length of 517 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names…"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "4. Now we would like to invite you to think out-of-the-box. Here https://crsuzh.pages.uzh.ch/inspect/Resources/catalogue.html you can find the catalogue of questionable research practices and types of misconduct that we documented in our rapid review. Based on your extensive experience working with clinical trial protocols, is there any untrustworthy behavior missing in the catalogue that has not been mentioned in your previous answers? If yes, please let us know about it and how you encountered or detected it. ",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 117 characters, 100% distinct, 47% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "In which country are you located?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "How many years of experience do you have in evaluating clinical trial proposals and analysis plans?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 99 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Survey_raw_data_anonymized.csv",
+     "column": "What is your job title (e.g., biostatistician, project manager)? ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); leading/trailing whitespace; a length of 65 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "4. Name of QRP that is mentioned/documented?\nAdd one row per QRP",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Selective reporting/selective reporting; ethical misconduct/Ethical misconduct; P-hacking/p-hacking; Duplicate Publication/Duplicate publication; Data falsification/data falsification; Fabrication/fabrication; Fraud/fraud; Outcome reporting bias/outcome reporting …"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "4. Name of QRP that is mentioned/documented?\nAdd one row per QRP",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Duplication \", \"Ethical Misdemeanors \", \"Conflict of interest \""
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "4. Name of QRP that is mentioned/documented?\nAdd one row per QRP",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\"); 1 control character (tab/newline). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "5. Is the QRP described in the text?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "5.a. Description of QRP that is mentioned/documented\nAdd one row per QRP description",
+     "label": "Whitespace",
+     "detail": "14 values with leading/trailing whitespace: \"Abstracts are used to guide readers to seek more information about the trials or even used to aid in readers’ decisionmaking, especially when the full reports cannot be accessed (55). However, despite being the most-read section in publications, abstract…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "5.a. Description of QRP that is mentioned/documented\nAdd one row per QRP description",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); 1 control character (tab/newline); a length of 84 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of l…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "6. Can it be inferred or is it explicitly stated during what stage of the clinical trial the QRP occurred?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 106 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "6.a. At what stage(s) did the QRP(s) happen?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7. Is(are) there any mention(s) of detectability of the QRP?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7.a. How could the QRP be detected?",
+     "label": "Whitespace",
+     "detail": "11 values with leading/trailing whitespace: \"We compared sources (e.g., journal articles, clinical study reports (CSRs)) of trials. Briefly, we searched for public and non-public sources (see definitions in Table 1) and requested additional non-public sources (e.g., CSRs that they had not been disc…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7.a. How could the QRP be detected?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7.b. Could the QRP be detected (in the same way as described in the previous question) in the planning stage of a clinical trial (e.g., in protocol and/ SAP)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\"); a length of 158 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7.c. Are there any mentions of checklists or tools (existing, in development, or suggested for development) that can be used for the detection of the QRP?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 154 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7.c.I. What checklists or tools are mentioned?\nAdd one row per mentioned tool",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"A checklist named REAPPRAISED (Research governance, Ethics, Authorship, Productivity, Plagiarism, Research conduct, Analyses and methods, Image manipulation, Statistics and data, Errors, and Data duplication and reporting) \", \"Pre-SPEC framework: We now o…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7.c.I. What checklists or tools are mentioned?\nAdd one row per mentioned tool",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); 1 control character (tab/newline); a length of 77 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of l…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7.c.I.i. What is(are) the reference(s) to the mentioned checklist or tool?",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"not in text \", \" Wager L. Suspected fabricated data in a published manuscript. Committee on Publication Ethics (COPE); 2013. Available at: https://publicationethics. org/node/34626.\""
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7.c.I.i. What is(are) the reference(s) to the mentioned checklist or tool?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 74 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "7.c.II. Can this tool also be used for detection in protocols and/or SAPs?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\", \"?\"); a length of 74 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "8. Additional comments",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"General QRP description for all what they assessed is \"\"when researchers deviate from their registered plans without disclosure.\"\" Rachel: \"\"!!! A subset of articles contained information on parameters potentially related to the proportion of outcome disc…"
+    },
+    {
+     "file": "Data_Extraction_export.csv",
+     "column": "8. Additional comments",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 150 characters, 100% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "2. What survey question is being extracted?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "3. Are there any QRPs or types of misconduct that are not documented in the rapid review catalog?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 97 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "3.1. What is the name of the QRP or type of misconduct? - Use one row per QRP or type of misconduct.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 100 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "3.2. What is the definition given to the QRP or type of misconduct?",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"6. Experiments are done without consulting a STATISTICIAN. After collecting the data we generally go to the statisticians. \", \"Potentially corrupt practices during vendor selection. Most organizations have SOPs for contracting which require soliciting of …"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "3.2. What is the definition given to the QRP or type of misconduct?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "3.2. What is the definition given to the QRP or type of misconduct?",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 210 characters, 100% distinct, 44% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "4. Are there any mentions of tools, methods or checklists for detection?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "4.1. What is the tool, method, or checklist name? - Use one row per tool, method, or checklist.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 95 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "4.2. What is the reference to the tool, method, or checklist?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "5. Is there any feedback to the rapid review catalog?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "5.1. Which QRP or type of misconduct is receiving feedback? - Use one row per QRP or type of misconduct.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 104 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "5.2. What is the feedback?",
+     "label": "Whitespace",
+     "detail": "7 values with leading/trailing whitespace: \" the appropriatenes, completeness and thoughtfulness of SAPs; a high fraction of proposals would like reviewers to accept post-hoc development of such plans which is of course unacceptable.\", \"Requesting a specific analysis solely because it appeared in a…"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "5.2. What is the feedback?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "5.2. What is the feedback?",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 214 characters, 97% distinct, 34% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "6. Is there any text within the provided answer by the expert that requires anonymization?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 90 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "7. Additional comments",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"They explain what items they prioritise for checkig: 1. Although SAP is not my area of expertise. I do look for justification of the sample size (especially in context to the phase of the study), Stopping rules and if Interim analysis is planned. 2. For p…"
+    },
+    {
+     "file": "Expert_consultation_extracted.csv",
+     "column": "7. Additional comments",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 245 characters, 97% distinct, 49% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data.zip/data/raw/data_extraction_sources.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 62 characters, 99% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data.zip/data/raw/data_extraction_sources.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 173 values are missing."
+    },
+    {
+     "file": "data.zip/data/raw/data_extraction_sources.csv",
+     "column": "abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 173 values are missing."
+    },
+    {
+     "file": "data.zip/data/raw/data_extraction_sources.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 173 values are missing."
+    },
+    {
+     "file": "methods_tools_raw.csv",
+     "column": "method_or_tool",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"We compared sources (e.g., journal articles, clinical study reports (CSRs)) of trials. Briefly, we searched for public and non-public sources (see definitions in Table 1) and requested additional non-public sources (e.g., CSRs that they had not been disclo…"
+    },
+    {
+     "file": "rapid_review_PubMed_20260224.csv",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A Prototype Scintillator Real-Time Beam Monitor for Ultra-high Dose Rate Radiotherapy/A prototype scintillator real-time beam monitor for ultra-high dose rate radiotherapy"
+    },
+    {
+     "file": "rapid_review_PubMed_20260224.csv",
+     "column": "Authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 56 characters, 98% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rapid_review_PubMed_20260224.csv",
+     "column": "First Author",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: De Vecchis R/DE Vecchis R"
+    },
+    {
+     "file": "rapid_review_PubMed_20260224.csv",
+     "column": "Journal/Book",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "QRP_dictionary_20260508_coded.csv",
+     "column": "qrp",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Duplicate Publication/Duplicate publication; Data fabrication/data fabrication; Data falsification/data falsification; Data falsification / fabrication/data falsification / fabrication; Data manipulation/data manipulation; Duplication of publication/duplication of…"
+    },
+    {
+     "file": "QRP_dictionary_20260508_coded.csv",
+     "column": "qrp_description",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"However they describe \"\"Conflicts of interest are often defined as “a set of circumstances that creates a risk that professional judgment or actions regarding a primary interest will be unduly influenced by a secondary interest.”6 The primary interest of …"
+    },
+    {
+     "file": "validation_set_decisions.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 70 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "validation_set_decisions.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 177 values are missing."
+    },
+    {
+     "file": "validation_set_decisions.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1926 characters, 100% distinct, 65% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "tools_review.csv",
+     "column": "Tool",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Clinical trial techniques in which pre-specified interests influence how an RCT is designed and reported \""
+    },
+    {
+     "file": "tools_review.csv",
+     "column": "Ready for apply?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tools_classified.csv",
+     "column": "Tool",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Clinical trial techniques in which pre-specified interests influence how an RCT is designed and reported \""
+    },
+    {
+     "file": "tools_experts.csv",
+     "column": "Usage for Early-stage prerequisites",
+     "label": "Empty column",
+     "detail": "Column is empty: all 35 values are missing."
+    },
+    {
+     "file": "tools_experts.csv",
+     "column": "Ready for apply?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "tools_experts.csv",
+     "column": "Software implementations",
+     "label": "Empty column",
+     "detail": "Column is empty: all 35 values are missing."
+    },
+    {
+     "file": "tools_experts.csv",
+     "column": "Comments",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"A2 perhaps, REVISIT RH: from my QRP/misconduct review, we might drop this QRP... it could instead go towards \"\"Inadequate handling of multiplicity\"\", not? \""
+    },
+    {
+     "file": "Expert_consultation_feedback.csv",
+     "column": "5.1. Which QRP or type of misconduct is receiving feedback? - Use one row per QRP or type of misconduct.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 104 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Expert_consultation_feedback.csv",
+     "column": "5.2. What is the feedback?",
+     "label": "Whitespace",
+     "detail": "7 values with leading/trailing whitespace: \"Manipulation of screening processes to enrol individuals who would not otherwise meet study entry criteria. In conversation with site staff I learned that where disease state fluctuates or symptoms are subjective, patients may be coached on the appropriat…"
+    },
+    {
+     "file": "Expert_consultation_feedback.csv",
+     "column": "5.2. What is the feedback?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Expert_consultation_feedback.csv",
+     "column": "5.2. What is the feedback?",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 214 characters, 97% distinct, 34% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Expert_priorities.csv",
+     "column": "Extracted text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 102 characters, 90% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Expert_priorities.csv",
+     "column": "Priorities",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Trial setting/Trial Setting"
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Definition",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Inappropriate use of multiple statistical comparisons, analyses, outcomes, treatment groups, or interim analyses without prespecification and controlling. This increases the risk of false-positive findings. \", \"Absence, incompletness or ambiguity of repor…"
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Item number",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Item_number\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Item number",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Item_number\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Comments",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"I wonder whether outcomes also would play a role here, as the way the sample size is calculated depends on the primary outcome (and hence the design of the trial) \", \"In studies with interim analyses that aim to recalculate the sample size based on the in…"
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Comments",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 165 characters, 88% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Comments early phase",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"If trials are designed using large non-inferiority margins, large alpha, low beta, or using effect sizes that are not appropiate or problematic (this last comes froma whole review on nutrition trials, in which they often times expect such small effect size…"
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Comments early phase",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 128 characters, 94% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Comments review",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"I think that should be \"\"copy-paste\"\" from the above \", \"Why not those on the author list of the SAP? ARM: The protocol includes a comprenhensive list of authors and collaborators. On the other hand, the SAP only has the responsible statisticians (usually…"
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Comments review",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 201 characters, 100% distinct, 49% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Map_after_review_only.csv",
+     "column": "Comments second-review Rachel",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"You mean because of the \"\"without financial interest\"\" in the definition. the sponsor could also just care to \"\"look good\"\". \", \"Insteresting idea in orange. that would then however be sth to detect in conduct, and not at design stage. \""
+    },
+    {
+     "file": "screening_validation_consensus.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1928 characters, 100% distinct, 69% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "screening_validation_consensus.csv",
+     "column": "Consensus notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Include/include"
+    },
+    {
+     "file": "screening_validation_20260227.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1926 characters, 100% distinct, 65% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "screening_validation_20260227.csv",
+     "column": "notes_pd",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"The quality of the evidence was moderate to low, mainly due to risk of bias (incomplete outcome data and selective reporting) and imprecision of results, particularly where few individuals experienced adverse events. \", \"This work has focused on the patte…"
+    },
+    {
+     "file": "screening_validation_20260227.csv",
+     "column": "notes_pd",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 170 characters, 100% distinct, 18% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "screening_validation_20260227.csv",
+     "column": "notes_rh",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"unsure whether we are interested in this - maybe though. \""
+    },
+    {
+     "file": "catalog_rapid_review.csv",
+     "column": "Definition",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Inappropriate use of multiple statistical comparisons, analyses, outcomes, treatment groups, or interim analyses without prespecification and controlling. This increases the risk of false-positive findings. \", \"Absence, incompletness or ambiguity of repor…"
+    },
+    {
+     "file": "expert_priorities.csv",
+     "column": "raw_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 102 characters, 90% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "setup_map.csv",
+     "column": "Detectable in planning phase?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "setup_map.csv",
+     "column": "Question",
+     "label": "Empty column",
+     "detail": "Column is empty: all 415 values are missing."
+    },
+    {
+     "file": "setup_map.csv",
+     "column": "Comments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 415 values are missing."
+    },
+    {
+     "file": "setup_map.csv",
+     "column": "Tools for potential detection",
+     "label": "Empty column",
+     "detail": "Column is empty: all 415 values are missing."
+    },
+    {
+     "file": "setup_map.csv",
+     "column": "Comments - tools for potential detection",
+     "label": "Empty column",
+     "detail": "Column is empty: all 415 values are missing."
+    },
+    {
+     "file": "setup_map.csv",
+     "column": "Reviewer 1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 415 values are missing."
+    },
+    {
+     "file": "setup_map.csv",
+     "column": "Reviewer 2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 415 values are missing."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx",
+     "column": null,
+     "label": "Sources",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx",
+     "column": null,
+     "label": "Sources",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx",
+     "column": null,
+     "label": "Extraction",
+     "detail": "104 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx",
+     "column": null,
+     "label": "Extraction",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx",
+     "column": null,
+     "label": "Consensus",
+     "detail": "21 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx",
+     "column": null,
+     "label": "Consensus",
+     "detail": "11 fully empty rows inside the data range."
+    },
+    {
+     "file": "extraction_validation_consensus.xlsx",
+     "column": null,
+     "label": "Consensus",
+     "detail": "6 columns are empty or have a blank header."
     }
    ]
   }

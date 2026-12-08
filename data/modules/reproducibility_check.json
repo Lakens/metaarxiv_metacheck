@@ -17,6 +17,7 @@
   "9wgpy_v2",
   "aynh6_v2",
   "cz2tr_v1",
+  "d5hsu_v1",
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
@@ -2395,6 +2396,93 @@
     }
    ],
    "scripts": 23
+  },
+  {
+   "id": "d5hsu_v1",
+   "title": "Identifying questionable research practices during the planning phase of clinical trials: A rapid review and expert survey",
+   "url": "https://osf.io/preprints/metaarxiv/d5hsu_v1/",
+   "published": "2026-10-21T18:45:31.496913",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "README.qmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `mutate()`: ℹ In argument: `dims = map(file, function(f) file_dims(raw_dir, f))`. Caused by error in `map()`: ℹ In index: 1. Caused by error in `file()`: ! cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "initial_set_up.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'write.new' not found",
+     "missing_files": null
+    },
+    {
+     "file": "clinical_trials.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_memory(url, handle = handle) : Couldn't resolve host name [clinicaltrials.gov]: Could not resolve host: clinicaltrials.gov (http://conflicted.r-lib.org/)",
+     "missing_files": null
+    },
+    {
+     "file": "obtain_protocols.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error: package or namespace load failed for ‘ctrdata’ in dyn.load(file, DLLpath = DLLpath, ...): unable to load shared object '/rlib/jqr/libs/jqr.so': libjq.so.1: cannot open shared object file: No such file or directory",
+     "missing_files": null
+    },
+    {
+     "file": "Appendix.qmd",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(zip_url, zip_path, mode = \"wb\") : cannot open URL 'https://zenodo.org/records/23161967/files/data.zip?download=1'",
+     "missing_files": null
+    },
+    {
+     "file": "rapid_review_report.qmd",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(zip_url, zip_path, mode = \"wb\") : cannot open URL 'https://zenodo.org/records/23161967/files/data.zip?download=1'",
+     "missing_files": null
+    },
+    {
+     "file": "data_cleaning.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(zip_url, zip_path, mode = \"wb\") : cannot open URL 'https://zenodo.org/records/23161967/files/data.zip?download=1'",
+     "missing_files": null
+    },
+    {
+     "file": "data_processing.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(zip_url, zip_path, mode = \"wb\") : cannot open URL 'https://zenodo.org/records/23161967/files/data.zip?download=1'",
+     "missing_files": null
+    },
+    {
+     "file": "prismaflow.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(zip_url, zip_path, mode = \"wb\") : cannot open URL 'https://zenodo.org/records/23161967/files/data.zip?download=1'",
+     "missing_files": null
+    },
+    {
+     "file": "screening_validation.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in download.file(zip_url, zip_path, mode = \"wb\") : cannot open URL 'https://zenodo.org/records/23161967/files/data.zip?download=1'",
+     "missing_files": null
+    },
+    {
+     "file": "make_interactive.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": null
+    }
+   ],
+   "scripts": 11
   }
  ]
 }

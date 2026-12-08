@@ -17,6 +17,7 @@
   "9wgpy_v2",
   "aynh6_v2",
   "cz2tr_v1",
+  "d5hsu_v1",
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
@@ -619,6 +620,62 @@
      "reference": "Lu, C., Lu, C., Lange, R. T., Foerster, J., Clune, J., & Ha, D. (2024). The AI scientist: Towards fully automated open-ended scientific discovery. arXiv. https://arxiv.org/abs/2408.06292",
      "link": "https://pubpeer.com/publications/9A99D1F0CD7B0CED1A426283E94054",
      "note": "2 comments on PubPeer (by Gobiobotia meridionalis, Dasispermum capense)"
+    }
+   ]
+  },
+  {
+   "id": "d5hsu_v1",
+   "title": "Identifying questionable research practices during the planning phase of clinical trials: A rapid review and expert survey",
+   "url": "https://osf.io/preprints/metaarxiv/d5hsu_v1/",
+   "published": "2026-10-21T18:45:31.496913",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 9 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Carlisle JB. Data fabrication and other reasons for non-random sampling in 5087 randomised, controlled trials in anaesthetic and general medical journals. Anaesthesia. 2017;72(8):944-952. https://doi.org/10.1111/anae.13938.",
+     "link": "https://pubpeer.com/publications/847EE36346D76DB6F8C975CE45FDBB",
+     "note": "7 comments on PubPeer (by J. B. Carlisle, Unregistered Submission, S E McKinney, Jordan Anaya)"
+    },
+    {
+     "reference": "Aquarius R, van de Voort M, Boogaarts HD, Reesink PM, Wever KE. High prevalence of articles with image-related problems in animal studies of subarachnoid hemorrhage and low rates of cor- rection by publishers. PLoS Biol. 2025 Oct;23(10):e3003438. https://doi.org/10.1371/journal.pbio.3003438.",
+     "link": "https://pubpeer.com/publications/5FC5E3B940E528ACD753D7933912CA",
+     "note": "1 comment on PubPeer (by Matthias Wjst)"
+    },
+    {
+     "reference": "Ioannidis JPA, Greenland S, Hlatky MA, Khoury MJ, Macleod MR, Moher D, et al. Increasing value and reducing waste in research design, conduct, and analysis. Lancet. 2014;383(9912):166-175. https://doi.org/10.1016/S0140-6736(13)62227-8.",
+     "link": "https://pubpeer.com/publications/7D7521A6373CB7BBC94035FC5B83F4",
+     "note": "1 comment on PubPeer (by Clarissa F. D. Carneiro)"
+    },
+    {
+     "reference": "Hoffmann TC, Glasziou PP, Boutron I, Milne R, Perera R, Moher D, et al. Better reporting of interventions: template for intervention description and replication (TIDieR) checklist and guide. BMJ. 2014 Mar;348:g1687. https://doi.org/10.1136/bmj.g1687.",
+     "link": "https://pubpeer.com/publications/8E1047223E9E5CAD3738C488D794D6",
+     "note": "2 comments on PubPeer (by Polistes nimpha PMC: Paul Glasziou)"
+    },
+    {
+     "reference": "Mol BW, Lai S, Rahim A, Bordewijk EM, Wang R, van Eekelen R, et al. Checklist to assess Trustworthiness in RAndomised Controlled Trials (TRACT checklist): concept proposal and pilot. Res Integr Peer Rev. 2023 Jun;8(1):6. https://doi.org/10.1186/s41073-023-00130-8.",
+     "link": "https://pubpeer.com/publications/4AEAF1D2759A4467CF993C489E2426",
+     "note": "1 comment on PubPeer (by Trinomys setosus)"
+    },
+    {
+     "reference": "Anaya J.: The GRIMMER Test: A Method for Testing the Validity of Reported Measures of Vari- ability. PeerJ Preprints e2400v1. Available from: https://doi.org/10.7287/peerj.preprints.2400v1.",
+     "link": "https://pubpeer.com/publications/3FE66F26C8AC00FCD0871E8968D3A2",
+     "note": "1 comment on PubPeer (by Jordan Anaya)"
+    },
+    {
+     "reference": "Heathers JAJ, Anaya J, van der Zee T, Brown NJL.: Recovering Data from Summary Statistics: Sample Parameter Reconstruction via Iterative TEchniques (SPRITE). PeerJ Preprints e26968v1. Available from: https://doi.org/10.7287/peerj.preprints.26968v1.",
+     "link": "https://pubpeer.com/publications/26362E0E003F150DED8328CCCDD883",
+     "note": "1 comment on PubPeer (by Jordan Anaya)"
+    },
+    {
+     "reference": "Etrusco A, Agrifoglio V, Chiantera V, D'Amato A, Russo G, Golia D'Augè T, et al. RETRACTED: The use of oral nomegestrol acetate/estradiol in rapid and random start preparation of endometrium before office hysteroscopic polypectomies: a multicenter, prospective, randomized controlled trial. Eur J Obstet Gynecol Reprod Biol. 2024 Aug;299:213-218. https://doi.org/10.1016/j.ejogrb.2024.06.019.",
+     "link": "https://pubpeer.com/publications/AC4C2A8B3B3DC6216079C843ABA4B2",
+     "note": "3 comments on PubPeer (by Ben W.J. Mol, Maarten van Kampen)"
+    },
+    {
+     "reference": "de Viron S, Trotta L, Schumacher H, Lomp H, Höppner S, Young S, et al. Detection of fraud in a clinical trial using unsupervised statistical monitoring. Ther Innov Regul Sci. 2022 Jan;56(1):130- 136. https://doi.org/10.1007/s43441-021-00341-5.",
+     "link": "https://pubpeer.com/publications/6B84E3F50058D1AA94A99A925DAFA9",
+     "note": "2 comments on PubPeer (by Sylviane de Viron, Atheropla decaspila)"
     }
    ]
   }

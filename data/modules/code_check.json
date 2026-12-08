@@ -17,6 +17,7 @@
   "9wgpy_v2",
   "aynh6_v2",
   "cz2tr_v1",
+  "d5hsu_v1",
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
@@ -227,6 +228,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 R, 22 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 8 repositories, so the checks did not see all their files: conceptual/position (could not be listed: invalid or inaccessible GitHub repository); n/a (could not be listed: invalid or inaccessible GitHub repository); benchmark/evaluation (could not be listed: invalid or inaccessible GitHub repository); policy/guidance (could not be listed: invalid or inaccessible GitHub repository); grey/news (could not be listed: invalid or inaccessible GitHub repository); simulation/modelling (could not be listed: invalid or inaccessible GitHub repository); AI/NLP (could not be listed: invalid or inaccessible GitHub repository); ketamine/neuroimagi (could not be listed: invalid or inaccessible GitHub repository).\n-  6 code files (build_s5.py, kappa.py, make_second_reviewer_packet.py, make_supplement_v2.py, round3_dedup.py, tex_post_supp.py) had no comments.\n-  Libraries/imports were loaded in multiple places in build_literature_db_v2.py, build_s5.py, integrate_revision1.py, make_tables.py, phase2_reconcile.py, qa_checks.py, round3_dedup.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "d5hsu_v1",
+   "title": "Identifying questionable research practices during the planning phase of clinical trials: A rapid review and expert survey",
+   "url": "https://osf.io/preprints/metaarxiv/d5hsu_v1/",
+   "published": "2026-10-21T18:45:31.496913",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 10 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 2 repositories, so the checks did not see all their files: https://osf.io/6jxdz (could not be listed: private); gitlab.uzh.ch/crsuzh (could not be listed: invalid or inaccessible GitLab repository).\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]
