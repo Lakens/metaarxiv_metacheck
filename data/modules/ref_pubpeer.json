@@ -22,6 +22,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
   "nzyx4_v1",
@@ -554,6 +555,27 @@
      "reference": "Rowley, J., Johnson, F., Sbaffi, L., Frass, W., & Devine, E. (2017). Academics' behaviors and attitudes towards open access publishing in scholarly journals. Journal of the Association for Information Science and Technology, 68(5), 1201-1211. https://doi.org/10.1002/asi.23710",
      "link": "https://pubpeer.com/publications/0C5932A0A1E9D416D5C97251689E45",
      "note": "3 comments on PubPeer (by Speocropia randa, Cynometra portoricensis, Sida martiana)"
+    }
+   ]
+  },
+  {
+   "id": "jz6tv_v1",
+   "title": "“Choosing the right test begins with the right questions”: An interactive decision tree for statistical analysis",
+   "url": "https://osf.io/preprints/metaarxiv/jz6tv_v1/",
+   "published": "2026-10-27T20:11:31.676994",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Nuijten, M. B., Hartgerink, C. H. J., van Assen, M. A. L. M., Epskamp, S., & Wicherts, J. M. (2016). The prevalence of statistical reporting errors in psychology (1985-2013). Behavior Research Methods, 48(4), 1205-1226. https://doi.org/10.3758/s13428-015-0664-2",
+     "link": "https://pubpeer.com/publications/2B9320F0BCF7929F575AA29450599F",
+     "note": "31 comments on PubPeer (by Peer 1, Thomas Schmidt, Michèle B. Nuijten, Chris H. J. Hartgerink, Nicholas J. L. Brown, Unregistered Submission, Peer 7, Peer 8, Peer 9, Peer 10)"
+    },
+    {
+     "reference": "Schubert, A.-L., Steinhilber, M., Kang, H., & Quintana, D. S. (2025). Improving statistical reporting in psychology. Communications Psychology, 3(1), 156. https://doi.org/10.1038/s44271-025-00356-w",
+     "link": "https://pubpeer.com/publications/3B2755D29CC232287A17C526A5363A",
+     "note": "1 comment on PubPeer (by Guillaume A. Rousselet)"
     }
    ]
   }

@@ -22,6 +22,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
   "nzyx4_v1",
@@ -170,6 +171,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 15 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 24 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "jz6tv_v1",
+   "title": "“Choosing the right test begins with the right questions”: An interactive decision tree for statistical analysis",
+   "url": "https://osf.io/preprints/metaarxiv/jz6tv_v1/",
+   "published": "2026-10-27T20:11:31.676994",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 341 files in 2 repositories. The paper cites https://doi.org/10.5281/zenodo.23666850 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 8 README files and 0 repositories without READMEs.\n-  We found 1 archive file.\n-  We could not classify 2 files.\n-  We found 2 file naming problems to fix.",
    "findings": []
   }
  ]

@@ -22,6 +22,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
   "nzyx4_v1",
@@ -1543,6 +1544,30 @@
     }
    ],
    "scripts": 50
+  },
+  {
+   "id": "jz6tv_v1",
+   "title": "“Choosing the right test begins with the right questions”: An interactive decision tree for statistical analysis",
+   "url": "https://osf.io/preprints/metaarxiv/jz6tv_v1/",
+   "published": "2026-10-27T20:11:31.676994",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "decision-tree-analyses.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "index.R",
+     "outcome": "errored",
+     "reason": "from_report",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
   }
  ]
 }

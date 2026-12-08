@@ -22,6 +22,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
   "nzyx4_v1",
@@ -21009,6 +21010,101 @@
      "column": null,
      "label": "Basic characteristics",
      "detail": "2 fully empty rows inside the data range."
+    }
+   ]
+  },
+  {
+   "id": "jz6tv_v1",
+   "title": "“Choosing the right test begins with the right questions”: An interactive decision tree for statistical analysis",
+   "url": "https://osf.io/preprints/metaarxiv/jz6tv_v1/",
+   "published": "2026-10-27T20:11:31.676994",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 400 files: 226 data, 30 code, 28 documentation, 114 materials, 2 unknown.\n-  We found 226 tabular data files and extracted 1046 columns from 226 of them.\n-  We grouped the files into 1 study group (ex1), plus 10 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 1046 columns; 14 columns have at least one potential issue (8 columns with no observed values (entirely empty); 4 columns with leading/trailing whitespace; 2 columns with inconsistent category casing). We detected demographic columns for Age, Gender.",
+   "findings": [
+    {
+     "file": "docs/assumptions-review-table_revised.csv",
+     "column": "short_assumption",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Moderator and Study Label can be added. \", \"Select fixed/random effects, moderator analyses, and publication-bias checks in the model options. \""
+    },
+    {
+     "file": "docs/assumptions-review-table_revised.csv",
+     "column": "current_detail",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Variables should share enough common information for dimension reduction or latent structure to be meaningful. The dependent variables should be moderately correlated (typically between 0.3 and 0.8). Very weak correlations suggest little shared structure.…"
+    },
+    {
+     "file": "docs/assumptions-review-table_revised.csv",
+     "column": "review_status",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: OK/Ok"
+    },
+    {
+     "file": "docs/assumptions-review-table_revised.csv",
+     "column": "proposed_revision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 243 values are missing."
+    },
+    {
+     "file": "docs/assumptions-review-table_revised.csv",
+     "column": "how_to_check",
+     "label": "Empty column",
+     "detail": "Column is empty: all 243 values are missing."
+    },
+    {
+     "file": "docs/assumptions-review-table_revised.csv",
+     "column": "what_to_report",
+     "label": "Empty column",
+     "detail": "Column is empty: all 243 values are missing."
+    },
+    {
+     "file": "docs/assumptions-review-table_revised.csv",
+     "column": "review_notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 243 values are missing."
+    },
+    {
+     "file": "decision-tree-main.zip/funid-fac-psy-decision-tree-main/docs/assumptions-review-table_revised.csv",
+     "column": "short_assumption",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Moderator and Study Label can be added. \", \"Select fixed/random effects, moderator analyses, and publication-bias checks in the model options. \""
+    },
+    {
+     "file": "decision-tree-main.zip/funid-fac-psy-decision-tree-main/docs/assumptions-review-table_revised.csv",
+     "column": "current_detail",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Variables should share enough common information for dimension reduction or latent structure to be meaningful. The dependent variables should be moderately correlated (typically between 0.3 and 0.8). Very weak correlations suggest little shared structure.…"
+    },
+    {
+     "file": "decision-tree-main.zip/funid-fac-psy-decision-tree-main/docs/assumptions-review-table_revised.csv",
+     "column": "review_status",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: OK/Ok"
+    },
+    {
+     "file": "decision-tree-main.zip/funid-fac-psy-decision-tree-main/docs/assumptions-review-table_revised.csv",
+     "column": "proposed_revision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 243 values are missing."
+    },
+    {
+     "file": "decision-tree-main.zip/funid-fac-psy-decision-tree-main/docs/assumptions-review-table_revised.csv",
+     "column": "how_to_check",
+     "label": "Empty column",
+     "detail": "Column is empty: all 243 values are missing."
+    },
+    {
+     "file": "decision-tree-main.zip/funid-fac-psy-decision-tree-main/docs/assumptions-review-table_revised.csv",
+     "column": "what_to_report",
+     "label": "Empty column",
+     "detail": "Column is empty: all 243 values are missing."
+    },
+    {
+     "file": "decision-tree-main.zip/funid-fac-psy-decision-tree-main/docs/assumptions-review-table_revised.csv",
+     "column": "review_notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 243 values are missing."
     }
    ]
   }
