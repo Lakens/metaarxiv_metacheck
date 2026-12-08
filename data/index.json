@@ -1528,6 +1528,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "z5v2s_v5",
+   "base_id": "z5v2s",
+   "version": 5,
+   "title": "The international component of the Unified State Register of Scholarly Publication Channels: new questions yet to be answered",
+   "authors": [
+    "Denis Kosyakov",
+    "Dmitry Kochetkov"
+   ],
+   "published": "2026-10-21T18:47:37.027204",
+   "url": "https://osf.io/preprints/metaarxiv/z5v2s_v5/",
+   "checked": "2026-12-08T16:24:47+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
