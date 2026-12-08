@@ -33,6 +33,7 @@
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
+  "njb39_v1",
   "nzyx4_v1",
   "pguh7_v1",
   "ps6vq_v1",
@@ -239,6 +240,22 @@
     {
      "sentence": "Locator: Abstract; Section 4.2, Tables 4 and 5 Source quote: \"Comparing the review scores of the same ideas before and after execution, the scores of the LLM-generated ideas decrease significantly more than expert-written ideas on all evaluation metrics (novelty, excitement, effectiveness, and overall; p < 0.05)\" C0238 • 8.3 Benefits • Hao2026 • SUPPORTED Claim: A bibliometric study of 41.3 million papers associated AI adoption with 3.02 times more papers and 4.84 times more citations per scientist, and with a 4.63% shrinkage in the volume of topics studied; most of its data predate LLMs (Hao2026).",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "njb39_v1",
+   "title": "Credit sharing reorders researchers more than self-citation handling: A note on the 2026 Stanford/Elsevier science-wide author databases",
+   "url": "https://osf.io/preprints/metaarxiv/njb39_v1/",
+   "published": "2026-10-15T19:35:15.754769",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 2 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "The ratio D(equal credit)/D(list rule) ranges from 3.0 in Mathematics & Statistics to 66 in Clinical Medicine, and both measures differ significantly under both credit rules in all five fields (Holm-corrected p ≤ 0.025).",
+     "mark": "p ≤ 0.025",
      "note": "imprecise"
     }
    ]

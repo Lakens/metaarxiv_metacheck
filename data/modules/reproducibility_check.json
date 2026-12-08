@@ -33,6 +33,7 @@
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
+  "njb39_v1",
   "nzyx4_v1",
   "pguh7_v1",
   "ps6vq_v1",
@@ -2592,6 +2593,51 @@
     }
    ],
    "scripts": 11
+  },
+  {
+   "id": "njb39_v1",
+   "title": "Credit sharing reorders researchers more than self-citation handling: A note on the 2026 Stanford/Elsevier science-wide author databases",
+   "url": "https://osf.io/preprints/metaarxiv/njb39_v1/",
+   "published": "2026-10-15T19:35:15.754769",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "addendum_top100k_global.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "ValueError: not enough values to unpack (expected 3, got 0)",
+     "missing_files": null
+    },
+    {
+     "file": "analyse_selfcite_2026-11.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "draw_sample_2026-11.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "make_note_figures.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "ValueError: not enough values to unpack (expected 3, got 0)",
+     "missing_files": null
+    },
+    {
+     "file": "demonstration.ipynb",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "requests.exceptions.ConnectionError: HTTPSConnectionPool(host='api.openalex.org', port=443): Max retries exceeded with url: /works?filter=topics.id%3AT11250%2Chas_orcid%3Atrue&sample=500&seed=20260522&select=id%2Cauthorships&per_page=100 (Caused by NameResolutionError(\"HTTPSConnection(host='api.ope…",
+     "missing_files": null
+    }
+   ],
+   "scripts": 18
   }
  ]
 }

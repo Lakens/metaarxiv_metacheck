@@ -33,6 +33,7 @@
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
+  "njb39_v1",
   "nzyx4_v1",
   "pguh7_v1",
   "ps6vq_v1",
@@ -728,6 +729,22 @@
      "reference": "Boutron I, Ravaud P. Misrepresentation and distortion of research in biomedical literature. Proc Natl Acad Sci U S A 2018;115:2613-9. https://doi.org/10.1073/pnas.1710755115.",
      "link": "https://pubpeer.com/publications/2384A1434ADA16622CCA4CF7D751CE",
      "note": "1 comment on PubPeer (by Wytske M. Hepkema)"
+    }
+   ]
+  },
+  {
+   "id": "njb39_v1",
+   "title": "Credit sharing reorders researchers more than self-citation handling: A note on the 2026 Stanford/Elsevier science-wide author databases",
+   "url": "https://osf.io/preprints/metaarxiv/njb39_v1/",
+   "published": "2026-10-15T19:35:15.754769",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Ioannidis, J.P.A., Baas, J., Klavans, R. and Boyack, K.W. (2019). A standardized citation metrics author database annotated for scientific field. PLOS Biology, 17 (8), e3000384, DOI.",
+     "link": "https://pubpeer.com/publications/ABEBF7367F0AD87288AA7CED97A303",
+     "note": "3 comments on PubPeer (by M.V. Simkin, Caladium bicolor)"
     }
    ]
   }

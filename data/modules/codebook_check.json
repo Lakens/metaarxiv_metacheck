@@ -33,6 +33,7 @@
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
+  "njb39_v1",
   "nzyx4_v1",
   "pguh7_v1",
   "ps6vq_v1",
@@ -263,6 +264,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 324 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "njb39_v1",
+   "title": "Credit sharing reorders researchers more than self-citation handling: A note on the 2026 Stanford/Elsevier science-wide author databases",
+   "url": "https://osf.io/preprints/metaarxiv/njb39_v1/",
+   "published": "2026-10-15T19:35:15.754769",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 5 variable definitions from codebook/README files.\n-  0 of 46 data columns (0%) are documented in a codebook; 46 are not.\n-  A codebook was found and parsed (5 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents `Paper-level total citations`, `Paper-level raw *h*-index`, `Author-level weighted citations (per scheme)` while the data has `field_code`, `group_code`, `n`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
    "findings": []
   }
  ]

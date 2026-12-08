@@ -33,6 +33,7 @@
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
+  "njb39_v1",
   "nzyx4_v1",
   "pguh7_v1",
   "ps6vq_v1",
@@ -193,6 +194,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "njb39_v1",
+   "title": "Credit sharing reorders researchers more than self-citation handling: A note on the 2026 Stanford/Elsevier science-wide author databases",
+   "url": "https://osf.io/preprints/metaarxiv/njb39_v1/",
+   "published": "2026-10-15T19:35:15.754769",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
