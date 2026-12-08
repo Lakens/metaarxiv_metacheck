@@ -20,6 +20,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "gqdcb_v1",
   "knjea_v2",
   "nzyx4_v1",
   "ps6vq_v1",
@@ -144,6 +145,22 @@
     {
      "sentence": "Higher probability of publication priority on SDG target 3.3 was found in pharmaceutical journals with editors-in-chief from low-and middle-income countries (PR = 1.44; 95% CI: 1.05, 1.99). This trend was also observed in journals established between 1991-2010 (PR = 1.58; 95% CI: 1.10, 2.27) and from 2011 onwards (PR = 1.68; 95% CI: 1.16, 2.43) in comparison to those established in 1990 or earlier. No association was observed between the outcome and gender of editors-in-chief, editorial board gender ratio, journal edition, journal impact factor quartile, publishing model, and continent (p > 0.05) (Table",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "gqdcb_v1",
+   "title": "Predicting study reproducibility with a metric of information compression - a pre-registered test in biomedical experiments",
+   "url": "https://osf.io/preprints/metaarxiv/gqdcb_v1/",
+   "published": "2026-11-02T19:59:49.404090",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 4 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "In particular, parameters in equation 4 were estimated by fitting the model: where e indicates each effect object of replication, l is the replicating lab, the subscripts o and r indicate original and replication, √ n oe is the original result's statistical power (measured as the square root of the original study's sample size, n o ) for effect e, P oe is a dummy variable indicating the statistical significance P < 0.01 reported in the original study for effect e, m are dummy variables for each methodology group (EPM, MTT or PCR), α is an intercept, and the other parameters are described in the text.",
+     "mark": "P < 0.01",
      "note": "imprecise"
     }
    ]
