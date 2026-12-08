@@ -13,6 +13,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "9wgpy_v2",
+  "aynh6_v2",
   "cz2tr_v1",
   "deg87_v1",
   "dntmq_v1",
@@ -526,6 +527,32 @@
      "reference": "Moher D, Galipeau J, Alam S, et al. Core competencies for scientific editors of biomedical journals: consensus statement. BMC Med. 2017;15(1):167 https://doi.org/10.1186/s12916-017-0927-0",
      "link": "https://pubpeer.com/publications/49AE23AF7ABF995A4AF46FF58605CD",
      "note": "2 comments on PubPeer (by Barybela chionostigma PMC: Valerie Matarese)"
+    }
+   ]
+  },
+  {
+   "id": "aynh6_v2",
+   "title": "Variation in popularity among scientific journals: The Journal Popularity Score (JPS)",
+   "url": "https://osf.io/preprints/metaarxiv/aynh6_v2/",
+   "published": "2026-11-02T19:56:26.981835",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "D'Souza, B., Kulkarni, S., & Cerejo, C. (2018). Authors' perspectives on academic publishing: Initial observations from a large-scale global survey. Science Editing, 5(1), 39-43. https://doi.org/10.6087/kcse.116",
+     "link": "https://pubpeer.com/publications/C2E2555B159FC1FABB3E55C7224918",
+     "note": "1 comment on PubPeer (by Xanthorhoe pederi)"
+    },
+    {
+     "reference": "Nishikawa-Pacher, A. (2022). Who are the 100 largest scientific publishers by journal count? A webscraping approach. Journal of Documentation, 78(7), 450-463. https://doi.org/10.1108/JD-04-2022-0083",
+     "link": "https://pubpeer.com/publications/B18691FEF03B6409655046F660B8CB",
+     "note": "1 comment on PubPeer (by Crocidophora evenoralis)"
+    },
+    {
+     "reference": "Rowley, J., Johnson, F., Sbaffi, L., Frass, W., & Devine, E. (2017). Academics' behaviors and attitudes towards open access publishing in scholarly journals. Journal of the Association for Information Science and Technology, 68(5), 1201-1211. https://doi.org/10.1002/asi.23710",
+     "link": "https://pubpeer.com/publications/0C5932A0A1E9D416D5C97251689E45",
+     "note": "3 comments on PubPeer (by Speocropia randa, Cynometra portoricensis, Sida martiana)"
     }
    ]
   }
