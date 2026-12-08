@@ -32,6 +32,37 @@
    }
   },
   {
+   "id": "hxq32_v1",
+   "base_id": "hxq32",
+   "version": 1,
+   "title": "Evolving trends in periodontal surgical and dental implant treatment modalities: a bibliometric network analysis (2011-2025)",
+   "authors": [
+    "Yau-Hua Yu"
+   ],
+   "published": "2026-12-08T19:33:11.414555",
+   "url": "https://osf.io/preprints/metaarxiv/hxq32_v1/",
+   "checked": "2026-12-08T19:41:18+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "vdzwg_v1",
    "base_id": "vdzwg",
    "version": 1,

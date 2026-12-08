@@ -26,6 +26,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "hxq32_v1",
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
@@ -59,6 +60,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 232 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "hxq32_v1",
+   "title": "Evolving trends in periodontal surgical and dental implant treatment modalities: a bibliometric network analysis (2011-2025)",
+   "url": "https://osf.io/preprints/metaarxiv/hxq32_v1/",
+   "published": "2026-12-08T19:33:11.414555",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 46 extracted data columns.",
    "findings": []
   },
   {

@@ -26,6 +26,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "hxq32_v1",
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
@@ -95,6 +96,65 @@
     }
    ],
    "scripts": 8
+  },
+  {
+   "id": "hxq32_v1",
+   "title": "Evolving trends in periodontal surgical and dental implant treatment modalities: a bibliometric network analysis (2011-2025)",
+   "url": "https://osf.io/preprints/metaarxiv/hxq32_v1/",
+   "published": "2026-12-08T19:33:11.414555",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "0_2_jn_count.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "0_3_mesh_count.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in `mutate()`: ℹ In argument: `mesh.term = str_replace_all(mesh.term, \"\\\\*\", \"\")`. Caused by error: ! object 'mesh.term' not found",
+     "missing_files": null
+    },
+    {
+     "file": "0_4_nw_RCT.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in `mutate()`: ℹ In argument: `mesh.term = str_replace_all(mesh.term, \"\\\\*\", \"\")`. Caused by error: ! object 'mesh.term' not found",
+     "missing_files": null
+    },
+    {
+     "file": "0_5_overlap.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! './out_5_nw_RCT/network/nw_all-uniq.txt' does not exist in current working directory: '/sandbox'.",
+     "missing_files": null
+    },
+    {
+     "file": "0_6_year_page.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! './out_5_nw_RCT/network/nw_all-uniq.txt' does not exist in current working directory: '/sandbox'.",
+     "missing_files": null
+    },
+    {
+     "file": "0_7_target.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! './out_5_nw_RCT/network/nw_2011.txt' does not exist in current working directory: '/sandbox'.",
+     "missing_files": null
+    },
+    {
+     "file": "0_8_target_info.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! './out_5_nw_RCT/info/nw_cooccur_info.txt' does not exist in current working directory: '/sandbox'.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 9
   },
   {
    "id": "vdzwg_v1",
