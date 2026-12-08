@@ -9,6 +9,7 @@
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "7vsbw_v1",
   "8cws4_v1",
   "94a6f_v2",
   "96hcu_v1",
@@ -170,6 +171,32 @@
     {
      "sentence": "In particular, parameters in equation 4 were estimated by fitting the model: where e indicates each effect object of replication, l is the replicating lab, the subscripts o and r indicate original and replication, √ n oe is the original result's statistical power (measured as the square root of the original study's sample size, n o ) for effect e, P oe is a dummy variable indicating the statistical significance P < 0.01 reported in the original study for effect e, m are dummy variables for each methodology group (EPM, MTT or PCR), α is an intercept, and the other parameters are described in the text.",
      "mark": "P < 0.01",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "7vsbw_v1",
+   "title": "Vibe Researching: A PRISMA 2020 Systematic Review of Silent Failure, Reproducibility, and Competence in LLM-Assisted Research",
+   "url": "https://osf.io/preprints/metaarxiv/7vsbw_v1/",
+   "published": "2026-10-21T18:46:19.484136",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 12 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Locator: Abstract; Section 4.2, Tables 4 and 5 Source quote: \"Comparing the review scores of the same ideas before and after execution, the scores of the LLM-generated ideas decrease significantly more than expert-written ideas on all evaluation metrics (novelty, excitement, effectiveness, and overall; p < 0.05)\" 8 (database quote) Source quote: \"45.3% of all functional scripts contained mathematical errors (95% CI: [40.3%, 50.4%]).\"",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Locator: Abstract; Section 4.2, Tables 4 and 5 Source quote: \"Comparing the review scores of the same ideas before and after execution, the scores of the LLM-generated ideas decrease significantly more than expert-written ideas on all evaluation metrics (novelty, excitement, effectiveness, and overall; p < 0.05)\" C0129 • 6.2 Confidence and correctness • CohenAddad2026 • SUPPORTED Claim: The other two are developers' evaluations of research systems: in one, \"a model is a poor judge of its own proof, but a competent judge of another model's\" (CohenAddad2026); in the other, an LLM baseline overstated therapeutic relevance with a self-confidence of 0.87 (Ma2026r).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Locator: Abstract; Section 4.2, Tables 4 and 5 Source quote: \"Comparing the review scores of the same ideas before and after execution, the scores of the LLM-generated ideas decrease significantly more than expert-written ideas on all evaluation metrics (novelty, excitement, effectiveness, and overall; p < 0.05)\" C0238 • 8.3 Benefits • Hao2026 • SUPPORTED Claim: A bibliometric study of 41.3 million papers associated AI adoption with 3.02 times more papers and 4.84 times more citations per scientist, and with a 4.63% shrinkage in the volume of topics studied; most of its data predate LLMs (Hao2026).",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]

@@ -9,6 +9,7 @@
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "7vsbw_v1",
   "8cws4_v1",
   "94a6f_v2",
   "96hcu_v1",
@@ -21313,6 +21314,347 @@
      "column": "cost_per_1000_citations_usd",
      "label": "Numeric as text",
      "detail": "Column is 95% numeric but 2 values cannot be parsed: \"11-13\", \"0.15-0.19\""
+    }
+   ]
+  },
+  {
+   "id": "7vsbw_v1",
+   "title": "Vibe Researching: A PRISMA 2020 Systematic Review of Silent Failure, Reproducibility, and Competence in LLM-Assisted Research",
+   "url": "https://osf.io/preprints/metaarxiv/7vsbw_v1/",
+   "published": "2026-10-21T18:46:19.484136",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 8 repositories, so the checks did not see all their files: conceptual/position (could not be listed: invalid or inaccessible GitHub repository); n/a (could not be listed: invalid or inaccessible GitHub repository); benchmark/evaluation (could not be listed: invalid or inaccessible GitHub repository); policy/guidance (could not be listed: invalid or inaccessible GitHub repository); grey/news (could not be listed: invalid or inaccessible GitHub repository); simulation/modelling (could not be listed: invalid or inaccessible GitHub repository); AI/NLP (could not be listed: invalid or inaccessible GitHub repository); ketamine/neuroimagi (could not be listed: invalid or inaccessible GitHub repository).\n-  We classified 187 files: 128 data, 27 code, 32 documentation.\n-  We found 66 tabular data files and extracted 936 columns from 66 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 936 columns; 52 columns have at least one potential issue (30 columns of free text that may contain personal detail; 11 columns with inconsistent category casing; 10 columns with no observed values (entirely empty); 3 columns whose values look like personal information; 1 column with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "out-B.csv",
+     "column": "rationale",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 247 characters, 100% distinct, 21% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap1.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 174 characters, 100% distinct, 43% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap2-part1.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 192 characters, 100% distinct, 25% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap2-part1.csv",
+     "column": "fulltext_access",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
+    },
+    {
+     "file": "ap2-part2.csv",
+     "column": "fulltext_access",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: fulltext-PMC/fulltext-pmc"
+    },
+    {
+     "file": "ap2-part3.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 152 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap2-part3.csv",
+     "column": "fulltext_access",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: fulltext-PMC/fulltext-pmc"
+    },
+    {
+     "file": "ap2-part4.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 172 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap2-part4.csv",
+     "column": "fulltext_access",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
+    },
+    {
+     "file": "ap2.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 166 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap2.csv",
+     "column": "fulltext_access",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
+    },
+    {
+     "file": "ap3.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 178 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap3.csv",
+     "column": "fulltext_access",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
+    },
+    {
+     "file": "ap4.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 176 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap5.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 157 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap6.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 186 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap8-partA.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 192 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap8.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 190 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ap9.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 183 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "claims-verification-v2.csv",
+     "column": "locator",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Abstract; Section 4 Table (r3-R3-0304.txt)/Abstract; Section 4 table (r3-R3-0304.txt)"
+    },
+    {
+     "file": "claims-verification-v2.csv",
+     "column": "quote",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 1%). Review before sharing."
+    },
+    {
+     "file": "claims-verification-v2.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 144 characters, 91% distinct, 21% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "final-shard1-out.csv",
+     "column": "severity",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "final-shard1-out.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 103 characters, 100% distinct, 38% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "final-shard1-out.csv",
+     "column": "proposed_wording",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "final-shard2-out.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 106 characters, 93% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "final-shard2-out.csv",
+     "column": "notes",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 48 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rev1-shard1-out.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 127 characters, 100% distinct, 24% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rev1-shard2-out.csv",
+     "column": "quote",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "rev1-shard2-out.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 124 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "shard1-out.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 152 characters, 98% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "shard2-out.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 152 characters, 97% distinct, 32% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "shard3-out.csv",
+     "column": "quote",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 2%). Review before sharing."
+    },
+    {
+     "file": "shard3-out.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 161 characters, 97% distinct, 18% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ft1.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "ft1.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 180 characters, 100% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ft2.csv",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "ft2.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 153 characters, 100% distinct, 21% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ft3.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 187 characters, 100% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ft4.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 140 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ft5.csv",
+     "column": "arxiv_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "ft5.csv",
+     "column": "amendment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "ft6.csv",
+     "column": "arxiv_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "ft7.csv",
+     "column": "arxiv_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "ft7.csv",
+     "column": "version_of_record",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "ft7.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 190 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ft8.csv",
+     "column": "arxiv_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "ft8.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 183 characters, 100% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ft9.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 176 characters, 100% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature-database.csv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 19 values cannot be parsed: \"2026 (VoR); 2025 (preprint)\", \"2025 (arXiv); ESEC/FSE 2026\", \"2025 (VoR); arXiv 2024\", \"2024 (VoR); arXiv 2023\", \"2024 (VoR); 2023 (preprint)\", \"2026 (VoR); arXiv 2025\", \"2026 (VoR); medRxiv 2025\", \"2023 (VoR); arXiv 2022\", \"2024 (last updated …"
+    },
+    {
+     "file": "literature-database.csv",
+     "column": "venue",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: BMC medical research methodology/BMC Medical Research Methodology; Frontiers in artificial intelligence/Frontiers in Artificial Intelligence; Journal of medical Internet research/Journal of Medical Internet Research; JAMIA open/JAMIA Open; arXiv/ArXiv; Behavior re…"
+    },
+    {
+     "file": "literature-database.csv",
+     "column": "version_of_record",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: none found/None found"
+    },
+    {
+     "file": "literature-database.csv",
+     "column": "retraction_status",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: no withdrawal/No withdrawal; preprint; no withdrawal/Preprint; no withdrawal"
+    },
+    {
+     "file": "literature-database.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 175 characters, 100% distinct, 16% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature-database.csv",
+     "column": "fulltext_access",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
     }
    ]
   }

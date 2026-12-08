@@ -9,6 +9,7 @@
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "7vsbw_v1",
   "8cws4_v1",
   "94a6f_v2",
   "96hcu_v1",
@@ -196,6 +197,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: github.com/MrSaneApps/sanecite-retractioncensus (invalid or inaccessible GitHub repository).\n-  We found 615 files in 4 repositories.\n-  The paper links to or names a repository registered at re3data.org (Illinois Data Bank), which we list but cannot read.\n-  We found 18 README files and 0 repositories without READMEs.\n-  We could not classify 49 files.\n-  We found 283 files with a naming suggestion.",
+   "findings": []
+  },
+  {
+   "id": "7vsbw_v1",
+   "title": "Vibe Researching: A PRISMA 2020 Systematic Review of Silent Failure, Reproducibility, and Competence in LLM-Assisted Research",
+   "url": "https://osf.io/preprints/metaarxiv/7vsbw_v1/",
+   "published": "2026-10-21T18:46:19.484136",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 8 repositories: conceptual/position (invalid or inaccessible GitHub repository); n/a (invalid or inaccessible GitHub repository); benchmark/evaluation (invalid or inaccessible GitHub repository); policy/guidance (invalid or inaccessible GitHub repository); grey/news (invalid or inaccessible GitHub repository); simulation/modelling (invalid or inaccessible GitHub repository); AI/NLP (invalid or inaccessible GitHub repository); ketamine/neuroimagi (invalid or inaccessible GitHub repository).\n-  We found 187 files in 9 repositories.\n-  We did not check 1 linked deposit that is not this paper's own: work/fulltext (others' code).\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/mnrp9.\n-  We found 1 README file and 0 repositories without READMEs.\n-  The manuscript's studies and the repository's file groups do not match.\n-  We found 9 files with a naming suggestion.",
    "findings": []
   }
  ]

@@ -9,6 +9,7 @@
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "7vsbw_v1",
   "8cws4_v1",
   "94a6f_v2",
   "96hcu_v1",
@@ -216,6 +217,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 246 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: github.com/MrSaneApps/sanecite-retractioncensus (could not be listed: invalid or inaccessible GitHub repository).\n-  22 code files (clef_test_score.py, fetch7.py, fields_huang.py, notices.py, reset_fields.py, works.py, works2.py, editions.py, meta.py, rerun_dhea.py, rerun_sildenafil.py, clef_test_score.py, fetch7.py, fields_huang.py, notices.py, reset_fields.py, works.py, works2.py, editions.py, meta.py, rerun_dhea.py, rerun_sildenafil.py) had no comments.\n-  Libraries/imports were loaded in multiple places in judge_v2.py, judge_v3.py, sync_lists_json.py, lists.py, 03_aggregate.py, analyze_census.py, classify.py, coverage_types.py, human_score.py, paper_numbers.py, pre_push.py, sensitivity.py, stage_release.py, rerun.py, judge_v2.py, judge_v3.py, sync_lists_json.py, lists.py, 03_aggregate.py, analyze_census.py, classify.py, coverage_types.py, human_score.py, paper_numbers.py, pre_push.py, sensitivity.py, stage_release.py, rerun.py, 03_aggregate.py, analyze_census.py, classify.py, coverage_types.py, human_score.py, paper_numbers.py, sensitivity.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "7vsbw_v1",
+   "title": "Vibe Researching: A PRISMA 2020 Systematic Review of Silent Failure, Reproducibility, and Competence in LLM-Assisted Research",
+   "url": "https://osf.io/preprints/metaarxiv/7vsbw_v1/",
+   "published": "2026-10-21T18:46:19.484136",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 R, 22 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 8 repositories, so the checks did not see all their files: conceptual/position (could not be listed: invalid or inaccessible GitHub repository); n/a (could not be listed: invalid or inaccessible GitHub repository); benchmark/evaluation (could not be listed: invalid or inaccessible GitHub repository); policy/guidance (could not be listed: invalid or inaccessible GitHub repository); grey/news (could not be listed: invalid or inaccessible GitHub repository); simulation/modelling (could not be listed: invalid or inaccessible GitHub repository); AI/NLP (could not be listed: invalid or inaccessible GitHub repository); ketamine/neuroimagi (could not be listed: invalid or inaccessible GitHub repository).\n-  6 code files (build_s5.py, kappa.py, make_second_reviewer_packet.py, make_supplement_v2.py, round3_dedup.py, tex_post_supp.py) had no comments.\n-  Libraries/imports were loaded in multiple places in build_literature_db_v2.py, build_s5.py, integrate_revision1.py, make_tables.py, phase2_reconcile.py, qa_checks.py, round3_dedup.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

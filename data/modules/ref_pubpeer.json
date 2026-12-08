@@ -9,6 +9,7 @@
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "7vsbw_v1",
   "8cws4_v1",
   "94a6f_v2",
   "96hcu_v1",
@@ -602,6 +603,22 @@
      "reference": "Graña Possamai C, Cabanac G, Perrodeau E, Ghosn L, Ravaud P, Boutron I. Inclusion of retracted studies in systematic reviews and meta-analyses of interventions: a systematic review and meta-analysis. JAMA Intern Med 2025;185(6):702-709. doi:10.1001/jamainternmed.2025.0256",
      "link": "https://pubpeer.com/publications/F3E153D1FB531466C8D2110F59995E",
      "note": "1 comment on PubPeer (by Froggattella latispina)"
+    }
+   ]
+  },
+  {
+   "id": "7vsbw_v1",
+   "title": "Vibe Researching: A PRISMA 2020 Systematic Review of Silent Failure, Reproducibility, and Competence in LLM-Assisted Research",
+   "url": "https://osf.io/preprints/metaarxiv/7vsbw_v1/",
+   "published": "2026-10-21T18:46:19.484136",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Lu, C., Lu, C., Lange, R. T., Foerster, J., Clune, J., & Ha, D. (2024). The AI scientist: Towards fully automated open-ended scientific discovery. arXiv. https://arxiv.org/abs/2408.06292",
+     "link": "https://pubpeer.com/publications/9A99D1F0CD7B0CED1A426283E94054",
+     "note": "2 comments on PubPeer (by Gobiobotia meridionalis, Dasispermum capense)"
     }
    ]
   }

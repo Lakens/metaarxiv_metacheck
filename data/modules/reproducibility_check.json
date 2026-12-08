@@ -9,6 +9,7 @@
   "63qwr_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "7vsbw_v1",
   "8cws4_v1",
   "94a6f_v2",
   "96hcu_v1",
@@ -2223,6 +2224,177 @@
     }
    ],
    "scripts": 113
+  },
+  {
+   "id": "7vsbw_v1",
+   "title": "Vibe Researching: A PRISMA 2020 Systematic Review of Silent Failure, Reproducibility, and Competence in LLM-Assisted Research",
+   "url": "https://osf.io/preprints/metaarxiv/7vsbw_v1/",
+   "published": "2026-10-21T18:46:19.484136",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "make_figures.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/sandbox/vibe-researching-data/scripts/data/fig2a_year_route.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "build_literature_db_v2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/work/v2-db-draft.json'",
+     "missing_files": "source-audit.csv, merged.json"
+    },
+    {
+     "file": "build_references.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/work/v2-db-draft.json'",
+     "missing_files": "source-audit.csv, v2-cited-keys.json"
+    },
+    {
+     "file": "build_s5.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/manuscript_v2.md'",
+     "missing_files": "manuscript_v2.md, s5-before-revision.csv"
+    },
+    {
+     "file": "build_v2_db.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/work/appraise/merged-included.json'",
+     "missing_files": "merged-included.json"
+    },
+    {
+     "file": "figure_data.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/literature-database_v2.json'",
+     "missing_files": null
+    },
+    {
+     "file": "integrate_revision1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/work/v2-db-draft.json'",
+     "missing_files": "out.csv"
+    },
+    {
+     "file": "integrate_revision2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/work/v2-db-draft-r1.json'",
+     "missing_files": "v2-db-draft-r1.json, background-additions.json, record-overrides.json"
+    },
+    {
+     "file": "kappa.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "make_docx.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": "01-front-methods.md, abstract-src.md, body-src.md"
+    },
+    {
+     "file": "make_flow.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/work/numbers.json'",
+     "missing_files": null
+    },
+    {
+     "file": "make_release.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/sections/01-front-methods.md'",
+     "missing_files": "01-front-methods.md, arxiv-abstract.txt, 03-discussion.md"
+    },
+    {
+     "file": "make_second_reviewer_packet.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: 'decision'",
+     "missing_files": null
+    },
+    {
+     "file": "make_supp_md.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/supplement-S1_v2.md'",
+     "missing_files": null
+    },
+    {
+     "file": "make_supplement_v2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/literature-database_v2.json'",
+     "missing_files": "round3-query-log.csv"
+    },
+    {
+     "file": "make_tables.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/work/numbers.json'",
+     "missing_files": null
+    },
+    {
+     "file": "numbers_v2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/literature-database_v2.json'",
+     "missing_files": null
+    },
+    {
+     "file": "phase0_inventory.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/v1-inputs/manuscript.md'",
+     "missing_files": "manuscript.md"
+    },
+    {
+     "file": "phase2_reconcile.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/work/cited-keys.json'",
+     "missing_files": "exclusions-reassessed.csv"
+    },
+    {
+     "file": "qa_checks.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/manuscript_v2.md'",
+     "missing_files": "manuscript_v2.md, arxiv-abstract.txt, main.log, zenodo-doi.txt"
+    },
+    {
+     "file": "round3_dedup.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/literature/raw/web.json'",
+     "missing_files": null
+    },
+    {
+     "file": "tex_post.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'arxiv/body-frag.tex'",
+     "missing_files": null
+    },
+    {
+     "file": "tex_post_supp.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'arxiv/supp-frag.tex'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 23
   }
  ]
 }
