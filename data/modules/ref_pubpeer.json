@@ -33,6 +33,7 @@
   "s9fy5_v2",
   "syfkn_v1",
   "t8cm5_v1",
+  "uwqxa_v1",
   "vdzwg_v1",
   "vh2jz_v1",
   "wfbd9_v2",
@@ -577,6 +578,27 @@
      "reference": "Schubert, A.-L., Steinhilber, M., Kang, H., & Quintana, D. S. (2025). Improving statistical reporting in psychology. Communications Psychology, 3(1), 156. https://doi.org/10.1038/s44271-025-00356-w",
      "link": "https://pubpeer.com/publications/3B2755D29CC232287A17C526A5363A",
      "note": "1 comment on PubPeer (by Guillaume A. Rousselet)"
+    }
+   ]
+  },
+  {
+   "id": "uwqxa_v1",
+   "title": "Retracted, still cited as support: a census of post-retraction citations to 22,483 retracted biomedical papers",
+   "url": "https://osf.io/preprints/metaarxiv/uwqxa_v1/",
+   "published": "2026-10-27T20:08:05.207172",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Avenell A, Bolland MJ, Gamble GD, Grey A. A randomized trial alerting authors, with or without coauthors or editors, that research they cited in systematic reviews and guidelines has been retracted. Account Res 2024;31(1):14-37. doi:10.1080/08989621.2022.2082290",
+     "link": "https://pubpeer.com/publications/16FE217615B0BBB47C11745DCA7DA2",
+     "note": "4 comments on PubPeer (by Hedyotis minutopuberula, Alison Avenell)"
+    },
+    {
+     "reference": "Graña Possamai C, Cabanac G, Perrodeau E, Ghosn L, Ravaud P, Boutron I. Inclusion of retracted studies in systematic reviews and meta-analyses of interventions: a systematic review and meta-analysis. JAMA Intern Med 2025;185(6):702-709. doi:10.1001/jamainternmed.2025.0256",
+     "link": "https://pubpeer.com/publications/F3E153D1FB531466C8D2110F59995E",
+     "note": "1 comment on PubPeer (by Froggattella latispina)"
     }
    ]
   }

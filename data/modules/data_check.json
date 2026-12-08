@@ -33,6 +33,7 @@
   "s9fy5_v2",
   "syfkn_v1",
   "t8cm5_v1",
+  "uwqxa_v1",
   "vdzwg_v1",
   "vh2jz_v1",
   "wfbd9_v2",
@@ -21106,6 +21107,209 @@
      "column": "review_notes",
      "label": "Empty column",
      "detail": "Column is empty: all 243 values are missing."
+    }
+   ]
+  },
+  {
+   "id": "uwqxa_v1",
+   "title": "Retracted, still cited as support: a census of post-retraction citations to 22,483 retracted biomedical papers",
+   "url": "https://osf.io/preprints/metaarxiv/uwqxa_v1/",
+   "published": "2026-10-27T20:08:05.207172",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: github.com/MrSaneApps/sanecite-retractioncensus (could not be listed: invalid or inaccessible GitHub repository).\n-  We classified 592 files: 186 data, 261 code, 80 documentation, 12 materials, 4 output, 49 unknown.\n-  We found 65 tabular data files and extracted 660 columns from 65 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, pilot1), plus 18 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 660 columns; 28 columns have at least one potential issue (18 columns of free text that may contain personal detail; 6 columns with numeric values stored as text; 4 columns with inconsistent category casing; 2 columns with no observed values (entirely empty); 2 columns whose values look like personal information).",
+   "findings": [
+    {
+     "file": "errata/wrong_records.csv",
+     "column": "epmc_title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 122 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "flags/flags_by_paper.csv",
+     "column": "citing_doi",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "lists/csv/author-items.csv",
+     "column": "retraction_year",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"2023 (notice online 2 Dec 2022)\""
+    },
+    {
+     "file": "lists/csv/excluded-works.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 104 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "lists/csv/papers.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 90 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "lists/csv/replies.csv",
+     "column": "late",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "lists/csv/replies.csv",
+     "column": "summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 875 characters, 100% distinct, 57% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "lists/csv/replies.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 116 characters, 100% distinct, 83% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "lists/csv/replies.csv",
+     "column": "our_response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 345 characters, 100% distinct, 43% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "lists/csv/replies.csv",
+     "column": "changes_since_letter",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 520 characters, 100% distinct, 86% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "lists/csv/second-reading.csv",
+     "column": "note",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Method only: uses the P19 suppressor construct from the paper./Method only: uses the p19 suppressor construct from the paper."
+    },
+    {
+     "file": "lists/csv/second-reading.csv",
+     "column": "note",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 76 characters, 88% distinct, 35% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "lists/data/list_checks.csv",
+     "column": "note",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Method only: uses the P19 suppressor construct from the paper./Method only: uses the p19 suppressor construct from the paper."
+    },
+    {
+     "file": "lists/data/list_checks.csv",
+     "column": "note",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 76 characters, 90% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "models/scoreboard.csv",
+     "column": "n_scored",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"150 (batch 3 reference)\""
+    },
+    {
+     "file": "models/scoreboard.csv",
+     "column": "cost_per_1000_citations_usd",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \"11-13\", \"0.15-0.19\""
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/errata/wrong_records.csv",
+     "column": "epmc_title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 122 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/flags/flags_by_paper.csv",
+     "column": "citing_doi",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/author-items.csv",
+     "column": "retraction_year",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"2023 (notice online 2 Dec 2022)\""
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/excluded-works.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 104 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/papers.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 90 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/replies.csv",
+     "column": "late",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7 values are missing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/replies.csv",
+     "column": "summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 875 characters, 100% distinct, 57% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/replies.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 116 characters, 100% distinct, 83% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/replies.csv",
+     "column": "our_response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 345 characters, 100% distinct, 43% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/replies.csv",
+     "column": "changes_since_letter",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 520 characters, 100% distinct, 86% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/second-reading.csv",
+     "column": "note",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Method only: uses the P19 suppressor construct from the paper./Method only: uses the p19 suppressor construct from the paper."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/csv/second-reading.csv",
+     "column": "note",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 76 characters, 88% distinct, 35% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/data/list_checks.csv",
+     "column": "note",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Method only: uses the P19 suppressor construct from the paper./Method only: uses the p19 suppressor construct from the paper."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/lists/data/list_checks.csv",
+     "column": "note",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 76 characters, 90% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/models/scoreboard.csv",
+     "column": "n_scored",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"150 (batch 3 reference)\""
+    },
+    {
+     "file": "MrSaneApps/sanecite-retraction-census-v1.4.1.zip/MrSaneApps-sanecite-retraction-census-36761d3/models/scoreboard.csv",
+     "column": "cost_per_1000_citations_usd",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \"11-13\", \"0.15-0.19\""
     }
    ]
   }

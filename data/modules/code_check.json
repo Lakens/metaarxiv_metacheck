@@ -33,6 +33,7 @@
   "s9fy5_v2",
   "syfkn_v1",
   "t8cm5_v1",
+  "uwqxa_v1",
   "vdzwg_v1",
   "vh2jz_v1",
   "wfbd9_v2",
@@ -202,6 +203,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 4 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (create_config_namespace_map.py, test_create_term_vocab_from_gsheet.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (pyproject.toml, uv.lock).",
+   "findings": []
+  },
+  {
+   "id": "uwqxa_v1",
+   "title": "Retracted, still cited as support: a census of post-retraction citations to 22,483 retracted biomedical papers",
+   "url": "https://osf.io/preprints/metaarxiv/uwqxa_v1/",
+   "published": "2026-10-27T20:08:05.207172",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 246 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: github.com/MrSaneApps/sanecite-retractioncensus (could not be listed: invalid or inaccessible GitHub repository).\n-  22 code files (clef_test_score.py, fetch7.py, fields_huang.py, notices.py, reset_fields.py, works.py, works2.py, editions.py, meta.py, rerun_dhea.py, rerun_sildenafil.py, clef_test_score.py, fetch7.py, fields_huang.py, notices.py, reset_fields.py, works.py, works2.py, editions.py, meta.py, rerun_dhea.py, rerun_sildenafil.py) had no comments.\n-  Libraries/imports were loaded in multiple places in judge_v2.py, judge_v3.py, sync_lists_json.py, lists.py, 03_aggregate.py, analyze_census.py, classify.py, coverage_types.py, human_score.py, paper_numbers.py, pre_push.py, sensitivity.py, stage_release.py, rerun.py, judge_v2.py, judge_v3.py, sync_lists_json.py, lists.py, 03_aggregate.py, analyze_census.py, classify.py, coverage_types.py, human_score.py, paper_numbers.py, pre_push.py, sensitivity.py, stage_release.py, rerun.py, 03_aggregate.py, analyze_census.py, classify.py, coverage_types.py, human_score.py, paper_numbers.py, sensitivity.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

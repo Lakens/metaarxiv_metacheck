@@ -33,6 +33,7 @@
   "s9fy5_v2",
   "syfkn_v1",
   "t8cm5_v1",
+  "uwqxa_v1",
   "vdzwg_v1",
   "vh2jz_v1",
   "wfbd9_v2",
@@ -1586,6 +1587,639 @@
     }
    ],
    "scripts": 4
+  },
+  {
+   "id": "uwqxa_v1",
+   "title": "Retracted, still cited as support: a census of post-retraction citations to 22,483 retracted biomedical papers",
+   "url": "https://osf.io/preprints/metaarxiv/uwqxa_v1/",
+   "published": "2026-10-27T20:08:05.207172",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "adj_openrouter.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "adj_openrouter.py: error: the following arguments are required: rules, packet, out",
+     "missing_files": null
+    },
+    {
+     "file": "aggregate.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "aggregate.py: error: the following arguments are required: ref_glob, judged",
+     "missing_files": null
+    },
+    {
+     "file": "analyze.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "anthropic_read.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'llm_bakeoff'",
+     "missing_files": null
+    },
+    {
+     "file": "score_b7.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "score_b7.py: error: the following arguments are required: --batch",
+     "missing_files": null
+    },
+    {
+     "file": "two_of_three_20261109.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/checker/batches/b7/muse/muse.jsonl'",
+     "missing_files": null
+    },
+    {
+     "file": "blind_packets.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'work/checker/data/sample.jsonl'",
+     "missing_files": null
+    },
+    {
+     "file": "cursor_read.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'llm_bakeoff'",
+     "missing_files": null
+    },
+    {
+     "file": "eval_ref.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "eval_ref.py: error: the following arguments are required: ref_glob, judged",
+     "missing_files": null
+    },
+    {
+     "file": "fulltext.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "fulltext.py: error: the following arguments are required: batch",
+     "missing_files": "draws_judgeable.json, sample.jsonl"
+    },
+    {
+     "file": "fulltext_packets.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "fulltext_packets.py: error: the following arguments are required: out",
+     "missing_files": null
+    },
+    {
+     "file": "gemini_read.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'llm_bakeoff'",
+     "missing_files": null
+    },
+    {
+     "file": "gold.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "gold.py: error: the following arguments are required: sample, claude_glob, muse, outdir",
+     "missing_files": null
+    },
+    {
+     "file": "judge.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'llm_bakeoff'",
+     "missing_files": null
+    },
+    {
+     "file": "judge_v2.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'llm_bakeoff'",
+     "missing_files": null
+    },
+    {
+     "file": "judge_v3.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'llm_bakeoff'",
+     "missing_files": null
+    },
+    {
+     "file": "lock_system.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "model_cards.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "openrouter_read.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'llm_bakeoff'",
+     "missing_files": null
+    },
+    {
+     "file": "panel_rates.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "ref_packets.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "robust_pick.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "sample.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "sample.py: error: the following arguments are required: out, n",
+     "missing_files": null
+    },
+    {
+     "file": "sample_v2.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "sample_v2.py: error: the following arguments are required: out, n, --seed",
+     "missing_files": null
+    },
+    {
+     "file": "score_b6.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "score_v3.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "score_v3.py: error: the following arguments are required: run",
+     "missing_files": null
+    },
+    {
+     "file": "threshold_grid.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: min() arg is an empty sequence",
+     "missing_files": null
+    },
+    {
+     "file": "tune_score.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'work/checker/batches/b2/gold/gold.jsonl'",
+     "missing_files": null
+    },
+    {
+     "file": "two_stage_explore.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "two_stage_explore.py: error: the following arguments are required: run",
+     "missing_files": null
+    },
+    {
+     "file": "author_items.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "add_recounts.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "apply_corrections.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: 'PMC10859358'",
+     "missing_files": null
+    },
+    {
+     "file": "lifesci_notices.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "TypeError: a bytes-like object is required, not 'NoneType'",
+     "missing_files": null
+    },
+    {
+     "file": "notice_dates.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": null
+    },
+    {
+     "file": "crossref_check.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "fetch_authors.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "facts.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)",
+     "missing_files": null
+    },
+    {
+     "file": "fields_counts.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "make_corrections.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/work/sanecite-top10-20261020/listfix-20261021/author_works.json'",
+     "missing_files": null
+    },
+    {
+     "file": "notices.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "ruling.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'work/listfix/author_works.json'",
+     "missing_files": null
+    },
+    {
+     "file": "sync_lists_json.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/lists/code/data/econ/econ-result.json'",
+     "missing_files": null
+    },
+    {
+     "file": "works.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'work/top10/redteam-20261021/sweep_raw.json'",
+     "missing_files": null
+    },
+    {
+     "file": "works2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'work/listfix/author_works.json'",
+     "missing_files": null
+    },
+    {
+     "file": "lists_data.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "mkv2.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "packets.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "ValueError: not enough values to unpack (expected 4, got 0)",
+     "missing_files": null
+    },
+    {
+     "file": "packets2.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: not enough values to unpack (expected 4, got 0)",
+     "missing_files": "rnd = random.random"
+    },
+    {
+     "file": "rank.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "status_all.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "score_reader_check.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/calib_key.json'",
+     "missing_files": "calib_key.json"
+    },
+    {
+     "file": "01_census.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/phase1/raw/retractionwatch_utf8.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "phase1/02_openalex.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/phase1/data/works_retracted_le2024.jsonl'",
+     "missing_files": "works_retracted_le2024.jsonl"
+    },
+    {
+     "file": "phase1/03_aggregate.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/phase1/data/works_retracted_le2024.jsonl'",
+     "missing_files": "works_retracted_le2024.jsonl, openalex_works.jsonl"
+    },
+    {
+     "file": "04_verify_top25.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/phase1/data/top50.json'",
+     "missing_files": "top50.json"
+    },
+    {
+     "file": "05_sanity.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/phase1/data/per_work.jsonl'",
+     "missing_files": "per_work.jsonl"
+    },
+    {
+     "file": "phase1/06_feed.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/phase1/raw/retractionwatch_utf8.csv'",
+     "missing_files": "per_work.jsonl, aggregate.json, top25_verified.json"
+    },
+    {
+     "file": "07_downstream.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/phase1/data/per_work.jsonl'",
+     "missing_files": "per_work.jsonl, top25_verified.json"
+    },
+    {
+     "file": "08_fallback_diag.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/phase1/data/downstream.json'",
+     "missing_files": "hop1_done.json"
+    },
+    {
+     "file": "scripts/analyze_census.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "citer_meta.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "coverage_types.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "eval_panel.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "scripts/export_site_data.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "frame_check.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/stage1_papers.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "holdout_v31.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "hs_compare.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "human_packet.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "human_score.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": "stage2_v31.jsonl"
+    },
+    {
+     "file": "human_sheets.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "paper_numbers.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "pre_push.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "scripts/stage_release.py --scan-repo failed:",
+     "missing_files": null
+    },
+    {
+     "file": "recheck_retractions.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "reextract.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "reflist_marks.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/scripts/../data/census_rows.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "retest.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "sensitivity.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "stage1_frame.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/retraction_watch.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "scripts/stage3_census.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "stage_release.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "no sources file at /sandbox/.stage_sources.json: it maps top10, listfix, corrections, site, checker (and optional lists_method) to their folders, plus 'rewrite' prefixes",
+     "missing_files": null
+    },
+    {
+     "file": "subject_breakdown.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/scripts/../data/stage1_papers.jsonl.gz'",
+     "missing_files": null
+    },
+    {
+     "file": "verify_manifest.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'git'",
+     "missing_files": null
+    },
+    {
+     "file": "ctgov_sweep.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/stage1_papers.jsonl'",
+     "missing_files": null
+    },
+    {
+     "file": "MrSaneApps/MrSaneApps-sanecite-retraction-census-36761d3/phase1/02_openalex.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/MrSaneApps/MrSaneApps-sanecite-retraction-census-36761d3/phase1/data/works_retracted_le2024.jsonl'",
+     "missing_files": "works_retracted_le2024.jsonl"
+    },
+    {
+     "file": "MrSaneApps/MrSaneApps-sanecite-retraction-census-c84e747/phase1/03_aggregate.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/MrSaneApps/MrSaneApps-sanecite-retraction-census-c84e747/phase1/data/works_retracted_le2024.jsonl'",
+     "missing_files": "works_retracted_le2024.jsonl, openalex_works.jsonl"
+    },
+    {
+     "file": "MrSaneApps/MrSaneApps-sanecite-retraction-census-c84e747/phase1/06_feed.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/MrSaneApps/MrSaneApps-sanecite-retraction-census-c84e747/phase1/raw/retractionwatch_utf8.csv'",
+     "missing_files": "retractionwatch_utf8.csv, per_work.jsonl, aggregate.json, top25_verified.json"
+    },
+    {
+     "file": "MrSaneApps/MrSaneApps-sanecite-retraction-census-c84e747/scripts/analyze_census.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "MrSaneApps/MrSaneApps-sanecite-retraction-census-c84e747/scripts/export_site_data.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    },
+    {
+     "file": "MrSaneApps/MrSaneApps-sanecite-retraction-census-c84e747/scripts/stage3_census.py",
+     "outcome": "errored",
+     "reason": "settings",
+     "message": "KeyError: 'SANECITE_DATA'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 113
   }
  ]
 }
