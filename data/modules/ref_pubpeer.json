@@ -24,6 +24,7 @@
   "nzyx4_v1",
   "ps6vq_v1",
   "qf9ze_v1",
+  "s6tj8_v1",
   "s9fy5_v2",
   "syfkn_v1",
   "t8cm5_v1",
@@ -454,6 +455,22 @@
      "reference": "Wilkinson, M.D., Dumontier, M., Aalbersberg, I.J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.W., da Silva Santos, L.B., Bourne, P.E., Bouwman, J., Brookes, A.J., Clark, T., Crosas, M., Dillo, I., Du- mon, O., Edmunds, S., Evelo, C.T., Finkers, R., Gonzalez-Beltran, A., Gray, A.J., Groth, P., Goble, C., Grethe, J.S., Heringa, J., 't Hoen, P.A., Hooft, R., Kuhn, T., Kok, R., Kok, J., Lusher, S.J., Martone, M.E., Mons, A., Packer, A.L., Persson, B., Rocca-Serra, P., Roos, M., van Schaik, R., San- sone, S.A., Schultes, E., Sengstag, T., Slater, T., Strawn, G., Swertz, M.A., Thompson, M., van der Lei, J., van Mulligen, E., Velterop, J., Waagmeester, A., Wittenburg, P., Wolstencroft, K., Zhao, J., Mons, B.: The fair guid- ing principles for scientific data management and stewardship. Scientific Data 3(1) (March 2016). https://doi.org/10.1038/sdata.2016.18, http://dx.doi.org/10.1038/sdata.2016.18",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "s6tj8_v1",
+   "title": "Mechanisms of Whiteness within the researcher evaluation reform movement",
+   "url": "https://osf.io/preprints/metaarxiv/s6tj8_v1/",
+   "published": "2026-11-02T20:05:03.783341",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Moher, David, Lex Bouter, Sabine Kleinert, Paul Glasziou, Mai Har Sham, Virginia Barbour, Anne- Marie Coriat, Nicole Foeger, and Ulrich Dirnagl. 2020. \"The Hong Kong Principles for assessing researchers: Fostering research integrity.\" PLoS biology 18 (7): e3000737.",
+     "link": "https://pubpeer.com/publications/C42BAC526414A0C5F4F5DFC02A5B26",
+     "note": "2 comments on PubPeer (by Sinskea flammea, David Moher)"
     }
    ]
   }
