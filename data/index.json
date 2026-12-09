@@ -2097,7 +2097,7 @@
    ],
    "published": "2026-10-09T21:26:52.005988",
    "url": "https://osf.io/preprints/metaarxiv/zrs84_v1/",
-   "checked": "2026-12-09T07:28:44+00:00",
+   "checked": "2026-12-09T14:34:30+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "green",
@@ -2108,14 +2108,14 @@
     "stat_p_exact": "na",
     "stat_p_nonsig": "na",
     "stat_effect_size": "na",
+    "codebook_check": "na",
     "repo_check": "yellow",
     "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "na",
     "ref_pubpeer": "info",
     "ref_retraction": "na",
-    "ref_replication": "na",
-    "codebook_check": "fail",
-    "data_check": "fail",
-    "reproducibility_check": "fail"
+    "ref_replication": "na"
    }
   }
  ]

@@ -24052,6 +24052,16 @@
      "detail": "4 columns are empty or have a blank header."
     }
    ]
+  },
+  {
+   "id": "zrs84_v1",
+   "title": "Assessment of facilitators and barriers to open science implementation in the Brain-Heart Interconnectome Research Program: a qualitative study",
+   "url": "https://osf.io/preprints/metaarxiv/zrs84_v1/",
+   "published": "2026-10-09T21:26:52.005988",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/udj4z).19 (could not be listed: not a valid OSF link).\n-  We classified 39 files: 32 documentation, 7 materials.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 2 study groups (ex1, ex2). We found no readable tabular data files to validate.",
+   "findings": []
   }
  ]
 }
