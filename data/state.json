@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
  "backfill_day": "2026-09-30",
- "backfill_sent": 64,
+ "backfill_sent": 65,
  "queue": [
-  {
-   "id": "t3nmr_v1",
-   "published": "2026-10-01T17:35:29.966776",
-   "source": "older"
-  },
   {
    "id": "zctw7_v1",
    "published": "2026-10-01T17:33:21.579978",
@@ -37,6 +32,6 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-09T21:02:24+00:00",
+ "older_sent_at": "2026-12-09T22:02:43+00:00",
  "not_stored": {}
 }
