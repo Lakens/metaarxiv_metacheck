@@ -1395,7 +1395,7 @@
      "file": "004_creating_gold_citation_objects_for_production.ipynb",
      "outcome": "errored",
      "reason": "file",
-     "message": "FileNotFoundError: [Errno 2] No such file or directory: '<direct-gold-citations>'",
+     "message": "FileNotFoundError: <direct-gold-citations>",
      "missing_files": null
     },
     {
