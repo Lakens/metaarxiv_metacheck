@@ -150,12 +150,17 @@
    "published": "2026-10-15T18:01:00.825731",
    "report_page": true,
    "light": "info",
-   "summary": "We found 1 replication for 1 original you cited.",
+   "summary": "We found 2 replications for 1 original you cited.",
    "findings": [
     {
      "reference": "Kim, H. S., Kil, H. J., and Shin, A. An analysis of variables affecting the ICT literacy level of Korean elementary school students. Computers & Education, 77, 29-38 (2014).",
      "link": "https://doi.org/10.1080/13803611.2021.2022319",
      "note": "Replication, outcome: failed. Bokhove, C. (2022). The role of analytical variability in secondary data replications: a replication of Kim et al. (2014). Educational Research and Evaluation, 27(1–2), 141–163."
+    },
+    {
+     "reference": "Kim, H. S., Kil, H. J., and Shin, A. An analysis of variables affecting the ICT literacy level of Korean elementary school students. Computers & Education, 77, 29-38 (2014).",
+     "link": "https://doi.org/10.17605/osf.io/u52y3",
+     "note": "Replication, outcome: failed. Bokhove, C., Nast, C., Tyner, A. H., Abatayo, A. L., Loomas, Z., Miske, O., Bri Luis [SCORE], & Bokhove, C. (2020). Kim_CompEdu_2014_YWep - Nast/Bokhove - Secondary Data Replication - 75g6. OSF."
     }
    ]
   },

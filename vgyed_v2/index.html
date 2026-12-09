@@ -198,7 +198,7 @@ science papers shows informative predictions can be elicited at scale
 Authors
 </p>
 <p class="meta">
-2026-12-09 · Metacheck 0.5.2.3
+2026-12-09 · Metacheck 0.5.2.29
 </p>
 </header>
 <div class="mc-main">
@@ -221,8 +221,8 @@ P-Values</span></p>
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We found 3 imprecise <em>p</em> values out of 32 detected <em>p</em>
-values.</p>
+<p>We found 3 imprecise <em>p</em> values and 1 <em>p</em> value
+reported as exactly zero out of 49 detected <em>p</em> values.</p>
 </div>
 </div>
 <details>
@@ -296,6 +296,45 @@ Starting prices were 0.8, 0.4, and 0.3 for the categories p ≤ 0.001,
 <em>p</em> values less than .001 as <em>p</em> &lt; .001. However, 2
 decimals is too imprecise for many use-cases (e.g., a <em>p</em> value
 meta-analysis), so report <em>p</em> values with three digits.</p>
+<p>American Psychological Association (2020). <em>Publication manual of
+the American Psychological Association</em>, 7 edition. American
+Psychological Association.</p>
+</div>
+<p><em>P</em> values are never exactly zero. A <em>p</em> value of .000
+is a rounding artifact — the actual value is simply smaller than the
+reported precision. Very small <em>p</em> values should be reported as
+<em>p</em> &lt; .001 rather than <em>p</em> = .000. A <em>p</em> = 0 can
+also be a model parameter, such as an ARIMA order; check that it is a
+<em>p</em> value.</p>
+<table class="dt-static">
+<colgroup>
+<col style="width:10%" />
+<col style="width:90%" />
+</colgroup>
+<thead>
+<tr>
+<th style="text-align:left;">
+P-Value
+</th>
+<th style="text-align:left;">
+Text
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+p = 0.00
+</td>
+<td style="text-align:left;">
+p = 0.00
+</td>
+</tr>
+</tbody>
+</table>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>The APA manual states: report <em>p</em> values less than .001 as
+<em>p</em> &lt; .001.</p>
 <p>American Psychological Association (2020). <em>Publication manual of
 the American Psychological Association</em>, 7 edition. American
 Psychological Association.</p>
@@ -4474,7 +4513,7 @@ repliCATS participant materials/repliCATS_SMART-preprintsGuide_v1.pdf
 </div>
 <div class="text">
 <ul>
-<li>We assessed 6 R code files for reproducibility and ran 3 of them
+<li>We assessed 6 R code files for reproducibility and ran 5 of them
 (each in an isolated Docker container).</li>
 <li>1 of 5 scripts ran without error when executed (1 more is run by
 another script with <code>source()</code>).</li>
@@ -4504,7 +4543,7 @@ for the details.</p>
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We detected 6 potential power analyses.</p>
+<p>We detected 5 potential power analyses.</p>
 </div>
 </div>
 <details>
@@ -4515,9 +4554,9 @@ Show details
 <p>We used the LLM model ‘vllm/qwen3.5:4b’ to check the contents of 28
 paragraphs that contained words suggesting they might contain power
 analyses.</p>
-<p>Some essential information could not be detected: sample_size,
-alpha_level, power, effect_size, effect_size_metric, software</p>
-<div style="max-height:15em;overflow:auto;">
+<p>Some essential information could not be detected: statistical_test,
+sample_size, alpha_level, power, effect_size, effect_size_metric,
+software</p>
 <table class="dt-static">
 <thead>
 <tr>
@@ -4617,16 +4656,16 @@ NA
 posthoc
 </td>
 <td style="text-align:left;">
-other
-</td>
-<td style="text-align:right;">
 NA
 </td>
 <td style="text-align:right;">
 NA
 </td>
 <td style="text-align:right;">
-NA
+0.05
+</td>
+<td style="text-align:right;">
+0.8
 </td>
 <td style="text-align:right;">
 NA
@@ -4652,10 +4691,10 @@ other
 NA
 </td>
 <td style="text-align:right;">
-0.05
+NA
 </td>
 <td style="text-align:right;">
-0.8
+NA
 </td>
 <td style="text-align:right;">
 NA
@@ -4670,35 +4709,6 @@ NA
 <tr>
 <td style="text-align:right;">
 5
-</td>
-<td style="text-align:left;">
-posthoc
-</td>
-<td style="text-align:left;">
-correlation
-</td>
-<td style="text-align:right;">
-2999
-</td>
-<td style="text-align:right;">
-0.05
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:right;">
-NA
-</td>
-<td style="text-align:left;">
-other
-</td>
-<td style="text-align:left;">
-NA
-</td>
-</tr>
-<tr>
-<td style="text-align:right;">
-6
 </td>
 <td style="text-align:left;">
 posthoc
@@ -4727,12 +4737,10 @@ NA
 </tr>
 </tbody>
 </table>
-</div>
 <p>You reported a power analysis that has been classified as ‘post-hoc’.
 Calculating observed power is <a href="https://lakens.github.io/statistical_inferences/08-samplesizejustification.html#sec-posthocpower">almost
 never useful</a>. If you actually performed a sensitivity power
 analysis, label it as such explicitly.</p>
-<div style="max-height:15em;overflow:auto;">
 <table class="dt-static">
 <thead>
 <tr>
@@ -4774,18 +4782,6 @@ variation in the stat…
 3
 </td>
 <td style="text-align:left;">
-To assess the predictive accuracy of replicability estimates, we assign
-binary outcomes to the replication attempts, with a replication attempt
-being considered successful if it identified a statistically significant
-effect in the same direction as the original study. This is the most
-commonly used …
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-4
-</td>
-<td style="text-align:left;">
 For these analyses we determined prediction accuracy, measured as mean
 squared error, based on the high-<strong>power</strong>ed replication
 outcomes (achieving ≥80% <strong>power</strong> to detect an effect 50%
@@ -4795,7 +4791,7 @@ of the size of the original analysis with an alpha level of 0.05). This
 </tr>
 <tr>
 <td style="text-align:left;">
-5
+4
 </td>
 <td style="text-align:left;">
 Forecasting studies showed that the replicability of social science
@@ -4807,7 +4803,7 @@ forecast the replicability…
 </tr>
 <tr>
 <td style="text-align:left;">
-6
+5
 </td>
 <td style="text-align:left;">
 Both teams asked participants to evaluate the replicability of the 3000
@@ -4819,7 +4815,6 @@ of the original study, at α = 0.05 (see Methods). For the full set of
 </tr>
 </tbody>
 </table>
-</div>
 <p><em>Cells longer than 300 characters are cut (…).</em></p>
 <div class="callout-tip" title="Learn More" collapse="true">
 <p>Power analyses need to contain the following information to be
@@ -4859,7 +4854,7 @@ indicated that with 64 participants in each group, and an alpha level of
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We found 9 non-significant p values that should be checked for
+<p>We found 23 non-significant p values that should be checked for
 appropriate interpretation.</p>
 </div>
 </div>
@@ -4881,6 +4876,7 @@ that p &gt; 0.05.</p>
 include non-significant p-values are correct, but we recommend manually
 checking the sentences below for possible misinterpreted non-significant
 p values.</p>
+<div style="max-height:28em;overflow:auto;">
 <table class="dt-static">
 <colgroup>
 <col style="width:10%" />
@@ -5001,8 +4997,121 @@ we found no evidence for such a relation (Spearman correlation
 coefficient: rho = 0.133, S = 6735, p = 0.43).
 </td>
 </tr>
+<tr>
+<td style="text-align:left;">
+p = 0.75
+</td>
+<td style="text-align:left;">
+p = 0.75
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.06
+</td>
+<td style="text-align:left;">
+p = 0.06
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.25
+</td>
+<td style="text-align:left;">
+p = 0.25
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.90
+</td>
+<td style="text-align:left;">
+p = 0.90
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.34
+</td>
+<td style="text-align:left;">
+p = 0.34
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.19
+</td>
+<td style="text-align:left;">
+p = 0.19
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.85
+</td>
+<td style="text-align:left;">
+p = 0.85
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.08
+</td>
+<td style="text-align:left;">
+p = 0.08
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.29
+</td>
+<td style="text-align:left;">
+p = 0.29
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.11
+</td>
+<td style="text-align:left;">
+p = 0.11
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 1.00
+</td>
+<td style="text-align:left;">
+p = 1.00
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.300
+</td>
+<td style="text-align:left;">
+p = 0.300
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.865
+</td>
+<td style="text-align:left;">
+p = 0.865
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = 0.641
+</td>
+<td style="text-align:left;">
+p = 0.641
+</td>
+</tr>
 </tbody>
 </table>
+</div>
 <p><em>Cells longer than 300 characters are cut (…).</em></p>
 <div class="callout-tip" title="Learn More" collapse="true">
 <p>For metascientific articles demonstrating the rate of
@@ -131940,6 +132049,7 @@ first_expert_date_m12
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -131978,6 +132088,7 @@ last_expert_date_m12
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -132016,7 +132127,7 @@ first_expert_date_m1
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132056,7 +132167,7 @@ first_expert_date_m2
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132096,7 +132207,7 @@ first_expert_date_m3
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132136,7 +132247,7 @@ first_expert_date_m8
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132176,7 +132287,7 @@ last_expert_date_m1
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132216,7 +132327,7 @@ last_expert_date_m10
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132256,7 +132367,7 @@ last_expert_date_m2
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132296,7 +132407,7 @@ last_expert_date_m3
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132336,7 +132447,7 @@ last_expert_date_m8
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132376,7 +132487,7 @@ first_expert_date_m10
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132416,7 +132527,7 @@ first_expert_date_m11
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132456,7 +132567,7 @@ first_expert_date_m4
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132496,7 +132607,7 @@ first_expert_date_m5
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132536,7 +132647,7 @@ first_expert_date_m6
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132576,7 +132687,7 @@ first_expert_date_m7
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132616,7 +132727,7 @@ first_expert_date_m9
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132656,7 +132767,7 @@ last_expert_date_m11
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132696,7 +132807,7 @@ last_expert_date_m4
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132736,7 +132847,7 @@ last_expert_date_m5
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132776,7 +132887,7 @@ last_expert_date_m6
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132816,7 +132927,7 @@ last_expert_date_m7
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132856,7 +132967,7 @@ last_expert_date_m9
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -132896,7 +133007,7 @@ cs_m1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -132935,7 +133046,7 @@ cs_m10
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -132974,7 +133085,7 @@ cs_m11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133013,7 +133124,7 @@ cs_m12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133052,7 +133163,7 @@ cs_m2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133091,7 +133202,7 @@ cs_m3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133130,7 +133241,7 @@ cs_m4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133169,7 +133280,7 @@ cs_m5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133208,7 +133319,7 @@ cs_m6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133247,7 +133358,7 @@ cs_m7
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133286,7 +133397,7 @@ cs_m8
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133325,7 +133436,7 @@ cs_m9
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133364,7 +133475,7 @@ n_experts_m1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133403,7 +133514,7 @@ n_experts_m10
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133442,7 +133553,7 @@ n_experts_m11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133481,7 +133592,7 @@ n_experts_m12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -133500,16 +133611,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -133520,7 +133631,7 @@ n_experts_m2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133559,7 +133670,7 @@ n_experts_m3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133598,7 +133709,7 @@ n_experts_m4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133637,7 +133748,7 @@ n_experts_m5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133676,7 +133787,7 @@ n_experts_m6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133715,7 +133826,7 @@ n_experts_m7
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133754,7 +133865,7 @@ n_experts_m8
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133793,7 +133904,7 @@ n_experts_m9
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -133923,6 +134034,7 @@ first_expert_date_m12
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -133961,6 +134073,7 @@ last_expert_date_m12
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -133999,7 +134112,7 @@ first_expert_date_m1
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134039,7 +134152,7 @@ first_expert_date_m2
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134079,7 +134192,7 @@ first_expert_date_m3
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134119,7 +134232,7 @@ first_expert_date_m8
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134159,7 +134272,7 @@ last_expert_date_m1
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134199,7 +134312,7 @@ last_expert_date_m10
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134239,7 +134352,7 @@ last_expert_date_m2
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134279,7 +134392,7 @@ last_expert_date_m3
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134319,7 +134432,7 @@ last_expert_date_m8
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134359,7 +134472,7 @@ first_expert_date_m10
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134399,7 +134512,7 @@ first_expert_date_m11
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134439,7 +134552,7 @@ first_expert_date_m4
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134479,7 +134592,7 @@ first_expert_date_m5
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134519,7 +134632,7 @@ first_expert_date_m6
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134559,7 +134672,7 @@ first_expert_date_m7
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134599,7 +134712,7 @@ first_expert_date_m9
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134639,7 +134752,7 @@ last_expert_date_m11
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134679,7 +134792,7 @@ last_expert_date_m4
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134719,7 +134832,7 @@ last_expert_date_m5
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134759,7 +134872,7 @@ last_expert_date_m6
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134799,7 +134912,7 @@ last_expert_date_m7
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134839,7 +134952,7 @@ last_expert_date_m9
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -134879,7 +134992,7 @@ cs_m1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -134918,7 +135031,7 @@ cs_m10
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -134957,7 +135070,7 @@ cs_m11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -134996,7 +135109,7 @@ cs_m12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135035,7 +135148,7 @@ cs_m2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135074,7 +135187,7 @@ cs_m3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135113,7 +135226,7 @@ cs_m4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135152,7 +135265,7 @@ cs_m5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135191,7 +135304,7 @@ cs_m6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135230,7 +135343,7 @@ cs_m7
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135269,7 +135382,7 @@ cs_m8
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135308,7 +135421,7 @@ cs_m9
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135347,7 +135460,7 @@ n_experts_m1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135386,7 +135499,7 @@ n_experts_m10
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135425,7 +135538,7 @@ n_experts_m11
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135464,7 +135577,7 @@ n_experts_m12
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -135483,16 +135596,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 </tr>
 <tr>
@@ -135503,7 +135616,7 @@ n_experts_m2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135542,7 +135655,7 @@ n_experts_m3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135581,7 +135694,7 @@ n_experts_m4
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135620,7 +135733,7 @@ n_experts_m5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135659,7 +135772,7 @@ n_experts_m6
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135698,7 +135811,7 @@ n_experts_m7
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135737,7 +135850,7 @@ n_experts_m8
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135776,7 +135889,7 @@ n_experts_m9
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135905,7 +136018,7 @@ repli_effective_df1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -135944,7 +136057,7 @@ repli_effective_sample_size
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -135983,7 +136096,7 @@ repli_stat_dof_2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136061,7 +136174,7 @@ repli_pearsons_r_ci_lb
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136100,7 +136213,7 @@ repli_pearsons_r_ci_ub
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136139,7 +136252,7 @@ repli_pearsons_r_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136197,16 +136310,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.462
 </td>
 <td style="text-align:right;">
-NA
+0.500
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -136236,16 +136349,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.847
 </td>
 <td style="text-align:right;">
-NA
+0.361
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -136275,16 +136388,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.861
 </td>
 <td style="text-align:right;">
-NA
+0.347
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -136314,16 +136427,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.472
 </td>
 <td style="text-align:right;">
-NA
+0.501
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -136353,16 +136466,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.719
 </td>
 <td style="text-align:right;">
-NA
+0.451
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -136392,16 +136505,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.767
 </td>
 <td style="text-align:right;">
-NA
+0.424
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -136412,7 +136525,7 @@ repli_power_threshold_medium
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136451,7 +136564,7 @@ repli_power_threshold_small
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136490,7 +136603,7 @@ TA2_include_no_power_filter
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -136509,16 +136622,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -136529,7 +136642,7 @@ rr_power_100_original_effect_alpha_.025_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136568,7 +136681,7 @@ rr_power_100_original_effect_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136607,7 +136720,7 @@ rr_power_50_original_effect_alpha_.025_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136646,7 +136759,7 @@ rr_power_50_original_effect_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136685,7 +136798,7 @@ rr_power_75_original_effect_alpha_.025_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136724,7 +136837,7 @@ rr_power_75_original_effect_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136841,7 +136954,7 @@ repli_total_model_params
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -136899,16 +137012,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.792
 </td>
 <td style="text-align:right;">
-NA
+0.407
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -136938,16 +137051,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.805
 </td>
 <td style="text-align:right;">
-NA
+0.397
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -136977,16 +137090,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.434
 </td>
 <td style="text-align:right;">
-NA
+0.497
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -137016,16 +137129,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.465
 </td>
 <td style="text-align:right;">
-NA
+0.500
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -137055,16 +137168,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.655
 </td>
 <td style="text-align:right;">
-NA
+0.476
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -137094,16 +137207,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.704
 </td>
 <td style="text-align:right;">
-NA
+0.458
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -137114,7 +137227,7 @@ repli_coef_se
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137192,7 +137305,7 @@ repli_effect_size_pi_lb
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137231,7 +137344,7 @@ repli_effect_size_pi_ub
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137270,7 +137383,7 @@ repli_coef_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137309,7 +137422,7 @@ repli_stat_dof_1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137348,7 +137461,7 @@ repli_power_for_50_effect
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137387,7 +137500,7 @@ repli_power_for_75_effect
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137426,7 +137539,7 @@ rr_power_100_original_effect
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137465,7 +137578,7 @@ rr_power_100_original_effect_alpha_.025
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137504,7 +137617,7 @@ rr_power_50_original_effect_alpha_.025
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137543,7 +137656,7 @@ rr_power_75_original_effect_alpha_.025
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137582,7 +137695,7 @@ repli_effect_size_ci_lb
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137621,7 +137734,7 @@ repli_effect_size_ci_ub
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137660,7 +137773,7 @@ repli_effect_size_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137777,7 +137890,7 @@ repli_conv_r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137816,7 +137929,7 @@ repli_conv_r_lb
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137855,7 +137968,7 @@ repli_conv_r_ub
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -137972,7 +138085,7 @@ repli_effect_size_value_raw
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -138011,7 +138124,7 @@ repli_stat_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -138167,7 +138280,7 @@ repli_sample_size_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -138245,7 +138358,7 @@ repli_p_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139080,7 +139193,7 @@ repli_effective_df1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -139119,7 +139232,7 @@ repli_effective_sample_size
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139158,7 +139271,7 @@ repli_stat_dof_2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139236,7 +139349,7 @@ repli_pearsons_r_ci_lb
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139275,7 +139388,7 @@ repli_pearsons_r_ci_ub
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139314,7 +139427,7 @@ repli_pearsons_r_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139372,16 +139485,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.462
 </td>
 <td style="text-align:right;">
-NA
+0.500
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -139411,16 +139524,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.847
 </td>
 <td style="text-align:right;">
-NA
+0.361
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -139450,16 +139563,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.861
 </td>
 <td style="text-align:right;">
-NA
+0.347
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -139489,16 +139602,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.472
 </td>
 <td style="text-align:right;">
-NA
+0.501
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -139528,16 +139641,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.719
 </td>
 <td style="text-align:right;">
-NA
+0.451
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -139567,16 +139680,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.767
 </td>
 <td style="text-align:right;">
-NA
+0.424
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -139587,7 +139700,7 @@ repli_power_threshold_medium
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139626,7 +139739,7 @@ repli_power_threshold_small
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139665,7 +139778,7 @@ TA2_include_no_power_filter
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -139684,16 +139797,16 @@ measure
 1
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -139704,7 +139817,7 @@ rr_power_100_original_effect_alpha_.025_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139743,7 +139856,7 @@ rr_power_100_original_effect_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139782,7 +139895,7 @@ rr_power_50_original_effect_alpha_.025_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139821,7 +139934,7 @@ rr_power_50_original_effect_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139860,7 +139973,7 @@ rr_power_75_original_effect_alpha_.025_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -139899,7 +140012,7 @@ rr_power_75_original_effect_design
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140016,7 +140129,7 @@ repli_total_model_params
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140074,16 +140187,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.792
 </td>
 <td style="text-align:right;">
-NA
+0.407
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -140113,16 +140226,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.805
 </td>
 <td style="text-align:right;">
-NA
+0.397
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -140152,16 +140265,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.434
 </td>
 <td style="text-align:right;">
-NA
+0.497
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -140191,16 +140304,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.465
 </td>
 <td style="text-align:right;">
-NA
+0.500
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -140230,16 +140343,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.655
 </td>
 <td style="text-align:right;">
-NA
+0.476
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -140269,16 +140382,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.704
 </td>
 <td style="text-align:right;">
-NA
+0.458
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -140289,7 +140402,7 @@ repli_coef_se
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140367,7 +140480,7 @@ repli_effect_size_pi_lb
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140406,7 +140519,7 @@ repli_effect_size_pi_ub
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140445,7 +140558,7 @@ repli_coef_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140484,7 +140597,7 @@ repli_stat_dof_1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140523,7 +140636,7 @@ repli_power_for_50_effect
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140562,7 +140675,7 @@ repli_power_for_75_effect
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140601,7 +140714,7 @@ rr_power_100_original_effect
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140640,7 +140753,7 @@ rr_power_100_original_effect_alpha_.025
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140679,7 +140792,7 @@ rr_power_50_original_effect_alpha_.025
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140718,7 +140831,7 @@ rr_power_75_original_effect_alpha_.025
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140757,7 +140870,7 @@ repli_effect_size_ci_lb
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140796,7 +140909,7 @@ repli_effect_size_ci_ub
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140835,7 +140948,7 @@ repli_effect_size_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140952,7 +141065,7 @@ repli_conv_r
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -140991,7 +141104,7 @@ repli_conv_r_lb
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -141030,7 +141143,7 @@ repli_conv_r_ub
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -141147,7 +141260,7 @@ repli_effect_size_value_raw
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -141186,7 +141299,7 @@ repli_stat_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -141342,7 +141455,7 @@ repli_sample_size_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -141420,7 +141533,7 @@ repli_p_value
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -142569,9 +142682,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -142624,16 +142738,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.697
 </td>
 <td style="text-align:right;">
-NA
+0.467
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -142644,7 +142758,7 @@ Confirmed
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -142741,16 +142855,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.333
 </td>
 <td style="text-align:right;">
-NA
+0.479
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -142764,9 +142878,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -142819,16 +142934,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.152
 </td>
 <td style="text-align:right;">
-NA
+0.364
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -142842,9 +142957,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -142897,16 +143013,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.242
 </td>
 <td style="text-align:right;">
-NA
+0.435
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143014,16 +143130,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.667
 </td>
 <td style="text-align:right;">
-NA
+0.479
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143053,16 +143169,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.848
 </td>
 <td style="text-align:right;">
-NA
+0.364
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143092,16 +143208,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.091
 </td>
 <td style="text-align:right;">
-NA
+0.292
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143131,16 +143247,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.091
 </td>
 <td style="text-align:right;">
-NA
+0.292
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143170,16 +143286,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.333
 </td>
 <td style="text-align:right;">
-NA
+0.479
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143209,16 +143325,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.364
 </td>
 <td style="text-align:right;">
-NA
+0.489
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143248,16 +143364,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.182
 </td>
 <td style="text-align:right;">
-NA
+0.392
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143287,16 +143403,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.242
 </td>
 <td style="text-align:right;">
-NA
+0.435
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143326,16 +143442,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.273
 </td>
 <td style="text-align:right;">
-NA
+0.452
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -143365,16 +143481,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.758
 </td>
 <td style="text-align:right;">
-NA
+0.435
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 </tbody>
@@ -143435,7 +143551,7 @@ bn_2b
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -143474,7 +143590,7 @@ bn_3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -143513,7 +143629,7 @@ bn_2a
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -143552,7 +143668,7 @@ bn_1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -143591,7 +143707,7 @@ crt_3
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -143630,7 +143746,7 @@ crt_2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -143669,7 +143785,7 @@ crt_1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -144147,7 +144263,7 @@ duration_psych
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -144186,7 +144302,7 @@ end_at_psych
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -144245,16 +144361,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.878
 </td>
 <td style="text-align:right;">
-NA
+0.328
 </td>
 <td style="text-align:right;">
-NA
+0.00
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -144421,7 +144537,7 @@ recorded_at_psych
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -144461,7 +144577,7 @@ start_at_psych
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -144708,7 +144824,7 @@ effect_size_start
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -144867,9 +144983,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -144903,7 +145020,7 @@ issue
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -145177,7 +145294,7 @@ language
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -145216,7 +145333,7 @@ pub_year_WOS
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -145450,7 +145567,7 @@ sample_size_start
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -145489,7 +145606,7 @@ claim2_pg
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -145528,7 +145645,7 @@ claim2_start
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -145606,7 +145723,7 @@ volume
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -145648,9 +145765,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -146035,6 +146153,7 @@ claim3a_pg
 text
 </td>
 <td style="text-align:left;">
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -146073,6 +146192,7 @@ claim3a_start
 text
 </td>
 <td style="text-align:left;">
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -146852,6 +146972,7 @@ effect_size_pg
 text
 </td>
 <td style="text-align:left;">
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -146968,6 +147089,7 @@ p_value_pg
 text
 </td>
 <td style="text-align:left;">
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -147006,6 +147128,7 @@ p_value_start
 text
 </td>
 <td style="text-align:left;">
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -147126,9 +147249,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -147240,7 +147364,7 @@ pub_year_CR
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -147435,6 +147559,7 @@ sample_size_pg
 text
 </td>
 <td style="text-align:left;">
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -147570,16 +147695,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+1.001
 </td>
 <td style="text-align:right;">
-NA
+0.036
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 <td style="text-align:right;">
-NA
+2
 </td>
 </tr>
 <tr>
@@ -147679,7 +147804,7 @@ data_analytic_replication_estimate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -147718,7 +147843,7 @@ data_analytic_replication_estimate_peer
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -147757,7 +147882,7 @@ direct_replication_estimate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -147796,7 +147921,7 @@ direct_replication_estimate_peer
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -147835,7 +147960,7 @@ click_perpage_pred
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -147874,7 +147999,7 @@ first_click_pred
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -147913,7 +148038,7 @@ last_click_pred
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -147952,7 +148077,7 @@ submission_pred
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -147994,9 +148119,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -148030,12 +148156,13 @@ V1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -148149,7 +148276,7 @@ claim_plausibility
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -148227,7 +148354,7 @@ direct_replication_selection
 text
 </td>
 <td style="text-align:left;">
-nominal
+ordinal
 </td>
 <td style="text-align:left;">
 </td>
@@ -148344,7 +148471,7 @@ duration
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -148383,7 +148510,7 @@ end_at
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -148442,16 +148569,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 <td style="text-align:right;">
-NA
+0.018
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.0
 </td>
 </tr>
 <tr>
@@ -148462,7 +148589,7 @@ overall_replication_estimate_imputed
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -148501,7 +148628,7 @@ q1_replication_estimate_imputed
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -148540,7 +148667,7 @@ q1_replication_estimate_peer_imputed
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -148579,7 +148706,7 @@ recorded_at
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -148659,7 +148786,7 @@ start_at
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -148699,7 +148826,7 @@ survey_version
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -149121,16 +149248,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.002
 </td>
 <td style="text-align:right;">
-NA
+0.049
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -149160,16 +149287,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.002
 </td>
 <td style="text-align:right;">
-NA
+0.049
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 </tbody>
@@ -149464,7 +149591,7 @@ vote_count
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -149503,7 +149630,7 @@ vote_sum
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -149591,7 +149718,7 @@ rep_quiz_10_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149630,7 +149757,7 @@ rep_quiz_10_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149669,7 +149796,7 @@ rep_quiz_10_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149708,7 +149835,7 @@ rep_quiz_10_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149747,7 +149874,7 @@ rep_quiz_9_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149786,7 +149913,7 @@ rep_quiz_9_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149825,7 +149952,7 @@ rep_quiz_9_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149864,7 +149991,7 @@ rep_quiz_9_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149903,7 +150030,7 @@ rep_quiz_8_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149942,7 +150069,7 @@ rep_quiz_8_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -149981,7 +150108,7 @@ rep_quiz_8_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150020,7 +150147,7 @@ rep_quiz_8_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150059,7 +150186,7 @@ rep_quiz_7_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150098,7 +150225,7 @@ rep_quiz_7_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150137,7 +150264,7 @@ rep_quiz_7_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150176,7 +150303,7 @@ rep_quiz_7_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150215,7 +150342,7 @@ rep_quiz_6_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150254,7 +150381,7 @@ rep_quiz_6_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150293,7 +150420,7 @@ rep_quiz_6_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150332,7 +150459,7 @@ rep_quiz_6_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150371,7 +150498,7 @@ rep_quiz_5_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150410,7 +150537,7 @@ rep_quiz_5_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150449,7 +150576,7 @@ rep_quiz_5_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150488,7 +150615,7 @@ rep_quiz_5_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150527,7 +150654,7 @@ rep_quiz_4_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150566,7 +150693,7 @@ rep_quiz_4_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150605,7 +150732,7 @@ rep_quiz_4_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150644,7 +150771,7 @@ rep_quiz_4_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150683,7 +150810,7 @@ rep_quiz_3_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150722,7 +150849,7 @@ rep_quiz_3_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150761,7 +150888,7 @@ rep_quiz_3_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150800,7 +150927,7 @@ rep_quiz_3_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150839,7 +150966,7 @@ rep_quiz_2_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150878,7 +151005,7 @@ rep_quiz_2_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150917,7 +151044,7 @@ rep_quiz_2_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150956,7 +151083,7 @@ rep_quiz_2_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -150995,7 +151122,7 @@ rep_quiz_1_click_perpage
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -151034,7 +151161,7 @@ rep_quiz_1_first_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -151073,7 +151200,7 @@ rep_quiz_1_last_click
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -151112,7 +151239,7 @@ rep_quiz_1_submission
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -151151,7 +151278,7 @@ duration_rep_quiz
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -151190,7 +151317,7 @@ end_at_rep_quiz
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -151249,16 +151376,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.836
 </td>
 <td style="text-align:right;">
-NA
+0.371
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -151269,7 +151396,7 @@ recorded_at_rep_quiz
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -151699,7 +151826,7 @@ rep_quiz_qualtrics_score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -151738,7 +151865,7 @@ start_at_rep_quiz
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -151868,7 +151995,7 @@ publications_stat_methods
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -151926,16 +152053,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.005
 </td>
 <td style="text-align:right;">
-NA
+0.069
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -151965,16 +152092,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.508
 </td>
 <td style="text-align:right;">
-NA
+0.500
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152004,16 +152131,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.036
 </td>
 <td style="text-align:right;">
-NA
+0.186
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152043,16 +152170,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.014
 </td>
 <td style="text-align:right;">
-NA
+0.118
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152082,16 +152209,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.009
 </td>
 <td style="text-align:right;">
-NA
+0.097
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152121,16 +152248,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.009
 </td>
 <td style="text-align:right;">
-NA
+0.093
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152160,16 +152287,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.068
 </td>
 <td style="text-align:right;">
-NA
+0.252
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152199,16 +152326,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.156
 </td>
 <td style="text-align:right;">
-NA
+0.363
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152238,16 +152365,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.267
 </td>
 <td style="text-align:right;">
-NA
+0.443
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152277,16 +152404,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.081
 </td>
 <td style="text-align:right;">
-NA
+0.272
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152316,16 +152443,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.080
 </td>
 <td style="text-align:right;">
-NA
+0.271
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152355,16 +152482,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.096
 </td>
 <td style="text-align:right;">
-NA
+0.295
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152394,16 +152521,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.103
 </td>
 <td style="text-align:right;">
-NA
+0.304
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152433,16 +152560,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.101
 </td>
 <td style="text-align:right;">
-NA
+0.302
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152472,16 +152599,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.049
 </td>
 <td style="text-align:right;">
-NA
+0.216
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152511,16 +152638,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.125
 </td>
 <td style="text-align:right;">
-NA
+0.331
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152550,16 +152677,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.083
 </td>
 <td style="text-align:right;">
-NA
+0.276
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152589,16 +152716,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.250
 </td>
 <td style="text-align:right;">
-NA
+0.433
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152628,16 +152755,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.081
 </td>
 <td style="text-align:right;">
-NA
+0.273
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152667,16 +152794,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.111
 </td>
 <td style="text-align:right;">
-NA
+0.314
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152706,16 +152833,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.057
 </td>
 <td style="text-align:right;">
-NA
+0.232
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152745,16 +152872,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.108
 </td>
 <td style="text-align:right;">
-NA
+0.311
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152784,16 +152911,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.125
 </td>
 <td style="text-align:right;">
-NA
+0.331
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152823,16 +152950,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.134
 </td>
 <td style="text-align:right;">
-NA
+0.340
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152862,16 +152989,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.063
 </td>
 <td style="text-align:right;">
-NA
+0.243
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152901,16 +153028,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.128
 </td>
 <td style="text-align:right;">
-NA
+0.334
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152940,16 +153067,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.069
 </td>
 <td style="text-align:right;">
-NA
+0.253
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -152979,16 +153106,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.253
 </td>
 <td style="text-align:right;">
-NA
+0.435
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153018,16 +153145,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.080
 </td>
 <td style="text-align:right;">
-NA
+0.271
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153057,16 +153184,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.366
 </td>
 <td style="text-align:right;">
-NA
+0.482
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153096,16 +153223,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.189
 </td>
 <td style="text-align:right;">
-NA
+0.392
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153135,16 +153262,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.226
 </td>
 <td style="text-align:right;">
-NA
+0.418
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153174,16 +153301,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.106
 </td>
 <td style="text-align:right;">
-NA
+0.309
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153213,16 +153340,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.090
 </td>
 <td style="text-align:right;">
-NA
+0.286
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153252,16 +153379,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.057
 </td>
 <td style="text-align:right;">
-NA
+0.232
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153291,16 +153418,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.169
 </td>
 <td style="text-align:right;">
-NA
+0.375
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153330,16 +153457,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.091
 </td>
 <td style="text-align:right;">
-NA
+0.288
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153369,16 +153496,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.088
 </td>
 <td style="text-align:right;">
-NA
+0.283
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153408,16 +153535,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.128
 </td>
 <td style="text-align:right;">
-NA
+0.335
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153447,16 +153574,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.223
 </td>
 <td style="text-align:right;">
-NA
+0.416
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153486,16 +153613,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.369
 </td>
 <td style="text-align:right;">
-NA
+0.483
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153525,16 +153652,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.114
 </td>
 <td style="text-align:right;">
-NA
+0.318
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153564,16 +153691,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.122
 </td>
 <td style="text-align:right;">
-NA
+0.328
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153603,16 +153730,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.099
 </td>
 <td style="text-align:right;">
-NA
+0.298
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153642,16 +153769,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.083
 </td>
 <td style="text-align:right;">
-NA
+0.276
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153681,16 +153808,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.096
 </td>
 <td style="text-align:right;">
-NA
+0.295
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153720,16 +153847,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.102
 </td>
 <td style="text-align:right;">
-NA
+0.303
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153759,16 +153886,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.093
 </td>
 <td style="text-align:right;">
-NA
+0.290
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153798,16 +153925,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.269
 </td>
 <td style="text-align:right;">
-NA
+0.443
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153837,16 +153964,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.194
 </td>
 <td style="text-align:right;">
-NA
+0.395
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153876,16 +154003,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.073
 </td>
 <td style="text-align:right;">
-NA
+0.261
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153915,16 +154042,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.048
 </td>
 <td style="text-align:right;">
-NA
+0.214
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153954,16 +154081,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.140
 </td>
 <td style="text-align:right;">
-NA
+0.347
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -153993,16 +154120,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.081
 </td>
 <td style="text-align:right;">
-NA
+0.272
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154032,16 +154159,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.090
 </td>
 <td style="text-align:right;">
-NA
+0.286
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154071,16 +154198,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.177
 </td>
 <td style="text-align:right;">
-NA
+0.381
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154110,16 +154237,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.099
 </td>
 <td style="text-align:right;">
-NA
+0.298
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154149,16 +154276,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.136
 </td>
 <td style="text-align:right;">
-NA
+0.342
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154188,16 +154315,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.149
 </td>
 <td style="text-align:right;">
-NA
+0.357
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154227,16 +154354,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.318
 </td>
 <td style="text-align:right;">
-NA
+0.466
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154266,16 +154393,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.052
 </td>
 <td style="text-align:right;">
-NA
+0.223
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154305,16 +154432,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.224
 </td>
 <td style="text-align:right;">
-NA
+0.417
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154344,16 +154471,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.095
 </td>
 <td style="text-align:right;">
-NA
+0.293
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154383,16 +154510,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.090
 </td>
 <td style="text-align:right;">
-NA
+0.286
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154422,16 +154549,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.214
 </td>
 <td style="text-align:right;">
-NA
+0.410
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154461,16 +154588,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.114
 </td>
 <td style="text-align:right;">
-NA
+0.318
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154500,16 +154627,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.141
 </td>
 <td style="text-align:right;">
-NA
+0.348
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154539,16 +154666,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.128
 </td>
 <td style="text-align:right;">
-NA
+0.334
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154578,16 +154705,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.243
 </td>
 <td style="text-align:right;">
-NA
+0.429
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154617,16 +154744,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.064
 </td>
 <td style="text-align:right;">
-NA
+0.244
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154656,16 +154783,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.489
 </td>
 <td style="text-align:right;">
-NA
+0.500
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154695,16 +154822,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.185
 </td>
 <td style="text-align:right;">
-NA
+0.388
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154734,16 +154861,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.328
 </td>
 <td style="text-align:right;">
-NA
+0.470
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154773,16 +154900,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.176
 </td>
 <td style="text-align:right;">
-NA
+0.381
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154812,16 +154939,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.449
 </td>
 <td style="text-align:right;">
-NA
+0.498
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154851,16 +154978,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.100
 </td>
 <td style="text-align:right;">
-NA
+0.300
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154890,16 +155017,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.172
 </td>
 <td style="text-align:right;">
-NA
+0.378
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -154988,7 +155115,7 @@ age
 text
 </td>
 <td style="text-align:left;">
-nominal
+ordinal
 </td>
 <td style="text-align:left;">
 </td>
@@ -155183,6 +155310,7 @@ course_stat
 text
 </td>
 <td style="text-align:left;">
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -155260,7 +155388,7 @@ duration_dem
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -155377,7 +155505,7 @@ end_at_dem
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -155819,7 +155947,7 @@ click_perpage_pred
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -155858,7 +155986,7 @@ click_perpage_pred_year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -155897,7 +156025,7 @@ first_click_pred
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -155936,7 +156064,7 @@ first_click_pred_year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -155975,7 +156103,7 @@ last_click_pred
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156014,7 +156142,7 @@ last_click_pred_year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156053,7 +156181,7 @@ pred_20092010
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156092,7 +156220,7 @@ pred_20112012
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156131,7 +156259,7 @@ pred_20132014
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156170,7 +156298,7 @@ pred_20152016
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156209,7 +156337,7 @@ pred_20172018
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156248,7 +156376,7 @@ pred_econ
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156287,7 +156415,7 @@ pred_educ
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156326,7 +156454,7 @@ pred_mark
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156365,7 +156493,7 @@ pred_pols
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156404,7 +156532,7 @@ pred_psyc
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156443,7 +156571,7 @@ pred_score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156482,7 +156610,7 @@ pred_soci
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156521,7 +156649,7 @@ submission_pred
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156560,7 +156688,7 @@ submission_pred_year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156599,7 +156727,7 @@ duration_meta
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156638,7 +156766,7 @@ end_at_meta
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -156697,16 +156825,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.953
 </td>
 <td style="text-align:right;">
-NA
+0.213
 </td>
 <td style="text-align:right;">
-NA
+0.000
 </td>
 <td style="text-align:right;">
-NA
+1.000
 </td>
 </tr>
 <tr>
@@ -156717,7 +156845,7 @@ recorded_at_meta
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -156757,7 +156885,7 @@ start_at_meta
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -156886,7 +157014,7 @@ AUC
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156925,7 +157053,7 @@ Brier_Score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -156964,7 +157092,7 @@ Classification_Accuracy
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157003,7 +157131,7 @@ Correlation
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157045,9 +157173,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -157168,7 +157297,7 @@ AUC
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157207,7 +157336,7 @@ Brier_Score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157246,7 +157375,7 @@ Classification_Accuracy
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157285,7 +157414,7 @@ Correlation
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157327,9 +157456,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -157450,7 +157580,7 @@ AUC
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157489,7 +157619,7 @@ AUC_p_value_0.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157528,7 +157658,7 @@ Brier_Score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157567,7 +157697,7 @@ Brier_Score_p_value_0.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157606,7 +157736,7 @@ Classification_Accuracy
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157645,7 +157775,7 @@ Classification_Accuracy_p_value_0.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157684,7 +157814,7 @@ Correlation
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157723,7 +157853,7 @@ Correlation_p_value_0.5
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -157767,7 +157897,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -157806,7 +157936,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -157845,7 +157975,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -157966,7 +158096,7 @@ AUC
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158005,7 +158135,7 @@ Brier_Score
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158044,7 +158174,7 @@ Classification_Accuracy
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158083,7 +158213,7 @@ Correlation
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158122,7 +158252,7 @@ n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -158200,7 +158330,7 @@ replication_rate
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158244,7 +158374,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -158326,7 +158456,7 @@ BestEstimate1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158365,7 +158495,7 @@ BestEstimate2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158404,7 +158534,7 @@ LowerBound1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158443,7 +158573,7 @@ LowerBound2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158501,16 +158631,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.520
 </td>
 <td style="text-align:right;">
-NA
+0.500
 </td>
 <td style="text-align:right;">
-NA
+0.00
 </td>
 <td style="text-align:right;">
-NA
+1.00
 </td>
 </tr>
 <tr>
@@ -158521,7 +158651,7 @@ UpperBound1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158560,7 +158690,7 @@ UpperBound2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158596,15 +158726,16 @@ measure
 User ID
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -158618,16 +158749,16 @@ measure
 25
 </td>
 <td style="text-align:right;">
-13.000
+NA
 </td>
 <td style="text-align:right;">
-7.217
+NA
 </td>
 <td style="text-align:right;">
-1.00
+NA
 </td>
 <td style="text-align:right;">
-25.00
+NA
 </td>
 </tr>
 <tr>
@@ -158635,15 +158766,16 @@ measure
 questionId
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -158657,16 +158789,16 @@ measure
 25
 </td>
 <td style="text-align:right;">
-108.120
+NA
 </td>
 <td style="text-align:right;">
-56.635
+NA
 </td>
 <td style="text-align:right;">
-20.00
+NA
 </td>
 <td style="text-align:right;">
-215.00
+NA
 </td>
 </tr>
 </tbody>
@@ -158725,7 +158857,7 @@ BestEstimate1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158764,7 +158896,7 @@ BestEstimate2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158803,7 +158935,7 @@ LowerBound1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158842,7 +158974,7 @@ LowerBound2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158900,16 +159032,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.187
 </td>
 <td style="text-align:right;">
-NA
+0.390
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -158920,7 +159052,7 @@ UpperBound1
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158959,7 +159091,7 @@ UpperBound2
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -158995,15 +159127,16 @@ measure
 User ID
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -159017,16 +159150,16 @@ measure
 150
 </td>
 <td style="text-align:right;">
-121.467
+NA
 </td>
 <td style="text-align:right;">
-81.042
+NA
 </td>
 <td style="text-align:right;">
-18
+NA
 </td>
 <td style="text-align:right;">
-311
+NA
 </td>
 </tr>
 <tr>
@@ -159034,15 +159167,16 @@ measure
 question ID
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -159056,16 +159190,16 @@ measure
 155
 </td>
 <td style="text-align:right;">
-614.638
+NA
 </td>
 <td style="text-align:right;">
-614.435
+NA
 </td>
 <td style="text-align:right;">
-7
+NA
 </td>
 <td style="text-align:right;">
-1543
+NA
 </td>
 </tr>
 </tbody>
@@ -159124,7 +159258,7 @@ BestEstimateFinal
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -159182,16 +159316,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.239
 </td>
 <td style="text-align:right;">
-NA
+0.426
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -159199,15 +159333,16 @@ NA
 QuestionID
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -159221,16 +159356,16 @@ measure
 304
 </td>
 <td style="text-align:right;">
-12385.404
+NA
 </td>
 <td style="text-align:right;">
-5385.469
+NA
 </td>
 <td style="text-align:right;">
-10010
+NA
 </td>
 <td style="text-align:right;">
-64130
+NA
 </td>
 </tr>
 <tr>
@@ -159238,15 +159373,16 @@ measure
 User ID
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -159260,16 +159396,16 @@ measure
 4844
 </td>
 <td style="text-align:right;">
-13906.766
+NA
 </td>
 <td style="text-align:right;">
-33271.860
+NA
 </td>
 <td style="text-align:right;">
-3
+NA
 </td>
 <td style="text-align:right;">
-145836
+NA
 </td>
 </tr>
 </tbody>
@@ -161058,7 +161194,7 @@ accessed (private, embargoed, or withdrawn).</p>
 <p><a href="#detail-16">Replication Check</a></p>
 </div>
 <div class="d">
-<p>We found 1 replication for 1 original you cited.</p>
+<p>We found 2 replications for 1 original you cited.</p>
 </div>
 </div>
 </div>
@@ -161137,15 +161273,21 @@ and 2 could not run because a package or program was not available.</p>
 <tbody>
 <tr class="odd">
 <td>Analysis_TA2_joint_paper_lm_DAR.Rmd</td>
-<td>Could not run on our server</td>
-<td>It needs the R package diverse, which we could not install. This is
-not an error in the script.</td>
+<td>Stopped with an error</td>
+<td><code>Error in fread(“Data for
+reporting/trades_denorm_supplemented_2020_08_17.csv”) : External command
+failed with exit code 127. This can happen when the disk is full in the
+temporary directory (‘/tmp/Rtmp6oZFXI’). See ?fread for the tmpdir
+argument.</code></td>
 </tr>
 <tr class="even">
 <td>Analysis_TA2_joint_paper_lm_DR.Rmd</td>
-<td>Could not run on our server</td>
-<td>It needs the R package diverse, which we could not install. This is
-not an error in the script.</td>
+<td>Stopped with an error</td>
+<td><code>Error in fread(“Data for
+reporting/trades_denorm_supplemented_2020_08_17.csv”) : External command
+failed with exit code 127. This can happen when the disk is full in the
+temporary directory (‘/tmp/Rtmp57LEKf’). See ?fread for the tmpdir
+argument.</code></td>
 </tr>
 <tr class="odd">
 <td>SCORE_performance_analysis_functions.R</td>
@@ -161195,19 +161337,17 @@ stops with today’s version of the package.</p>
 <li>Better still, update the code so it also works with current
 versions.</li>
 </ol>
-<p><strong>A package could not be installed.</strong></p>
+<p><strong>A script starts a program outside R or Python.</strong></p>
 <ul>
-<li><code>Analysis_TA2_joint_paper_lm_DAR.Rmd</code> needs
-<code>diverse</code>.</li>
-<li><code>Analysis_TA2_joint_paper_lm_DR.Rmd</code> needs
-<code>diverse</code>.</li>
+<li><code>Analysis_TA2_joint_paper_lm_DAR.Rmd</code> starts
+<code>Data</code>.</li>
+<li><code>Analysis_TA2_joint_paper_lm_DR.Rmd</code> starts
+<code>Data</code>.</li>
 </ul>
-<p><code>diverse</code> is not on CRAN, and your code does not say where
-it comes from. If it comes from GitHub or Bioconductor, install it at
-the top of the script, or name the command in the README, for example
-<code>remotes::install_github(“user/diverse”)</code> or
-<code>BiocManager::install(“diverse”)</code>, with the version you
-used.</p>
+<p>The computer we run the code on does not have this program, so we
+could not check these scripts; this need not be a fault of the code.
+Name the program, its version and where to get it in the README. A
+Docker image can include it.</p>
 <p><strong>A script uses something it does not create or load
 itself.</strong></p>
 <ul>
@@ -161408,7 +161548,7 @@ SCORE_special_issue_performance_evaluation_checks.R
 <p><strong>The code was run.</strong> Each script ran in an isolated
 Docker container against a throwaway copy of the repository, in the run
 order above, with a 300-second per-script timeout. Of 6 scripts: 1 ran
-without error, 2 errored, 0 timed out, 2 could not run because one of
+without error, 4 errored, 0 timed out, 0 could not run because one of
 its own dependencies is unavailable, 0 did not parse, and 1 was run by
 another script with <code>source()</code>. Running against current
 package versions: a break can reflect version drift, which argues for
@@ -161445,13 +161585,13 @@ Time (s)
 Analysis_TA2_joint_paper_lm_DAR.Rmd
 </td>
 <td style="text-align:left;">
-dependency_unavailable
+errored
 </td>
 <td style="text-align:left;">
-dependency_unavailable
+runtime
 </td>
 <td style="text-align:right;">
-2.5
+8.5
 </td>
 </tr>
 <tr>
@@ -161459,13 +161599,13 @@ dependency_unavailable
 Analysis_TA2_joint_paper_lm_DR.Rmd
 </td>
 <td style="text-align:left;">
-dependency_unavailable
+errored
 </td>
 <td style="text-align:left;">
-dependency_unavailable
+runtime
 </td>
 <td style="text-align:right;">
-2.4
+6.2
 </td>
 </tr>
 <tr>
@@ -161491,7 +161631,7 @@ ran_ok
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-11.4
+12.0
 </td>
 </tr>
 <tr>
@@ -161505,7 +161645,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-2.6
+3.2
 </td>
 </tr>
 <tr>
@@ -161519,7 +161659,7 @@ errored
 undefined_variable
 </td>
 <td style="text-align:right;">
-2.4
+3.3
 </td>
 </tr>
 </tbody>
@@ -161561,33 +161701,6 @@ Analysis_TA2_joint_paper_lm_DR.Rmd, Analysis_TA2_joint_paper_lm_DAR.Rmd
 </tr>
 </tbody>
 </table>
-<p><strong>Dependency-unavailable errors</strong></p>
-<p><strong>2 scripts could not run because their own dependency is
-unavailable</strong> — the package failed to install from both live CRAN
-and the CRAN Archive (or a GitHub/URL source could not be resolved).
-This is an infrastructure limitation, not a defect in the paper’s code,
-so it does <strong>not</strong> force the traffic light red.</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-File
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-Analysis_TA2_joint_paper_lm_DAR.Rmd
-</td>
-</tr>
-<tr>
-<td style="text-align:left;">
-Analysis_TA2_joint_paper_lm_DR.Rmd
-</td>
-</tr>
-</tbody>
-</table>
 <p><strong>Run by another script</strong></p>
 <p>1 script is run by another script with <code>source()</code>, so it
 was not run on its own: each script runs in a fresh R process, and on
@@ -161618,13 +161731,16 @@ SCORE_special_issue_performance_evaluation_checks.R
 </table>
 <p><em>Expand a row below to see the output each script
 produced.</em></p>
-<div class="callout-tip" title="Output — Analysis_TA2_joint_paper_lm_DAR.Rmd (dependency_unavailable)" collapse="true">
+<div class="callout-tip" title="Output — Analysis_TA2_joint_paper_lm_DAR.Rmd (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; knitr::opts_chunk$set(echo = FALSE, message=FALSE, warning = FALSE, results = &quot;hide&quot;)
 &gt; library(tidyverse)
 &gt; library(data.table)
 &gt; library(broom)
-&gt; library(diverse)</code></pre>
+&gt; library(diverse)
+&gt; library(tidymodels)
+&gt; library(fixest)
+&gt; trades_raw &lt;- fread(&#39;Data for reporting/trades_denorm_supplemented_2020_08_17.csv&#39;)</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
 <pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
 ✔ dplyr     1.2.1     ✔ readr     2.2.0
@@ -161656,17 +161772,76 @@ The following object is masked from ‘package:base’:
 
     %notin%
 
-Error in library(diverse) : there is no package called ‘diverse’
-Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval -&gt; library
+Loading required package: proxy
+
+Attaching package: ‘proxy’
+
+The following objects are masked from ‘package:stats’:
+
+    as.dist, dist
+
+The following object is masked from ‘package:base’:
+
+    as.matrix
+
+Loading required package: reshape2
+
+Attaching package: ‘reshape2’
+
+The following objects are masked from ‘package:data.table’:
+
+    dcast, melt
+
+The following object is masked from ‘package:tidyr’:
+
+    smiths
+
+Loading required package: foreign
+── Attaching packages ────────────────────────────────────── tidymodels 1.5.0 ──
+✔ dials        1.4.4     ✔ tailor       0.1.0
+✔ infer        1.1.0     ✔ tune         2.1.0
+✔ modeldata    1.6.0     ✔ workflows    1.3.0
+✔ parsnip      1.6.1     ✔ workflowsets 1.1.1
+✔ recipes      1.4.0     ✔ yardstick    1.4.0
+✔ rsample      1.3.2     
+── Conflicts ───────────────────────────────────────── tidymodels_conflicts() ──
+✖ .GlobalEnv::%||%()      masks purrr::%||%(), base::%||%()
+✖ data.table::between()   masks dplyr::between()
+✖ scales::discard()       masks purrr::discard()
+✖ dplyr::filter()         masks stats::filter()
+✖ data.table::first()     masks dplyr::first()
+✖ recipes::fixed()        masks stringr::fixed()
+✖ dplyr::lag()            masks stats::lag()
+✖ data.table::last()      masks dplyr::last()
+✖ yardstick::spec()       masks readr::spec()
+✖ recipes::step()         masks stats::step()
+✖ data.table::transpose() masks purrr::transpose()
+
+Attaching package: ‘fixest’
+
+The following object is masked from ‘package:scales’:
+
+    pvalue
+
+sh: 1: Data: not found
+Error in fread(&quot;Data for reporting/trades_denorm_supplemented_2020_08_17.csv&quot;) : 
+  External command failed with exit code 127. This can happen when the disk is full in the temporary directory (&#39;/tmp/Rtmp6oZFXI&#39;). See ?fread for the tmpdir argument.
+Calls: .repro_docker_run ... eval -&gt; fread -&gt; stopf -&gt; raise_condition -&gt; signal
+In addition: Warning message:
+In (if (.Platform$OS.type == &quot;unix&quot;) system else shell)(paste0(&quot;(&quot;,  :
+  error in running command
 Execution halted</code></pre>
 </div>
-<div class="callout-tip" title="Output — Analysis_TA2_joint_paper_lm_DR.Rmd (dependency_unavailable)" collapse="true">
+<div class="callout-tip" title="Output — Analysis_TA2_joint_paper_lm_DR.Rmd (errored)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; knitr::opts_chunk$set(echo = FALSE, message=FALSE, warning = FALSE)
 &gt; library(tidyverse)
 &gt; library(data.table)
 &gt; library(broom)
-&gt; library(diverse)</code></pre>
+&gt; library(diverse)
+&gt; library(tidymodels)
+&gt; library(fixest)
+&gt; trades_raw &lt;- fread(&#39;Data for reporting/trades_denorm_supplemented_2020_08_17.csv&#39;)</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
 <pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
 ✔ dplyr     1.2.1     ✔ readr     2.2.0
@@ -161698,8 +161873,64 @@ The following object is masked from ‘package:base’:
 
     %notin%
 
-Error in library(diverse) : there is no package called ‘diverse’
-Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval -&gt; library
+Loading required package: proxy
+
+Attaching package: ‘proxy’
+
+The following objects are masked from ‘package:stats’:
+
+    as.dist, dist
+
+The following object is masked from ‘package:base’:
+
+    as.matrix
+
+Loading required package: reshape2
+
+Attaching package: ‘reshape2’
+
+The following objects are masked from ‘package:data.table’:
+
+    dcast, melt
+
+The following object is masked from ‘package:tidyr’:
+
+    smiths
+
+Loading required package: foreign
+── Attaching packages ────────────────────────────────────── tidymodels 1.5.0 ──
+✔ dials        1.4.4     ✔ tailor       0.1.0
+✔ infer        1.1.0     ✔ tune         2.1.0
+✔ modeldata    1.6.0     ✔ workflows    1.3.0
+✔ parsnip      1.6.1     ✔ workflowsets 1.1.1
+✔ recipes      1.4.0     ✔ yardstick    1.4.0
+✔ rsample      1.3.2     
+── Conflicts ───────────────────────────────────────── tidymodels_conflicts() ──
+✖ .GlobalEnv::%||%()      masks purrr::%||%(), base::%||%()
+✖ data.table::between()   masks dplyr::between()
+✖ scales::discard()       masks purrr::discard()
+✖ dplyr::filter()         masks stats::filter()
+✖ data.table::first()     masks dplyr::first()
+✖ recipes::fixed()        masks stringr::fixed()
+✖ dplyr::lag()            masks stats::lag()
+✖ data.table::last()      masks dplyr::last()
+✖ yardstick::spec()       masks readr::spec()
+✖ recipes::step()         masks stats::step()
+✖ data.table::transpose() masks purrr::transpose()
+
+Attaching package: ‘fixest’
+
+The following object is masked from ‘package:scales’:
+
+    pvalue
+
+sh: 1: Data: not found
+Error in fread(&quot;Data for reporting/trades_denorm_supplemented_2020_08_17.csv&quot;) : 
+  External command failed with exit code 127. This can happen when the disk is full in the temporary directory (&#39;/tmp/Rtmp57LEKf&#39;). See ?fread for the tmpdir argument.
+Calls: .repro_docker_run ... eval -&gt; fread -&gt; stopf -&gt; raise_condition -&gt; signal
+In addition: Warning message:
+In (if (.Platform$OS.type == &quot;unix&quot;) system else shell)(paste0(&quot;(&quot;,  :
+  error in running command
 Execution halted</code></pre>
 </div>
 <div class="callout-tip" title="Output — SCORE_special_issue_comparison_between_teams.R (ran_ok)" collapse="true">
@@ -163181,13 +163412,13 @@ Backtrace:
 Execution halted</code></pre>
 </div>
 <p>Dependencies were installed into a throwaway library before running:
-12 succeeded, 1 failed. broom, cowplot, data.table, dplyr, fixest,
-ggh4x, ggnewscale, ggridges, knitr, lubridate, tidymodels, tidyverse
-were installed.</p>
-<p><strong>Failed:</strong> diverse [not available on CRAN for this R
-version] (package ‘diverse’ is not available for this version of R</p>
-<p>A version of this package for your version of R might be available
-elsewhere, see the ideas at <a href="https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages" class="uri">https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages</a>)</p>
+13 succeeded, 0 failed. broom, cowplot, data.table, diverse, dplyr,
+fixest, ggh4x, ggnewscale, ggridges, knitr, lubridate, tidymodels,
+tidyverse were installed.</p>
+<p><strong>1 of these were no longer on live CRAN</strong> and were
+instead installed from the <strong>CRAN Archive</strong>’s most recent
+published version — a real version the package once had, but not
+necessarily the one the paper’s authors used: diverse.</p>
 <h4 id="results-by-repository">Results by repository</h4>
 <table class="dt-static">
 <thead>
@@ -165515,7 +165746,7 @@ RetractionWatch database were found.</p>
 Replication Check
 </summary>
 <div class="fold">
-<p>We checked 60 references with DOIs. We found 1 replication for 1
+<p>We checked 60 references with DOIs. We found 2 replications for 1
 original you cited.</p>
 <p>Check if you are aware of the replication studies, and cite them
 where appropriate.</p>
@@ -165546,6 +165777,19 @@ Bokhove, C. (2022). The role of analytical variability in secondary data
 replications: a replication of Kim et al. (2014). Educational Research
 and Evaluation, 27(1–2), 141–163.
 <a href="https://doi.org/10.1080/13803611.2021.2022319" target="_blank">doi:10.1080/13803611.2021.2022319</a>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Kim, H. S., Kil, H. J., and Shin, A. An analysis of variables affecting
+the ICT literacy level of Korean elementary school students. Computers
+&amp; Education, 77, 29-38 (2014).
+</td>
+<td style="text-align:left;">
+Bokhove, C., Nast, C., Tyner, A. H., Abatayo, A. L., Loomas, Z., Miske,
+O., Bri Luis [SCORE], &amp; Bokhove, C. (2020). Kim_CompEdu_2014_YWep -
+Nast/Bokhove - Secondary Data Replication - 75g6. OSF.
+<a href="https://doi.org/10.17605/osf.io/u52y3" target="_blank">doi:10.17605/osf.io/u52y3</a>
 </td>
 </tr>
 </tbody>
@@ -166252,8 +166496,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -166585,21 +166830,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck

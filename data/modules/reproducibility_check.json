@@ -2707,16 +2707,16 @@
     },
     {
      "file": "Analysis_TA2_joint_paper_lm_DR.Rmd",
-     "outcome": "dependency_unavailable",
-     "reason": "package",
-     "message": "Error in library(diverse) : there is no package called ‘diverse’",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error in fread(\"Data for reporting/trades_denorm_supplemented_2020_08_17.csv\") : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/Rtmp57LEKf'). See ?fread for the tmpdir argument.",
      "missing_files": null
     },
     {
      "file": "Analysis_TA2_joint_paper_lm_DAR.Rmd",
-     "outcome": "dependency_unavailable",
-     "reason": "package",
-     "message": "Error in library(diverse) : there is no package called ‘diverse’",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "Error in fread(\"Data for reporting/trades_denorm_supplemented_2020_08_17.csv\") : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/Rtmp6oZFXI'). See ?fread for the tmpdir argument.",
      "missing_files": null
     }
    ],

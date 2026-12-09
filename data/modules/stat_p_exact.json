@@ -305,7 +305,7 @@
    "published": "2026-10-15T18:01:00.825731",
    "report_page": true,
    "light": "red",
-   "summary": "We found 3 imprecise *p* values out of 32 detected *p* values.",
+   "summary": "We found 3 imprecise *p* values and 1 *p* value reported as exactly zero out of 49 detected *p* values.",
    "findings": [
     {
      "sentence": "The replication studies that served as ground truth for the human forecasts were programmatically defined as \"successful\" if the replication attempt found an effect size estimate is statistically significant (p <0.05) and in the same direction as the original study.",
@@ -321,6 +321,11 @@
      "sentence": "Starting prices were 0.8, 0.4, and 0.3 for the categories p ≤ 0.001, 0.001 < p ≤ 0.01, and p > 0.01.",
      "mark": "p > 0.01",
      "note": "imprecise"
+    },
+    {
+     "sentence": "p = 0.00",
+     "mark": "p = 0.00",
+     "note": "reported as zero"
     }
    ]
   }
