@@ -4,6 +4,11 @@
  "backfill_sent": 63,
  "queue": [
   {
+   "id": "ruw7p_v4",
+   "published": null,
+   "source": "redo"
+  },
+  {
    "id": "468vt_v1",
    "published": "2026-10-02T21:42:52.835317",
    "source": "older"
@@ -21,7 +26,7 @@
  "rerun_failed": {},
  "again": {
   "ruw7p_v4": {
-   "tries": 0,
+   "tries": 1,
    "checked": "2026-12-09T14:02:44+00:00",
    "why": "We could not check 8 repositories: https://osf.io/xxxxx (not found on the OSF (HTTP 404)); https://osf.io/sp2nm (API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/58jfn (API rate limit exhausted: Your O"
   }
