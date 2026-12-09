@@ -1996,7 +1996,7 @@
    "published": "2026-11-12T17:22:25.420841",
    "report_page": false,
    "light": "red",
-   "summary": "-  We classified 205 files: 95 data, 27 code, 30 documentation, 46 materials, 5 output, 2 unknown.\n-  We found 95 tabular data files and extracted 3687 columns from 89 of them.\n-  We grouped the files into 1 study group (ex1), plus 4 collection-level files (README/ro-crate metadata).\n-  6 files read as a table but are not a usable rectangular dataset (RR_mockdata.xlsx: 100% of columns are free text, not variables; RR_processeddata.csv: 48% of columns are free text and 74% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 220805_OSFregistries.xlsx: 66% of columns are free text and 68% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 220621_OSFregistries.xlsx: 67% of columns are free text and 67% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 230328_ReD.xlsx: 48% of columns are free text and 58% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; ESconversion.xlsx: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: RR_mockdata.xlsx, RR_processeddata.csv, 220805_OSFregistries.xlsx, 220621_OSFregistries.xlsx, 230328_ReD.xlsx, ESconversion.xlsx. We ran automated data-quality checks on 3687 columns; 1415 columns have at least one potential issue (322 columns with numeric values stored as text; 313 columns whose name contains file-illegal characters or is excessively long; 274 columns with no observed values (entirely empty); 198 columns whose name suggests personal information; 172 columns with leading/trailing whitespace; 149 columns with inconsistent category casing; 68 columns whose values look like personal information; 60 columns of free text that may contain personal detail). 7 survey respondents were flagged for possible careless responding (7 of them only via short-scale straightlining, which can be normal answering). We detected demographic column for Age. 79 of 85 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We classified 205 files: 95 data, 27 code, 30 documentation, 46 materials, 5 output, 2 unknown.\n-  We found 95 tabular data files and extracted 3687 columns from 89 of them.\n-  We grouped the files into 1 study group (ex1), plus 4 collection-level files (README/ro-crate metadata).\n-  6 files read as a table but are not a usable rectangular dataset (RR_mockdata.xlsx: 100% of columns are free text, not variables; RR_processeddata.csv: 48% of columns are free text and 74% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 220805_OSFregistries.xlsx: 63% of columns are free text and 68% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 220621_OSFregistries.xlsx: 65% of columns are free text and 67% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 230328_ReD.xlsx: 48% of columns are free text and 58% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; ESconversion.xlsx: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: RR_mockdata.xlsx, RR_processeddata.csv, 220805_OSFregistries.xlsx, 220621_OSFregistries.xlsx, 230328_ReD.xlsx, ESconversion.xlsx. We ran automated data-quality checks on 3687 columns; 1433 columns have at least one potential issue (330 columns whose name contains file-illegal characters or is excessively long; 321 columns with numeric values stored as text; 274 columns with no observed values (entirely empty); 201 columns whose name suggests personal information; 172 columns with leading/trailing whitespace; 149 columns with inconsistent category casing; 68 columns whose values look like personal information; 60 columns of free text that may contain personal detail). 7 survey respondents were flagged for possible careless responding (7 of them only via short-scale straightlining, which can be normal answering). We detected demographic column for Age. 79 of 85 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "replicationsperyeardata.csv",
@@ -5444,9 +5444,9 @@
     },
     {
      "file": "230401_ReD.xlsx",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230403_ReD.xlsx [Contributors]",
@@ -5480,9 +5480,9 @@
     },
     {
      "file": "230403_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230404_ReD.xlsx [Contributors]",
@@ -5516,9 +5516,9 @@
     },
     {
      "file": "230404_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230405_ReD.xlsx [Contributors]",
@@ -5552,9 +5552,15 @@
     },
     {
      "file": "230405_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230405_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230412_ReD.xlsx [Contributors]",
@@ -5588,9 +5594,15 @@
     },
     {
      "file": "230412_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230412_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230424_ReD.xlsx [Contributors]",
@@ -5624,9 +5636,15 @@
     },
     {
      "file": "230424_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230424_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230505_ReD.xlsx [Contributors]",
@@ -5660,9 +5678,15 @@
     },
     {
      "file": "230505_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230505_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230511_ReD.xlsx [Contributors]",
@@ -5696,9 +5720,15 @@
     },
     {
      "file": "230511_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230511_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230517_ReD.xlsx [Contributors]",
@@ -5732,9 +5762,15 @@
     },
     {
      "file": "230517_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230517_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230601_ReD.xlsx [Contributors]",
@@ -5768,9 +5804,15 @@
     },
     {
      "file": "230601_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230601_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230619_ReD.xlsx [Contributors]",
@@ -5804,9 +5846,15 @@
     },
     {
      "file": "230619_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230619_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230624_ReD.xlsx.xlsx [Contributors]",
@@ -5840,9 +5888,15 @@
     },
     {
      "file": "230624_ReD.xlsx.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230624_ReD.xlsx.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230624_ReD.xlsx [Contributors]",
@@ -5876,9 +5930,15 @@
     },
     {
      "file": "230624_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230624_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230712_ReD.xlsx [Data]",
@@ -6080,9 +6140,15 @@
     },
     {
      "file": "230712_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230712_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230728_ReD.xlsx [Data]",
@@ -6284,9 +6350,15 @@
     },
     {
      "file": "230728_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230728_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "230808_ReD.xlsx [Data]",
@@ -6488,9 +6560,15 @@
     },
     {
      "file": "230808_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "230808_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "231002_ReD.xlsx [Data]",
@@ -6692,9 +6770,15 @@
     },
     {
      "file": "231002_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "231002_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "231014_ReD.xlsx [Data]",
@@ -6902,9 +6986,15 @@
     },
     {
      "file": "231014_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "231014_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "231016_ReD.xlsx [Data]",
@@ -7112,9 +7202,15 @@
     },
     {
      "file": "231016_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "231016_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "231024_ReD.xlsx [Data]",
@@ -7322,9 +7418,15 @@
     },
     {
      "file": "231024_ReD.xlsx [Additional Studies to be added]",
-     "column": "Here you can browse or add replication studies that are not yet included in the Replication Database (i.e., \"Data\" tab).",
+     "column": "Link/Reference",
      "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "231024_ReD.xlsx [Additional Studies to be added]",
+     "column": "Priority?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "231026_ReD.xlsx",
@@ -7670,33 +7772,45 @@
     },
     {
      "file": "FReD_1.0.0.xlsx [Contributors]",
-     "column": "Deprecated: Please see the sheet \"Contributors FreD\" that has been used since February 6th, 2024.",
-     "label": "Numeric as text",
-     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"#\""
+     "column": "contributor_lastname",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
     },
     {
      "file": "FReD_1.0.0.xlsx [Contributors]",
-     "column": "Deprecated: Please see the sheet \"Contributors FreD\" that has been used since February 6th, 2024.",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\":\", \"\"\"); a length of 97 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+     "column": "contributor_firstname",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
     },
     {
      "file": "FReD_1.0.0.xlsx [Contributors]",
-     "column": "...5",
+     "column": "contribution",
      "label": "Case issues",
      "detail": "Categories differing only by case: coded and validated DOIs for the entire database/Coded and validated DOIs for the entire database"
     },
     {
      "file": "FReD_1.0.0.xlsx [Contributors]",
-     "column": "...6",
+     "column": "email",
      "label": "Personal info (values)",
-     "detail": "Values look like personal information: email (36 values, 97%). Review before sharing."
+     "detail": "Values look like personal information: email (36 values, 100%). Review before sharing."
     },
     {
      "file": "FReD_1.0.0.xlsx [Contributors]",
-     "column": "...7",
+     "column": "email",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "FReD_1.0.0.xlsx [Contributors]",
+     "column": "core-team?",
      "label": "Numeric as text",
-     "detail": "Column is 88% numeric but 2 values cannot be parsed: \"core-team?\", \"Project lead\""
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"Project lead\""
+    },
+    {
+     "file": "FReD_1.0.0.xlsx [Contributors]",
+     "column": "core-team?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
      "file": "FReD_1.0.0.xlsx [Contributors FReD]",
@@ -11697,6 +11811,12 @@
     {
      "file": "RR_mockdata.xlsx",
      "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 3; above it is a partial label row (SCRAPED VARIABLES); then an empty row. Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads with invented column names (…1, …4) and the data mis-types."
+    },
+    {
+     "file": "RR_mockdata.xlsx",
+     "column": null,
      "label": "info",
      "detail": "2 fully empty rows inside the data range."
     },
@@ -11710,7 +11830,7 @@
      "file": "220805_OSFregistries.xlsx",
      "column": null,
      "label": "Not a rectangular dataset",
-     "detail": "This file reads as a table but is not a usable dataset (66% of columns are free text and 68% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+     "detail": "This file reads as a table but is not a usable dataset (63% of columns are free text and 68% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
     },
     {
      "file": "220805_OSFregistries.xlsx",
@@ -11812,7 +11932,7 @@
      "file": "220621_OSFregistries.xlsx",
      "column": null,
      "label": "Not a rectangular dataset",
-     "detail": "This file reads as a table but is not a usable dataset (67% of columns are free text and 67% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+     "detail": "This file reads as a table but is not a usable dataset (65% of columns are free text and 67% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
     },
     {
      "file": "220621_OSFregistries.xlsx",
