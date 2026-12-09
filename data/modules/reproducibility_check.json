@@ -1984,6 +1984,13 @@
      "missing_files": null
     },
     {
+     "file": "fields_reasons.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'site/data/phase2/list_corrections.json'",
+     "missing_files": null
+    },
+    {
      "file": "make_corrections.py",
      "outcome": "errored",
      "reason": "file",
@@ -1998,10 +2005,17 @@
      "missing_files": null
     },
     {
+     "file": "reset_fields.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'site/data/phase2/list_corrections.json'",
+     "missing_files": null
+    },
+    {
      "file": "ruling.py",
      "outcome": "errored",
      "reason": "file",
-     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'work/listfix/author_works.json'",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'site/data/phase2/list_corrections.json'",
      "missing_files": null
     },
     {
@@ -2287,8 +2301,8 @@
     {
      "file": "verify_manifest.py",
      "outcome": "errored",
-     "reason": "environment",
-     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'git'",
+     "reason": "other",
+     "message": "subprocess.CalledProcessError: Command '['git', '-C', '/sandbox', 'ls-files']' returned non-zero exit status 128.",
      "missing_files": null
     },
     {
