@@ -14,6 +14,7 @@
   "6ja2r_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "6xuhr_v1",
   "7fh5y_v1",
   "7vsbw_v1",
   "8cws4_v1",
@@ -936,6 +937,47 @@
      "reference": "(2019). https://doi.org/10.24318/cope.2019.1.4",
      "link": "https://pubpeer.com/publications/F679079322AC3CF0CD3A2EDD82CD63",
      "note": "6 comments on PubPeer (by Dorothy V.M. Bishop, Virginia Barbour, Colocasia esculenta, Guillaume Cabanac, Paralabrax clathratus)"
+    }
+   ]
+  },
+  {
+   "id": "6xuhr_v1",
+   "title": "Moving Beyond Statistical Significance: How to Improve the Reporting and Interpretation of Medical Research",
+   "url": "https://osf.io/preprints/metaarxiv/6xuhr_v1/",
+   "published": "2026-10-06T21:58:45.526160",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 6 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Amrhein V, Greenland S, McShane B. Scientists rise up against statistical significance. Nature. 2019 Mar 21;567(7748):305-7. doi:10.1038/d41586-019-00857-9",
+     "link": "https://pubpeer.com/publications/3C56C9A5B35192BC9A12482F16DE06",
+     "note": "36 comments on PubPeer (by David Colquhoun, Rhithrogena diensis, Saurogobio immaculatus, Lydia M. Maniatis, Jose D. Perezgonzalez, Antheraea paukstadtorum, Magnolia grandis, Heterocoma erecta, Dendrobium camptocentrum, Candida ralunensis, Leucanella acutissima, Sterculia speciosa, Sympistis insanina, Acacia glaucocaesia, Leptosyringobia longitarsa, Acrolejeunea pycnoclada, Saccharomyces 20s, Aloe longibracteata)"
+    },
+    {
+     "reference": "Lakens D, Adolfi FG, Albers CJ, Anvari F, Apps MAJ, Argamon SE, et al. Justify your alpha. Nat Hum Behav. 2018 Feb 26;2(3):168-71. doi:10.1038/s41562-018-0311-x",
+     "link": "https://pubpeer.com/publications/E6D5B5898B1DFB5136347081F59A73",
+     "note": "9 comments on PubPeer (by Nicholas Paul Holmes, Lydia M. Maniatis, Atheropla decaspila, Orchestes quercus, Daniel Lakens, Prosthogonimus cuneatus)"
+    },
+    {
+     "reference": "Gelman A, Loken E. The Statistical Crisis in Science. Am Sci. 2014;102(6):460. doi:10.1511/2014.111.460",
+     "link": "https://pubpeer.com/publications/675F7FA05CCEA5E476322986A9B932",
+     "note": "1 comment on PubPeer (by Kleber Neves)"
+    },
+    {
+     "reference": "Simonsohn U, Nelson LD, Simmons JP. P-curve: A key to the file-drawer. J Exp Psychol Gen. 2014 Apr;143(2):534-47. doi:10.1037/a0033242",
+     "link": "https://pubpeer.com/publications/4427E2808429F75F2C41A7F00E9005",
+     "note": "1 comment on PubPeer (by Ulrich Schimmack)"
+    },
+    {
+     "reference": "Oldenburg CE, Ouattara M, Bountogo M, Boudo V, Ouedraogo T, Compaoré G, et al. Mass Azithromycin Distribution to Prevent Child Mortality in Burkina Faso: The CHAT Randomized Clinical Trial. JAMA. 2024 Feb 13;331(6):482. doi:10.1001/jama.2023.27393",
+     "link": "https://pubpeer.com/publications/A8373D07E4B3A381D732A7281DCD4A",
+     "note": "1 comment on PubPeer (by Steven D. Stovitz)"
+    },
+    {
+     "reference": "Rafi Z, Greenland S. Semantic and cognitive tools to aid statistical science: replace confidence and significance by compatibility and surprise. BMC Med Res Methodol. 2020 Dec;20(1):244. doi:10.1186/s12874-020-01105-9",
+     "link": "https://pubpeer.com/publications/32E0456799B0BCCE61EB6DC726E710",
+     "note": "1 comment on PubPeer (by David C. Norris)"
     }
    ]
   }

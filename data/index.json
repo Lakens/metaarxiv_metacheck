@@ -2282,6 +2282,45 @@
     "ref_retraction": "info",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "6xuhr_v1",
+   "base_id": "6xuhr",
+   "version": 1,
+   "title": "Moving Beyond Statistical Significance: How to Improve the Reporting and Interpretation of Medical Research",
+   "authors": [
+    "Alessandro Rovetta",
+    "Mohammed Ali Mansournia",
+    "Pavlos Msaouel",
+    "Winston Lin",
+    "Steven Stovitz",
+    "Alessandro Vitale",
+    "Anna Chiara Frigo",
+    "Richard Riley",
+    "Sander Greenland"
+   ],
+   "published": "2026-10-06T21:58:45.526160",
+   "url": "https://osf.io/preprints/metaarxiv/6xuhr_v1/",
+   "checked": "2026-12-09T19:59:11+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

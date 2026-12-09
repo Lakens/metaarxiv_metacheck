@@ -14,6 +14,7 @@
   "6ja2r_v1",
   "6r24v_v1",
   "6wj82_v3",
+  "6xuhr_v1",
   "7fh5y_v1",
   "7vsbw_v1",
   "8cws4_v1",
@@ -331,6 +332,97 @@
      "sentence": "p = 0.00",
      "mark": "p = 0.00",
      "note": "reported as zero"
+    }
+   ]
+  },
+  {
+   "id": "6xuhr_v1",
+   "title": "Moving Beyond Statistical Significance: How to Improve the Reporting and Interpretation of Medical Research",
+   "url": "https://osf.io/preprints/metaarxiv/6xuhr_v1/",
+   "published": "2026-10-06T21:58:45.526160",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 16 imprecise *p* values out of 33 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Moreover, 95% intervals both excluded and crossed the null value; this corresponds to obtaining results with both p≤0.05 and p>0.05 for no association.",
+     "mark": "p≤0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Moreover, 95% intervals both excluded and crossed the null value; this corresponds to obtaining results with both p≤0.05 and p>0.05 for no association.",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Furthermore, under the same method, the data are more compatible with every IRR between 0.68 and 1.00 (because those IRRs have p>0.07) and are most compatible with IRR=0.82 (because that has p=1).",
+     "mark": "p>0.07",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Whereas a P-value is often calculated for the sole null hypothesis of no effect, a 95% compatibility interval contains all hypotheses about the effect for which p>0.05, allowing one to evaluate the compatibility of the data with various effects under the same assumptions.",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "That is, given the analysis method and its assumptions, the data are perfectly compatible with RR=0.61 (for which p=1) but remain reasonably compatible (in that p>0.05) with all effects ranging from RR=0.37 to RR=0.99.",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Such a wide range of effects with p>0.05 indicates high imprecision in the estimate.",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Notably, values outside the interval are not incompatible with the data; they are simply less compatible in that they yield p<0.05 given the adopted method, with compatibility decreasing gradually as one considers values further away.",
+     "mark": "p<0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A 97% interval corresponds to effect values for which p>0.03 and a 99% interval to values for which p>0.01, given the method used to compute the intervals. 6 Textbox 3 introduces the S-value to show the possibilities these intervals include beyond 95% intervals, expressed as information against a hypothesis (given the method assumptions) in coin-toss units (14, (55) (56) (57).",
+     "mark": "p>0.03",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A 97% interval corresponds to effect values for which p>0.03 and a 99% interval to values for which p>0.01, given the method used to compute the intervals. 6 Textbox 3 introduces the S-value to show the possibilities these intervals include beyond 95% intervals, expressed as information against a hypothesis (given the method assumptions) in coin-toss units (14, (55) (56) (57).",
+     "mark": "p>0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A more cautious approach would increase the CI width; for instance, the 99%CI for the IRR spans from 0.63 to 1.10, showing all IRRs that have p>0.01 according to the same model.",
+     "mark": "p>0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A typical example is the 95%CI, which includes the hypotheses having p>0.05, and thus having a degree of compatibility greater than 0.05 given the method used to compute the interval.",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A 95%CI contains all hypotheses for which p>0.05; this means that a 95%CI contains all hypotheses against which the data provide fewer than 4.3 bits of refutational information, given the chosen method.",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Thus, given the adopted method, a 95%CI contains all hypotheses with p>0.05 and therefore s<4.3 bits against them, a 97%CI contains all hypotheses with p>0.03 and therefore s<5.1 bits against them, and a 99%CI contains all hypotheses with p>0.01 and therefore s<6.6 bits against them given the assumptions used to compute the CI.",
+     "mark": "p>0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Thus, given the adopted method, a 95%CI contains all hypotheses with p>0.05 and therefore s<4.3 bits against them, a 97%CI contains all hypotheses with p>0.03 and therefore s<5.1 bits against them, and a 99%CI contains all hypotheses with p>0.01 and therefore s<6.6 bits against them given the assumptions used to compute the CI.",
+     "mark": "p>0.03",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Thus, given the adopted method, a 95%CI contains all hypotheses with p>0.05 and therefore s<4.3 bits against them, a 97%CI contains all hypotheses with p>0.03 and therefore s<5.1 bits against them, and a 99%CI contains all hypotheses with p>0.01 and therefore s<6.6 bits against them given the assumptions used to compute the CI.",
+     "mark": "p>0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "All effects within a 95%CI have p>0.05.",
+     "mark": "p>0.05",
+     "note": "imprecise"
     }
    ]
   }
