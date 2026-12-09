@@ -2074,6 +2074,49 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "zrs84_v1",
+   "base_id": "zrs84",
+   "version": 1,
+   "title": "Assessment of facilitators and barriers to open science implementation in the Brain-Heart Interconnectome Research Program: a qualitative study",
+   "authors": [
+    "Edward Xu",
+    "Marc Antonino Albert",
+    "Gustavo de Paula Dídimo",
+    "Anna Catharina Vieira Armond",
+    "David Moher",
+    "Emilio I. Alarcón",
+    "Ian D Graham",
+    "Krystina B. Lewis",
+    "Alexandra King",
+    "Malcolm King",
+    "Dawn P. Richards",
+    "Kehinde Ametepee",
+    "Kelly Cobey"
+   ],
+   "published": "2026-10-09T21:26:52.005988",
+   "url": "https://osf.io/preprints/metaarxiv/zrs84_v1/",
+   "checked": "2026-12-09T07:28:44+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na",
+    "codebook_check": "fail",
+    "data_check": "fail",
+    "reproducibility_check": "fail"
+   }
   }
  ]
 }

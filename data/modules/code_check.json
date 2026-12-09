@@ -59,7 +59,8 @@
   "yqxmf_v1",
   "z5v2s_v5",
   "zfw8n_v1",
-  "zjkd2_v3"
+  "zjkd2_v3",
+  "zrs84_v1"
  ],
  "papers": [
   {
@@ -320,6 +321,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 5 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in PBMR-functions.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "zrs84_v1",
+   "title": "Assessment of facilitators and barriers to open science implementation in the Brain-Heart Interconnectome Research Program: a qualitative study",
+   "url": "https://osf.io/preprints/metaarxiv/zrs84_v1/",
+   "published": "2026-10-09T21:26:52.005988",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/udj4z).19 (could not be listed: not a valid OSF link).",
    "findings": []
   }
  ]

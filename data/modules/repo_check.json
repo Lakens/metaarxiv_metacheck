@@ -59,7 +59,8 @@
   "yqxmf_v1",
   "z5v2s_v5",
   "zfw8n_v1",
-  "zjkd2_v3"
+  "zjkd2_v3",
+  "zrs84_v1"
  ],
  "papers": [
   {
@@ -310,6 +311,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 9 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "zrs84_v1",
+   "title": "Assessment of facilitators and barriers to open science implementation in the Brain-Heart Interconnectome Research Program: a qualitative study",
+   "url": "https://osf.io/preprints/metaarxiv/zrs84_v1/",
+   "published": "2026-10-09T21:26:52.005988",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/udj4z).19 (not a valid OSF link).\n-  We found 39 files in 3 repositories.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/udj4z.\n-  We found 0 README files and 2 repositories without READMEs.\n-  We found 32 file naming problems to fix.",
    "findings": []
   }
  ]

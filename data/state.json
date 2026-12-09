@@ -1,18 +1,24 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
- "backfill_day": "2026-10-14",
- "backfill_sent": 56,
+ "backfill_day": "2026-10-08",
+ "backfill_sent": 57,
  "queue": [
   {
-   "id": "4qmua_v3",
-   "published": "2026-10-15T13:59:04.045219",
+   "id": "szuh5_v1",
+   "published": "2026-10-09T21:25:40.169430",
+   "source": "older"
+  },
+  {
+   "id": "5fjuh_v1",
+   "published": "2026-10-09T21:11:54.857922",
    "source": "older"
   }
  ],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
-  "4qk3v_v1": "file type .doc"
+  "4qk3v_v1": "file type .doc",
+  "4qmua_v3": "not the newest version"
  },
  "failed": {
   "d7sqr_v3": "The job took longer than 70 minutes and was stopped. Its last step was: Data Check (step 15 of 16): anes_1980.dta 3101/3624."
@@ -26,7 +32,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-09T06:24:46+00:00",
+ "older_sent_at": "2026-12-09T07:28:42+00:00",
  "not_stored": {
   "4wdg8_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "5nf6m_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",

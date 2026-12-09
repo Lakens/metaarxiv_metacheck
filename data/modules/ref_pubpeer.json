@@ -59,7 +59,8 @@
   "yqxmf_v1",
   "z5v2s_v5",
   "zfw8n_v1",
-  "zjkd2_v3"
+  "zjkd2_v3",
+  "zrs84_v1"
  ],
  "papers": [
   {
@@ -851,6 +852,22 @@
      "reference": "33. Moher D, Bouter L, Kleinert S, Glasziou P, Sham MH, Barbour V, Coriat AM, Foeger N, Dirnagl U. The Hong Kong Principles for assessing researchers: Fostering research integrity. PLOS Biology. 2020;18(7):e3000737. doi:10.1371/journal.pbio.3000737",
      "link": "https://pubpeer.com/publications/C42BAC526414A0C5F4F5DFC02A5B26",
      "note": "2 comments on PubPeer (by Sinskea flammea, David Moher)"
+    }
+   ]
+  },
+  {
+   "id": "zrs84_v1",
+   "title": "Assessment of facilitators and barriers to open science implementation in the Brain-Heart Interconnectome Research Program: a qualitative study",
+   "url": "https://osf.io/preprints/metaarxiv/zrs84_v1/",
+   "published": "2026-10-09T21:26:52.005988",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "35. Wilkinson M, Dumontier M, Aalbersberg IjJ, et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci Data. 2016;3. doi:10.1038/sdata.2016.18",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   }
