@@ -2117,6 +2117,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "szuh5_v1",
+   "base_id": "szuh5",
+   "version": 1,
+   "title": "Structured-data reporting shapes the apparent causes of phase-3 trial failure: an automated decomposition of ClinicalTrials.gov records",
+   "authors": [
+    "Tommy Carstensen"
+   ],
+   "published": "2026-10-09T21:25:40.169430",
+   "url": "https://osf.io/preprints/metaarxiv/szuh5_v1/",
+   "checked": "2026-12-09T14:38:54+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "green",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

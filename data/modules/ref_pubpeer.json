@@ -46,6 +46,7 @@
   "s6tj8_v1",
   "s9fy5_v2",
   "syfkn_v1",
+  "szuh5_v1",
   "t8cm5_v1",
   "tj9n5_v1",
   "uwqxa_v1",
@@ -868,6 +869,22 @@
      "reference": "35. Wilkinson M, Dumontier M, Aalbersberg IjJ, et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci Data. 2016;3. doi:10.1038/sdata.2016.18",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "szuh5_v1",
+   "title": "Structured-data reporting shapes the apparent causes of phase-3 trial failure: an automated decomposition of ClinicalTrials.gov records",
+   "url": "https://osf.io/preprints/metaarxiv/szuh5_v1/",
+   "published": "2026-10-09T21:25:40.169430",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "DeVito NJ, Bacon S, Goldacre B. Compliance with legal requirement to report clinical trial results on clinicaltrials.gov: a cohort study. Lancet. 2020;395(10221):361-369.",
+     "link": "https://pubpeer.com/publications/7447C7ED70AD8B957B06BC1082805D",
+     "note": "1 comment on PubPeer (by Sandeep Chakraborty)"
     }
    ]
   }

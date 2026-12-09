@@ -46,6 +46,7 @@
   "s6tj8_v1",
   "s9fy5_v2",
   "syfkn_v1",
+  "szuh5_v1",
   "t8cm5_v1",
   "tj9n5_v1",
   "uwqxa_v1",
@@ -2745,6 +2746,79 @@
     }
    ],
    "scripts": 5
+  },
+  {
+   "id": "szuh5_v1",
+   "title": "Structured-data reporting shapes the apparent causes of phase-3 trial failure: an automated decomposition of ClinicalTrials.gov records",
+   "url": "https://osf.io/preprints/metaarxiv/szuh5_v1/",
+   "published": "2026-10-09T21:25:40.169430",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "enrich_unclear.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "data/registry/unclear_enriched.json: already present. These are the frozen pulls the paper was computed from, and the registry cannot return that state again. Pass --overwrite to replace them with the registry as it is today.",
+     "missing_files": null
+    },
+    {
+     "file": "fetch_pubmed.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": null
+    },
+    {
+     "file": "make_jce_submission.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "failed: bash build_pdf.sh jce",
+     "missing_files": "jce_supplement.aux"
+    },
+    {
+     "file": "probe_refs.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "data/registry/residual_refs.json: already present. These are the frozen pulls the paper was computed from, and the registry cannot return that state again. Pass --overwrite to replace them with the registry as it is today.",
+     "missing_files": null
+    },
+    {
+     "file": "pull_arms.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "data/registry/ph3_arms.json: already present. These are the frozen pulls the paper was computed from, and the registry cannot return that state again. Pass --overwrite to replace them with the registry as it is today.",
+     "missing_files": null
+    },
+    {
+     "file": "pull_conditions.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "data/registry/ph3_conditions.json: already present. These are the frozen pulls the paper was computed from, and the registry cannot return that state again. Pass --overwrite to replace them with the registry as it is today.",
+     "missing_files": null
+    },
+    {
+     "file": "pull_meta.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "data/registry/ph3_meta.json: already present. These are the frozen pulls the paper was computed from, and the registry cannot return that state again. Pass --overwrite to replace them with the registry as it is today.",
+     "missing_files": null
+    },
+    {
+     "file": "pull_primary_analyses.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "data/registry/ph3_primary_analyses.json: already present. These are the frozen pulls the paper was computed from, and the registry cannot return that state again. Pass --overwrite to replace them with the registry as it is today.",
+     "missing_files": null
+    },
+    {
+     "file": "pull_results_stopped.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "data/registry/ph3_results.json, data/registry/ph3_stopped.json: already present. These are the frozen pulls the paper was computed from, and the registry cannot return that state again. Pass --overwrite to replace them with the registry as it is today.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 38
   }
  ]
 }

@@ -46,6 +46,7 @@
   "s6tj8_v1",
   "s9fy5_v2",
   "syfkn_v1",
+  "szuh5_v1",
   "t8cm5_v1",
   "tj9n5_v1",
   "uwqxa_v1",
@@ -331,6 +332,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/udj4z).19 (could not be listed: not a valid OSF link).",
+   "findings": []
+  },
+  {
+   "id": "szuh5_v1",
+   "title": "Structured-data reporting shapes the apparent causes of phase-3 trial failure: an automated decomposition of ClinicalTrials.gov records",
+   "url": "https://osf.io/preprints/metaarxiv/szuh5_v1/",
+   "published": "2026-10-09T21:25:40.169430",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 38 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  11 code files (ctgov.py, decomposition.py, dedup_arms.py, merge_pub_labels.py, paper_numbers.py, probe_refs.py, pull_arms.py, pull_conditions.py, pull_meta.py, pull_results_stopped.py, stratify.py) had no comments.\n-  Libraries/imports were loaded in multiple places in cohort.py, coverage.py, decomposition.py, endpoint_design.py, inference.py, make_figure.py, make_figure_coverage.py, make_figure_hwang.py, novelty_flag.py, recoverability.py, sensitivity.py.\n-  A list of Python packages was found (pyproject.toml, requirements.txt).",
    "findings": []
   }
  ]

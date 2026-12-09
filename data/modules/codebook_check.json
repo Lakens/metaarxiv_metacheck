@@ -46,6 +46,7 @@
   "s6tj8_v1",
   "s9fy5_v2",
   "syfkn_v1",
+  "szuh5_v1",
   "t8cm5_v1",
   "tj9n5_v1",
   "uwqxa_v1",
@@ -311,6 +312,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 66 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "szuh5_v1",
+   "title": "Structured-data reporting shapes the apparent causes of phase-3 trial failure: an automated decomposition of ClinicalTrials.gov records",
+   "url": "https://osf.io/preprints/metaarxiv/szuh5_v1/",
+   "published": "2026-10-09T21:25:40.169430",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 56 extracted data columns.",
    "findings": []
   }
  ]
