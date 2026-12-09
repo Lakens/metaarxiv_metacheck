@@ -1136,9 +1136,9 @@
    "findings": [
     {
      "file": "metafor_check.R",
-     "outcome": "dependency_unavailable",
-     "reason": "package",
-     "message": "Error: package or namespace load failed for ‘netmeta’ in loadNamespace(j <- i[[1L]], c(lib.loc, .libPaths()), versionCheck = vI[[j]]): there is no package called ‘BigDataStatMeth’",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in file(file, \"rt\") : cannot open the connection to 'https://raw.githubusercontent.com/Sadia-2305/MetaPy/main/validation/data/bcg.csv'",
      "missing_files": null
     },
     {
