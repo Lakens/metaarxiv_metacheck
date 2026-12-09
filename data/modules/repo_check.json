@@ -3,6 +3,7 @@
  "module": "repo_check",
  "looked_at": [
   "3gd2x_v1",
+  "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
   "58yda_v2",
@@ -288,6 +289,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 97 files in 5 repositories.\n-  We did not check 2 linked preregistrations or protocols as a deposit of data and code: https://osf.io/5rj76; https://osf.io/w4xsk.\n-  We found 1 README file and 4 repositories without READMEs.\n-  The manuscript's studies and the repository's file groups do not match.\n-  We found 25 file naming problems to fix.\n-  We left out 31 files that do not belong in a repository: operating system (28), R history (2), temporary files (1). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "4qmua_v4",
+   "title": "Responsible Research Assessment of Faculty: maximizing quality, transparency, and trustworthiness of scientific research in Research-Performing Organizations",
+   "url": "https://osf.io/preprints/metaarxiv/4qmua_v4/",
+   "published": "2026-10-15T17:38:33.831308",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 4 files in 1 repository.\n-  We did not check 1 linked deposit that is not this paper's own: https://osf.io/dx7f3/overview (others' data).\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 4 file naming problems to fix.",
    "findings": []
   }
  ]

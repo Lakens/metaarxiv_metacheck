@@ -3,6 +3,7 @@
  "module": "prereg_check",
  "looked_at": [
   "3gd2x_v1",
+  "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
   "58yda_v2",
@@ -168,6 +169,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 4 preregistrations. 2 registration links could not be accessed (private, embargoed, or withdrawn).",
+   "findings": []
+  },
+  {
+   "id": "4qmua_v4",
+   "title": "Responsible Research Assessment of Faculty: maximizing quality, transparency, and trustworthiness of scientific research in Research-Performing Organizations",
+   "url": "https://osf.io/preprints/metaarxiv/4qmua_v4/",
+   "published": "2026-10-15T17:38:33.831308",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 preregistration.",
    "findings": []
   }
  ]

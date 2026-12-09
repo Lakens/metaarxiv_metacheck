@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "3gd2x_v1",
+  "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
   "58yda_v2",
@@ -828,6 +829,27 @@
      "reference": "Hosseini, M. and Horbach, S. P. J. M. Fighting reviewer fatigue or amplifying bias? Considerations and recommendations for use of ChatGPT and other large language models in scholarly peer review. Res. Integr. Peer Rev. 8, (2023).",
      "link": "https://pubpeer.com/publications/28BD364A44D2EA5627E280FD72DBB2",
      "note": "1 comment on PubPeer (by Buccinum tsubai)"
+    }
+   ]
+  },
+  {
+   "id": "4qmua_v4",
+   "title": "Responsible Research Assessment of Faculty: maximizing quality, transparency, and trustworthiness of scientific research in Research-Performing Organizations",
+   "url": "https://osf.io/preprints/metaarxiv/4qmua_v4/",
+   "published": "2026-10-15T17:38:33.831308",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "20. Moher D, Naudet F, Cristea IA, Miedema F, Ioannidis JPA, Goodman SN. Assessing scientists for hiring, promotion, and tenure. PLoS Biology. 2018;16(3):e2004089. doi:10.1371/journal.pbio.2004089",
+     "link": "https://pubpeer.com/publications/F3A64DFD8227AA95DAAD8E05C4FF82",
+     "note": "1 comment on PubPeer (by David Colquhoun)"
+    },
+    {
+     "reference": "33. Moher D, Bouter L, Kleinert S, Glasziou P, Sham MH, Barbour V, Coriat AM, Foeger N, Dirnagl U. The Hong Kong Principles for assessing researchers: Fostering research integrity. PLOS Biology. 2020;18(7):e3000737. doi:10.1371/journal.pbio.3000737",
+     "link": "https://pubpeer.com/publications/C42BAC526414A0C5F4F5DFC02A5B26",
+     "note": "2 comments on PubPeer (by Sinskea flammea, David Moher)"
     }
    ]
   }
