@@ -196,15 +196,15 @@ The Ability of Generative Artificial Intelligence to Evaluate the
 Quality of Scholarly Output
 </p>
 <p class="meta">
-2026-12-09 · Metacheck 0.5.2.3
+2026-12-09 · Metacheck 0.5.2.29
 </p>
 </header>
 <div class="mc-main">
 <nav class="counts" aria-label="Results">
 <a class="count fix" href="#fix"><b>1</b><span>to
-fix</span></a><a class="count improve" href="#improve"><b>6</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>5</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
-by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>7</b><span>not
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>8</b><span>not
 applicable</span></a>
 </nav>
 <h2 id="fix">To fix <span class="n">(1)</span></h2>
@@ -218,7 +218,7 @@ P-Values</span></p>
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We found 4 imprecise <em>p</em> values out of 46 detected <em>p</em>
+<p>We found 4 imprecise <em>p</em> values out of 107 detected <em>p</em>
 values.</p>
 </div>
 </div>
@@ -310,7 +310,7 @@ Psychological Association.</p>
 </div>
 </details>
 </div>
-<h2 id="improve">To check <span class="n">(6)</span></h2>
+<h2 id="improve">To check <span class="n">(5)</span></h2>
 <div class="check improve">
 <div class="check-head">
 <p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
@@ -357,139 +357,6 @@ each treatment group; Internal Validity].</p>
 </div>
 <div class="check improve">
 <div class="check-head">
-<p><span class="tag improve">To check</span> <span class="check-title">Power Analysis Check</span></p>
-</div>
-<div class="rows">
-<div class="label">
-<p>What we found</p>
-</div>
-<div class="text">
-<p>We detected 1 potential power analysis.</p>
-</div>
-</div>
-<details>
-<summary>
-Show details
-</summary>
-<div class="fold">
-<p>We used the LLM model ‘vllm/qwen3.5:4b’ to check the contents of 1
-paragraph that contained words suggesting they might contain power
-analyses.</p>
-<p>Some essential information could not be detected: software</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-power_<wbr>type
-</th>
-<th style="text-align:left;">
-statistical_<wbr>test
-</th>
-<th style="text-align:right;">
-sample_<wbr>size
-</th>
-<th style="text-align:right;">
-alpha_<wbr>level
-</th>
-<th style="text-align:right;">
-power
-</th>
-<th style="text-align:right;">
-effect_<wbr>size
-</th>
-<th style="text-align:left;">
-effect_<wbr>size_<wbr>metric
-</th>
-<th style="text-align:left;">
-software
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-posthoc
-</td>
-<td style="text-align:left;">
-other
-</td>
-<td style="text-align:right;">
-640
-</td>
-<td style="text-align:right;">
-0.05
-</td>
-<td style="text-align:right;">
-0.8
-</td>
-<td style="text-align:right;">
-0.12
-</td>
-<td style="text-align:left;">
-other
-</td>
-<td style="text-align:left;">
-NA
-</td>
-</tr>
-</tbody>
-</table>
-<p>You reported a power analysis that has been classified as ‘post-hoc’.
-Calculating observed power is <a href="https://lakens.github.io/statistical_inferences/08-samplesizejustification.html#sec-posthocpower">almost
-never useful</a>. If you actually performed a sensitivity power
-analysis, label it as such explicitly.</p>
-<table class="dt-static">
-<thead>
-<tr>
-<th style="text-align:left;">
-text
-</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td style="text-align:left;">
-A <strong>power</strong> analysis was conducted to justify key
-methodological decisions, including the selection of six predictor
-variables and the use of 10 abstracts. Our goal was to determine the
-minimum effect size required for a predictor to achieve 80%
-<strong>power</strong> while accounting f…
-</td>
-</tr>
-</tbody>
-</table>
-<p><em>Cells longer than 300 characters are cut (…).</em></p>
-<div class="callout-tip" title="Learn More" collapse="true">
-<p>Power analyses need to contain the following information to be
-interpretable: the type of power analysis, the statistical test, the
-software used, sample size, critical alpha criterion, power level,
-effect size, and an effect size metric. In addition, it is recommended
-to make sure the power analysis is reproducible (by sharing the code, or
-a screenshot, of the power analysis), and to provide good arguments for
-why the study was designed to detect an effect of this size.</p>
-<p>For an a-priori power analysis, where the sample size is determined,
-reporting all information would look like:</p>
-<blockquote>
-<p>An a priori power analysis for an independent samples t-test,
-conducted using the pwr.t.test function from pwr (Champely, 2020),
-indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
-desired power level of 80% required at least 64 participants in each
-group.</p>
-</blockquote>
-<p>For a sensitivity power analysis, this sentence would look like:</p>
-<blockquote>
-<p>A sensitivity power analysis for an independent samples t-test,
-conducted using the pwr.t.test function from pwr (Champely, 2020),
-indicated that with 64 participants in each group, and an alpha level of
-0.05, a desired power level of 80% was reached for an effect size of d =
-0.5.</p>
-</blockquote>
-</div>
-</div>
-</details>
-</div>
-<div class="check improve">
-<div class="check-head">
 <p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
 </div>
 <div class="rows">
@@ -497,7 +364,7 @@ indicated that with 64 participants in each group, and an alpha level of
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We found 23 non-significant p values that should be checked for
+<p>We found 42 non-significant p values that should be checked for
 appropriate interpretation.</p>
 </div>
 </div>
@@ -708,6 +575,158 @@ p = 0.421
 Follow-up tests showed that the differences between cherry tomatoes,
 cocktail tomatoes (p = 0.312), and beefsteak tomatoes (p = 0.421) were
 not statistically significant.
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .406
+</td>
+<td style="text-align:left;">
+p = .406
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .400
+</td>
+<td style="text-align:left;">
+p = .400
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .752
+</td>
+<td style="text-align:left;">
+p = .752
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .846
+</td>
+<td style="text-align:left;">
+p = .846
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .084
+</td>
+<td style="text-align:left;">
+p = .084
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .093
+</td>
+<td style="text-align:left;">
+p = .093
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .061
+</td>
+<td style="text-align:left;">
+p = .061
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .066
+</td>
+<td style="text-align:left;">
+p = .066
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .106
+</td>
+<td style="text-align:left;">
+p = .106
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .067
+</td>
+<td style="text-align:left;">
+p = .067
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .285
+</td>
+<td style="text-align:left;">
+p = .285
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .982
+</td>
+<td style="text-align:left;">
+p = .982
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .940
+</td>
+<td style="text-align:left;">
+p = .940
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .105
+</td>
+<td style="text-align:left;">
+p = .105
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .067
+</td>
+<td style="text-align:left;">
+p = .067
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .082
+</td>
+<td style="text-align:left;">
+p = .082
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .084
+</td>
+<td style="text-align:left;">
+p = .084
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .090
+</td>
+<td style="text-align:left;">
+p = .090
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+p = .224
+</td>
+<td style="text-align:left;">
+p = .224
 </td>
 </tr>
 </tbody>
@@ -5070,7 +5089,7 @@ Archive of OSF Storage/Abstracts/Study 2/abstract1_47.txt
 <ul>
 <li>We found 3 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
 and 0 JASP code files.</li>
-<li>612 files could not be downloaded, so the checks did not see
+<li>618 files could not be downloaded, so the checks did not see
 them.</li>
 <li>All your code files had comments.</li>
 <li>All libraries/imports were loaded in one block.</li>
@@ -5091,14 +5110,14 @@ check may miss things or produce false positives if your scripts are
 less typical.</p>
 <h4 id="files-that-could-not-be-downloaded">Files that could not be
 downloaded</h4>
-<p>612 files could not be downloaded, so the checks did not see them:
-<code>abstract4_7.txt</code>, <code>abstract4_9.txt</code>,
+<p>618 files could not be downloaded, so the checks did not see them:
 <code>abstract4_35.txt</code>, <code>abstract4_43.txt</code>,
-<code>abstract4_22.txt</code>, <code>abstract4_30.txt</code>,
-<code>abstract4_50.txt</code>, <code>abstract4_56.txt</code>,
-<code>abstract4_58.txt</code>, <code>abstract4_64.txt</code>, and 602
-more. The reasons given: HTTP 429 (579); could not move the download
-into place (33). Re-running the check fetches only the missing
+<code>abstract4_54.txt</code>, <code>abstract4_62.txt</code>,
+<code>abstract4_12.txt</code>, <code>abstract4_4.txt</code>,
+<code>abstract4_1.txt</code>, <code>abstract4_15.txt</code>,
+<code>abstract4_7.txt</code>, <code>abstract4_9.txt</code>, and 608
+more. The reasons given: HTTP 429 (574); could not move the download
+into place (44). Re-running the check fetches only the missing
 files.</p>
 <table class="dt-static">
 <thead>
@@ -5309,8 +5328,21 @@ for the details.</p>
 </div>
 </div>
 </div>
-<h2 id="na">Not applicable <span class="n">(7)</span></h2>
+<h2 id="na">Not applicable <span class="n">(8)</span></h2>
 <div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>The LLM check for power analyses failed to run; no results could be
+extracted. This is not the same as finding no power analyses – please
+check manually or re-run the check.</p>
+</div>
+</div>
 <div class="done-row">
 <div class="tagcell">
 <p><span class="tag na">N/A</span></p>
@@ -5366,7 +5398,7 @@ statistics written in APA format.</p>
 </div>
 <div class="d">
 <ul>
-<li>595 files could not be downloaded, so the checks did not see
+<li>589 files could not be downloaded, so the checks did not see
 them.</li>
 <li>We classified 3643 files: 3 code, 3640 documentation.</li>
 <li>We found 0 tabular data files and extracted 0 columns from 0 of
@@ -5579,7 +5611,7 @@ another script with <code>source()</code>. Running against current
 package versions: a break can reflect version drift, which argues for
 pinning versions. 2 scripts were not started, or stopped early, because
 the time for all scripts together had run out. The checks before this
-one had left 7 min before the time limit, too little to copy the
+one had left 0 sec before the time limit, too little to copy the
 repository, install its packages and run its scripts (at least 15 min),
 so none of that was done.</p>
 <table class="dt-static">
@@ -6910,6 +6942,42 @@ are marked.</p>
 </div>
 <h2 id="more-detail">More detail</h2>
 <div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>The LLM check for power analyses failed to run; no results could be
+extracted. This is not the same as finding no power analyses – please
+check manually or re-run the check.</p>
+<div class="callout-tip" title="Learn More" collapse="true">
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</div>
+</div>
+</details>
 <details id="detail-3">
 <summary>
 Preregistration Check
@@ -7477,14 +7545,14 @@ available locally, extracts each column’s type and summary
 statistics.</p>
 <h4 id="files-that-could-not-be-downloaded-1">Files that could not be
 downloaded</h4>
-<p>595 files could not be downloaded, so the checks did not see them:
-<code>abstract4_32.txt</code>, <code>abstract6_1.txt</code>,
-<code>abstract6_57.txt</code>, <code>abstract4_21.txt</code>,
-<code>abstract4_29.txt</code>, <code>abstract4_52.txt</code>,
-<code>abstract4_60.txt</code>, <code>abstract4_49.txt</code>,
-<code>abstract4_55.txt</code>, <code>abstract4_57.txt</code>, and 585
-more. The reasons given: HTTP 429 (557); could not move the download
-into place (38). Re-running the check fetches only the missing
+<p>589 files could not be downloaded, so the checks did not see them:
+<code>abstract4_49.txt</code>, <code>abstract4_55.txt</code>,
+<code>abstract4_57.txt</code>, <code>abstract4_63.txt</code>,
+<code>abstract6_33.txt</code>, <code>abstract6_9.txt</code>,
+<code>abstract6_3.txt</code>, <code>abstract6_41.txt</code>,
+<code>abstract6_35.txt</code>, <code>abstract6_11.txt</code>, and 579
+more. The reasons given: HTTP 429 (538); could not move the download
+into place (51). Re-running the check fetches only the missing
 files.</p>
 </div>
 </details>
@@ -8254,8 +8322,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -8587,21 +8656,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck

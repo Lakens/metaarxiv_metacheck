@@ -1834,11 +1834,11 @@
    ],
    "published": "2026-10-15T19:33:01.640731",
    "url": "https://osf.io/preprints/metaarxiv/6ja2r_v1/",
-   "checked": "2026-12-09T00:33:34+00:00",
+   "checked": "2026-12-09T13:39:39+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "yellow",
-    "power": "yellow",
+    "power": "na",
     "prereg_check": "info",
     "marginal": "na",
     "stat_check": "na",

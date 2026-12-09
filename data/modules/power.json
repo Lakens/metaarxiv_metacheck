@@ -155,21 +155,6 @@
    ]
   },
   {
-   "id": "6ja2r_v1",
-   "title": "The Ability of Generative Artificial Intelligence to Evaluate the Quality of Scholarly Output",
-   "url": "https://osf.io/preprints/metaarxiv/6ja2r_v1/",
-   "published": "2026-10-15T19:33:01.640731",
-   "report_page": true,
-   "light": "yellow",
-   "summary": "We detected 1 potential power analysis.",
-   "findings": [
-    {
-     "sentence": "A power analysis was conducted to justify key methodological decisions, including the selection of six predictor variables and the use of 10 abstracts. Our goal was to determine the minimum effect size required for a predictor to achieve 80% power while accounting for the study's structure. We simulated abstract review scores based on the six binary predictors and generated 10 abstracts due to practical constraints and the need for sufficient variation while maintaining a feasible study design. To assess statistical power, we generated synthetic datasets (N = 640 observations per simulation) …",
-     "note": "Not found: the software."
-    }
-   ]
-  },
-  {
    "id": "ruw7p_v4",
    "title": "Preregistration Works: Increased Reporting Quality, Internal Validity, and Protocol Adherence in Animal Studies",
    "url": "https://osf.io/preprints/metaarxiv/ruw7p_v4/",

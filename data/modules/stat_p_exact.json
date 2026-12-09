@@ -274,7 +274,7 @@
    "published": "2026-10-15T19:33:01.640731",
    "report_page": true,
    "light": "red",
-   "summary": "We found 4 imprecise *p* values out of 46 detected *p* values.",
+   "summary": "We found 4 imprecise *p* values out of 107 detected *p* values.",
    "findings": [
     {
      "sentence": "Using a binary search approach, we iteratively adjusted the effect sizes (i.e., regression weights) across 1000 simulations per iteration until we identified the smallest effect size that achieved statistical significance (p < .05) in at least 80% of simulations.",
