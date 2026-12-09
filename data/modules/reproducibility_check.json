@@ -2559,8 +2559,8 @@
     {
      "file": "obtain_protocols.R",
      "outcome": "errored",
-     "reason": "package",
-     "message": "Error: package or namespace load failed for ‘ctrdata’ in dyn.load(file, DLLpath = DLLpath, ...): unable to load shared object '/rlib/jqr/libs/jqr.so': libjq.so.1: cannot open shared object file: No such file or directory",
+     "reason": "other",
+     "message": "Error: Could not connect to database: unable to open database file",
      "missing_files": null
     },
     {

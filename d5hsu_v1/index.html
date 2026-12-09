@@ -197,7 +197,7 @@ Identifying questionable research practices during the planning phase of
 clinical trials: A rapid review and expert survey
 </p>
 <p class="meta">
-2026-12-08 · Metacheck 0.5.2.3 · DOI 10.17605/osf.io/29b3f
+2026-12-09 · Metacheck 0.5.2.29 · DOI 10.17605/osf.io/29b3f
 </p>
 </header>
 <div class="mc-main">
@@ -226,28 +226,27 @@ gitlab.uzh.ch/crsuzh (could not be listed: invalid or inaccessible
 GitLab repository).</li>
 <li>We classified 71 files: 35 data, 12 code, 16 documentation, 6
 materials, 2 output.</li>
-<li>We found 35 tabular data files and extracted 324 columns from 31 of
+<li>We found 35 tabular data files and extracted 332 columns from 32 of
 them.</li>
 <li>We grouped the files into 3 study groups (ex1, ex2, ex3), plus 6
 collection-level files (README/ro-crate metadata).</li>
-<li>4 files read as a table but are not a usable rectangular dataset
+<li>3 files read as a table but are not a usable rectangular dataset
 (qrp_rename_dictionary.csv: 100% of columns are free text, not
-variables; Map_postreview.csv: 75% of columns are free text, not
 variables; qrp_rename_postreview.csv: 100% of columns are free text, not
 variables; PRISMA_INSPECT.csv: 100% of columns are free text, not
 variables). No columns were extracted and they were not sent to the LLM.
 Share the underlying data as a plain rectangular table (one header row,
 one column per variable) with a codebook: qrp_rename_dictionary.csv,
-Map_postreview.csv, qrp_rename_postreview.csv, PRISMA_INSPECT.csv. We
-ran automated data-quality checks on 324 columns; 98 columns have at
-least one potential issue (49 columns whose name contains file-illegal
-characters or is excessively long; 28 columns with leading/trailing
-whitespace; 24 columns of free text that may contain personal detail; 19
-columns with no observed values (entirely empty); 7 columns with
-inconsistent category casing; 1 column whose names become identical when
-special characters are removed). 1 of 1 spreadsheet file has at least
-one formatting issue (colour coding, merged cells, empty rows/columns,
-or an offset header).</li>
+qrp_rename_postreview.csv, PRISMA_INSPECT.csv. We ran automated
+data-quality checks on 332 columns; 99 columns have at least one
+potential issue (49 columns whose name contains file-illegal characters
+or is excessively long; 28 columns with leading/trailing whitespace; 24
+columns of free text that may contain personal detail; 19 columns with
+no observed values (entirely empty); 7 columns with inconsistent
+category casing; 2 columns whose names become identical when special
+characters are removed). 1 of 1 spreadsheet file has at least one
+formatting issue (colour coding, merged cells, empty rows/columns, or an
+offset header).</li>
 </ul>
 </div>
 </div>
@@ -271,7 +270,7 @@ inaccessible GitLab repository), so none of its files were
 checked.</p></li>
 </ul>
 <h4 id="data-files">Data Files</h4>
-<p><em>Showing the first 20 of 32 files.</em></p>
+<p><em>Showing the first 20 of 33 files.</em></p>
 <div class="panel-tabset">
 <h2 id="archive-of-osf-storagedata_extraction_sources.csv">Archive of
 OSF Storage/data_extraction_sources.csv</h2>
@@ -59317,19 +59316,34 @@ X
 </table>
 </div>
 <p><em>Cells longer than 300 characters are cut (…).</em></p>
-<h2 id="qrp_categories.csv">qrp_categories.csv</h2>
+<h2 id="map_postreview.csv">Map_postreview.csv</h2>
 <div style="max-height:28em;overflow:auto;">
 <table class="dt-static">
 <thead>
 <tr>
 <th style="text-align:left;">
-qrp
+QRP or type of misconduct
 </th>
 <th style="text-align:left;">
-category
+Definition
 </th>
 <th style="text-align:left;">
-Category secondary
+Source
+</th>
+<th style="text-align:left;">
+Protocol
+</th>
+<th style="text-align:left;">
+Item number
+</th>
+<th style="text-align:left;">
+SAP
+</th>
+<th style="text-align:left;">
+Item number
+</th>
+<th style="text-align:left;">
+Detectable early
 </th>
 </tr>
 </thead>
@@ -59339,9 +59353,29 @@ Category secondary
 Allegiance bias
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Influence of investigators’ prior commitment to an intervention, theory,
+or therapeutic approach on the design, conduct, analysis,
+interpretation, or reporting of a trial, independent of financial
+conflicts of interest.
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Background and rationale, Objectives,
+Implementation, Data collection methods
+</td>
+<td style="text-align:left;">
+3a, 3b, 9a, 9b, 10, 23, 25a, 25b
+</td>
+<td style="text-align:left;">
+Analysis populations, Outcome definitions
+</td>
+<td style="text-align:left;">
+20, 26a, 26c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59349,10 +59383,29 @@ Authors, sponsors, and funders
 Analysis misinterpretation
 </td>
 <td style="text-align:left;">
-Reporting
+Conclusions that are unsupported by the statistical methods or results,
+including inappropriate causal claims, interpreting non-significant
+findings as equivalence, or absence of evidence as evidence of absence.
+This could result in spin and / or presenting exploratory analyses as
+confirmatory.
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Statistical methods
+</td>
+<td style="text-align:left;">
+27a
+</td>
+<td style="text-align:left;">
+Confidence intervals and P values, Analysis methods
+</td>
+<td style="text-align:left;">
+16, 18, 27a
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59360,9 +59413,29 @@ Methodology
 Attrition bias
 </td>
 <td style="text-align:left;">
-Methodology
+Differences in the loss of participants from the study and how they were
+accounted for in the results (e.g., incomplete follow-up, differential
+attrition). Those who drop out of the study or who are lost to follow-up
+may be systematically different from those who remain in the study,
+leading to syst…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Sample size, Data collection methods, Statistical methods
+</td>
+<td style="text-align:left;">
+19, 25b, 27b, 27c
+</td>
+<td style="text-align:left;">
+Sample size, Withdrawal/follow-up, Missing data
+</td>
+<td style="text-align:left;">
+11, 24a, 24b, 24c, 28
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59370,7 +59443,23 @@ Methodology
 Compromised peer review
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+As per Retraction Watch: ““The peer review was not performed in
+accordance with the journal’s guidelines or ethical standards.”” The
+peer review was not performed solely through journal error, or there are
+further problems with the review.
+</td>
+<td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Funding and conflicts of interests, Dissemination policy
+</td>
+<td style="text-align:left;">
+7b, 8
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
 </td>
 <td style="text-align:left;">
 </td>
@@ -59380,9 +59469,32 @@ Authors, sponsors, and funders
 Compromised research ethics
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Any failures to uphold fundamental ethical and professional
+responsibilities in the design, conduct, oversight, interpretation, or
+communication of clinical research. This includes failures on duty of
+care, competence and diligence, impartiality, integrity, and
+accountability, jeopardising the adequ…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Data sharing, Dissemination policy,
+Background and rationale, Harms, Data monitoring committee, Research
+ethics approval, Consent or assent, Confidentiality, Ancillary and
+post-trial care
+</td>
+<td style="text-align:left;">
+3d, 6, 8, 9a, 9b, 17, 28a, 28b, 30, 32a, 32b, 33, 34
+</td>
+<td style="text-align:left;">
+Trial design, Statistical interim analyses and stopping guidance
+</td>
+<td style="text-align:left;">
+9, 13a, 13c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59390,9 +59502,29 @@ Ethics &amp; regulatory
 Compromised study team integrity
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+One or more members of the research team conducting the trial have
+track-record of questionable research practices or misconduct, evidenced
+on studies that have been retracted, have expressions of concern, have
+relevant post-publication amendments, or have concerning PubPeer
+comments on their publis…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Roles and resposibilities
+</td>
+<td style="text-align:left;">
+3a
+</td>
+<td style="text-align:left;">
+Roles and responsibility, Signatures of
+</td>
+<td style="text-align:left;">
+5, 6a, 6b, 6c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59400,10 +59532,28 @@ Authors, sponsors, and funders
 Concerns/Issues about Referencing/Attributions
 </td>
 <td style="text-align:left;">
-Reporting
+As per Retraction Watch: ““Any question, controversy or dispute about
+references, citations, attributions, etc. This could include
+fabricated/falsified references, reference stacking, citing other work
+with an expression of concern or correction, etc.””
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Review
+</td>
+<td style="text-align:left;">
+Background and rationale
+</td>
+<td style="text-align:left;">
+9a, 9b
+</td>
+<td style="text-align:left;">
+Background and rationale, References
+</td>
+<td style="text-align:left;">
+7, 32a
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59411,9 +59561,30 @@ Authors, sponsors, and funders
 Data fabrication / falsification
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Deliberate manipulation or fabrication of research materials, equipment,
+or processes, or changing or omitting data or results such that the
+research is not accurately represented in the research record.
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Background and rationale, Outcomes, Sample size, Data management, Trial
+monitoring, Data monitoring committee, Reasearch ethics approval,
+Consent or assent
+</td>
+<td style="text-align:left;">
+9a, 9b, 16, 19, 26, 29, 30, 32a, 32b
+</td>
+<td style="text-align:left;">
+Background and rationale, Sample size, Statistical interim analysis,
+Outcome definitions
+</td>
+<td style="text-align:left;">
+7, 11, 13a, 13c, 26a, 26c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59421,10 +59592,27 @@ Manipulations &amp; errors
 Detection and performance bias
 </td>
 <td style="text-align:left;">
-Methodology
+When the assessment and/or measurement of the outcome is influenced or
+differs across treatment arms. This may result from inadequate blinding
+procedures, failure to maintain blinding, or unauthorised or premature
+unblinding, and may influence how those conducting the trial will manage
+participants,…
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+Review
+</td>
+<td style="text-align:left;">
+Bliniding, Data collection methods
+</td>
+<td style="text-align:left;">
+24a, 24b, 24c, 25a
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59432,10 +59620,28 @@ Plausibility &amp; feasibility
 Duplication of data or material
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+The reuse or repeated presentation of substantially overlapping
+participant data, analyses, and study findings without appropriate
+disclosure, citation, or cross-referencing, such that the duplicated
+material may be perceived as new or independent evidence.
 </td>
 <td style="text-align:left;">
-Reporting
+Review
+</td>
+<td style="text-align:left;">
+Background and rationale, Outcomes, Sample size
+</td>
+<td style="text-align:left;">
+9a, 9b, 16, 19
+</td>
+<td style="text-align:left;">
+Background and rationale, Sample size, Outcomes definitions
+</td>
+<td style="text-align:left;">
+7, 11, 26a, 26c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59443,10 +59649,29 @@ Reporting
 Exploratory research as confirmatory
 </td>
 <td style="text-align:left;">
-Methodology
+Presentation or interpretation of findings from exploratory or
+hypothesis-generating research as confirmatory evidence, without clearly
+distinguishing between exploratory and confirmatory analyses or
+employing the methodological features required for confirmatory
+inference (e.g., prespecified hypoth…
 </td>
 <td style="text-align:left;">
-Reporting
+Experts
+</td>
+<td style="text-align:left;">
+Objectives, Trial design, Outcomes, Statistical methods
+</td>
+<td style="text-align:left;">
+10, 12, 16, 27a
+</td>
+<td style="text-align:left;">
+Objectives, Trial design, Outcome definitions, Analysis methods
+</td>
+<td style="text-align:left;">
+8, 9, 26a, 26b, 26c, 27a, 27b
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59454,9 +59679,31 @@ Reporting
 Fragile results
 </td>
 <td style="text-align:left;">
-Methodology
+Trial findings that lack robustness and thus are highly sensitive to
+small changes in the observed data, analytical assumptions, or
+participant outcomes, such that modest variations substantially alter
+statistical significance or study conclusions.
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Trial design, Outcomes, Sample size, Sequence generation, Bliniding,
+Statistical methods
+</td>
+<td style="text-align:left;">
+12, 16, 19, 21a, 21b, 24a, 24b, 27a, 27b, 27c
+</td>
+<td style="text-align:left;">
+Trial design, Randomization, Sample size, Confidence intervals and P
+values, Analysis populations, Outcome definitions, Analysis methods,
+Missing data, Additional analyses
+</td>
+<td style="text-align:left;">
+9, 11, 16, 17, 20
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59464,10 +59711,26 @@ Methodology
 Implausible intervention
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+An intervention that cannot reasonably be delivered, implemented,
+standardised, or reproduced within the intended trial setting because of
+technical, logistical, operational, manufacturing, or methodological
+limitations.
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Intervention and comparator, Participant timeline
+</td>
+<td style="text-align:left;">
+15a, 18
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59475,10 +59738,28 @@ Methodology
 Implausible recruitment and retention
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+Reported or assumed recruitment, retention, drop-out, or
+loss-to-follow-up rates that are implausible, insufficiently justified,
+or inconsistent with the study population, disease, intervention, study
+setting, or historical data.
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Sample size
+</td>
+<td style="text-align:left;">
+19
+</td>
+<td style="text-align:left;">
+Sample size, Withdrawal/follow-up
+</td>
+<td style="text-align:left;">
+11, 24a, 24b
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59486,10 +59767,28 @@ Methodology
 Implausible study team publication rate
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+When the authors of a clinical trial protocol have a disproportionate
+volume or frequency of published clinical research outputs given the
+time, resources, or operational capacity required to conduct and report
+the studies.
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Dissemination policy
+</td>
+<td style="text-align:left;">
+3a, 8
+</td>
+<td style="text-align:left;">
+Roles and resposibility
+</td>
+<td style="text-align:left;">
+5
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59497,10 +59796,30 @@ Methodology
 Inaccurate reporting to regulatory/sponsor
 </td>
 <td style="text-align:left;">
-Reporting
+Failure to document and/or report any information submitted to sponsors,
+ethics committees, regulators, or oversight bodies, including safety
+reports, progress reports, protocol deviations, monitoring reports,
+financial disclosures, or trial documentation. This includes the
+omission or manipulation …
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Review
+</td>
+<td style="text-align:left;">
+Funding and conflict of interests, Harms, Statistical methods, Data
+monitoring committee, Protocol amendments
+</td>
+<td style="text-align:left;">
+7a, 7b, 17, 27a, 28b, 31
+</td>
+<td style="text-align:left;">
+Harms
+</td>
+<td style="text-align:left;">
+30
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59508,10 +59827,31 @@ Ethics &amp; regulatory
 Inadequate analysis methods
 </td>
 <td style="text-align:left;">
-Methodology
+Use of inappropriate, insufficiently justified, or non-prespecified
+statistical methods or analytical procedures for sample size
+determination or data analysis. Including the failure to account for
+confounding covariates (e.g., co-interventions or comorbidities),
+inadequate adjustment for baseline c…
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Review
+</td>
+<td style="text-align:left;">
+Sample size, Statistical methods
+</td>
+<td style="text-align:left;">
+19, 27a, 27b, 27c, 27d
+</td>
+<td style="text-align:left;">
+Sample size, Statistical interim analyses and stopping guidance,
+Analysis populations, Withdrawal/Follow-up, Analysis methods, Missing
+data, Additional analyses
+</td>
+<td style="text-align:left;">
+11, 13a, 20, 24c, 27a, 27b, 27c, 27d, 27e, 27f, 28, 29
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59519,9 +59859,29 @@ Background &amp; assumptions
 Inadequate authorship practices
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Crediting a person who has not contributed to the research in
+authorship; excluding from authorship a genuine contributor;
+manipulating the sequence of authors in an unjustified and improper way;
+removing names of contributors in subsequent publications; using one’s
+power to insist on being added as…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Dissemination policy
+</td>
+<td style="text-align:left;">
+3a, 8
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Signatures of
+</td>
+<td style="text-align:left;">
+5, 6a, 6b, 6c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59529,10 +59889,27 @@ Authors, sponsors, and funders
 Inadequate comparator
 </td>
 <td style="text-align:left;">
-Methodology
+Choosing a comparator that is clearly inferior or lacks ethical
+validity. According to the ICH E10 the comparator should match the trial
+objectives (e.g. superiority, non-inferiority), have ethical equipoise
+(i.e. adherence to the current best clinical practices and
+local/regional ethical standards)…
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Review
+</td>
+<td style="text-align:left;">
+Background and rationale
+</td>
+<td style="text-align:left;">
+9b
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59540,10 +59917,30 @@ Background &amp; assumptions
 Inadequate data management
 </td>
 <td style="text-align:left;">
-Methodology
+Failure to adequately specify, implement, or maintain robust processes
+and systems for the collection, handling, validation, storage,
+protection, quality control, and archiving of trial data. This includes
+inadequate planning for data capture, audit trails, data integrity,
+management of missing or i…
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Review
+</td>
+<td style="text-align:left;">
+Data collection methods, Data management, Trial monitoring,
+Confidentiality
+</td>
+<td style="text-align:left;">
+25a, 25b, 26, 33
+</td>
+<td style="text-align:left;">
+References
+</td>
+<td style="text-align:left;">
+32b
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59551,10 +59948,26 @@ Manipulations &amp; errors
 Inadequate eligibility
 </td>
 <td style="text-align:left;">
-Methodology
+The use of inclusion and/or exclusion criteria that are insufficiently
+justified, poorly defined, or not appropriately aligned with the study
+objectives, participant safety, scientific validity, or ethical and
+regulatory standards.
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Review
+</td>
+<td style="text-align:left;">
+Eligibility criteria
+</td>
+<td style="text-align:left;">
+14a, 14b
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59562,9 +59975,27 @@ Manipulations &amp; errors
 Inadequate ethics approval
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Failure to obtain, maintain, document, or transparently report approval
+from an ethics committee or institutional review board in accordance
+with applicable ethical and regulatory requirements. This includes
+absent, incomplete, inaccurate, or ambiguous reporting of the approving
+body, approval statu…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Research ethics approval
+</td>
+<td style="text-align:left;">
+30
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59572,10 +60003,29 @@ Ethics &amp; regulatory
 Inadequate expertise in study team
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Failure to ensure the timely involvement of individuals with appropriate
+scientific, clinical, methodological, statistical, operational,
+regulatory, or other relevant expertise throughout the design, conduct,
+oversight, analysis, and reporting of a clinical trial. This includes
+the absence of necess…
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+Experts
+</td>
+<td style="text-align:left;">
+Roles and responsibilities
+</td>
+<td style="text-align:left;">
+3a, 3c, 3d
+</td>
+<td style="text-align:left;">
+Roles and responsibility
+</td>
+<td style="text-align:left;">
+5
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59583,10 +60033,29 @@ Plausibility &amp; feasibility
 Inadequate handling of missing data
 </td>
 <td style="text-align:left;">
-Methodology
+Failure to prospectively specify, justify, or implement appropriate
+methods for handling missing data in accordance with the study
+objectives and statistical analysis plan. This includes failure to
+consider the mechanisms of missingness, inappropriate assumptions
+regarding missing data, or the use o…
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Review
+</td>
+<td style="text-align:left;">
+Sample size, Data collection methods, Statistical methods
+</td>
+<td style="text-align:left;">
+19, 25b, 27c
+</td>
+<td style="text-align:left;">
+Sample size, Missing data
+</td>
+<td style="text-align:left;">
+11, 28
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59594,10 +60063,30 @@ Manipulations &amp; errors
 Inadequate handling of multiplicity
 </td>
 <td style="text-align:left;">
-Methodology
+Failure to prospectively specify, justify, or appropriately implement
+strategies for controlling for multiplicity arising from multiple
+statistical comparisons, outcomes, treatment groups, analyses, or
+interim analyses. This includes the absence of a clearly defined testing
+strategy, type-one error …
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Review
+</td>
+<td style="text-align:left;">
+Sample size, Statistical methods
+</td>
+<td style="text-align:left;">
+19, 27a, 27d
+</td>
+<td style="text-align:left;">
+Sample size, Statistical interim analysis and stopping guidance,
+Confidence intervals and P values, Analysis methods, Additional analyses
+</td>
+<td style="text-align:left;">
+11, 13b, 17, 27f, 29
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59605,10 +60094,27 @@ Manipulations &amp; errors
 Inadequate management of biological samples
 </td>
 <td style="text-align:left;">
-Methodology
+Inadequate collection, handling, processing, labelling, storage,
+transport, analysis, or documentation of biological specimens, including
+the use of insufficiently validated or improperly performed diagnostic
+tests or laboratory procedures. This may compromise specimen integrity
+and diagnostic accur…
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Review
+</td>
+<td style="text-align:left;">
+Data collection methods, Trial monitoring
+</td>
+<td style="text-align:left;">
+25a, 29
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59616,10 +60122,29 @@ Manipulations &amp; errors
 Inadequate outcomes
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Failure to adequately justify, define, measure, or select study
+outcomes; risking that they are not scientifically valid, clinically
+meaningful, patient-relevant, or aligned with the study objectives. This
+includes the use of composite outcomes that are inadequately justified,
+poorly constructed, an…
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Objectives, Outcomes
+</td>
+<td style="text-align:left;">
+10, 16
+</td>
+<td style="text-align:left;">
+Background and rationale, Objectives, Outcome definitions
+</td>
+<td style="text-align:left;">
+8, 9, 26a, 26b, 26c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59627,9 +60152,28 @@ Methodology
 Inadequate participant welfare and support
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Failure to adequately plan, justify, or communicate arrangements for
+participants before, during, and following trial completion or
+discontinuation. This includes the use of recruitment practices that may
+exert undue influence through promises of otherwise unavailable
+healthcare or other disproporti…
 </td>
 <td style="text-align:left;">
+Experts
+</td>
+<td style="text-align:left;">
+Patient and public involvement, Recruitment, Data collection methods,
+Consent and assent, Ancillary and pot-trial care
+</td>
+<td style="text-align:left;">
+11, 20, 25a, 32a, 34
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59637,10 +60181,29 @@ Ethics &amp; regulatory
 Inadequate sample size
 </td>
 <td style="text-align:left;">
-Methodology
+Use of an insufficient or inadequately justified number of participants
+to address the study objectives or achieve statistically robust and
+clinically meaningful results. This includes inadequate sample size
+planning, the use of unjustified assumptions (e.g., control event rates,
+variability, adhere…
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Review
+</td>
+<td style="text-align:left;">
+Sample size
+</td>
+<td style="text-align:left;">
+19
+</td>
+<td style="text-align:left;">
+Sample size, Confidence interval and P values
+</td>
+<td style="text-align:left;">
+11, 16
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59648,10 +60211,29 @@ Background &amp; assumptions
 Inadequate success thresholds
 </td>
 <td style="text-align:left;">
-Methodology
+The specification of study success criteria (e.g., statistical
+significance, effect size, responder definition, or non-inferiority
+margin) that lack adequate clinical, practical, or scientific
+justification. Such thresholds may lead to conclusions of study success
+that do not reflect a meaningful be…
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Experts
+</td>
+<td style="text-align:left;">
+Outcomes, Sample size, Statistical methods
+</td>
+<td style="text-align:left;">
+16, 19, 27a
+</td>
+<td style="text-align:left;">
+Sample size, Confidence intervals and P values, Analysis methods
+</td>
+<td style="text-align:left;">
+11, 16, 27a
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59659,10 +60241,30 @@ Background &amp; assumptions
 Inadequate trial design
 </td>
 <td style="text-align:left;">
-Methodology
+The use of a trial design that is not scientifically justified, suitable
+for addressing the study objectives, or capable of providing a valid and
+interpretable comparison. This includes designs in which trial arms
+differ in multiple relevant intervention components such that the effect
+of the interv…
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+Review
+</td>
+<td style="text-align:left;">
+Trial design, Sample size
+</td>
+<td style="text-align:left;">
+12, 19
+</td>
+<td style="text-align:left;">
+Trial design, Sample size, Framework, Statistical interim analysis and
+stopping guidance
+</td>
+<td style="text-align:left;">
+9, 11, 12, 13a, 13c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59670,9 +60272,27 @@ Plausibility &amp; feasibility
 Inadequate vendor contracting
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Selection, procurement, and / or management of external vendors or
+service providers in a manner that is not transparent, competitive,
+objectively justified, or lacks compliance with institutional policies,
+contractual requirements, or applicable regulatory standards. This
+includes procurement pract…
 </td>
 <td style="text-align:left;">
+Experts
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Funding and conflicts of interests
+</td>
+<td style="text-align:left;">
+3c, 3c, 7b
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59680,9 +60300,34 @@ Authors, sponsors, and funders
 Incomplete or misleading reporting
 </td>
 <td style="text-align:left;">
-Reporting
+Incomplete, inaccurate, ambiguous, selective, or misleading reporting of
+the design, conduct, methodology, statistical methods, analysis
+populations, protocol deviations, analyses, results, or other trial
+information in a manner that prevents adequate interpretation, critical
+appraisal, reproducibil…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Trial design, Sample size, Sequence generation, Statistical methods
+</td>
+<td style="text-align:left;">
+12, 19, 21a, 21b, 27a, 27b, 27c, 27d
+</td>
+<td style="text-align:left;">
+Trial design, Randomization, Sample size, Statistical interim analyses,
+Timing of final analysis, Confidence intervals and P values, Analysis
+populations, Screening data, Withdrawal/follow-up, Baseline patient
+characteristics, Outcome definitions, Analysis methods, Missing data,
+Additional analyses,…
+</td>
+<td style="text-align:left;">
+9, 10, 11, 13a, 13b, 13c, 14, 16, 17, 18, 20, 21, 24a, 24b, 24c, 25a,
+25b, 26a, 26b, 26c, 27a, 27b, 27c, 27d, 27e, 27f, 28, 29, 30, 21
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59690,9 +60335,26 @@ Reporting
 Insufficient data sharing statement
 </td>
 <td style="text-align:left;">
-Reporting
+Failure to adequately disclose whether, how, to whom, and under what
+conditions individual participant data and related trial documents or
+materials will be shared, in accordance with applicable ethical,
+regulatory, and good research practice standards.
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Data sharing, Confidentiality
+</td>
+<td style="text-align:left;">
+6, 33
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59700,10 +60362,27 @@ Reporting
 Insufficient sociocultural consideration
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Failure to adequately consider sociocultural beliefs, norms, values,
+language, or stigma that may influence participant recruitment, informed
+consent, data collection, treatment adherence, or the acceptability of
+trial procedures. Such deficiencies may compromise participant
+engagement, ethical cond…
 </td>
 <td style="text-align:left;">
-Methodology
+Experts
+</td>
+<td style="text-align:left;">
+Patient and public involvement, Consent or assent
+</td>
+<td style="text-align:left;">
+11, 32a
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59711,10 +60390,27 @@ Methodology
 Insufficient treatment justification
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Failure to adequately justify key aspects of the administration of the
+investigational product, including the dose, dosing schedule, duration,
+route of administration, or other treatment characteristics, based on
+scientific, pharmacological, preclinical, or clinical evidence. Such
+deficiencies may c…
 </td>
 <td style="text-align:left;">
-Methodology
+Experts
+</td>
+<td style="text-align:left;">
+Background and rationale, Intervention and comparator
+</td>
+<td style="text-align:left;">
+9a, 15a
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59722,9 +60418,28 @@ Methodology
 Late analysis plan finalisation
 </td>
 <td style="text-align:left;">
-Reporting
+Failure to finalise and document the statistical analysis plan before
+database lock, unblinding, or access to outcome data. This may allow
+data-driven analytical decisions and compromise the transparency,
+credibility, and validity of the trial findings.
 </td>
 <td style="text-align:left;">
+Experts
+</td>
+<td style="text-align:left;">
+Protocol and statistical analysis plan
+</td>
+<td style="text-align:left;">
+5
+</td>
+<td style="text-align:left;">
+SAP version
+</td>
+<td style="text-align:left;">
+2
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59732,9 +60447,27 @@ Reporting
 Limited patient/public involvement
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Absence, insufficient integration, or inadequate reporting of meaningful
+patient, public, or community involvement in the design, conduct,
+oversight, and dissemination of a clinical trial, where such involvement
+would be appropriate to enhance the relevance, acceptability,
+transparency, patient-cent…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Patient and public involvement
+</td>
+<td style="text-align:left;">
+11
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59742,10 +60475,27 @@ Ethics &amp; regulatory
 Low author-to-study size ratio
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+A small number of listed investigators relative to the scale,
+complexity, participant number, or operational demands of a clinical
+trial, raising concerns regarding the adequacy of oversight and conduct
+of the trial.
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Review
+</td>
+<td style="text-align:left;">
+Title and structure summary, Roles and responisibilities, Trial setting,
+Intervention and comparator
+</td>
+<td style="text-align:left;">
+1b, 3a, 3c, 3d, 13, 15a
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59753,10 +60503,32 @@ Authors, sponsors, and funders
 Methodological errors
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Any honest mistakes or unforeseen shortcomings in the design, conduct,
+or completion of a clinical trial that may affect the validity or
+interpretability of the trial results, without evidence of intentional
+misconduct or deception. This includes errors during data collection,
+handling, processing, …
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Trial design, Participant timeline, Sequence generation, Allocation
+concealment mechanism, Data collection methods, Data management,
+Statistical methods, Trial monitoring
+</td>
+<td style="text-align:left;">
+12, 18, 21a, 21b, 22, 25a, 26, 27a, 27c, 29
+</td>
+<td style="text-align:left;">
+Trial design, Randomization, Baseline patient characteristics, Analysis
+methods, Missing data, Additional analyses, References
+</td>
+<td style="text-align:left;">
+9, 10, 25b, 27a, 27b, 27c, 27d, 28, 29, 32b
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59764,10 +60536,29 @@ Methodology
 Misclassified pilot or feasibility study
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+Inappropriate designation of a study as a pilot or feasibility study
+when its objectives, analyses, or conclusions are consistent with an
+efficacy or confirmatory trial. Such misclassification may lead to
+inadequate sample size justification and overinterpretation of the
+results.
 </td>
 <td style="text-align:left;">
-Methodology
+Experts
+</td>
+<td style="text-align:left;">
+Objectives, Sample size, Statistical methods
+</td>
+<td style="text-align:left;">
+10, 19, 27a
+</td>
+<td style="text-align:left;">
+Objectives, Sample size, Analysis methods
+</td>
+<td style="text-align:left;">
+8, 11, 27a
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59775,10 +60566,29 @@ Methodology
 Misrepresented research capabilities
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Inaccurate, exaggerated, or misleading description of the expertise,
+roles, experience, infrastructure, resources, or commitments of
+collaborating institutions, investigators, and / or study sites in a
+manner that overstates their capacity to achieve the trial objectives.
+Such practices may mislead …
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+Experts
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Trial setting, Data collection methods
+</td>
+<td style="text-align:left;">
+3a, 3c, 13, 25a
+</td>
+<td style="text-align:left;">
+Recruitment
+</td>
+<td style="text-align:left;">
+23
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59786,9 +60596,29 @@ Plausibility &amp; feasibility
 Missing or late trial registration
 </td>
 <td style="text-align:left;">
-Reporting
+Failure to prospectively register a trial protocol, including key
+methodological and outcome information, in a publicly accessible trial
+registry in accordance with applicable ethical regulatory standards.
+Prospective protocol registration should occur within 21 days after
+enrolment of the first par…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Trial registration, Protocol and statistical analysis plan
+</td>
+<td style="text-align:left;">
+4, 5
+</td>
+<td style="text-align:left;">
+Title and trial registration, Protocol version
+</td>
+<td style="text-align:left;">
+1b
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59796,10 +60626,29 @@ Reporting
 Non-adherence to eligibility
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Intentional manipulation or non-adherence to predefined inclusion or
+exclusion criteria in a manner that results in the enrolment or
+exclusion of participants who do not meet the protocol-specified
+eligibility requirements. This includes unofficial re-screening,
+selective interpretation of eligibili…
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Review
+</td>
+<td style="text-align:left;">
+Eligibility criteria, Recruitment
+</td>
+<td style="text-align:left;">
+14a, 14b, 20
+</td>
+<td style="text-align:left;">
+Eligibility, Recruitment
+</td>
+<td style="text-align:left;">
+22, 23
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59807,10 +60656,26 @@ Manipulations &amp; errors
 Non-adherence to informed consent
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Failure to obtain, document, maintain, or respect valid informed consent
+in accordance with applicable ethical and regulatory requirements. This
+includes deception, coercion, omission of relevant information, failure
+to provide information in an understandable and appropriate manner,
+failure to ensu…
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Research ethics approval, Consent or assent, Confidentiality
+</td>
+<td style="text-align:left;">
+30, 32a, 32b, 33
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
 </td>
 </tr>
 <tr>
@@ -59818,10 +60683,30 @@ Methodology
 Non-adherence to protocol
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Failure to adequately implement, follow, or document the prespecified
+procedures, requirements, or methodological aspects of a clinical trial
+protocol without appropriate justification, approval, or documentation.
+This includes deviations affecting participant eligibility, intervention
+delivery, out…
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Roles and resposibilities, Intervention and comparator, Participant
+timeline, Recruitment, Implementation, Data collection methods, Data
+management, Trial monitoring
+</td>
+<td style="text-align:left;">
+3d, 15a, 15b, 15c, 18, 20, 23, 25a, 26
+</td>
+<td style="text-align:left;">
+Adherence and protocol deviations
+</td>
+<td style="text-align:left;">
+19a, 19b, 19c, 19d
+</td>
+<td style="text-align:left;">
 </td>
 </tr>
 <tr>
@@ -59829,10 +60714,30 @@ Methodology
 Non-adherence to regulatory
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Failure to comply with applicable regulatory requirements or good
+clinical practice standards, or to adequately justify and transparently
+document departures from relevant regulatory decisions or scientific
+advice during the design, conduct, management, analysis, or reporting of
+a clinical trial. Th…
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Review
+</td>
+<td style="text-align:left;">
+Background and rationale, Harms, Research ethics approval, Protocol
+amendments, Consent or assent, Confidentiality
+</td>
+<td style="text-align:left;">
+9b, 17, 30, 31, 32a, 32b, 33
+</td>
+<td style="text-align:left;">
+References
+</td>
+<td style="text-align:left;">
+32b, 32c, 32d
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59840,9 +60745,28 @@ Authors, sponsors, and funders
 Non-adherence to reporting guidelines
 </td>
 <td style="text-align:left;">
-Reporting
+Failure to adequately follow or transparently justify departures from
+established reporting guidelines applicable to the design, conduct,
+analysis, or reporting of clinical trials (e.g. SPIRIT, CONSORT, ICH
+M11, or other relevant guidance).
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Dissemination policy
+</td>
+<td style="text-align:left;">
+8
+</td>
+<td style="text-align:left;">
+References
+</td>
+<td style="text-align:left;">
+32d
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59850,10 +60774,29 @@ Reporting
 Non-representative study population
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Selection or enrolment of a study population that does not adequately
+represent the target population to whom the trial results are intended
+to apply. This includes the use of unnecessarily restrictive eligibility
+criteria or recruitment strategies that preferentially enrol
+participants more likely …
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Trial setting, Eligibility criteria, Recruitment
+</td>
+<td style="text-align:left;">
+13, 14a, 14b, 20
+</td>
+<td style="text-align:left;">
+Eligibility, Recruitment
+</td>
+<td style="text-align:left;">
+22, 23
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59861,10 +60804,30 @@ Methodology
 Outcome switching
 </td>
 <td style="text-align:left;">
-Reporting
+Modification of prespecified primary or secondary outcomes after their
+prospective specification, including the addition, removal,
+reclassification, or modification of their definition, measurement,
+timing, or analytical status, without appropriate prospective
+documentation, justification, or transp…
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Title and structure summary, Objectives, Outcomes, Sample size,
+Statistical methods
+</td>
+<td style="text-align:left;">
+1a, 1b, 10, 16, 19, 27a
+</td>
+<td style="text-align:left;">
+Sample size, Outcome definitions, Analysis methods
+</td>
+<td style="text-align:left;">
+11, 26a, 27a
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59872,10 +60835,26 @@ Methodology
 Plagiarism
 </td>
 <td style="text-align:left;">
-Reporting
+Presenting the work of others as if it were own work without proper
+acknowledgment or citation of the original source.
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Review
+</td>
+<td style="text-align:left;">
+Background and rationale
+</td>
+<td style="text-align:left;">
+9a
+</td>
+<td style="text-align:left;">
+Background and rationale, References
+</td>
+<td style="text-align:left;">
+7, 32a
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59883,9 +60862,24 @@ Authors, sponsors, and funders
 Publication bias
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+The tendency of investigators or editors to fail to publish study
+results based on the direction or strength of the study findings.
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Dissemination policy
+</td>
+<td style="text-align:left;">
+8
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59893,9 +60887,25 @@ Authors, sponsors, and funders
 Salami publishing
 </td>
 <td style="text-align:left;">
-Reporting
+Work that could easily be covered in a single manuscript is unreasonably
+split into multiple manuscripts, generally with the intention to
+increase the numbers of one’s publications.
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Dissemination policy
+</td>
+<td style="text-align:left;">
+8
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59903,10 +60913,28 @@ Reporting
 Sample size falsification
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Manipulation or unjustified selection of assumptions used in sample size
+determination to support a predetermined sample size rather than
+estimating the number of participants required to adequately address the
+study objectives. This includes implausible assumptions regarding
+treatment effects, even…
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Title and structure summary, sample size, Data monitoring committee
+</td>
+<td style="text-align:left;">
+1a, 1b, 19, 28b
+</td>
+<td style="text-align:left;">
+Sample size, Statistical interim analysis and stopping guidance
+</td>
+<td style="text-align:left;">
+11, 13a
+</td>
+<td style="text-align:left;">
 </td>
 </tr>
 <tr>
@@ -59914,9 +60942,28 @@ Methodology
 Seeding trials
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Trials that are used by pharmaceutical companies to promote the use of a
+drug that has recently been approved, or is under consideration, by
+regulators (e.g. FDA). These trials are framed as science, but in truth,
+they are marketing ploys designed to appear as if they seek an answer to
+a scientific …
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Funding and conflicts of interests,
+Background and rationale, Objectives
+</td>
+<td style="text-align:left;">
+3c, 7a, 7b, 9a, 10
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59924,10 +60971,28 @@ Authors, sponsors, and funders
 Selection bias
 </td>
 <td style="text-align:left;">
-Methodology
+Any systematic differences in the baseline characteristics of the groups
+being compared arising from inadequate randomisation (e.g., an
+allocation sequence that is not truly random or that is predictable),
+which can distort the estimated treatment effect.
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Review
+</td>
+<td style="text-align:left;">
+Sequence generation, Allocation concealment, Implementation
+</td>
+<td style="text-align:left;">
+21a, 21b, 22, 23
+</td>
+<td style="text-align:left;">
+Randomization
+</td>
+<td style="text-align:left;">
+10
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59935,9 +61000,32 @@ Background &amp; assumptions
 Selective reporting
 </td>
 <td style="text-align:left;">
-Reporting
+The preferential disclosure or omission of study outcomes, analyses,
+variables, results, adverse events, methodological information, or any
+other trial findings based on their direction, magnitude, statistical
+significance, or perceived desirability, ignoring the pre-specifications
+from the trial pr…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Title and structure summary, Objectives, Outcomes, Harms, Statistical
+methods
+</td>
+<td style="text-align:left;">
+1a, 1b, 10, 16, 17, 27a
+</td>
+<td style="text-align:left;">
+Adherence and protocol deviations, Analysis populations, Baseline
+characteristics, Outcome definitions, Analysis methods, Missing data,
+Harms
+</td>
+<td style="text-align:left;">
+19b, 19d, 20, 25a, 25b, 26a, 26b, 26c, 27a, 28, 30
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59945,9 +61033,29 @@ Reporting
 Spin
 </td>
 <td style="text-align:left;">
-Reporting
+Misrepresentation or overinterpretation of study findings, regardless of
+intent, in a manner that portrays the intervention more favourably than
+is supported by the study design, analyses, or results. This includes
+overstating treatment benefits or safety, drawing comparative
+conclusions that are no…
 </td>
 <td style="text-align:left;">
+Review
+</td>
+<td style="text-align:left;">
+Background and rationale, Outcomes
+</td>
+<td style="text-align:left;">
+9a, 9b, 16
+</td>
+<td style="text-align:left;">
+Background and rationale, Outcome definitions
+</td>
+<td style="text-align:left;">
+7, 26a, 26b, 26c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59955,10 +61063,25 @@ Reporting
 Unclear funding source and sponsor role
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Failure to accurately disclose the funding source(s) of a clinical trial
+or the role of the funder(s) and sponsor(s) in the design, conduct,
+oversight, analysis, interpretation, or reporting of the study.
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Review
+</td>
+<td style="text-align:left;">
+Funding and conflicts of interests
+</td>
+<td style="text-align:left;">
+7a
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59966,10 +61089,41 @@ Ethics &amp; regulatory
 Unclear language in protocol or analysis plan
 </td>
 <td style="text-align:left;">
-Methodology
+Use of vague, ambiguous, or non-committal language in the protocol or
+statistical analysis plan that fails to describe the trial procedures,
+decision criteria, outcomes, or analyses that will be carried out. Such
+vague formulations may preserve discretion to make data-driven choices
+later.
 </td>
 <td style="text-align:left;">
-Reporting
+Experts
+</td>
+<td style="text-align:left;">
+Background and rationale, Objectives, Patient and public involvement,
+Trial design, Trial setting, Eligibility criteria, Intervention and
+comparator, Outcomes, Harms, Patient timeline, Sample size, Recruitment,
+Sequence generation, Allocation concealment mechanism, Implementation,
+Blinding, Data col…
+</td>
+<td style="text-align:left;">
+9a, 9b, 10, 11, 12, 13, 14a, 14b, 15a, 15b, 15c, 15d, 16, 17, 18, 19,
+20, 21a, 21b, 22, 23, 24a, 24b, 24c, 25a, 25b, 26, 27a, 27b, 27c, 27d,
+28a, 28b, 29, 30, 31, 32a, 32b, 33, 34
+</td>
+<td style="text-align:left;">
+Background and rationale, Objectives, Trial design, Randomization,
+Sample size, Framework, Statistical interim analyses and stopping
+guidance, Timing of final analysis, Timing of outcome assessments,
+Confidence intervals and P values, Adherence and protocol deviations,
+Analysis populations, Screenin…
+</td>
+<td style="text-align:left;">
+7, 8, 9, 10, 11, 12, 13a, 13b, 13c, 14, 15, 16, 17, 18, 19a, 19b, 19c,
+19d, 20, 21, 22, 23, 24a, 24b, 24c, 25a, 25b, 26a, 26b, 26c, 27a, 27b,
+27c, 27d, 27e, 27f, 28, 29, 30, 31
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59977,10 +61131,29 @@ Reporting
 Unclear outcome hierarchy
 </td>
 <td style="text-align:left;">
-Methodology
+Failure to pre-specify and justify the relative importance of trial
+outcomes, including the distinction between primary, secondary, and
+exploratory outcomes, as well as any inferential strategy. This includes
+multiple primary or co-primary outcomes without a clear prioritisation,
+estimands, or multi…
 </td>
 <td style="text-align:left;">
-Reporting
+Experts
+</td>
+<td style="text-align:left;">
+Outcomes, Statistical methods
+</td>
+<td style="text-align:left;">
+16, 27a, 27b, 27d
+</td>
+<td style="text-align:left;">
+Outcome definitions, Analysis methods
+</td>
+<td style="text-align:left;">
+26a, 27a, 27f
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59988,10 +61161,28 @@ Reporting
 Unclear outcome specification
 </td>
 <td style="text-align:left;">
-Methodology
+Failure to specify trial outcomes clearly and prospectively, including
+clear definitions, measurement variable and timing, and relationship to
+the study objectives. This hinders informativeness, reproducibility and
+the development of an appropriate statistical analysis plan.
 </td>
 <td style="text-align:left;">
-Reporting
+Review
+</td>
+<td style="text-align:left;">
+Objectives, Outcomes, Sample size
+</td>
+<td style="text-align:left;">
+10, 16, 19
+</td>
+<td style="text-align:left;">
+Sample size, outcome definitions
+</td>
+<td style="text-align:left;">
+11, 26a, 26b, 26c
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -59999,10 +61190,29 @@ Reporting
 Unclear roles and governance
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Failure to clearly define and document the responsibilities, authority,
+accountability, delegation, or governance arrangements of individuals
+and organisations involved in the design, conduct, oversight, analysis,
+or reporting of a clinical trial. This includes unclear responsibilities
+for critical …
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Experts
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Data monitoring committee, Trial monitoring
+</td>
+<td style="text-align:left;">
+3a, 3b, 3c, 28a, 29
+</td>
+<td style="text-align:left;">
+Roles and responsibility
+</td>
+<td style="text-align:left;">
+5
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -60010,10 +61220,29 @@ Ethics &amp; regulatory
 Unclear study aims
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Ambiguous, inconsistent, or insufficient specification of the
+objectives, hypotheses, or research questions that fail to provide a
+clear foundation for the study design, outcome selection, statistical
+analysis, or interpretation of the findings. Such deficiencies may lead
+to inconsistent methodologi…
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Title and structured summary, Background and rationale, Objectives
+</td>
+<td style="text-align:left;">
+1a, 1b, 9a, 9b, 10
+</td>
+<td style="text-align:left;">
+Background and rationale, Objectives
+</td>
+<td style="text-align:left;">
+7, 8
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -60021,10 +61250,30 @@ Methodology
 Undisclosed analytic flexibility
 </td>
 <td style="text-align:left;">
-Methodology
+Conducting multiple analyses, e.g., alternative models, subgroups,
+covariate adjustments, outcome definitions, or comparison strategies,
+selecting among them based on the results they produce, and presenting
+the selected analysis as if prespecified without disclosing the others
+performed. This is al…
 </td>
 <td style="text-align:left;">
-Manipulations &amp; errors
+Review
+</td>
+<td style="text-align:left;">
+Participant timeline, Statistical methods
+</td>
+<td style="text-align:left;">
+18, 27a, 27b, 27c, 27d
+</td>
+<td style="text-align:left;">
+Timing of outcome assessments, Analysis methods, Missing data,
+Additional analyses
+</td>
+<td style="text-align:left;">
+15, 27a, 27b, 27d, 27e, 27f, 28, 29
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -60032,10 +61281,29 @@ Manipulations &amp; errors
 Undisclosed competing interests
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Failure of investigators, sponsors, oversight bodies, institutions, or
+other individuals or organisations involved in a clinical trial to
+accurately disclose relevant financial or non-financial interests that
+could reasonably be perceived to influence their judgment,
+decision-making, or conduct of t…
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Review
+</td>
+<td style="text-align:left;">
+Roles and responsibilities, Funding and conflicts of interests
+</td>
+<td style="text-align:left;">
+3a, 3b, 3c, 3d, 7a, 7b
+</td>
+<td style="text-align:left;">
+Roles and resposibility
+</td>
+<td style="text-align:left;">
+5
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -60043,10 +61311,29 @@ Ethics &amp; regulatory
 Undue influence of competing interests
 </td>
 <td style="text-align:left;">
-Authors, sponsors, and funders
+Situations in which financial, professional, institutional, personal,
+commercial, ideological, or other secondary interests improperly
+influence the design, conduct, oversight, analysis, interpretation, or
+reporting of a clinical trial. This includes coordinated or collusive
+actions between investig…
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Review
+</td>
+<td style="text-align:left;">
+Roles and resposibilities, Funding and conflicts of interests
+</td>
+<td style="text-align:left;">
+3a, 3b, 3c, 3d, 7a, 7b
+</td>
+<td style="text-align:left;">
+Roles and resposibility
+</td>
+<td style="text-align:left;">
+5
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -60054,10 +61341,28 @@ Ethics &amp; regulatory
 Unfeasible study
 </td>
 <td style="text-align:left;">
-Plausibility &amp; feasibility
+A clinical trial that is unlikely to be successfully initiated,
+conducted, or completed due to its scientific, operational, logistical,
+infrastructural, regulatory, or contextual requirements being
+unrealistic, insufficiently justified, or incompatible with the intended
+study setting. This includes …
 </td>
 <td style="text-align:left;">
-Methodology
+Review
+</td>
+<td style="text-align:left;">
+Funding and conflicts of interests, Trial design, Trial setting,
+Intervention and comparator, Sample size, Outcomes
+</td>
+<td style="text-align:left;">
+7a, 12, 13, 15a, 15c, 16
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -60065,10 +61370,29 @@ Methodology
 Uninformative research
 </td>
 <td style="text-align:left;">
-Methodology
+Design or conduct of research that is unlikely to generate evidence
+capable of meaningfully reducing uncertainty, informing clinical
+practice, regulatory or policy decision-making, or advancing scientific
+knowledge. This includes studies that address questions of limited
+relevance or are otherwise u…
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Review
+</td>
+<td style="text-align:left;">
+Background and rationale
+</td>
+<td style="text-align:left;">
+9a
+</td>
+<td style="text-align:left;">
+Background and rationale
+</td>
+<td style="text-align:left;">
+7
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -60076,10 +61400,31 @@ Background &amp; assumptions
 Unjustified data collection
 </td>
 <td style="text-align:left;">
-Methodology
+Collection of clinical, laboratory, or other study data that are not
+adequately justified by the trial objectives or are not supported by a
+prespecified analysis plan. This includes unnecessary tests, procedures,
+or variables that increase participant burden or risk without a clear
+scientific ration…
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Experts
+</td>
+<td style="text-align:left;">
+Objectives, Outcomes, Participant timeline, Statistical methods
+</td>
+<td style="text-align:left;">
+10, 16, 18, 27a, 27d
+</td>
+<td style="text-align:left;">
+Timing of outcome assessments, Screening data, Baseline patient
+characteristics, Outcome definitions, Analysis methods, Additional
+analyses
+</td>
+<td style="text-align:left;">
+15, 21, 25a, 25b, 26a, 27a, 27b, 29
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 <tr>
@@ -60087,10 +61432,28 @@ Background &amp; assumptions
 Unjustified protocol changes
 </td>
 <td style="text-align:left;">
-Ethics &amp; regulatory
+Any modifications to the protocol of a clinical trial that are not
+transparently disclosed, adequately justified, appropriately documented,
+or approved where required. This includes changes to study objectives,
+eligibility criteria, interventions, outcomes, recruitment procedures,
+study sites, stati…
 </td>
 <td style="text-align:left;">
-Reporting
+Review
+</td>
+<td style="text-align:left;">
+Protocol version, Protocol amendments
+</td>
+<td style="text-align:left;">
+2, 31
+</td>
+<td style="text-align:left;">
+SAP version, Protocol version, SAP revisions
+</td>
+<td style="text-align:left;">
+2, 3, 4a, 4b, 4c
+</td>
+<td style="text-align:left;">
 </td>
 </tr>
 <tr>
@@ -60098,20 +61461,40 @@ Reporting
 White hat bias
 </td>
 <td style="text-align:left;">
-Reporting
+Selective interpretation or presentation of clinical trial evidence to
+support interventions, hypotheses, or public health goals perceived as
+beneficial or morally justified, while minimising, discounting, or
+omitting contradictory or less favourable evidence. This may manifest
+through practices suc…
 </td>
 <td style="text-align:left;">
-Background &amp; assumptions
+Review
+</td>
+<td style="text-align:left;">
+Background and rationale
+</td>
+<td style="text-align:left;">
+9a, 9b
+</td>
+<td style="text-align:left;">
+Background and rationale
+</td>
+<td style="text-align:left;">
+7
+</td>
+<td style="text-align:left;">
+X
 </td>
 </tr>
 </tbody>
 </table>
 </div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
 <p>:::</p>
 <h4 id="descriptives-overview">Descriptives Overview</h4>
 <p>We found 71 columns with at least one missing value. 19 columns are
 empty (no values in any row); store data without empty columns.</p>
-<p><em>Showing the first 20 of 32 files.</em></p>
+<p><em>Showing the first 20 of 33 files.</em></p>
 <div class="panel-tabset">
 <h2 id="setup_map.csv">setup_map.csv</h2>
 <table class="dt-static">
@@ -60167,6 +61550,7 @@ Comments
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -60205,6 +61589,7 @@ Comments - tools for potential detection
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -60243,6 +61628,7 @@ Question
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -60281,6 +61667,7 @@ Reviewer 1
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -60319,6 +61706,7 @@ Reviewer 2
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -60357,6 +61745,7 @@ Tools for potential detection
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -60392,15 +61781,16 @@ NA
 Section topic number
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -60414,16 +61804,16 @@ measure
 34
 </td>
 <td style="text-align:right;">
-17.678
+NA
 </td>
 <td style="text-align:right;">
-8.995
+NA
 </td>
 <td style="text-align:right;">
-1
+NA
 </td>
 <td style="text-align:right;">
-34
+NA
 </td>
 </tr>
 <tr>
@@ -60794,6 +62184,7 @@ Software implementations
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -60832,6 +62223,7 @@ Usage for Early-stage prerequisites
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -60987,7 +62379,7 @@ Source
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -61156,6 +62548,7 @@ pausing and re…
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -61194,7 +62587,7 @@ Date submitted
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -61235,7 +62628,7 @@ proposals and analysis plans?
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -61447,9 +62840,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -61483,7 +62877,7 @@ Date last action
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -61523,7 +62917,7 @@ Date started
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -61602,7 +62996,7 @@ Last page
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -61638,15 +63032,16 @@ measure
 Response ID
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -61660,16 +63055,16 @@ measure
 24
 </td>
 <td style="text-align:right;">
-1.287500e+01
+NA
 </td>
 <td style="text-align:right;">
-7.491000e+00
+NA
 </td>
 <td style="text-align:right;">
-1
+NA
 </td>
 <td style="text-align:right;">
-25
+NA
 </td>
 </tr>
 <tr>
@@ -61680,7 +63075,7 @@ Seed
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -61719,7 +63114,7 @@ Start language
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -61847,6 +63242,7 @@ abstract
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -61885,6 +63281,7 @@ notes
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -61923,6 +63320,7 @@ publisher
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -61961,7 +63359,7 @@ day
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62000,7 +63398,7 @@ issue
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -62039,7 +63437,7 @@ month
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -62078,7 +63476,7 @@ volume
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -62159,9 +63557,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -62276,9 +63675,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -62351,7 +63751,7 @@ language
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -62626,7 +64026,7 @@ year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -62714,6 +64114,7 @@ abstract
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -62752,6 +64153,7 @@ notes
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -62790,6 +64192,7 @@ publisher
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -62828,7 +64231,7 @@ day
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -62946,7 +64349,7 @@ issue
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -62985,7 +64388,7 @@ month
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -63063,7 +64466,7 @@ extracted
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -63258,7 +64661,7 @@ language
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -63493,7 +64896,7 @@ volume
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -63532,7 +64935,7 @@ year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -63619,6 +65022,7 @@ abstract
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -63657,6 +65061,7 @@ notes
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -63695,6 +65100,7 @@ publisher
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -63733,7 +65139,7 @@ day
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63772,7 +65178,7 @@ issue
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -63811,7 +65217,7 @@ month
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -63850,7 +65256,7 @@ volume
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -63931,9 +65337,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -64048,9 +65455,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -64123,7 +65531,7 @@ language
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -64398,7 +65806,7 @@ year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -64485,6 +65893,7 @@ publisher
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -64523,7 +65932,7 @@ day
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64562,7 +65971,7 @@ issue
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -64601,7 +66010,7 @@ month
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -64640,7 +66049,7 @@ volume
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -64760,9 +66169,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -64877,9 +66287,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -64952,7 +66363,7 @@ language
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -65266,7 +66677,7 @@ year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -65670,9 +67081,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -65706,12 +67118,13 @@ rayyan_sequence
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -66189,7 +67602,7 @@ nominal
 <td style="text-align:left;">
 </td>
 <td style="text-align:left;">
-measure
+design
 </td>
 <td style="text-align:left;">
 </td>
@@ -66380,7 +67793,7 @@ year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -66618,7 +68031,7 @@ clinical trial the QRP occurred?
 text
 </td>
 <td style="text-align:left;">
-nominal
+constant
 </td>
 <td style="text-align:left;">
 </td>
@@ -66842,16 +68255,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.152
 </td>
 <td style="text-align:right;">
-NA
+0.361
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -66920,16 +68333,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.288
 </td>
 <td style="text-align:right;">
-NA
+0.455
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -66959,16 +68372,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.200
 </td>
 <td style="text-align:right;">
-NA
+0.403
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -66998,16 +68411,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.412
 </td>
 <td style="text-align:right;">
-NA
+0.495
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -67037,16 +68450,16 @@ measure
 2
 </td>
 <td style="text-align:right;">
-NA
+0.062
 </td>
 <td style="text-align:right;">
-NA
+0.244
 </td>
 <td style="text-align:right;">
-NA
+0
 </td>
 <td style="text-align:right;">
-NA
+1
 </td>
 </tr>
 <tr>
@@ -67060,9 +68473,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -67183,7 +68597,7 @@ new_qrp_mentions_n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -67222,7 +68636,7 @@ experience
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -67261,7 +68675,7 @@ feedback_mentions_n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -67457,7 +68871,7 @@ tool_mentions_n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -67544,7 +68958,7 @@ tool_mentions_n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -67740,7 +69154,7 @@ qrp_mentions_n
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -67779,7 +69193,7 @@ year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -68149,7 +69563,7 @@ year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -69140,15 +70554,16 @@ Max
 1. LimeSurvey respondent ID
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -69162,16 +70577,16 @@ measure
 19
 </td>
 <td style="text-align:right;">
-11.781
+NA
 </td>
 <td style="text-align:right;">
-6.882
+NA
 </td>
 <td style="text-align:right;">
-2
+NA
 </td>
 <td style="text-align:right;">
-25
+NA
 </td>
 </tr>
 <tr>
@@ -69701,15 +71116,16 @@ Max
 1. LimeSurvey respondent ID
 </td>
 <td style="text-align:left;">
-numeric
+text
 </td>
 <td style="text-align:left;">
-ratio
+nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -69723,16 +71139,16 @@ measure
 19
 </td>
 <td style="text-align:right;">
-12.597
+NA
 </td>
 <td style="text-align:right;">
-6.732
+NA
 </td>
 <td style="text-align:right;">
-2
+NA
 </td>
 <td style="text-align:right;">
-25
+NA
 </td>
 </tr>
 <tr>
@@ -70146,9 +71562,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -70425,7 +71842,7 @@ Create Date
 datetime
 </td>
 <td style="text-align:left;">
-nominal
+interval
 </td>
 <td style="text-align:left;">
 date
@@ -70585,9 +72002,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -70660,7 +72078,7 @@ PMID
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+continuous
 </td>
 <td style="text-align:left;">
 </td>
@@ -70699,7 +72117,7 @@ Publication Year
 numeric
 </td>
 <td style="text-align:left;">
-ratio
+unknown
 </td>
 <td style="text-align:left;">
 </td>
@@ -70771,7 +72189,7 @@ NA
 </tr>
 </tbody>
 </table>
-<h2 id="qrp_categories.csv-1">qrp_categories.csv</h2>
+<h2 id="qrp_categories.csv">qrp_categories.csv</h2>
 <table class="dt-static">
 <thead>
 <tr>
@@ -70906,9 +72324,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -71186,9 +72605,9 @@ filter variables, category casing, stray whitespace, numbers stored as
 text, problematic and colliding column names, mixed text encodings,
 personal information, spreadsheet formatting, and careless responding)
 on the extracted data files.</p>
-<p>We examined 324 columns across 32 data files.</p>
+<p>We examined 332 columns across 33 data files.</p>
 <h4 id="issues-identified">Issues Identified</h4>
-<p>101 file/column combinations have at least one issue.</p>
+<p>102 file/column combinations have at least one issue.</p>
 <p><strong>About the personal-information flags.</strong> These are
 pattern matches, not confirmed disclosures, and they are tuned to
 over-report rather than miss something. Expect false positives:</p>
@@ -71759,6 +73178,18 @@ and controlling. This increases the risk of false-positive findings.”,
 <tr>
 <td style="text-align:left;">
 Map_after_review_only.csv
+</td>
+<td style="text-align:left;">
+Item number
+</td>
+<td style="text-align:left;">
+<span title="Column name becomes &quot;Item_number&quot; when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R&#39;s make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart.">👥
+Colliding column names — Column name …
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Map_postreview.csv
 </td>
 <td style="text-align:left;">
 Item number
@@ -72575,23 +74006,10 @@ Personally Identifying Information — Free-text column (median 1926
 characters, 100% distinct, 65% writte…</span>
 </td>
 </tr>
-<tr>
-<td style="text-align:left;">
-validation_set_decisions.csv
-</td>
-<td style="text-align:left;">
-authors
-</td>
-<td style="text-align:left;">
-<span title="Free-text column (median 70 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing.">🔒
-Personally Identifying Information — Free-text column (median 70
-characters, 100% distinct, 14% written …</span>
-</td>
-</tr>
 </tbody>
 </table>
 </div>
-<p><em>Showing the first 100 of 101 rows. Cells longer than 300
+<p><em>Showing the first 100 of 102 rows. Cells longer than 300
 characters are cut (…).</em></p>
 <h4 id="spreadsheet-formatting">Spreadsheet Formatting</h4>
 <p>We examined 1 spreadsheet file in the repository; 1 has at least one
@@ -72724,7 +74142,7 @@ row, one column per variable, no colour-encoded meaning) so it is
 machine-readable.</p>
 <h4 id="careless-responding">Careless Responding</h4>
 <p>No file could be screened for careless responding.</p>
-<p><strong>What this does not cover.</strong> Only 0 of 32 data files
+<p><strong>What this does not cover.</strong> Only 0 of 33 data files
 could be screened: the rest had no detectable multi-item scale block, or
 too few respondents. Even in a screened file, these checks only look at
 multi-item rating scales — the only place where a repeated or flat
@@ -72749,8 +74167,7 @@ a dataset is free of careless responding.</p>
 <li>We assessed 10 R code files for reproducibility and ran them (each
 in an isolated Docker container).</li>
 <li>0 of 10 scripts ran without error when executed.</li>
-<li>Of the others, 2 did not reproduce, 1 could not run because a
-package or program was not available, and 7 could not be checked
+<li>Of the others, 3 did not reproduce and 7 could not be checked
 automatically.</li>
 <li>17 installable dependencies detected.</li>
 <li>We assessed 1 Python code file for reproducibility and ran it.</li>
@@ -72778,7 +74195,7 @@ for the details.</p>
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We found no codebook or README documentation for the 324 extracted
+<p>We found no codebook or README documentation for the 332 extracted
 data columns.</p>
 </div>
 </div>
@@ -72790,19 +74207,26 @@ Show details
 <p>This module checks whether each extracted data column is documented
 in a codebook or README, and flags documented variables that never
 appear in the data.</p>
-<p>We examined 6 codebook/README/label sources and 324 data columns
-across 32 files.</p>
+<p>We examined 6 codebook/README/label sources and 332 data columns
+across 33 files.</p>
 <p>No codebook or README documentation was found, so no data columns
 could be matched to variable definitions.</p>
 <h4 id="duplicated-column-names">Duplicated Column Names</h4>
 <ul>
-<li><strong>Duplicated column names in
+<li><p><strong>Duplicated column names in
 <code>Map_after_review_only.csv</code>.</strong> 1 column name appears
 more than once (worst: <code>Item number</code>×2), so 2 of the file’s
 12 columns share a name with another. This usually means a survey
 loop/merge exported repeated blocks without numbering each iteration;
 the repeats cannot be told apart and can only be documented once.
-Consider re-exporting with per-iteration column names.</li>
+Consider re-exporting with per-iteration column names.</p></li>
+<li><p><strong>Duplicated column names in
+<code>Map_postreview.csv</code>.</strong> 1 column name appears more
+than once (worst: <code>Item number</code>×2), so 2 of the file’s 8
+columns share a name with another. This usually means a survey
+loop/merge exported repeated blocks without numbering each iteration;
+the repeats cannot be told apart and can only be documented once.
+Consider re-exporting with per-iteration column names.</p></li>
 </ul>
 </div>
 </details>
@@ -76139,9 +77563,8 @@ statistics written in APA format.</p>
 <p>We ran the paper’s 10 R scripts and 1 Python script in the order they
 depend on each other, each in an isolated container, for at most 5
 minutes per script.</p>
-<p><strong>0 of 11 scripts ran to the end</strong>: 2 did not reproduce,
-1 could not run because a package or program was not available, and 8
-could not be checked automatically (8 needed the internet).</p>
+<p><strong>0 of 11 scripts ran to the end</strong>: 3 did not reproduce,
+and 8 could not be checked automatically (8 needed the internet).</p>
 <table>
 <colgroup>
 <col width="33%" />
@@ -76190,10 +77613,8 @@ found</code></td>
 <tr class="odd">
 <td>obtain_protocols.R</td>
 <td>Stopped with an error</td>
-<td><code>Error: package or namespace load failed for ‘ctrdata’ in
-dyn.load(file, DLLpath = DLLpath, …): unable to load shared object
-‘/rlib/jqr/libs/jqr.so’: libjq.so.1: cannot open shared object file: No
-such file or directory</code></td>
+<td><code>Error: Could not connect to database: unable to open database
+file</code></td>
 </tr>
 <tr class="even">
 <td>prismaflow.R</td>
@@ -76234,14 +77655,6 @@ which.</strong></p>
 <p>Check every file the script reads. Make sure each one is in the
 deposit, and that its location is written from the top folder of the
 project.</p>
-<p><strong>A package was not installed.</strong></p>
-<ul>
-<li><code>obtain_protocols.R</code></li>
-</ul>
-<p>The code loads it in a way we could not detect before running it.
-List every package with its version, in <code>renv.lock</code> (R) or
-<code>requirements.txt</code> (Python), and load each one at the top of
-the script with <code>library()</code> or <code>import</code>.</p>
 <p><strong>A script uses something it does not create or load
 itself.</strong></p>
 <ul>
@@ -76270,6 +77683,12 @@ first script and read them in the second.</li>
 <p>Online files can move, change or disappear. Save the downloaded
 files, add them to the deposit, and let the script read the saved
 copies.</p>
+<p><strong>Metacheck can’t automatically establish what caused the
+error, or how it should be improved.</strong></p>
+<ul>
+<li><code>obtain_protocols.R</code></li>
+</ul>
+<p>The error message of each script is in the table above.</p>
 <h3 id="comparison-with-the-paper">Comparison with the paper</h3>
 <p>We found no statistical tests in the paper to compare with the output
 of the code.</p>
@@ -76517,7 +77936,7 @@ needs_internet
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.9
+2.6
 </td>
 </tr>
 <tr>
@@ -76530,7 +77949,7 @@ needs_internet
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-2.2
+3.1
 </td>
 </tr>
 <tr>
@@ -76543,7 +77962,7 @@ needs_internet
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-2.8
+2.4
 </td>
 </tr>
 <tr>
@@ -76556,7 +77975,7 @@ needs_internet
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.9
+3.2
 </td>
 </tr>
 <tr>
@@ -76570,7 +77989,7 @@ errored
 undefined_variable
 </td>
 <td style="text-align:right;">
-2.6
+1.6
 </td>
 </tr>
 <tr>
@@ -76584,7 +78003,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-2.7
+3.7
 </td>
 </tr>
 <tr>
@@ -76597,7 +78016,7 @@ needs_internet
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-2.5
+2.3
 </td>
 </tr>
 <tr>
@@ -76610,7 +78029,7 @@ needs_internet
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-3.2
+2.3
 </td>
 </tr>
 <tr>
@@ -76624,7 +78043,7 @@ errored
 runtime
 </td>
 <td style="text-align:right;">
-3.6
+3.1
 </td>
 </tr>
 <tr>
@@ -76637,7 +78056,7 @@ needs_internet
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.8
+2.3
 </td>
 </tr>
 </tbody>
@@ -77016,7 +78435,161 @@ Execution halted</code></pre>
 <p><strong>Output (stdout):</strong></p>
 <pre><code>&gt; library(httr)
 &gt; library(tidyverse)
-&gt; library(ctrdata)</code></pre>
+&gt; library(ctrdata)
+&gt; normalize_name &lt;- function(x) {
+&gt;   x |&gt;
+&gt;     tolower() |&gt;
+&gt;     str_replace_all(&quot;&amp;&quot;, &quot; and &quot;) |&gt;
+&gt;     str_replace_all(&quot;[[:punct:]]&quot;, &quot; &quot;) |&gt;
+&gt;     str_replace_all(&quot;\\bthe\\b&quot;, &quot; &quot;) |&gt;
+&gt;     # In case of double spaces or weird tabulations
+&gt;     str_replace_all(&quot;[[:blank:]]&quot;, &quot; &quot;) |&gt;
+&gt;     str_squish()
+&gt; }
+&gt; get_studies_from_register &lt;- function(sponsors = NULL,
+&gt;                                       register = NULL,
+&gt;                                       db_dir = NULL,
+&gt;                                       db_name = NULL,
+&gt;                                       files_dir= NULL){
+&gt;   # Given that this is function is made for this project, at this stage I will
+&gt;   # not implement any checks for the input parameters, thus assuming correct use
+&gt;   
+&gt;   #### Create the query URL and metadata variables
+&gt;   # Each register has its own query format and db variable names. Hence I will, 
+&gt;   # unfortunately, have code them one by one.
+&gt;   if(register == &quot;EUCTR&quot;){
+&gt;     # query
+&gt;     query_url &lt;- paste0(
+&gt;       &quot;https://www.clinicaltrialsregister.eu/ctr-search/search?query=&quot;,
+&gt;       URLencode(paste0(paste0(&quot;\&quot;&quot;,
+&gt;                               str_replace(sponsors, &quot; &quot;, &quot;+&quot;),
+&gt;                               &quot;\&quot;&quot;),
+&gt;                        collapse = &quot;+OR+&quot;),
+&gt;                 reserved = T)
+&gt;     )
+&gt;     
+&gt;     # variable names
+&gt;     field_names &lt;- c(
+&gt;       &quot;a2_eudract_number&quot;,
+&gt;       &quot;a41_sponsors_protocol_code_number&quot;,
+&gt;       &quot;a3_full_title_of_the_trial&quot;,
+&gt;       &quot;a32_name_or_abbreviated_title_of_the_trial_where_available&quot;,
+&gt;       &quot;x6_date_on_which_this_record_was_first_entered_in_the_eudract_database&quot;,
+&gt;       &quot;x5_trial_status&quot;,
+&gt;       &quot;b1_sponsor.b4_sources_of_monetary_or_material_support&quot;
+&gt;       )
+&gt;   }
+&gt;   
+&gt;   if(register == &quot;CTIS&quot;){
+&gt;     
+&gt;   }
+&gt;   
+&gt;   if(register == &quot;CTGOV2&quot;){
+&gt;     # query
+&gt;     query_url &lt;- paste0(
+&gt;       &quot;https://clinicaltrials.gov/expert-search?term=&quot;,
+&gt;       URLencode(paste0(paste0(&quot;AREA[SponsorSearch]\&quot;&quot;,
+&gt;                               sponsors,
+&gt;                               &quot;\&quot;&quot;),
+&gt;                        collapse = &quot; OR &quot;),
+&gt;                 reserved = T)
+&gt;     )
+&gt;     
+&gt;     # variable names
+&gt;     field_names &lt;- c(
+&gt;       &quot;title&quot; = &quot;protocolSection.identificationModule.officialTitle&quot;,
+&gt;       &quot;acronym&quot; = &quot;protocolSection.identificationModule.acronym&quot;,
+&gt;       &quot;submit_date&quot; = &quot;protocolSection.statusModule.studyFirstSubmitDate&quot;,
+&gt;       &quot;start_date&quot; = &quot;protocolSection.statusModule.startDateStruct.date&quot;,
+&gt;       &quot;completion_date&quot; = &quot;   protocolSection.statusModule.completionDateStruct.date&quot;,
+&gt;       &quot;status&quot; = &quot;protocolSection.statusModule.overallStatus&quot;,
+&gt;       &quot;stop_reason&quot; = &quot;protocolSection.statusModule.whyStopped&quot;,
+&gt;       &quot;lead_sponsor&quot; = &quot;protocolSection.sponsorCollaboratorsModule.leadSponsor.name&quot;,
+&gt;       &quot;other_sponsors&quot; = &quot;protocolSection.sponsorCollaboratorsModule.collaborators&quot;,
+&gt;       &quot;has_protocol&quot; = &quot;documentSection.largeDocumentModule.largeDocs.hasProtocol&quot;,
+&gt;       &quot;has_sap&quot; = &quot;documentSection.largeDocumentModule.largeDocs.hasSap&quot;
+&gt;       )
+&gt;   }
+&gt;   
+&gt;   
+&gt;   if(register == &quot;ISRCTN&quot;){
+&gt;     
+&gt;   }
+&gt;   
+&gt;   #### Get query
+&gt;   q &lt;- ctrGetQueryUrl(query_url)
+&gt;   
+&gt;   #### Prepare SQL database and download protocols and SAPS
+&gt;   ## Create SQL db
+&gt;   db &lt;- nodbi::src_sqlite(
+&gt;     dbname = paste0(db_dir,&quot;/&quot;,db_name),
+&gt;     collection = register
+&gt;   )
+&gt;   
+&gt;   ## Run query into db. Source is automatic as query comes from https
+&gt;   ctrLoadQueryIntoDb(
+&gt;     queryterm = q,
+&gt;     con = db,
+&gt;     documents.path = files_dir
+&gt;   )
+&gt;   
+&gt;   #### Prepare metadata table
+&gt;   # Obtain metadata
+&gt;   meta_1 &lt;- dbGetFieldsIntoDf(
+&gt;     fields = field_names,
+&gt;     con = db
+&gt;   )
+&gt;   
+&gt;   
+&gt;   # Harmonize column names
+&gt;   colnames(meta_1) &lt;- dplyr::recode(
+&gt;     colnames(meta_1),
+&gt;     !!!setNames(names(field_names),
+&gt;                 field_names))
+&gt;   
+&gt;   
+&gt;   
+&gt;   # Define if protocol and SAP available
+&gt;   meta_2 &lt;- meta_1 |&gt;
+&gt;     mutate(documentSection.largeDocumentModule.largeDocs.hasProtocol =
+&gt;              unlist(lapply(trials_information_t1$documentSection.largeDocumentModule.largeDocs.hasProtocol,
+&gt;                            function(x){
+&gt;                              return(any(x))
+&gt;                            })),
+&gt;            documentSection.largeDocumentModule.largeDocs.hasSap =
+&gt;              unlist(lapply(trials_information_t1$documentSection.largeDocumentModule.largeDocs.hasSap,
+&gt;                            function(x){
+&gt;                              return(any(x))
+&gt;                            }))
+&gt;     )
+&gt; }
+&gt; sponsors &lt;- c(&quot;Gates Foundation&quot;,
+&gt;               &quot;Wellcome Trust&quot;,
+&gt;               &quot;Howard Hughes Medical Institute&quot;,
+&gt;               &quot;Cancer Research UK&quot;,
+&gt;               &quot;Patient-Centered Outcomes Research Institute&quot;
+&gt;               )
+&gt; query_url &lt;- paste0(
+&gt;   &quot;https://clinicaltrials.gov/expert-search?term=&quot;,
+&gt;   URLencode(paste0(paste0(&quot;AREA[SponsorSearch]\&quot;&quot;,
+&gt;                           sponsors,
+&gt;                           &quot;\&quot;&quot;),
+&gt;                    collapse = &quot; OR &quot;),
+&gt;             reserved = T)
+&gt;   )
+&gt; query_url &lt;- paste0(
+&gt;   &quot;https://www.clinicaltrialsregister.eu/ctr-search/search?query=&quot;,
+&gt;   URLencode(paste0(paste0(&quot;\&quot;&quot;,
+&gt;                           str_replace(sponsors, &quot; &quot;, &quot;+&quot;),
+&gt;                           &quot;\&quot;&quot;),
+&gt;                    collapse = &quot;+OR+&quot;),
+&gt;             reserved = T)
+&gt; )
+&gt; q &lt;- ctrGetQueryUrl(query_url)
+&gt; db &lt;- nodbi::src_sqlite(
+&gt;   dbname = &quot;/home/alfonso-rojas/test_download_prot/trialgov_protocols.sql&quot;, #TODO
+&gt;   collection = &quot;studies&quot;
+&gt; )</code></pre>
 <p><strong>Messages / errors (stderr):</strong></p>
 <pre><code>── Attaching core tidyverse packages ──────────────────────── tidyverse 2.0.0 ──
 ✔ dplyr     1.2.1     ✔ readr     2.2.0
@@ -77028,10 +78601,30 @@ Execution halted</code></pre>
 ✖ dplyr::filter() masks stats::filter()
 ✖ dplyr::lag()    masks stats::lag()
 ℹ Use the conflicted package (&lt;http://conflicted.r-lib.org/&gt;) to force all conflicts to become errors
-Error: package or namespace load failed for ‘ctrdata’ in dyn.load(file, DLLpath = DLLpath, ...):
- unable to load shared object &#39;/rlib/jqr/libs/jqr.so&#39;:
-  libjq.so.1: cannot open shared object file: No such file or directory
-Execution halted</code></pre>
+
+Information on this package and how to use it:
+https://cran.r-project.org/package=ctrdata
+
+Please respect the requirements and the copyrights of the
+clinical trial registers when using their information. Call
+ctrOpenSearchPagesInBrowser(copyright = TRUE) and visit
+
+https://www.clinicaltrialsregister.eu/disclaimer.html
+https://clinicaltrials.gov/about-site/terms-conditions#usage
+https://www.isrctn.com/page/faqs#using-the-isrctn
+https://euclinicaltrials.eu/about-this-website/
+
+Please cite this package, see citation(&quot;ctrdata&quot;).
+
+1.26.3
+* Found search query from EUCTR: query=&quot;Gates+Foundation&quot;+OR+&quot;Wellcome+Trust&quot;+OR+&quot;Howard+Hughes Medical Institute&quot;+OR+&quot;Cancer+Research UK&quot;+OR+&quot;Patient-Centered+Outcomes Research Institute&quot;
+Error: Could not connect to database:
+unable to open database file
+Execution halted
+Error in parse(text = i) : &lt;text&gt;:1:1: unexpected SPECIAL
+1: %||%
+    ^
+Calls: &lt;Anonymous&gt; -&gt; sapply -&gt; lapply -&gt; FUN -&gt; eval -&gt; parse</code></pre>
 </div>
 <div class="callout-tip" title="Output — prismaflow.R (needs_internet)" collapse="true">
 <p><strong>Output (stdout):</strong></p>
@@ -77279,11 +78872,9 @@ In download.file(zip_url, zip_path, mode = &quot;wb&quot;) :
 Execution halted</code></pre>
 </div>
 <p>Dependencies were installed into a throwaway library before running:
-16 succeeded, 1 failed. bib2df, dplyr, ggh4x, here, httr, irr, jsonlite,
-kableExtra, nodbi, PRISMA2020, readxl, rmdfiltr, scales, stringr, tidyr,
-tidyverse were installed.</p>
-<p><strong>Failed:</strong> ctrdata [uncategorised] (installed but
-package is not loadable)</p>
+17 succeeded, 0 failed. bib2df, ctrdata, dplyr, ggh4x, here, httr, irr,
+jsonlite, kableExtra, nodbi, PRISMA2020, readxl, rmdfiltr, scales,
+stringr, tidyr, tidyverse were installed.</p>
 <h3 id="python-code">Python code</h3>
 <p>This module also assesses whether the paper’s Python code could be
 run on its data, and — because <code>execute = TRUE</code> —
@@ -77376,7 +78967,7 @@ needs_internet
 <td style="text-align:left;">
 </td>
 <td style="text-align:right;">
-1.5
+2
 </td>
 </tr>
 </tbody>
@@ -78714,8 +80305,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -79047,21 +80639,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck

@@ -22163,7 +22163,7 @@
    "published": "2026-10-21T18:45:31.496913",
    "report_page": true,
    "light": "red",
-   "summary": "-  We could not list every file of 2 repositories, so the checks did not see all their files: https://osf.io/6jxdz (could not be listed: private); gitlab.uzh.ch/crsuzh (could not be listed: invalid or inaccessible GitLab repository).\n-  We classified 71 files: 35 data, 12 code, 16 documentation, 6 materials, 2 output.\n-  We found 35 tabular data files and extracted 324 columns from 31 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 6 collection-level files (README/ro-crate metadata).\n-  4 files read as a table but are not a usable rectangular dataset (qrp_rename_dictionary.csv: 100% of columns are free text, not variables; Map_postreview.csv: 75% of columns are free text, not variables; qrp_rename_postreview.csv: 100% of columns are free text, not variables; PRISMA_INSPECT.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: qrp_rename_dictionary.csv, Map_postreview.csv, qrp_rename_postreview.csv, PRISMA_INSPECT.csv. We ran automated data-quality checks on 324 columns; 98 columns have at least one potential issue (49 columns whose name contains file-illegal characters or is excessively long; 28 columns with leading/trailing whitespace; 24 columns of free text that may contain personal detail; 19 columns with no observed values (entirely empty); 7 columns with inconsistent category casing; 1 column whose names become identical when special characters are removed). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We could not list every file of 2 repositories, so the checks did not see all their files: https://osf.io/6jxdz (could not be listed: private); gitlab.uzh.ch/crsuzh (could not be listed: invalid or inaccessible GitLab repository).\n-  We classified 71 files: 35 data, 12 code, 16 documentation, 6 materials, 2 output.\n-  We found 35 tabular data files and extracted 332 columns from 32 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 6 collection-level files (README/ro-crate metadata).\n-  3 files read as a table but are not a usable rectangular dataset (qrp_rename_dictionary.csv: 100% of columns are free text, not variables; qrp_rename_postreview.csv: 100% of columns are free text, not variables; PRISMA_INSPECT.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: qrp_rename_dictionary.csv, qrp_rename_postreview.csv, PRISMA_INSPECT.csv. We ran automated data-quality checks on 332 columns; 99 columns have at least one potential issue (49 columns whose name contains file-illegal characters or is excessively long; 28 columns with leading/trailing whitespace; 24 columns of free text that may contain personal detail; 19 columns with no observed values (entirely empty); 7 columns with inconsistent category casing; 2 columns whose names become identical when special characters are removed). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "Archive of OSF Storage/data_extraction_sources.csv",
@@ -22848,6 +22848,18 @@
      "column": "Comments second-review Rachel",
      "label": "Whitespace",
      "detail": "2 values with leading/trailing whitespace: \"You mean because of the \"\"without financial interest\"\" in the definition. the sponsor could also just care to \"\"look good\"\". \", \"Insteresting idea in orange. that would then however be sth to detect in conduct, and not at design stage. \""
+    },
+    {
+     "file": "Map_postreview.csv",
+     "column": "Item number",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Item_number\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Map_postreview.csv",
+     "column": "Item number",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Item_number\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
     },
     {
      "file": "screening_validation_consensus.csv",
