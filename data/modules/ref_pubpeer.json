@@ -9,6 +9,7 @@
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
+  "6ja2r_v1",
   "6r24v_v1",
   "6wj82_v3",
   "7fh5y_v1",
@@ -745,6 +746,22 @@
      "reference": "Ioannidis, J.P.A., Baas, J., Klavans, R. and Boyack, K.W. (2019). A standardized citation metrics author database annotated for scientific field. PLOS Biology, 17 (8), e3000384, DOI.",
      "link": "https://pubpeer.com/publications/ABEBF7367F0AD87288AA7CED97A303",
      "note": "3 comments on PubPeer (by M.V. Simkin, Caladium bicolor)"
+    }
+   ]
+  },
+  {
+   "id": "6ja2r_v1",
+   "title": "The Ability of Generative Artificial Intelligence to Evaluate the Quality of Scholarly Output",
+   "url": "https://osf.io/preprints/metaarxiv/6ja2r_v1/",
+   "published": "2026-10-15T19:33:01.640731",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Ioannidis, J. P. (2005). Why most published research findings are false. PLoS Medicine, 2 (8), e124. https://doi.org/10.1371/journal.pmed.0020124",
+     "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
+     "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
     }
    ]
   }

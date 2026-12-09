@@ -9,6 +9,7 @@
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
+  "6ja2r_v1",
   "6r24v_v1",
   "6wj82_v3",
   "7fh5y_v1",
@@ -174,6 +175,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "6ja2r_v1",
+   "title": "The Ability of Generative Artificial Intelligence to Evaluate the Quality of Scholarly Output",
+   "url": "https://osf.io/preprints/metaarxiv/6ja2r_v1/",
+   "published": "2026-10-15T19:33:01.640731",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 23 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

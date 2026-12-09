@@ -9,6 +9,7 @@
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
+  "6ja2r_v1",
   "6r24v_v1",
   "6wj82_v3",
   "7fh5y_v1",
@@ -244,6 +245,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 7 files in 1 repository. The paper cites https://doi.org/10.17632/3WSGSMYPXG.1 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 7 archive files.\n-  We found 12 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "6ja2r_v1",
+   "title": "The Ability of Generative Artificial Intelligence to Evaluate the Quality of Scholarly Output",
+   "url": "https://osf.io/preprints/metaarxiv/6ja2r_v1/",
+   "published": "2026-10-15T19:33:01.640731",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 3643 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  The manuscript's studies and the repository's file groups do not match.\n-  We found 1 file naming problem to fix.",
    "findings": []
   }
  ]

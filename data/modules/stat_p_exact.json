@@ -9,6 +9,7 @@
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
+  "6ja2r_v1",
   "6r24v_v1",
   "6wj82_v3",
   "7fh5y_v1",
@@ -256,6 +257,37 @@
     {
      "sentence": "The ratio D(equal credit)/D(list rule) ranges from 3.0 in Mathematics & Statistics to 66 in Clinical Medicine, and both measures differ significantly under both credit rules in all five fields (Holm-corrected p ≤ 0.025).",
      "mark": "p ≤ 0.025",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "6ja2r_v1",
+   "title": "The Ability of Generative Artificial Intelligence to Evaluate the Quality of Scholarly Output",
+   "url": "https://osf.io/preprints/metaarxiv/6ja2r_v1/",
+   "published": "2026-10-15T19:33:01.640731",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 4 imprecise *p* values out of 46 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Using a binary search approach, we iteratively adjusted the effect sizes (i.e., regression weights) across 1000 simulations per iteration until we identified the smallest effect size that achieved statistical significance (p < .05) in at least 80% of simulations.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In 87% of cases, observed recovery patterns were not statistically significant (p > 0.05)/not random.",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In 87% of cases, observed recovery patterns were statistically significant (p < 0.05); Statistical Significance}].",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The analysis [did not reveal a significant main effect of fertilizer type on seed yield after controlling for plant height (p < 0.18), suggesting that differences in yield among fertilizer groups were not statistically meaningful.",
+     "mark": "p < 0.18",
      "note": "imprecise"
     }
    ]

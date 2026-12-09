@@ -9,6 +9,7 @@
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
+  "6ja2r_v1",
   "6r24v_v1",
   "6wj82_v3",
   "7fh5y_v1",
@@ -139,6 +140,21 @@
     {
      "sentence": "Six of 266 text-available works (2.3%; 95% CI 1.0-4.8) acknowledged the retraction in any author-visible form, and one (0.4%; 0.1-2.1) did so in body text (Table 1). By year, acknowledgement over text-available works was 1/80 (2021), 1/67 (2022), 3/42 (2023), 1/38 (2024), 0/24 (2025) and 0/15 (2026) (Fig. 1b), with no trend (Cochran-Armitage z = 0.04, p = 0.96); with six events the test has little power, but in 2025-2026 the rate was 0 of 39 (upper 95% limit 9.0%). Counting works rather than database records gives 6 of 265 (2.3%). The euphemism screen found no further acknowledgements.",
      "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "6ja2r_v1",
+   "title": "The Ability of Generative Artificial Intelligence to Evaluate the Quality of Scholarly Output",
+   "url": "https://osf.io/preprints/metaarxiv/6ja2r_v1/",
+   "published": "2026-10-15T19:33:01.640731",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "A power analysis was conducted to justify key methodological decisions, including the selection of six predictor variables and the use of 10 abstracts. Our goal was to determine the minimum effect size required for a predictor to achieve 80% power while accounting for the study's structure. We simulated abstract review scores based on the six binary predictors and generated 10 abstracts due to practical constraints and the need for sufficient variation while maintaining a feasible study design. To assess statistical power, we generated synthetic datasets (N = 640 observations per simulation) …",
+     "note": "Not found: the software."
     }
    ]
   }

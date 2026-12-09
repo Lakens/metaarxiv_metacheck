@@ -9,6 +9,7 @@
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
+  "6ja2r_v1",
   "6r24v_v1",
   "6wj82_v3",
   "7fh5y_v1",
@@ -2638,6 +2639,30 @@
     }
    ],
    "scripts": 18
+  },
+  {
+   "id": "6ja2r_v1",
+   "title": "The Ability of Generative Artificial Intelligence to Evaluate the Quality of Scholarly Output",
+   "url": "https://osf.io/preprints/metaarxiv/6ja2r_v1/",
+   "published": "2026-10-15T19:33:01.640731",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "analysis.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "Manuscript.Rmd",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "data_gpt_study1.csv"
+    }
+   ],
+   "scripts": 3
   }
  ]
 }
