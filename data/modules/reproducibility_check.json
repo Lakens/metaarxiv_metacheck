@@ -7,6 +7,7 @@
   "4vsny_v1",
   "4wdg8_v1",
   "58yda_v2",
+  "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
@@ -2819,6 +2820,128 @@
     }
    ],
    "scripts": 38
+  },
+  {
+   "id": "5fjuh_v1",
+   "title": "An evaluation of the quality of published papers from researchers affiliated with the Australian Institute of Sport",
+   "url": "https://osf.io/preprints/metaarxiv/5fjuh_v1/",
+   "published": "2026-10-09T21:11:54.857922",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "1_read_ais_papers.R",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_memory(url, handle = handle) : Couldn't resolve host name [api.openalex.org]: Could not resolve host: api.openalex.org (https://api.openalex.org/works?filter=doi%3A10.1016%2Fj.jsams.2020.03.012%7C10.1016%2Fj.jsams.2020.07.010%7C10.1136%2Fbmjsem-2021-001300%7C10.1007%2Fs402…",
+     "missing_files": null
+    },
+    {
+     "file": "1_search_pubmed.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "0_my_pubmed_key_do_not_share.r"
+    },
+    {
+     "file": "1_search_scopus.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "0_key_do_not_share.r"
+    },
+    {
+     "file": "5_data_code_oddpub.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(oddpub) : there is no package called ‘oddpub’",
+     "missing_files": null
+    },
+    {
+     "file": "5_export_interpretation.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "5_get_altmeric.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "0_key_do_not_share.r"
+    },
+    {
+     "file": "5_open_alex.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `oa_query()`: ! Filters must have a value: \"doi\"",
+     "missing_files": null
+    },
+    {
+     "file": "5_read_pdf_files_to_xml_automate.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(metacheck) : there is no package called ‘metacheck’",
+     "missing_files": null
+    },
+    {
+     "file": "5_read_pdf_files_to_xml_automate_plus_PDF.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(metacheck) : there is no package called ‘metacheck’",
+     "missing_files": null
+    },
+    {
+     "file": "6_find_statisticians.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "0_my_openalex_get_do_not_share.r, 6_eligible papers_biostasts coauthor data_final_db.xlsx"
+    },
+    {
+     "file": "6_statisticians_bmj_data.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "0_my_openalex_get_do_not_share.r"
+    },
+    {
+     "file": "7_model_statistician.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "8_author_network.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `oa_query()`: ! Filters must have a value: \"doi\"",
+     "missing_files": null
+    },
+    {
+     "file": "8_wordcloud.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `oa_query()`: ! Filters must have a value: \"doi\"",
+     "missing_files": null
+    },
+    {
+     "file": "99_my_time.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! `path` does not exist: '../time_spent_AIS.xlsx'",
+     "missing_files": null
+    },
+    {
+     "file": "99_my_time_report.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘../time_spent_AIS.xlsx’",
+     "missing_files": "time_spent_ais.xlsx"
+    }
+   ],
+   "scripts": 41
   }
  ]
 }

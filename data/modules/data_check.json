@@ -7,6 +7,7 @@
   "4vsny_v1",
   "4wdg8_v1",
   "58yda_v2",
+  "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
@@ -24063,6 +24064,1283 @@
    "light": "yellow",
    "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/udj4z).19 (could not be listed: not a valid OSF link).\n-  We classified 39 files: 32 documentation, 7 materials.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 2 study groups (ex1, ex2). We found no readable tabular data files to validate.",
    "findings": []
+  },
+  {
+   "id": "5fjuh_v1",
+   "title": "An evaluation of the quality of published papers from researchers affiliated with the Australian Institute of Sport",
+   "url": "https://osf.io/preprints/metaarxiv/5fjuh_v1/",
+   "published": "2026-10-09T21:11:54.857922",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 438 files: 360 data, 41 code, 27 documentation, 10 materials.\n-  We found 31 tabular data files and extracted 707 columns from 29 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 3 collection-level files (README/ro-crate metadata).\n-  2 files read as a table but are not a usable rectangular dataset (3_papers_ran_check.xlsx: 75% of columns are free text, not variables; 99_data_collection.xlsx: 40% of columns are free text and 40% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: 3_papers_ran_check.xlsx, 99_data_collection.xlsx. We ran automated data-quality checks on 707 columns; 168 columns have at least one potential issue (66 columns with no observed values (entirely empty); 49 columns of free text that may contain personal detail; 34 columns with numeric values stored as text; 10 columns with inconsistent category casing; 6 columns whose values look like personal information; 5 columns whose name contains file-illegal characters or is excessively long; 1 column with leading/trailing whitespace). 13 of 16 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "1_articles.RData",
+     "column": "journal_title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: European journal of sport science/European Journal of Sport Science; Scandinavian journal of medicine & science in sports/Scandinavian Journal of Medicine & Science in Sports; Journal of sports sciences/Journal of Sports Sciences; European journal of applied physi…"
+    },
+    {
+     "file": "1_articles.RData",
+     "column": "keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 213 values are missing."
+    },
+    {
+     "file": "1_articles.RData",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1784 characters, 99% distinct, 28% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "1_pubmed_papers.RData",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1676 characters, 100% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "2_combined_papers.RData",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: European Journal of Sport Science/European journal of sport science; Journal of science and medicine in sport/Journal of Science and Medicine in Sport; International journal of sports medicine/International Journal of Sports Medicine; Journal of sports sciences/Jo…"
+    },
+    {
+     "file": "4_combined_papers.RData",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: European Journal of Sport Science/European journal of sport science; International Journal of Sports Physiology and Performance/International journal of sports physiology and performance; Medicine and science in sports and exercise/Medicine and Science in Sports a…"
+    },
+    {
+     "file": "5_audit_check.RData",
+     "column": "response",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No/no; Yes/yes"
+    },
+    {
+     "file": "5_automated.RData",
+     "column": "analysis_plan_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 203 characters, 100% distinct, 40% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_automated.RData",
+     "column": "ethics_text",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"informed consent \""
+    },
+    {
+     "file": "5_automated.RData",
+     "column": "ethics_text",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "5_automated.RData",
+     "column": "equator_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 266 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_automated.RData",
+     "column": "conflict_text",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Declaration of Competing Interest The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper./Declaration of competing interest The authors declare that …"
+    },
+    {
+     "file": "5_automated.RData",
+     "column": "registration_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 234 characters, 94% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_automated.RData",
+     "column": "software_text",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "5_automated.RData",
+     "column": "NHPSRA_text",
+     "label": "Empty column",
+     "detail": "Column is empty: all 287 values are missing."
+    },
+    {
+     "file": "5_interpretation_David.xlsx",
+     "column": "response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 739 characters, 99% distinct, 28% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_interpretation_David.xlsx",
+     "column": "answer",
+     "label": "Empty column",
+     "detail": "Column is empty: all 107 values are missing."
+    },
+    {
+     "file": "5_interpretation_David.xlsx",
+     "column": "comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 107 values are missing."
+    },
+    {
+     "file": "5_interpretation_David_complete.xlsx",
+     "column": "response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 739 characters, 99% distinct, 28% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_interpretation_David_second.xlsx",
+     "column": "response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 723 characters, 100% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_interpretation_David_second.xlsx",
+     "column": "answer: TRUE overinterpreted, FALSE not overinterpreted, NA",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47 values are missing."
+    },
+    {
+     "file": "5_interpretation_David_second.xlsx",
+     "column": "answer: TRUE overinterpreted, FALSE not overinterpreted, NA",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "5_interpretation_David_second.xlsx",
+     "column": "comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 47 values are missing."
+    },
+    {
+     "file": "5_interpretation_David_second_complete.xlsx",
+     "column": "response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 723 characters, 100% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_interpretation_David_second_complete.xlsx",
+     "column": "answer: TRUE overinterpreted, FALSE not overinterpreted, NA",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "5_interpretation_Paolo.xlsx",
+     "column": "response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 744 characters, 100% distinct, 37% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_interpretation_Paolo.xlsx",
+     "column": "answer",
+     "label": "Empty column",
+     "detail": "Column is empty: all 108 values are missing."
+    },
+    {
+     "file": "5_interpretation_Paolo.xlsx",
+     "column": "comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 108 values are missing."
+    },
+    {
+     "file": "5_interpretation_Paolo_complete.xlsx",
+     "column": "response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 744 characters, 100% distinct, 37% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_interpretation_Paolo_complete.xlsx",
+     "column": "answer: TRUE overinterpreted, FALSE not overinterpreted, NA",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "5_interpretation_Paolo_complete.xlsx",
+     "column": "comment",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 137 characters, 95% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_interpretation_Paolo_second.xlsx",
+     "column": "response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 691 characters, 100% distinct, 23% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_interpretation_Paolo_second.xlsx",
+     "column": "answer: TRUE overinterpreted, FALSE not overinterpreted, NA",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48 values are missing."
+    },
+    {
+     "file": "5_interpretation_Paolo_second.xlsx",
+     "column": "answer: TRUE overinterpreted, FALSE not overinterpreted, NA",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "5_interpretation_Paolo_second.xlsx",
+     "column": "comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48 values are missing."
+    },
+    {
+     "file": "5_interpretation_Paolo_second_complete.xlsx",
+     "column": "response",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 691 characters, 100% distinct, 23% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "5_interpretation_Paolo_second_complete.xlsx",
+     "column": "answer: TRUE overinterpreted, FALSE not overinterpreted, NA",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "5_oddpub.RData",
+     "column": "das",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 2%). Review before sharing."
+    },
+    {
+     "file": "5_oddpub.RData",
+     "column": "open_data_statements",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 172 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "7_analysis.xlsx [papers]",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: European Journal of Sport Science/European journal of sport science; International Journal of Sports Physiology and Performance/International journal of sports physiology and performance; Medicine and science in sports and exercise/Medicine and Science in Sports a…"
+    },
+    {
+     "file": "7_analysis.xlsx [auto_data]",
+     "column": "analysis_plan_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 203 characters, 100% distinct, 40% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "7_analysis.xlsx [auto_data]",
+     "column": "ethics_text",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "7_analysis.xlsx [auto_data]",
+     "column": "equator_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 266 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "7_analysis.xlsx [auto_data]",
+     "column": "conflict_text",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Declaration of Competing Interest The authors declare that they have no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper./Declaration of competing interest The authors declare that …"
+    },
+    {
+     "file": "7_analysis.xlsx [auto_data]",
+     "column": "registration_text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 234 characters, 94% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "7_analysis.xlsx [auto_data]",
+     "column": "software_text",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "7_analysis.xlsx [auto_data]",
+     "column": "NHPSRA_text",
+     "label": "Empty column",
+     "detail": "Column is empty: all 287 values are missing."
+    },
+    {
+     "file": "7_analysis.xlsx [open_data_results]",
+     "column": "das",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 2%). Review before sharing."
+    },
+    {
+     "file": "7_analysis.xlsx [open_data_results]",
+     "column": "open_data_statements",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 172 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2023]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 40 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2023]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1877 characters, 100% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2022]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 4 values cannot be parsed: \"e001251\", \"e001300\", \"e0274806\", \"e0272848\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2022]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 56 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2022]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1807 characters, 100% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2021]",
+     "column": "Author",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 70 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2021]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 5 values cannot be parsed: \"e380\", \"e000984\", \"e051902\", \"e052014\", \"e0249122\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2021]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2021]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 48 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2021]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1736 characters, 98% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2020]",
+     "column": "Author",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 56 characters, 97% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2020]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 4 values cannot be parsed: \"e0234027\", \"e0234802\", \"174–181\", \"e8366\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2020]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 70 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2020]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 70 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2020]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1712 characters, 99% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2019]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 85 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2019]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Suppl 2\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2019]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 3 values cannot be parsed: \"358–365\", \"e0219295\", \"e0212870\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2019]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 85 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2019]",
+     "column": "Publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Sage Publications/SAGE Publications"
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2019]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 85 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2019]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1662 characters, 100% distinct, 18% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2018]",
+     "column": "Article Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: IOC Consensus Statement: Dietary Supplements and the High-Performance Athlete./IOC consensus statement: dietary supplements and the high-performance athlete."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2018]",
+     "column": "Author",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 54 characters, 99% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2018]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 113 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2018]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2018]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 5 values cannot be parsed: \"e27\", \"e0199794\", \"E457\", \"e141\", \"e0191644\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2018]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 113 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2018]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 113 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2018]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1647 characters, 97% distinct, 25% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2017]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 84 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2017]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Suppl 8\", \"Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2017]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 4 values cannot be parsed: \"e0182262\", \"e0188675\", \"e0173807\", \"e54\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2017]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 84 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2017]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 84 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2017]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1643 characters, 100% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2016]",
+     "column": "Author",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 46 characters, 98% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2016]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2016]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"87 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2016]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \"Pt 2\", \"Pt 4\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2016]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 5 values cannot be parsed: \"e0147311\", \"e0152545\", \"e0159907\", \"e0166799\", \"S21\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2016]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2016]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2016]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1621 characters, 100% distinct, 38% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2015]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 66 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2015]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"45 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2015]",
+     "column": "Issue",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Pt 15\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2015]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 10 values cannot be parsed: \"e432\", \"e117\", \"e0140224\", \"E734\", \"e0143028\", \"R603\", \"e0135120\", \"S33\", \"e0123302\", \"e008307\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2015]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 66 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2015]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 66 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2015]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1641 characters, 100% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2014]",
+     "column": "Article Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dry-land Bilateral Hand-force Production and Swimming Performance in Paralympic Swimmers./Dry-land bilateral hand-force production and swimming performance in paralympic swimmers."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2014]",
+     "column": "Author",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 40 characters, 96% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2014]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2014]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 2 values cannot be parsed: \"44 Suppl 2\", \"44 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2014]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 5 values cannot be parsed: \"e88384\", \"e4\", \"e108042\", \"S139\", \"S13\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2014]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2014]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2014]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1668 characters, 100% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2013]",
+     "column": "Author",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 47 characters, 90% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2013]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 30 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2013]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"47 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2013]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 3 values cannot be parsed: \"i31\", \"i80\", \"i26\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2013]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 30 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2013]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 30 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2013]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1653 characters, 100% distinct, 43% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2012]",
+     "column": "Author",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 46 characters, 96% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2012]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2012]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"30 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2012]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"S21\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2012]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2012]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2012]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1526 characters, 100% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2011]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2011]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"29 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2011]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 2 values cannot be parsed: \"S17\", \"e365\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2011]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2011]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2011]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1444 characters, 100% distinct, 25% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2010]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 32 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2010]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"20 Suppl 2\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2010]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 32 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2010]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 32 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2010]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1622 characters, 100% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2009]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2009]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2009]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 24 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2009]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1364 characters, 100% distinct, 23% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2008]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 31 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2008]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"18 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2008]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 31 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2008]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 31 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2007]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2007]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"25 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2007]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"S29\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2007]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2007]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2007]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1649 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2006]",
+     "column": "Author",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 42 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2006]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 30 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2006]",
+     "column": "Accession Number",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 3 values cannot be parsed: \"SPHS-1036922\", \"SPHS-1044489\", \"SPHS-1044473\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2006]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 30 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2006]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1484 characters, 100% distinct, 28% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2005]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"366 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2005]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 2 values cannot be parsed: \"S25\", \"e1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2005]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 27 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2005]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 27 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2005]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1691 characters, 100% distinct, 37% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2004]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"E9\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2004]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 30 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2004]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 30 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2004]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1772 characters, 100% distinct, 26% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2003]",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2003]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2003]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1660 characters, 100% distinct, 70% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2000]",
+     "column": "Author",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 40 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2000]",
+     "column": "Volume",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"21 Suppl 1\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2000]",
+     "column": "First Page",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"vi\", \"S51\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2000]",
+     "column": "Page Count",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2000]",
+     "column": "Accession Number",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 2 values cannot be parsed: \"SPH361010\", \"SPHS-526647\""
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2000]",
+     "column": "Keywords",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx [2000]",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1516 characters, 100% distinct, 31% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "6_resolve_interpretation_disagreements.xlsx",
+     "column": null,
+     "label": "Disagreements",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "3_papers_extra.xlsx",
+     "column": null,
+     "label": "papers",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "3_papers_ran_check.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (75% of columns are free text, not variables). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "5_interpretation_David.xlsx",
+     "column": null,
+     "label": "Interpretations",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "5_interpretation_David_complete.xlsx",
+     "column": null,
+     "label": "Interpretations",
+     "detail": "13 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "5_interpretation_David_second.xlsx",
+     "column": null,
+     "label": "Interpretations",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "5_interpretation_David_second_complete.xlsx",
+     "column": null,
+     "label": "Interpretations",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "5_interpretation_Paolo.xlsx",
+     "column": null,
+     "label": "Interpretations",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "5_interpretation_Paolo_complete.xlsx",
+     "column": null,
+     "label": "Interpretations",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "5_interpretation_Paolo_second.xlsx",
+     "column": null,
+     "label": "Interpretations",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "5_interpretation_Paolo_second_complete.xlsx",
+     "column": null,
+     "label": "Interpretations",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "99_data_collection.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (40% of columns are free text and 40% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2024",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2023",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2022",
+     "detail": "72 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2022",
+     "detail": "1 merged range (A49:P49) breaks the rectangular grid."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2022",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2022",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2021",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2020",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2019",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2018",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2017",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2016",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2015",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2014",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2013",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2012",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2011",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2010",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2009",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2008",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2007",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2006",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2005",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2004",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2003",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2002",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2001",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Published AIS Research articles list 2000-2024 (Paolo Menaspa).xlsx",
+     "column": null,
+     "label": "2000",
+     "detail": "2 columns are empty or have a blank header."
+    }
+   ]
   }
  ]
 }

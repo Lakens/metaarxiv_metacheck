@@ -7,6 +7,7 @@
   "4vsny_v1",
   "4wdg8_v1",
   "58yda_v2",
+  "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
@@ -885,6 +886,27 @@
      "reference": "DeVito NJ, Bacon S, Goldacre B. Compliance with legal requirement to report clinical trial results on clinicaltrials.gov: a cohort study. Lancet. 2020;395(10221):361-369.",
      "link": "https://pubpeer.com/publications/7447C7ED70AD8B957B06BC1082805D",
      "note": "1 comment on PubPeer (by Sandeep Chakraborty)"
+    }
+   ]
+  },
+  {
+   "id": "5fjuh_v1",
+   "title": "An evaluation of the quality of published papers from researchers affiliated with the Australian Institute of Sport",
+   "url": "https://osf.io/preprints/metaarxiv/5fjuh_v1/",
+   "published": "2026-10-09T21:11:54.857922",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Spiess, A.-N. et al. \"Scientific reasoning driven by influential data: resuscitate dfstat!\" (Oct. 2024). doi: 10.1101/2024.10.30.621016. url: http://dx.doi.org/10.1101/2024.10.30.621016.",
+     "link": "https://pubpeer.com/publications/C22A6C7DB89C1B84BF9DEA440905CB",
+     "note": "1 comment on PubPeer (by Malte Elson)"
+    },
+    {
+     "reference": "Smaldino, P. E. and McElreath, R. \"The natural selection of bad science\". Royal Society Open Science 3.9 (Sept. 2016), 160384. doi: 10.1098/rsos.160384.",
+     "link": "https://pubpeer.com/publications/75CF8A1B2CE4E6B4BE2C97436CFD44",
+     "note": "8 comments on PubPeer (by Spilogona novemmaculata, Digitivalva pappella, Anolis jacare, Lydia M. Maniatis, Jose D. Perezgonzalez, Celmisia mackaui, Exobasidium ferrugineae)"
     }
    ]
   }

@@ -7,6 +7,7 @@
   "4vsny_v1",
   "4wdg8_v1",
   "58yda_v2",
+  "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
   "63qwr_v1",
@@ -322,6 +323,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://osf.io/udj4z).19 (not a valid OSF link).\n-  We found 39 files in 3 repositories.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/udj4z.\n-  We found 0 README files and 2 repositories without READMEs.\n-  We found 32 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "5fjuh_v1",
+   "title": "An evaluation of the quality of published papers from researchers affiliated with the Australian Institute of Sport",
+   "url": "https://osf.io/preprints/metaarxiv/5fjuh_v1/",
+   "published": "2026-10-09T21:11:54.857922",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 438 files in 2 repositories. The paper cites https://osf.io/kapb9, https://github.com/agbarnett/sports_science only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We found 3 README files and 1 repository without READMEs.\n-  We found 3 file naming problems to fix.",
    "findings": []
   }
  ]

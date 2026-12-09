@@ -2148,6 +2148,41 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "5fjuh_v1",
+   "base_id": "5fjuh",
+   "version": 1,
+   "title": "An evaluation of the quality of published papers from researchers affiliated with the Australian Institute of Sport",
+   "authors": [
+    "Adrian Barnett",
+    "Alexander Gibson",
+    "Ran Tian",
+    "David N Borg",
+    "Paolo Menaspà"
+   ],
+   "published": "2026-10-09T21:11:54.857922",
+   "url": "https://osf.io/preprints/metaarxiv/5fjuh_v1/",
+   "checked": "2026-12-09T15:46:09+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }
