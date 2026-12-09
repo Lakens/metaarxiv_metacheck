@@ -40,6 +40,7 @@
   "pguh7_v1",
   "ps6vq_v1",
   "qf9ze_v1",
+  "ruw7p_v4",
   "s6tj8_v1",
   "s9fy5_v2",
   "syfkn_v1",
@@ -146,6 +147,16 @@
    "report_page": true,
    "light": "info",
    "summary": "No preregistration links were found.",
+   "findings": []
+  },
+  {
+   "id": "ruw7p_v4",
+   "title": "Preregistration Works: Increased Reporting Quality, Internal Validity, and Protocol Adherence in Animal Studies",
+   "url": "https://osf.io/preprints/metaarxiv/ruw7p_v4/",
+   "published": "2026-10-15T19:30:07.942257",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 preregistration. 1 registration link could not be accessed (private, embargoed, or withdrawn). 1 AsPredicted link could not be read.",
    "findings": []
   }
  ]

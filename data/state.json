@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
  "backfill_day": "2026-10-14",
- "backfill_sent": 52,
+ "backfill_sent": 53,
  "queue": [
-  {
-   "id": "ruw7p_v4",
-   "published": "2026-10-15T19:30:07.942257",
-   "source": "older"
-  },
   {
    "id": "vgyed_v2",
    "published": "2026-10-15T18:01:00.825731",
@@ -38,9 +33,15 @@
   "d7sqr_v3": "The job took longer than 70 minutes and was stopped. Its last step was: Data Check (step 15 of 16): anes_1980.dta 3101/3624."
  },
  "rerun_failed": {},
- "again": {},
+ "again": {
+  "ruw7p_v4": {
+   "tries": 0,
+   "checked": "2026-12-09T02:50:46+00:00",
+   "why": "We could not check 8 repositories: https://osf.io/xxxxx (not found on the OSF (HTTP 404)); https://osf.io/sp2nm (API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/58jfn (API rate limit exhausted: Your O"
+  }
+ },
  "again_search": 2,
- "older_sent_at": "2026-12-09T01:34:23+00:00",
+ "older_sent_at": "2026-12-09T02:49:44+00:00",
  "not_stored": {
   "4wdg8_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "5nf6m_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
@@ -94,6 +95,7 @@
   "58yda_v2": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "njb39_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "6ja2r_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
-  "ht2x6_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist."
+  "ht2x6_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
+  "ruw7p_v4": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist."
  }
 }

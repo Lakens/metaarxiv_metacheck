@@ -40,6 +40,7 @@
   "pguh7_v1",
   "ps6vq_v1",
   "qf9ze_v1",
+  "ruw7p_v4",
   "s6tj8_v1",
   "s9fy5_v2",
   "syfkn_v1",
@@ -779,6 +780,32 @@
      "reference": "R. Van Noorden, \"More than 10,000 Research Papers Were Retracted in 2023 -a New Record,\" Nature 624, no. 7992 (2023): 479-481, https://doi.org/10.1038/d41586-023-03974-8.",
      "link": "https://pubpeer.com/publications/2FA29232CCC33A766C7940A4059B05",
      "note": "1 comment on PubPeer (by Guillaume Cabanac)"
+    }
+   ]
+  },
+  {
+   "id": "ruw7p_v4",
+   "title": "Preregistration Works: Increased Reporting Quality, Internal Validity, and Protocol Adherence in Animal Studies",
+   "url": "https://osf.io/preprints/metaarxiv/ruw7p_v4/",
+   "published": "2026-10-15T19:30:07.942257",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Freedman LP, Cockburn IM, Simcoe TS. The Economics of Reproducibility in Preclinical Research. PLOS Biology. 2015;13(6):e1002165 doi: 10.1371/journal.pbio.1002165.",
+     "link": "https://pubpeer.com/publications/EC5A97B53B28A84F776A8224B6F931",
+     "note": "1 comment on PubPeer (by Ana Paula Wasilewska-Sampaio)"
+    },
+    {
+     "reference": "Nosek BA, Ebersole CR, DeHaven AC, Mellor DT. The preregistration revolution. Proc Natl Acad Sci U S A. 2018;115(11):2600-6 doi: 10.1073/pnas.1708274114.",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    },
+    {
+     "reference": "Clarke B, Alley LJ, Ghai S, Flake JK, Rohrer JM, Simmons JP, et al. Looking our limitations in the eye: A call for more thorough and honest reporting of study limitations. Social and Personality Psychology Compass. 2024;18(7):e12979 doi: https://doi.org/10.1111/spc3.12979.",
+     "link": "https://pubpeer.com/publications/B33F624CA5D725997CE7CFA8D08073",
+     "note": "4 comments on PubPeer (by Baikalospongia recta, Osbeckia nepalensis, Depressaria chaerophylli, Myron L Pulier)"
     }
    ]
   }

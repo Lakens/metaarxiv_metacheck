@@ -40,6 +40,7 @@
   "pguh7_v1",
   "ps6vq_v1",
   "qf9ze_v1",
+  "ruw7p_v4",
   "s6tj8_v1",
   "s9fy5_v2",
   "syfkn_v1",
@@ -156,6 +157,21 @@
     {
      "sentence": "A power analysis was conducted to justify key methodological decisions, including the selection of six predictor variables and the use of 10 abstracts. Our goal was to determine the minimum effect size required for a predictor to achieve 80% power while accounting for the study's structure. We simulated abstract review scores based on the six binary predictors and generated 10 abstracts due to practical constraints and the need for sufficient variation while maintaining a feasible study design. To assess statistical power, we generated synthetic datasets (N = 640 observations per simulation) …",
      "note": "Not found: the software."
+    }
+   ]
+  },
+  {
+   "id": "ruw7p_v4",
+   "title": "Preregistration Works: Increased Reporting Quality, Internal Validity, and Protocol Adherence in Animal Studies",
+   "url": "https://osf.io/preprints/metaarxiv/ruw7p_v4/",
+   "published": "2026-10-15T19:30:07.942257",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Prior to the study, we conducted a pilot to estimate the number of papers needed for a statistically sound comparison. In brief, we collected 10 papers with preregistered protocols, and two control groups based on papers published in the same journals or by the same authors. We scored them for reporting compliance the same way we did for phase 1 (see the section 'Scoring of reporting compliance' below). From these data, we ran a power calculation, yielding a minimum sample size of 6 papers per group. A full overview of the pilot, with raw data for each paper, is available in the document link…",
+     "note": "Not found: the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   }
