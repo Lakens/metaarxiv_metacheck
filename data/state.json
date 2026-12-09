@@ -4,11 +4,6 @@
  "backfill_sent": 57,
  "queue": [
   {
-   "id": "ruw7p_v4",
-   "published": "2026-10-15T19:30:07.942257",
-   "source": "rerun"
-  },
-  {
    "id": "vgyed_v2",
    "published": "2026-10-15T18:01:00.825731",
    "source": "rerun"
@@ -59,7 +54,7 @@
  "again": {
   "ruw7p_v4": {
    "tries": 0,
-   "checked": "2026-12-09T02:50:46+00:00",
+   "checked": "2026-12-09T14:02:44+00:00",
    "why": "We could not check 8 repositories: https://osf.io/xxxxx (not found on the OSF (HTTP 404)); https://osf.io/sp2nm (API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/58jfn (API rate limit exhausted: Your O"
   }
  },
@@ -67,7 +62,6 @@
  "older_sent_at": "2026-12-09T07:28:42+00:00",
  "not_stored": {
   "hxq32_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
-  "ruw7p_v4": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "vgyed_v2": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "4qmua_v4": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist."
  }
