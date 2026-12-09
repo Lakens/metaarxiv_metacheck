@@ -194,7 +194,7 @@ MetaCheck Report
 (no title found in the file)
 </p>
 <p class="meta">
-2026-12-09 · Metacheck 0.5.2.3
+2026-12-09 · Metacheck 0.5.2.29
 </p>
 </header>
 <div class="mc-main">
@@ -215,7 +215,7 @@ applicable</span></a>
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We found no codebook or README documentation for the 182 extracted
+<p>We found no codebook or README documentation for the 196 extracted
 data columns.</p>
 </div>
 </div>
@@ -227,8 +227,8 @@ Show details
 <p>This module checks whether each extracted data column is documented
 in a codebook or README, and flags documented variables that never
 appear in the data.</p>
-<p>We examined 0 codebook/README/label sources and 182 data columns
-across 13 files.</p>
+<p>We examined 0 codebook/README/label sources and 196 data columns
+across 14 files.</p>
 <p>No codebook or README documentation was found, so no data columns
 could be matched to variable definitions.</p>
 </div>
@@ -981,18 +981,13 @@ Wiley 3.csv
 <div class="text">
 <ul>
 <li>We classified 14 files: 14 data.</li>
-<li>We found 14 tabular data files and extracted 182 columns from 13 of
+<li>We found 14 tabular data files and extracted 196 columns from 14 of
 them.</li>
-<li>We grouped the files into 1 study group (ex1).</li>
-<li>1 file read as a table but is not a usable rectangular dataset
-(Elsevier.csv: 71% of columns are free text, not variables). No columns
-were extracted and they were not sent to the LLM. Share the underlying
-data as a plain rectangular table (one header row, one column per
-variable) with a codebook: Elsevier.csv. We ran automated data-quality
-checks on 182 columns; 15 columns have at least one potential issue (9
-columns of free text that may contain personal detail; 5 columns with
-inconsistent category casing; 2 columns with no observed values
-(entirely empty)).</li>
+<li>We grouped the files into 1 study group (ex1). We ran automated
+data-quality checks on 196 columns; 17 columns have at least one
+potential issue (11 columns of free text that may contain personal
+detail; 5 columns with inconsistent category casing; 2 columns with no
+observed values (entirely empty)).</li>
 </ul>
 </div>
 </div>
@@ -10937,6 +10932,857 @@ Defendants. Civil…
 </ol>
 <p><em>Cells longer than 300 characters are cut (…).</em></p>
 <p><em>Showing the first 100 of 101 rows.</em></p>
+<h2 id="elsevier.csv">Elsevier.csv</h2>
+<div style="max-height:28em;overflow:auto;">
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Type
+</th>
+<th style="text-align:left;">
+KeyCite Treatment
+</th>
+<th style="text-align:left;">
+KeyCite URL
+</th>
+<th style="text-align:left;">
+Title
+</th>
+<th style="text-align:left;">
+Document URL
+</th>
+<th style="text-align:left;">
+Court Line
+</th>
+<th style="text-align:left;">
+Filed Date
+</th>
+<th style="text-align:left;">
+Citation
+</th>
+<th style="text-align:left;">
+Cite Caveat
+</th>
+<th style="text-align:left;">
+Parallel Cite
+</th>
+<th style="text-align:left;">
+Docket Num
+</th>
+<th style="text-align:left;">
+Summary
+</th>
+<th style="text-align:left;">
+Search Snippet 1
+</th>
+<th style="text-align:left;">
+Search Snippet 2
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+Yellow KeyCite
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=I90f35a8f47bf11e3a341ea44e5e1f25f&amp;rank=201&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0" class="uri">https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=I90f35a8f47bf11e3a341ea44e5e1f25f&amp;rank=201&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0</a>
+</td>
+<td style="text-align:left;">
+Nature’s Plus Nordic A/S v. Natural Organics, Inc. 
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/I90f35a8f47bf11e3a341ea44e5e1f25f/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=201&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/I90f35a8f47bf11e3a341ea44e5e1f25f/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=201&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+United States District Court, E.D. New York.
+</td>
+<td style="text-align:left;">
+November 06, 2013
+</td>
+<td style="text-align:left;">
+980 F.Supp.2d 400
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2013 WL 5942257
+</td>
+<td style="text-align:left;">
+09-CV-04256 ADS AKT
+</td>
+<td style="text-align:left;">
+COMMERCIAL LAW - Contracts. Distributor did not materially breach the
+distribution contract’s minimal sales requirement.
+</td>
+<td style="text-align:left;">
+…Nature’s Plus Nordic A/S v. Natural Organics, Inc. E.D.N.Y., 2013
+United States District Court, E.D. New York. NATURE’S PLUS NORDIC A/S
+and Dermagruppen A/S , Plaintiffs, v. NATURAL ORGANICS, INC. House of
+Nature A/S Hans Kare Lundestad , and Organic House A/S…
+</td>
+<td style="text-align:left;">
+…payment due under the contract less the cost of any correction of
+defects in its performance, even if it breached the…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+IberiaBank v. Nature’s Way Energy Services, LLC
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/I9c774b20fce811ee8bc1e3a6abd57d1b/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=202&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/I9c774b20fce811ee8bc1e3a6abd57d1b/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=202&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+Court of Appeal of Louisiana, First Circuit.
+</td>
+<td style="text-align:left;">
+April 17, 2024
+</td>
+<td style="text-align:left;">
+389 So.3d 150
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2023-1013 (La.App. 1 Cir. 4/17/24)
+</td>
+<td style="text-align:left;">
+2023 CA 1013
+</td>
+<td style="text-align:left;">
+COMMERCIAL LAW Guaranty. Guarantor breached subrogation agreement with
+lender by receiving payment out of funds paid to borrower by state
+agency.
+</td>
+<td style="text-align:left;">
+…IberiaBank v. Nature’s Way Energy Services, LLC La.App. 1 Cir., 2024
+Court of…
+</td>
+<td style="text-align:left;">
+…First Circuit. IBERIABANK , a Division of First Horizon Bank v.
+NATURE’S WAY ENERGY SERVICES, LLC and Andrew J. Harrison, Jr. NUMBER…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+Red KeyCite
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=I12b84a59f42f11dca9c2f716e0c816ba&amp;rank=203&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0" class="uri">https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=I12b84a59f42f11dca9c2f716e0c816ba&amp;rank=203&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0</a>
+</td>
+<td style="text-align:left;">
+Nature Quality Vine Ripe Tomatoes v. Rawls Brokerage, Inc. 
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/I12b84a59f42f11dca9c2f716e0c816ba/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=203&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/I12b84a59f42f11dca9c2f716e0c816ba/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=203&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+United States District Court, N.D. Alabama, Southern Division.
+</td>
+<td style="text-align:left;">
+July 26, 2005
+</td>
+<td style="text-align:left;">
+536 F.Supp.2d 1259
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2005 WL 6082698
+</td>
+<td style="text-align:left;">
+CIVA CV-04-HS-0016S
+</td>
+<td style="text-align:left;">
+AGRICULTURE - Perishable Commodities. Produce sellers failed to disclose
+payment terms on documents related to transactions for which they sought
+trust benefits.
+</td>
+<td style="text-align:left;">
+…Nature Quality Vine Ripe Tomatoes v. Rawls Brokerage, Inc. N.D.Ala…
+</td>
+<td style="text-align:left;">
+…RAWLS BROKER. United States District Court, N.D. Alabama, Southern
+Division. NATURE QUALITY VINE RIPE TOMATOES, et al., Plaintiffs, v.
+RAWLS BROKERAGE…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+Inland Empire Waterkeeper v. Nature’s Specialties
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/I2336a99035e411e79eadef7f77b52ba6/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=204&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/I2336a99035e411e79eadef7f77b52ba6/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=204&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+United States District Court, C.D. California.
+</td>
+<td style="text-align:left;">
+June 17, 2008
+</td>
+<td style="text-align:left;">
+Not Reported in Fed. Supp.
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2008 WL 11335026
+</td>
+<td style="text-align:left;">
+ED CV 07–00476 DDP (FMOX)
+</td>
+<td style="text-align:left;">
+This matter is before the Court on Plaintiff Inland Empire Waterkeeper’s
+Motion for Partial Summary Judgment. After reviewing the papers
+submitted by the parties and considering the arguments therein, the
+Court grants the motion. This case arises out from Defendant &lt;span
+class=““co_searchTerm”“&gt;Natu…
+</td>
+<td style="text-align:left;">
+…Inland Empire Waterkeeper v. Nature’s Specialties C.D.Cal., 2008 Only
+the Westlaw citation is currently available…
+</td>
+<td style="text-align:left;">
+…of Orange County Coastkeeper , a non-profit corporation, Plaintiffs, v.
+NATURE’S SPECIALTIES , a business entity of unknown structure , and
+Totally Natural…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+Bjorklund v. Trezise
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/If77ac4d7cfe011e5b4bafa136b480ad2/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=205&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/If77ac4d7cfe011e5b4bafa136b480ad2/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=205&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+Massachusetts Land Court., Department of the Trial Court, Plymouth
+County.
+</td>
+<td style="text-align:left;">
+February 03, 2016
+</td>
+<td style="text-align:left;">
+Not Reported in N.E.3d
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2016 WL 513476
+</td>
+<td style="text-align:left;">
+13 MISC 480976 RBF
+</td>
+<td style="text-align:left;">
+J. Stephen Bjorklund (Bjorklund), as trustee of Atlantis &lt;span
+class=““co_searchTerm”“&gt;Nature</span> Study Realty Trust (Atlantis
+Trust), appeals the decision of the Town of Scituate Zoning Board of
+Appeals (ZBA) denying zoning relief under G.L. c. 40A, § 6, for the
+reconstruction of a purported law…
+</td>
+<td style="text-align:left;">
+…Trial Court, Plymouth County. J. Stephen BJORKLUND , Trustee of
+Atlantis Nature Study Realty Trust , Plaintiff, v. Sara J. TREZISE,
+Edwards C…
+</td>
+<td style="text-align:left;">
+…prior final judgment on the merits. DaLuz v. Department of Correction,
+434 Mass. 40, 45 (2001) Franklin v. North Weymouth Coop…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+O’Connor v. Weinfeld
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/I14a75307d8c411d983e7e9deff98dc6f/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=206&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/I14a75307d8c411d983e7e9deff98dc6f/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=206&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+Supreme Court, Queens County, New York, Special Term, Part I.
+</td>
+<td style="text-align:left;">
+June 07, 1965
+</td>
+<td style="text-align:left;">
+47 Misc.2d 228
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+262 N.Y.S.2d 169
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+Article 78 proceeding in &lt;span
+class=““co_searchTerm”“&gt;nature</span> of mandamus to compel
+respondent judge to fix day certain for imposition of sentence and
+rendition of judgment. The Supreme Court, Special Term, James J. Conroy,
+J., held that judge of Criminal Court of City of New York had authori…
+</td>
+<td style="text-align:left;">
+…78 of the Civil Practice Law and Rules in the nature of a writ of
+mandamus. June 7, 1965. Article 78…
+</td>
+<td style="text-align:left;">
+…to correct any errors in its own rulings, provided such correction be
+made before the termination of the trial or the…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+Barbee v. Amira Nature Foods, Ltd. 
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/Ibe42e800cbe111ee9406b56d423b2f9f/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=207&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/Ibe42e800cbe111ee9406b56d423b2f9f/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=207&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+United States District Court, D. New Jersey.
+</td>
+<td style="text-align:left;">
+February 14, 2024
+</td>
+<td style="text-align:left;">
+Not Reported in Fed. Supp.
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2024 WL 626302
+</td>
+<td style="text-align:left;">
+CV 21-12894 (MAS) (DEA)
+</td>
+<td style="text-align:left;">
+This matter comes before the Court upon the following motions: (1)
+Defendant Bruce C. Wacha’s (Wacha) and Defendant Brian M. Speck’s
+(Speck) (collectively Defendants) respective Motions for Reconsideration
+(ECF Nos. 52, 53) of the Court’s July 19, 2023 Memorandum Opinion
+(Memorandum Opinion)…
+</td>
+<td style="text-align:left;">
+…Barbee v. Amira Nature Foods, Ltd. D.N.J., 2024 Only the Westlaw
+citation is currently…
+</td>
+<td style="text-align:left;">
+…Court, D. New Jersey. James K. BARBEE, Plaintiff, v. AMIRA NATURE
+FOODS, LTD. et al., Defendants. Civil Action No. 21-12894…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+Yellow KeyCite
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=I0a7ce93264c811e0a8a2938374af9660&amp;rank=208&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0" class="uri">https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=I0a7ce93264c811e0a8a2938374af9660&amp;rank=208&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0</a>
+</td>
+<td style="text-align:left;">
+Association Concerned Over Resources and Nature, Inc. v. Tennessee
+Aluminum Processors, Inc. 
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/I0a7ce93264c811e0a8a2938374af9660/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=208&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/I0a7ce93264c811e0a8a2938374af9660/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=208&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+United States District Court, M.D. Tennessee, Columbia Division.
+</td>
+<td style="text-align:left;">
+April 11, 2011
+</td>
+<td style="text-align:left;">
+Not Reported in F.Supp.2d
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2011 WL 1357690
+</td>
+<td style="text-align:left;">
+1:10-00084
+</td>
+<td style="text-align:left;">
+Plaintiff, Association &lt;span
+class=““co_searchTerm”“&gt;Concerned</span> Over Resources and &lt;span
+class=”“co_searchTerm”“&gt;Nature</span>, Inc. (ACORN), filed this
+action under the Clean Water Act, (CWA), 33 U.S.C. § 1365(a)(1) and the
+Resource Conservation and Recovery Act, (RCRA), 42 U.S.C. § 6972(a)(1…
+</td>
+<td style="text-align:left;">
+…Association Concerned Over Resources and Nature, Inc. v. Tennessee
+Aluminum Processors, Inc. M.D.Tenn.,2011. Only the…
+</td>
+<td style="text-align:left;">
+…Court, M.D. Tennessee, Columbia Division. ASSOCIATION CONCERNED OVER
+RESOURCES AND NATURE, INC., Plaintiff, v. TENNESSEE ALUMINUM PROCESSORS,
+INC., Defendant. No. 1…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+Red KeyCite
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=Ibb957289d7e011d99439b076ef9ec4de&amp;rank=209&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0" class="uri">https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=Ibb957289d7e011d99439b076ef9ec4de&amp;rank=209&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0</a>
+</td>
+<td style="text-align:left;">
+Posner v. Rockefeller
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/Ibb957289d7e011d99439b076ef9ec4de/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=209&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/Ibb957289d7e011d99439b076ef9ec4de/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=209&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+Supreme Court, New York County, New York, Special Term, Part I.
+</td>
+<td style="text-align:left;">
+September 24, 1969
+</td>
+<td style="text-align:left;">
+60 Misc.2d 597
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+304 N.Y.S.2d 28
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+Article 78 proceeding in which, inter alia, legislators sought an order
+in &lt;span class=““co_searchTerm”“&gt;nature</span> of mandamus
+directing state officers to cease expending any further monies in
+accordance with certain provisions of the budget. The Supreme Court, New
+York County, Special Term, Par…
+</td>
+<td style="text-align:left;">
+…Petitioners, for a judgment under Article 78 CPLR in the nature of
+mandamus v. Nelson A. ROCKEFELLER, Governor of the State…
+</td>
+<td style="text-align:left;">
+…and expenditures in reliance on the appropriation bills under attack,
+correction of the invalid adoptions above referred to can be effected…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+Yellow KeyCite
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=I5f601cf880b011e287a9c52cdddac4f7&amp;rank=210&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0" class="uri">https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=I5f601cf880b011e287a9c52cdddac4f7&amp;rank=210&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0</a>
+</td>
+<td style="text-align:left;">
+Ivie v. Kraft Foods Global, Inc. 
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/I5f601cf880b011e287a9c52cdddac4f7/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=210&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/I5f601cf880b011e287a9c52cdddac4f7/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=210&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+United States District Court, N.D. California, San Jose Division.
+</td>
+<td style="text-align:left;">
+February 25, 2013
+</td>
+<td style="text-align:left;">
+Not Reported in F.Supp.2d
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2013 WL 685372
+</td>
+<td style="text-align:left;">
+C-12-02554-RMW
+</td>
+<td style="text-align:left;">
+Plaintiff sued defendants Kraft Foods Global, Inc., Cadbury Adams USA
+LLC, and Back to &lt;span class=““co_searchTerm”“&gt;Nature</span> Food
+Company (collectively defendants) under California’s unfair completion
+law Cal. Bus. &amp; Prof.Code § § 17200 et seq. (UCL) (counts 13), fair
+advertising law, id. § 17…
+</td>
+<td style="text-align:left;">
+…FOODS GLOBAL, INC. Cadbury Adams Usa LLC , and Back to Nature Food
+Company , Defendants. No. C1202554RMW. Feb. 25…
+</td>
+<td style="text-align:left;">
+…a defendant’s motion to dismiss. Schneider v. Cal. Dep’t of
+Corrections, 151 F.3d 1194, 1197 n. 1 (9th Cir.1998…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+Yellow KeyCite
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=Icc9dd9b0e18f11e8a99cca37ea0f7dc8&amp;rank=211&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0" class="uri">https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=Icc9dd9b0e18f11e8a99cca37ea0f7dc8&amp;rank=211&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0</a>
+</td>
+<td style="text-align:left;">
+Gilmore v. Audubon Nature Institute, Inc. 
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/Icc9dd9b0e18f11e8a99cca37ea0f7dc8/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=211&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/Icc9dd9b0e18f11e8a99cca37ea0f7dc8/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=211&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+United States District Court, E.D. Louisiana.
+</td>
+<td style="text-align:left;">
+November 05, 2018
+</td>
+<td style="text-align:left;">
+353 F.Supp.3d 499
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2018 WL 5786057
+</td>
+<td style="text-align:left;">
+CV 17-4176
+</td>
+<td style="text-align:left;">
+CIVIL RIGHTS Attorney Fees. Travel-related expenses for out-of-state
+counsel, out-of-state experts, and pro hac vice application were not
+reasonably incurred.
+</td>
+<td style="text-align:left;">
+…Gilmore v. Audubon Nature Institute, Inc. E.D.La., 2018 United States
+District Court, E.D. Louisiana. Wayne GILMORE v. AUDUBON NATURE
+INSTITUTE, INC. CIVIL ACTION NO. 17-4176 Signed November 5…
+</td>
+<td style="text-align:left;">
+…to each attorney’s adjusted total hours. I have made that correction
+above. Audubon argues that the requested time should be reduced…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+Dorman v. Norton Co. 
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/I97cdc71ace1911d98ac8f235252e36df/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=212&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/I97cdc71ace1911d98ac8f235252e36df/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=212&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+Superior Court of Massachusetts.
+</td>
+<td style="text-align:left;">
+March 27, 2003
+</td>
+<td style="text-align:left;">
+Not Reported in N.E.2d
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+2003 WL 1962458
+</td>
+<td style="text-align:left;">
+0001773
+</td>
+<td style="text-align:left;">
+The plaintiff Edgar W. Dorman (Dorman) is a former employee of defendant
+Norton Company (Norton). Dorman filed a four-count complaint against the
+defendants. In the complaint Dorman alleges that he was terminated by
+Norton because of his age in violation of G.L.c. 151B, § 4(1B) (Count
+I), defamation…
+</td>
+<td style="text-align:left;">
+…party may nevertheless have been put on notice by the nature and
+description of the charges. For a full and complete…
+</td>
+<td style="text-align:left;">
+…matter of law. Mass.R.Civ.P. 56(c) Cassesso v. Commissioner of
+Correction, 390 Mass. 419, 420 (1983) Community Nat’l Bank v. Dawes…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+Yellow KeyCite
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=Ie757a4b1239a11deb5cbad29a280d47c&amp;rank=213&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0" class="uri">https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=Ie757a4b1239a11deb5cbad29a280d47c&amp;rank=213&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0</a>
+</td>
+<td style="text-align:left;">
+Rucshner v. ADT, Sec. Systems, Inc. 
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/Ie757a4b1239a11deb5cbad29a280d47c/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=213&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/Ie757a4b1239a11deb5cbad29a280d47c/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=213&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+Court of Appeals of Washington, Division 2.
+</td>
+<td style="text-align:left;">
+April 07, 2009
+</td>
+<td style="text-align:left;">
+149 Wash.App. 665
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+204 P.3d 271
+</td>
+<td style="text-align:left;">
+36890-1-II
+</td>
+<td style="text-align:left;">
+LABOR AND EMPLOYMENT - Employer’s Liability. Dealer agreement created
+duty to third parties to perform criminal background checks for
+prospective employees.
+</td>
+<td style="text-align:left;">
+…American Security Services, LLC , a Washington company, Respondent. The
+nature of this case requires some confidentiality. Accordingly, under
+RAP 3…
+</td>
+<td style="text-align:left;">
+…reference. The remaining defendants note in their brief that this
+correction resolves the cross appeal, which is, therefore, no longer
+before…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+Yellow KeyCite
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=Id741f05bf8d911e1b11ea85d0b248d27&amp;rank=214&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0" class="uri">https://www.westlaw.com/Link/RelatedInformation/Flag?docGuid=Id741f05bf8d911e1b11ea85d0b248d27&amp;rank=214&amp;listSource=Search&amp;list=CASE&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchItem&amp;contextData=%28sc.Default%29&amp;VR=3.0&amp;RS=cblt1.0</a>
+</td>
+<td style="text-align:left;">
+Bedingfield ex rel. Bedingfield v. Deen
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/Id741f05bf8d911e1b11ea85d0b248d27/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=214&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/Id741f05bf8d911e1b11ea85d0b248d27/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=214&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+United States Court of Appeals, Fifth Circuit.
+</td>
+<td style="text-align:left;">
+September 06, 2012
+</td>
+<td style="text-align:left;">
+487 Fed.Appx. 219
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+89 Fed. R. Evid. Serv. 417
+</td>
+<td style="text-align:left;">
+11-30814
+</td>
+<td style="text-align:left;">
+CIVIL RIGHTS - Prisons. State prison officials were not deliberately
+indifferent to medical needs of prisoner who died of colon cancer.
+</td>
+<td style="text-align:left;">
+…Court of Appeals, Fifth Circuit. April Nicole BEDINGFIELD , as mother
+&amp; nature tutrix , on behalf of Elizabeth Macy BEDINGFIELD Elizabeth
+Bedingfield , as…
+</td>
+<td style="text-align:left;">
+…of care imposed upon the Department of Public Safety and Corrections in
+providing for the medical needs of inmates is that…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+Integon National Insurance Company v. Salazar-Ochoa
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/Iaa9190901e4111f18bf0d20d05842f36/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=215&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/Iaa9190901e4111f18bf0d20d05842f36/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=215&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+Supreme Court, Suffolk County, New York.
+</td>
+<td style="text-align:left;">
+January 07, 2026
+</td>
+<td style="text-align:left;">
+Slip Copy
+</td>
+<td style="text-align:left;">
+(Table, Text in WESTLAW), Unreported Disposition
+</td>
+<td style="text-align:left;">
+88 Misc.3d 1231(A)
+</td>
+<td style="text-align:left;">
+601531/2024
+</td>
+<td style="text-align:left;">
+Upon the e-filed documents numbered 496 to 770 and due deliberation, it
+is determined as follows: ORDERED that plaintiff’s motion for summary
+judgment is granted in its entirety; and it further ORDERED that
+plaintiff shall submit a proposed judgment to the Court within twenty
+(20) days of the postin…
+</td>
+<td style="text-align:left;">
+…Inc. Sinai Diagnsotics, LLC Smk Pharmacy Corp. d/b/a Nature’s First
+Long Term Care and Compounding, South Medical Services NY…
+</td>
+<td style="text-align:left;">
+…were sent to the witnesses to be reviewed for any corrections, and that
+sufficient time to do so has passed ( see…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cases
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+Matter of Minnesota Public Utilities Com’n’s Initiation of Summary
+Investigation
+</td>
+<td style="text-align:left;">
+<a href="https://www.westlaw.com/Document/I878d68eb038b11da83e7e9deff98dc6f/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=216&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt" class="uri">https://www.westlaw.com/Document/I878d68eb038b11da83e7e9deff98dc6f/View/FullText.html?listSource=Search&amp;list=CASE&amp;rank=216&amp;sessionScopeId=a5dc7ee4fe358771416659658bc4b94bd1009dc08ef824b02a62ef762b1f3e48&amp;ppcid=1cb72519fa5b49ccacde96fc2528997f&amp;originationContext=Search%20Result&amp;transitionType=SearchIt</a>…
+</td>
+<td style="text-align:left;">
+Court of Appeals of Minnesota.
+</td>
+<td style="text-align:left;">
+December 29, 1987
+</td>
+<td style="text-align:left;">
+417 N.W.2d 274
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+92 P.U.R.4th 540
+</td>
+<td style="text-align:left;">
+C7-87-1296, C9-87-1297
+</td>
+<td style="text-align:left;">
+Attorney General petitioned Public Utilities Commission to reopen
+telephone service rate order, as a result of ex parte communications
+between telephone company representative and two commissioners. The PUC
+vacated rate order and issued new decision modifying order, and
+telephone company appealed. …
+</td>
+<td style="text-align:left;">
+…MINNESOTA PUBLIC UTILITIES COMMISSION’S INITIATION OF SUMMARY
+INVESTIGATION of the Nature and Extent of Contacts Between Public
+Utilities and Telephone Companies…
+</td>
+<td style="text-align:left;">
+…and there is none such here. The power of correction and revision, the
+better to serve the statutory policy, is…
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Copyright 2026 Thomson Reuters/West. No Claim to Orig. US Gov. Works
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><em>Cells longer than 300 characters are cut (…).</em></p>
 <h2 id="springer-nature-2.csv">Springer Nature 2.csv</h2>
 <div style="max-height:28em;overflow:auto;">
 <table class="dt-static">
@@ -49269,6 +50115,7 @@ Cite Caveat
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -49388,9 +50235,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -49864,6 +50712,7 @@ Cite Caveat
 empty
 </td>
 <td style="text-align:left;">
+empty
 </td>
 <td style="text-align:left;">
 </td>
@@ -49983,9 +50832,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -50579,9 +51429,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -51175,9 +52026,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -51256,7 +52108,7 @@ nominal
 date
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -51597,6 +52449,603 @@ NA
 </tr>
 </tbody>
 </table>
+<h2 id="elsevier.csv-1">Elsevier.csv</h2>
+<table class="dt-static">
+<thead>
+<tr>
+<th style="text-align:left;">
+Column
+</th>
+<th style="text-align:left;">
+Representation
+</th>
+<th style="text-align:left;">
+Level
+</th>
+<th style="text-align:left;">
+Concept
+</th>
+<th style="text-align:left;">
+Role
+</th>
+<th style="text-align:left;">
+Unit
+</th>
+<th style="text-align:right;">
+Rows
+</th>
+<th style="text-align:right;">
+% Missing
+</th>
+<th style="text-align:right;">
+N Unique
+</th>
+<th style="text-align:right;">
+Mean
+</th>
+<th style="text-align:right;">
+SD
+</th>
+<th style="text-align:right;">
+Min
+</th>
+<th style="text-align:right;">
+Max
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align:left;">
+Citation
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+15
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Cite Caveat
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+2
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Court Line
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Docket Num
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+id
+</td>
+<td style="text-align:left;">
+identifier
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+15
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Document URL
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Filed Date
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+date
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+KeyCite Treatment
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+condition
+</td>
+<td style="text-align:left;">
+condition
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+3
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+KeyCite URL
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+9
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Parallel Cite
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Search Snippet 1
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Search Snippet 2
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Summary
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Title
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Type
+</td>
+<td style="text-align:left;">
+text
+</td>
+<td style="text-align:left;">
+nominal
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:left;">
+measure
+</td>
+<td style="text-align:left;">
+</td>
+<td style="text-align:right;">
+17
+</td>
+<td style="text-align:right;">
+0
+</td>
+<td style="text-align:right;">
+2
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+<td style="text-align:right;">
+NA
+</td>
+</tr>
+</tbody>
+</table>
 <h2 id="springer-nature-2.csv-1">Springer Nature 2.csv</h2>
 <table class="dt-static">
 <thead>
@@ -51771,9 +53220,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -52367,9 +53817,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -52963,9 +54414,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -53044,7 +54496,7 @@ nominal
 date
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -53559,9 +55011,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -53640,7 +55093,7 @@ nominal
 date
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -54155,9 +55608,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -54751,9 +56205,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -55347,9 +56802,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -55943,9 +57399,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -56539,9 +57996,10 @@ text
 nominal
 </td>
 <td style="text-align:left;">
+id
 </td>
 <td style="text-align:left;">
-measure
+identifier
 </td>
 <td style="text-align:left;">
 </td>
@@ -56967,9 +58425,9 @@ filter variables, category casing, stray whitespace, numbers stored as
 text, problematic and colliding column names, mixed text encodings,
 personal information, spreadsheet formatting, and careless responding)
 on the extracted data files.</p>
-<p>We examined 182 columns across 13 data files.</p>
+<p>We examined 196 columns across 14 data files.</p>
 <h4 id="issues-identified">Issues Identified</h4>
-<p>15 file/column combinations have at least one issue.</p>
+<p>17 file/column combinations have at least one issue.</p>
 <p><strong>About the personal-information flags.</strong> These are
 pattern matches, not confirmed disclosures, and they are tuned to
 over-report rather than miss something. Expect false positives:</p>
@@ -57006,6 +58464,32 @@ Issues
 </tr>
 </thead>
 <tbody>
+<tr>
+<td style="text-align:left;">
+Elsevier.csv
+</td>
+<td style="text-align:left;">
+Court Line
+</td>
+<td style="text-align:left;">
+<span title="Free-text column (median 46 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing.">🔒
+Personally Identifying Information — Free-text column (median 46
+characters, 100% distinct, 12% written …</span>
+</td>
+</tr>
+<tr>
+<td style="text-align:left;">
+Elsevier.csv
+</td>
+<td style="text-align:left;">
+Summary
+</td>
+<td style="text-align:left;">
+<span title="Free-text column (median 329 characters, 100% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing.">🔒
+Personally Identifying Information — Free-text column (median 329
+characters, 100% distinct, 19% written…</span>
+</td>
+</tr>
 <tr>
 <td style="text-align:left;">
 Sage 1.csv
@@ -57205,7 +58689,7 @@ characters, 100% distinct, 20% written…</span>
 <p><em>Cells longer than 300 characters are cut (…).</em></p>
 <h4 id="careless-responding">Careless Responding</h4>
 <p>No file could be screened for careless responding.</p>
-<p><strong>What this does not cover.</strong> Only 0 of 13 data files
+<p><strong>What this does not cover.</strong> Only 0 of 14 data files
 could be screened: the rest had no detectable multi-item scale block, or
 too few respondents. Even in a screened file, these checks only look at
 multi-item rating scales — the only place where a repeated or flat
@@ -58249,8 +59733,9 @@ several sheets; a sheet of notes or a codebook is treated as
 documentation when the file has another table. Following DDI, a column
 is described by orthogonal facets rather than a single type:
 <code>representation</code> (numeric/text/datetime/code — how it is
-stored), <code>measurement_level</code> (Stevens:
-nominal/ordinal/interval/ratio), <code>concept</code> (what it measures:
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
 reaction_time/age/gender/likert/id/…), <code>role</code>
 (identifier/measure/condition/timestamp), <code>unit</code>, and a
 <code>quality</code> state (ok/empty/constant). Concepts are detected by
@@ -58582,21 +60067,30 @@ How Replication Check works
 studies for which replication or reproduction studies exist in the FLoRA
 database.</p>
 <p>The Replication Check module compares the reference list against
-studies in the FLoRA (FORRT Library of Replication Attempts) database
-based on the DOI. If a study in the database is found, a reminder is
-provided that a replication or reproduction of the original study
-exists, and should be cited. No reminder is given when the paper already
-cites that replication or reproduction (matched by its DOI).</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
 <p>It is possible the original study was cited for other reasons than
 the empirical claim tested, or that the replication/reproduction in the
 FLoRA database is for only one of the studies in the paper, and not the
 study the authors discuss.</p>
 <p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/FLoRA/" class="uri">https://forrt.org/FLoRA/</a>.</p>
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
 <p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
 Wallrich</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck

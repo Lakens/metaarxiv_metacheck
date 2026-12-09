@@ -23002,7 +23002,7 @@
    "published": "2026-10-15T19:31:29.044133",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We classified 14 files: 14 data.\n-  We found 14 tabular data files and extracted 182 columns from 13 of them.\n-  We grouped the files into 1 study group (ex1).\n-  1 file read as a table but is not a usable rectangular dataset (Elsevier.csv: 71% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Elsevier.csv. We ran automated data-quality checks on 182 columns; 15 columns have at least one potential issue (9 columns of free text that may contain personal detail; 5 columns with inconsistent category casing; 2 columns with no observed values (entirely empty)).",
+   "summary": "-  We classified 14 files: 14 data.\n-  We found 14 tabular data files and extracted 196 columns from 14 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 196 columns; 17 columns have at least one potential issue (11 columns of free text that may contain personal detail; 5 columns with inconsistent category casing; 2 columns with no observed values (entirely empty)).",
    "findings": [
     {
      "file": "Wiley 4.csv",
@@ -23033,6 +23033,18 @@
      "column": "Search Snippet 2",
      "label": "Case issues",
      "detail": "Categories differing only by case: ...available. United States District Court, S.D. Texas, Galveston Division. Kyle SPRINGER , Plaintiff, v. UNKNOWN REKOFF , et al., Defendants. CIVIL ACTION NO.../...available. United States District Court, S.D. Texas, Galveston Division. Kyle SPRINGER , Plaintiff,…"
+    },
+    {
+     "file": "Elsevier.csv",
+     "column": "Court Line",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 46 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Elsevier.csv",
+     "column": "Summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 329 characters, 100% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
     },
     {
      "file": "Springer Nature 2.csv",
