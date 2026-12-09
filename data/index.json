@@ -413,7 +413,7 @@
    ],
    "published": "2026-11-24T14:19:33.267319",
    "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
-   "checked": "2026-12-07T20:41:33+00:00",
+   "checked": "2026-12-09T09:07:33+00:00",
    "report_page": false,
    "lights": {
     "ethics_check": "yellow",
@@ -428,7 +428,7 @@
     "repo_check": "red",
     "code_check": "yellow",
     "data_check": "yellow",
-    "reproducibility_check": "red",
+    "reproducibility_check": "yellow",
     "ref_pubpeer": "info",
     "ref_retraction": "na",
     "ref_replication": "info"
