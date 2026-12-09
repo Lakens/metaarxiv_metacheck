@@ -2451,8 +2451,8 @@
     {
      "file": "make_second_reviewer_packet.py",
      "outcome": "errored",
-     "reason": "other",
-     "message": "KeyError: 'decision'",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/literature/literature-database.json'",
      "missing_files": null
     },
     {
@@ -2508,7 +2508,7 @@
      "file": "round3_dedup.py",
      "outcome": "errored",
      "reason": "file",
-     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/literature/raw/web.json'",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/vibe-researching-data/literature/literature-database.json'",
      "missing_files": null
     },
     {
