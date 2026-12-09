@@ -2183,6 +2183,39 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "d8gcu_v5",
+   "base_id": "d8gcu",
+   "version": 5,
+   "title": "Can grant evaluation still distinguish scientific excellence?",
+   "authors": [
+    "Martin Bulla",
+    "James Wilsdon",
+    "Peter Mikula"
+   ],
+   "published": "2026-10-08T21:11:15.195468",
+   "url": "https://osf.io/preprints/metaarxiv/d8gcu_v5/",
+   "checked": "2026-12-09T16:46:37+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
