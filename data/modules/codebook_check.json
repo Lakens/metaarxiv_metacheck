@@ -20,6 +20,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "9ntxg_v4",
+  "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
   "cz2tr_v1",
@@ -299,6 +300,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 211 variable definitions from codebook/README files.\n-  119 of 794 data columns (15%) are documented in a codebook; 675 are not.\n-  8 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "findings": []
+  },
+  {
+   "id": "9tnr8_v3",
+   "title": "Evaluating methods for testing publication bias in meta-analyses with confounding covariates: A simulation study",
+   "url": "https://osf.io/preprints/metaarxiv/9tnr8_v3/",
+   "published": "2026-10-15T16:45:31.400766",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 66 extracted data columns.",
    "findings": []
   }
  ]

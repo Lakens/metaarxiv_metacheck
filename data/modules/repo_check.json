@@ -20,6 +20,7 @@
   "96hcu_v1",
   "9kwnq_v2",
   "9ntxg_v4",
+  "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
   "cz2tr_v1",
@@ -299,6 +300,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 4 files in 1 repository.\n-  We did not check 1 linked deposit that is not this paper's own: https://osf.io/dx7f3/overview (others' data).\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 4 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "9tnr8_v3",
+   "title": "Evaluating methods for testing publication bias in meta-analyses with confounding covariates: A simulation study",
+   "url": "https://osf.io/preprints/metaarxiv/9tnr8_v3/",
+   "published": "2026-10-15T16:45:31.400766",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 9 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.",
    "findings": []
   }
  ]
