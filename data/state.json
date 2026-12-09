@@ -4,11 +4,6 @@
  "backfill_sent": 57,
  "queue": [
   {
-   "id": "hxq32_v1",
-   "published": "2026-12-08T19:33:11.414555",
-   "source": "rerun"
-  },
-  {
    "id": "vdzwg_v1",
    "published": "2026-12-02T17:26:33.209459",
    "source": "rerun"
@@ -302,9 +297,16 @@
    "id": "5fjuh_v1",
    "published": "2026-10-09T21:11:54.857922",
    "source": "older"
+  },
+  {
+   "id": "hxq32_v1",
+   "published": "2026-12-08T19:33:11.414555",
+   "source": "rerun"
   }
  ],
- "tries": {},
+ "tries": {
+  "hxq32_v1": 1
+ },
  "skipped": {
   "aryhx_v1": "withdrawn",
   "4qk3v_v1": "file type .doc",
