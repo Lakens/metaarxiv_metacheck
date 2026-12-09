@@ -4,11 +4,6 @@
  "backfill_sent": 57,
  "queue": [
   {
-   "id": "krdpw_v1",
-   "published": "2026-11-02T19:58:14.460982",
-   "source": "rerun"
-  },
-  {
    "id": "aynh6_v2",
    "published": "2026-11-02T19:56:26.981835",
    "source": "rerun"
@@ -151,7 +146,6 @@
  "again_search": 2,
  "older_sent_at": "2026-12-09T07:28:42+00:00",
  "not_stored": {
-  "krdpw_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "aynh6_v2": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "pguh7_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
   "jz6tv_v1": "createfolderifnotexists: pCloud answered 2002 A component of parent directory does not exist.",
