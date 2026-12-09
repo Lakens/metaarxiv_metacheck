@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "3gd2x_v1",
+  "468vt_v1",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -978,6 +979,22 @@
      "reference": "Rafi Z, Greenland S. Semantic and cognitive tools to aid statistical science: replace confidence and significance by compatibility and surprise. BMC Med Res Methodol. 2020 Dec;20(1):244. doi:10.1186/s12874-020-01105-9",
      "link": "https://pubpeer.com/publications/32E0456799B0BCCE61EB6DC726E710",
      "note": "1 comment on PubPeer (by David C. Norris)"
+    }
+   ]
+  },
+  {
+   "id": "468vt_v1",
+   "title": "A stroll through the garden of forking paths of corpus linguistics: On the ease of (deliberately or inadvertently) manipulating corpus findings",
+   "url": "https://osf.io/preprints/metaarxiv/468vt_v1/",
+   "published": "2026-10-02T21:42:52.835317",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Nosek, Brian A, Charles R Ebersole, Alexander C DeHaven & David T Mellor (2018) The preregistration revolution. Proceedings of the National Academy of Sciences 115(11): 2600-2606 (https://www.pnas.org/doi/abs/10.1073/pnas.1708274114).",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
     }
    ]
   }

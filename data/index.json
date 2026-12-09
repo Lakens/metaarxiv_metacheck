@@ -2321,6 +2321,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "468vt_v1",
+   "base_id": "468vt",
+   "version": 1,
+   "title": "A stroll through the garden of forking paths of corpus linguistics: On the ease of (deliberately or inadvertently) manipulating corpus findings",
+   "authors": [
+    "Elen Le Foll"
+   ],
+   "published": "2026-10-02T21:42:52.835317",
+   "url": "https://osf.io/preprints/metaarxiv/468vt_v1/",
+   "checked": "2026-12-09T21:02:28+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "red",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "red",
+    "reproducibility_check": "green",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

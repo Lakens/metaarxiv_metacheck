@@ -3,6 +3,7 @@
  "module": "codebook_check",
  "looked_at": [
   "3gd2x_v1",
+  "468vt_v1",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -337,6 +338,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 707 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "468vt_v1",
+   "title": "A stroll through the garden of forking paths of corpus linguistics: On the ease of (deliberately or inadvertently) manipulating corpus findings",
+   "url": "https://osf.io/preprints/metaarxiv/468vt_v1/",
+   "published": "2026-10-02T21:42:52.835317",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 92 extracted data columns.",
    "findings": []
   }
  ]

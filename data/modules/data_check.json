@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "3gd2x_v1",
+  "468vt_v1",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -25343,6 +25344,383 @@
      "column": null,
      "label": "2000",
      "detail": "2 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "468vt_v1",
+   "title": "A stroll through the garden of forking paths of corpus linguistics: On the ease of (deliberately or inadvertently) manipulating corpus findings",
+   "url": "https://osf.io/preprints/metaarxiv/468vt_v1/",
+   "published": "2026-10-02T21:42:52.835317",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 14 files: 5 data, 1 code, 8 documentation.\n-  We found 5 tabular data files and extracted 92 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 92 columns; 61 columns have at least one potential issue (57 columns with no observed values (entirely empty); 2 columns with inconsistent category casing; 1 column of free text that may contain personal detail; 1 column with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "df_processed_lemmas.rds",
+     "column": "lemma",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: bild/Bild; person/Person; Kurs/kurs"
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Französisch heute/französisch heute; Languages in contrast/Languages in Contrast"
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Date",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 10 values cannot be parsed: \"2005-06-09\", \"2005-11-29\", \"2006-01\", \"2006-05-29\", \"2015-06-01\", \"2015-12-24\", \"2015-12-10\", \"2018-08-31\", \"2019-11-05\", \"2023-03-09\""
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Num Pages",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Number Of Volumes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Short Title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 56 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Series",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Series Number",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Series Text",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Series Title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Archive",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Archive Location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Call Number",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Link Attachments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Automatic Tags",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Series Editor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Translator",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Contributor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Attorney Agent",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Book Author",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Cast Member",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Commenter",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Composer",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Cosponsor",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Counsel",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Interviewer",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Producer",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Recipient",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Reviewed Author",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Scriptwriter",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Words By",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Guest",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Number",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Edition",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Running Time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Scale",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Medium",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Artwork Size",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Filing Date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Application Number",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Assignee",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Issuing Authority",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Country",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Meeting Name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Court",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "References",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Reporter",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Legal Status",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Priority Numbers",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Programming Language",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Version",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "System",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Code",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Code Number",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Section",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Session",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Committee",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "History",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
+    },
+    {
+     "file": "SiepmannCorpus.csv",
+     "column": "Legislative Body",
+     "label": "Empty column",
+     "detail": "Column is empty: all 78 values are missing."
     }
    ]
   }
