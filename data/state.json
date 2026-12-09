@@ -1,8 +1,14 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
- "backfill_day": "2026-10-08",
+ "backfill_day": "2026-10-07",
  "backfill_sent": 59,
- "queue": [],
+ "queue": [
+  {
+   "id": "d8gcu_v5",
+   "published": "2026-10-08T21:11:15.195468",
+   "source": "older"
+  }
+ ],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
