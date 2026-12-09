@@ -2216,6 +2216,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "ctbzg_v1",
+   "base_id": "ctbzg",
+   "version": 1,
+   "title": "Improving causal inference in neighbourhood-health research by applying target trial emulation to relocation data",
+   "authors": [
+    "Jelle Van Cauwenberg",
+    "Camila Olarte Parra",
+    "Louise Poppe"
+   ],
+   "published": "2026-10-06T22:11:05.581064",
+   "url": "https://osf.io/preprints/metaarxiv/ctbzg_v1/",
+   "checked": "2026-12-09T17:47:43+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

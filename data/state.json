@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
  "backfill_day": "2026-10-05",
- "backfill_sent": 60,
+ "backfill_sent": 61,
  "queue": [
-  {
-   "id": "ctbzg_v1",
-   "published": "2026-10-06T22:11:05.581064",
-   "source": "older"
-  },
   {
    "id": "fqezp_v2",
    "published": "2026-10-06T22:06:43.470718",
@@ -37,6 +32,6 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-09T16:46:35+00:00",
+ "older_sent_at": "2026-12-09T17:47:41+00:00",
  "not_stored": {}
 }
