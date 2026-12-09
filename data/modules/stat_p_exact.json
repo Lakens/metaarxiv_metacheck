@@ -180,7 +180,7 @@
    "published": "2026-11-02T20:09:00.731664",
    "report_page": true,
    "light": "red",
-   "summary": "We found 5 imprecise *p* values out of 8 detected *p* values.",
+   "summary": "We found 5 imprecise *p* values out of 15 detected *p* values.",
    "findings": [
     {
      "sentence": "Priority of SDG target 3.3 publications was observed in 63.6% of journals, the majority of which were led by editors-in-chief mostly from low and middle-income countries (85.7%, p < 0.001) and were males (64.2%, p > 0.05), yet predominantly featuring gender-equitable editorial boards (71.7%, p > 0.05).",
