@@ -30,6 +30,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "ht2x6_v1",
   "hxq32_v1",
   "jz6tv_v1",
   "knjea_v2",
@@ -22854,6 +22855,113 @@
      "column": null,
      "label": "Consensus",
      "detail": "6 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "ht2x6_v1",
+   "title": "No evidence of favorable U.S. case law for authors suing journals over retractions and corrections",
+   "url": "https://osf.io/preprints/metaarxiv/ht2x6_v1/",
+   "published": "2026-10-15T19:31:29.044133",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 14 files: 14 data.\n-  We found 14 tabular data files and extracted 182 columns from 13 of them.\n-  We grouped the files into 1 study group (ex1).\n-  1 file read as a table but is not a usable rectangular dataset (Elsevier.csv: 71% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Elsevier.csv. We ran automated data-quality checks on 182 columns; 15 columns have at least one potential issue (9 columns of free text that may contain personal detail; 5 columns with inconsistent category casing; 2 columns with no observed values (entirely empty)).",
+   "findings": [
+    {
+     "file": "Wiley 4.csv",
+     "column": "Summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 347 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Wiley 7.csv",
+     "column": "Cite Caveat",
+     "label": "Empty column",
+     "detail": "Column is empty: all 6 values are missing."
+    },
+    {
+     "file": "Wiley 7.csv",
+     "column": "Summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 178 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Wiley 7.csv",
+     "column": "Search Snippet 2",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 133 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Springer Nature 1.csv",
+     "column": "Search Snippet 2",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ...available. United States District Court, S.D. Texas, Galveston Division. Kyle SPRINGER , Plaintiff, v. UNKNOWN REKOFF , et al., Defendants. CIVIL ACTION NO.../...available. United States District Court, S.D. Texas, Galveston Division. Kyle SPRINGER , Plaintiff,…"
+    },
+    {
+     "file": "Springer Nature 2.csv",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ONY, Inc. v. Cornerstone Therapeutics, Inc./Ony, Inc. v. Cornerstone Therapeutics, Inc."
+    },
+    {
+     "file": "Springer Nature 2.csv",
+     "column": "Summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 348 characters, 97% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Wiley 6.csv",
+     "column": "Summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 343 characters, 99% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Wiley 5.csv",
+     "column": "Summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 342 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Springer Nature 3.csv",
+     "column": "Cite Caveat",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "Sage 1.csv",
+     "column": "Search Snippet 1",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ...Court, N.D. New York. Dionisio SOMERVILLE , Plaintiff, v. J. SAUNDERS Correction Officer Great Meadow Correctional Facility Bezio Correction Officer Great Meadow Correctional Facility A. White Correction Officer Great Meadow Correctional Facility Lawrence Corre…"
+    },
+    {
+     "file": "Sage 1.csv",
+     "column": "Search Snippet 2",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ...#7, John Doe #8, John Doe #9, John Doe #10, Corrections Officer Nelms, Agent Richie , Defendants. 18-cv-2398-ENV-SJB.../...#7, John Doe #8, John Doe #9, John Doe #10, Corrections Officer Nelms, Agent Richie , Defendants. 18-CV-2398-ENV-SJB..."
+    },
+    {
+     "file": "Sage 2.csv",
+     "column": "Summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 346 characters, 97% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Sage 2.csv",
+     "column": "Search Snippet 2",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ...Associate Warden Brian Williams NDOC Senior Co Curry NDOC Co Sage NDOC Co Brown NDOC Co Olsen NDOC Lt Oltevera NDOC.../...Associate Warden Brian Williams NDOC Senior Co Curry NDOC Co Sage NDOC Co Brown NDOC Co Olsen NDOC LT Oltevera NDOC..."
+    },
+    {
+     "file": "Sage 2.csv",
+     "column": "Search Snippet 2",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 134 characters, 100% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Taylor and Francis.csv",
+     "column": "Summary",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 347 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
     }
    ]
   }

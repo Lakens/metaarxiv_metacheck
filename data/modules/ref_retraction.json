@@ -30,6 +30,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "ht2x6_v1",
   "hxq32_v1",
   "jz6tv_v1",
   "knjea_v2",
@@ -111,6 +112,21 @@
     },
     {
      "reference": "Etrusco A, Agrifoglio V, Chiantera V, D'Amato A, Russo G, Golia D'Augè T, et al. RETRACTED: The use of oral nomegestrol acetate/estradiol in rapid and random start preparation of endometrium before office hysteroscopic polypectomies: a multicenter, prospective, randomized controlled trial. Eur J Obstet Gynecol Reprod Biol. 2024 Aug;299:213-218. https://doi.org/10.1016/j.ejogrb.2024.06.019.",
+     "note": "In the RetractionWatch database: Retraction"
+    }
+   ]
+  },
+  {
+   "id": "ht2x6_v1",
+   "title": "No evidence of favorable U.S. case law for authors suing journals over retractions and corrections",
+   "url": "https://osf.io/preprints/metaarxiv/ht2x6_v1/",
+   "published": "2026-10-15T19:31:29.044133",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 article in the RetractionWatch database.",
+   "findings": [
+    {
+     "reference": "Norman C. Wang, \"Diversity, Inclusion, and Equity: Evolution of Race and Ethnicity Considerations for the Cardiology Workforce in the United States of America From 1969 to 2019,\" Journal of the American Heart Association 9 (2020): e015959, https://doi.org/10.1161/JAHA.120.015959 (retracted); see Wang, 2021 WL 6051568, at *2.",
      "note": "In the RetractionWatch database: Retraction"
     }
    ]

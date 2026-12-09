@@ -30,6 +30,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "ht2x6_v1",
   "hxq32_v1",
   "jz6tv_v1",
   "knjea_v2",
@@ -275,6 +276,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 5 variable definitions from codebook/README files.\n-  0 of 46 data columns (0%) are documented in a codebook; 46 are not.\n-  A codebook was found and parsed (5 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 0% of columns matched). For example, the codebook documents `Paper-level total citations`, `Paper-level raw *h*-index`, `Author-level weighted citations (per scheme)` while the data has `field_code`, `group_code`, `n`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
+   "findings": []
+  },
+  {
+   "id": "ht2x6_v1",
+   "title": "No evidence of favorable U.S. case law for authors suing journals over retractions and corrections",
+   "url": "https://osf.io/preprints/metaarxiv/ht2x6_v1/",
+   "published": "2026-10-15T19:31:29.044133",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 182 extracted data columns.",
    "findings": []
   }
  ]

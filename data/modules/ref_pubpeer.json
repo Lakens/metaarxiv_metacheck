@@ -30,6 +30,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "ht2x6_v1",
   "hxq32_v1",
   "jz6tv_v1",
   "knjea_v2",
@@ -762,6 +763,22 @@
      "reference": "Ioannidis, J. P. (2005). Why most published research findings are false. PLoS Medicine, 2 (8), e124. https://doi.org/10.1371/journal.pmed.0020124",
      "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
      "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
+    }
+   ]
+  },
+  {
+   "id": "ht2x6_v1",
+   "title": "No evidence of favorable U.S. case law for authors suing journals over retractions and corrections",
+   "url": "https://osf.io/preprints/metaarxiv/ht2x6_v1/",
+   "published": "2026-10-15T19:31:29.044133",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "R. Van Noorden, \"More than 10,000 Research Papers Were Retracted in 2023 -a New Record,\" Nature 624, no. 7992 (2023): 479-481, https://doi.org/10.1038/d41586-023-03974-8.",
+     "link": "https://pubpeer.com/publications/2FA29232CCC33A766C7940A4059B05",
+     "note": "1 comment on PubPeer (by Guillaume Cabanac)"
     }
    ]
   }

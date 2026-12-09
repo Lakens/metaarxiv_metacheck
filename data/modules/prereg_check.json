@@ -30,6 +30,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "gqdcb_v1",
+  "ht2x6_v1",
   "hxq32_v1",
   "jz6tv_v1",
   "knjea_v2",
@@ -135,6 +136,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 3 preregistrations.",
+   "findings": []
+  },
+  {
+   "id": "ht2x6_v1",
+   "title": "No evidence of favorable U.S. case law for authors suing journals over retractions and corrections",
+   "url": "https://osf.io/preprints/metaarxiv/ht2x6_v1/",
+   "published": "2026-10-15T19:31:29.044133",
+   "report_page": true,
+   "light": "info",
+   "summary": "No preregistration links were found.",
    "findings": []
   }
  ]
