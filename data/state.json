@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
  "backfill_day": "2026-09-30",
- "backfill_sent": 65,
+ "backfill_sent": 66,
  "queue": [
-  {
-   "id": "zctw7_v1",
-   "published": "2026-10-01T17:33:21.579978",
-   "source": "older"
-  },
   {
    "id": "26zag_v2",
    "published": "2026-10-01T17:28:09.801937",
@@ -32,6 +27,6 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-09T22:02:43+00:00",
+ "older_sent_at": "2026-12-09T23:04:05+00:00",
  "not_stored": {}
 }

@@ -2383,6 +2383,55 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "zctw7_v1",
+   "base_id": "zctw7",
+   "version": 1,
+   "title": "Creating a Journal in the Age of Open Science: The Case of Replication Research (R2)",
+   "authors": [
+    "Neele Kolber",
+    "Lukas Röseler",
+    "Mitja Back",
+    "Thomas Rhys Evans",
+    "Helena Hartmann",
+    "Max Korbmacher",
+    "Elen Le Foll",
+    "Miriam Müller",
+    "Rima-Maria Rahal",
+    "Maike Richter",
+    "Heidi Seibold",
+    "Priya Silverstein",
+    "Crystal N. Steltenpohl",
+    "Moin Syed",
+    "David Vaidis",
+    "Ingmar Visser",
+    "Steven Verheyen",
+    "Lukas Wallrich",
+    "Flavio Azevedo"
+   ],
+   "published": "2026-10-01T17:33:21.579978",
+   "url": "https://osf.io/preprints/metaarxiv/zctw7_v1/",
+   "checked": "2026-12-09T23:04:08+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }
