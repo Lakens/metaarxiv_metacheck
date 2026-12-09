@@ -48,6 +48,7 @@
   "tj9n5_v1",
   "uwqxa_v1",
   "vdzwg_v1",
+  "vgyed_v2",
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
@@ -2665,6 +2666,44 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "vgyed_v2",
+   "title": "Large-scale human predictions of the replicability of published social and behavioural science papers – a multi- study analysis",
+   "url": "https://osf.io/preprints/metaarxiv/vgyed_v2/",
+   "published": "2026-10-15T18:01:00.825731",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "SCORE_special_issue_performance_evaluation_checks.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in aggregation_performance_evaluation(confidence_scores = replicats_cs, : unused argument (bootstap_samples = 10000)",
+     "missing_files": null
+    },
+    {
+     "file": "SCORE_special_issue_prior_studies_performance_calculations.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in `summarise()`: ℹ In argument: `AUC = auc(final_market_price, replicated)`. ℹ In group 1: `project = \"EERP\"`. Caused by error in `auc()`: ! could not find function \"auc\"",
+     "missing_files": null
+    },
+    {
+     "file": "Analysis_TA2_joint_paper_lm_DR.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(diverse) : there is no package called ‘diverse’",
+     "missing_files": null
+    },
+    {
+     "file": "Analysis_TA2_joint_paper_lm_DAR.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(diverse) : there is no package called ‘diverse’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 6
   }
  ]
 }

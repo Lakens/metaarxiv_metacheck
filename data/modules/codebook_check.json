@@ -48,6 +48,7 @@
   "tj9n5_v1",
   "uwqxa_v1",
   "vdzwg_v1",
+  "vgyed_v2",
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
@@ -287,6 +288,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 182 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "vgyed_v2",
+   "title": "Large-scale human predictions of the replicability of published social and behavioural science papers – a multi- study analysis",
+   "url": "https://osf.io/preprints/metaarxiv/vgyed_v2/",
+   "published": "2026-10-15T18:01:00.825731",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 211 variable definitions from codebook/README files.\n-  119 of 794 data columns (15%) are documented in a codebook; 675 are not.\n-  8 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   }
  ]

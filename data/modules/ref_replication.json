@@ -48,6 +48,7 @@
   "tj9n5_v1",
   "uwqxa_v1",
   "vdzwg_v1",
+  "vgyed_v2",
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
@@ -136,6 +137,22 @@
      "reference": "C. F. Camerer et al. \"Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015\". In: Nature Human Behaviour 2.9 (2018). Number: 9, pp. 637-644. doi: 10.1038/s41562-018-0399-z.",
      "link": "https://doi.org/10.1073/pnas.2103313118",
      "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
+    }
+   ]
+  },
+  {
+   "id": "vgyed_v2",
+   "title": "Large-scale human predictions of the replicability of published social and behavioural science papers – a multi- study analysis",
+   "url": "https://osf.io/preprints/metaarxiv/vgyed_v2/",
+   "published": "2026-10-15T18:01:00.825731",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Kim, H. S., Kil, H. J., and Shin, A. An analysis of variables affecting the ICT literacy level of Korean elementary school students. Computers & Education, 77, 29-38 (2014).",
+     "link": "https://doi.org/10.1080/13803611.2021.2022319",
+     "note": "Replication, outcome: failed. Bokhove, C. (2022). The role of analytical variability in secondary data replications: a replication of Kim et al. (2014). Educational Research and Evaluation, 27(1–2), 141–163."
     }
    ]
   }

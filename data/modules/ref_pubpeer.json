@@ -48,6 +48,7 @@
   "tj9n5_v1",
   "uwqxa_v1",
   "vdzwg_v1",
+  "vgyed_v2",
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
@@ -806,6 +807,27 @@
      "reference": "Clarke B, Alley LJ, Ghai S, Flake JK, Rohrer JM, Simmons JP, et al. Looking our limitations in the eye: A call for more thorough and honest reporting of study limitations. Social and Personality Psychology Compass. 2024;18(7):e12979 doi: https://doi.org/10.1111/spc3.12979.",
      "link": "https://pubpeer.com/publications/B33F624CA5D725997CE7CFA8D08073",
      "note": "4 comments on PubPeer (by Baikalospongia recta, Osbeckia nepalensis, Depressaria chaerophylli, Myron L Pulier)"
+    }
+   ]
+  },
+  {
+   "id": "vgyed_v2",
+   "title": "Large-scale human predictions of the replicability of published social and behavioural science papers – a multi- study analysis",
+   "url": "https://osf.io/preprints/metaarxiv/vgyed_v2/",
+   "published": "2026-10-15T18:01:00.825731",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Nosek, B. A. & Errington, T. M. What is replication? PLoS Biol. 18, e3000691 (2020).",
+     "link": "https://pubpeer.com/publications/E2DFDA0621664BA2517561DE65E71D",
+     "note": "5 comments on PubPeer (by Megalopsallus humeralis, Alex O. Holcombe, Osmia caerulescens, Chlenias macrochorda, Diospyros vera)"
+    },
+    {
+     "reference": "Hosseini, M. and Horbach, S. P. J. M. Fighting reviewer fatigue or amplifying bias? Considerations and recommendations for use of ChatGPT and other large language models in scholarly peer review. Res. Integr. Peer Rev. 8, (2023).",
+     "link": "https://pubpeer.com/publications/28BD364A44D2EA5627E280FD72DBB2",
+     "note": "1 comment on PubPeer (by Buccinum tsubai)"
     }
    ]
   }

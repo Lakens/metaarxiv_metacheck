@@ -48,6 +48,7 @@
   "tj9n5_v1",
   "uwqxa_v1",
   "vdzwg_v1",
+  "vgyed_v2",
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
@@ -290,6 +291,32 @@
     {
      "sentence": "The analysis [did not reveal a significant main effect of fertilizer type on seed yield after controlling for plant height (p < 0.18), suggesting that differences in yield among fertilizer groups were not statistically meaningful.",
      "mark": "p < 0.18",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "vgyed_v2",
+   "title": "Large-scale human predictions of the replicability of published social and behavioural science papers – a multi- study analysis",
+   "url": "https://osf.io/preprints/metaarxiv/vgyed_v2/",
+   "published": "2026-10-15T18:01:00.825731",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 32 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "The replication studies that served as ground truth for the human forecasts were programmatically defined as \"successful\" if the replication attempt found an effect size estimate is statistically significant (p <0.05) and in the same direction as the original study.",
+     "mark": "p <0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Starting prices were 0.8, 0.4, and 0.3 for the categories p ≤ 0.001, 0.001 < p ≤ 0.01, and p > 0.01.",
+     "mark": "p ≤ 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Starting prices were 0.8, 0.4, and 0.3 for the categories p ≤ 0.001, 0.001 < p ≤ 0.01, and p > 0.01.",
+     "mark": "p > 0.01",
      "note": "imprecise"
     }
    ]

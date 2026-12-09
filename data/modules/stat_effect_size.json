@@ -48,6 +48,7 @@
   "tj9n5_v1",
   "uwqxa_v1",
   "vdzwg_v1",
+  "vgyed_v2",
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
@@ -153,6 +154,87 @@
     {
      "sentence": "The paired test produced t(47) = 19.33, p < .001.",
      "mark": "t(47) = 19.33",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "vgyed_v2",
+   "title": "Large-scale human predictions of the replicability of published social and behavioural science papers – a multi- study analysis",
+   "url": "https://osf.io/preprints/metaarxiv/vgyed_v2/",
+   "published": "2026-10-15T18:01:00.825731",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 14 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "On average the repliCATS aggregate group estimates were 0.007, or 0.7 percentage points, lower than Replication Markets' survey method (t = -3.07, df = 2999, p = 0.002) and 0.033 higher than Replication Markets' market price method (t = 9.82, df = 2999, p < 0.0001).",
+     "mark": "t = -3.07",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "On average the repliCATS aggregate group estimates were 0.007, or 0.7 percentage points, lower than Replication Markets' survey method (t = -3.07, df = 2999, p = 0.002) and 0.033 higher than Replication Markets' market price method (t = 9.82, df = 2999, p < 0.0001).",
+     "mark": "t = 9.82",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "The Replication Markets survey method aggregate group estimates were 0.041 higher than the market price method (t = 18.08, df = 2999, p < 0.0001).",
+     "mark": "t = 18.08",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For new data replications, the non-significant differences between repliCATS and Replication Markets' survey method is 0.0027 (t = 0.13, df = 36, p = 0.90), between repliCATS and Replication Markets' market price method is -0.005 (t = -0.18, df = 36, p = 0.86), and between Replication Markets' survey and market price methods is -0.008 (t = -0.33, df = 36, p = 0.75).",
+     "mark": "t = 0.13",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For new data replications, the non-significant differences between repliCATS and Replication Markets' survey method is 0.0027 (t = 0.13, df = 36, p = 0.90), between repliCATS and Replication Markets' market price method is -0.005 (t = -0.18, df = 36, p = 0.86), and between Replication Markets' survey and market price methods is -0.008 (t = -0.33, df = 36, p = 0.75).",
+     "mark": "t = -0.18",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For new data replications, the non-significant differences between repliCATS and Replication Markets' survey method is 0.0027 (t = 0.13, df = 36, p = 0.90), between repliCATS and Replication Markets' market price method is -0.005 (t = -0.18, df = 36, p = 0.86), and between Replication Markets' survey and market price methods is -0.008 (t = -0.33, df = 36, p = 0.75).",
+     "mark": "t = -0.33",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For secondary data replications, the non-significant differences between repliCATS and Replication Markets' survey method is -0.006 (t = -0.18, df = 19, p = 0.86), between repliCATS and Replication Markets' market price method is -0.011 (t = -0.30, df = 19, p = 0.76), and between Replication Markets' survey and market price methods is -0.006 (t = -0.28, df = 19, p = 0.78).",
+     "mark": "t = -0.18",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For secondary data replications, the non-significant differences between repliCATS and Replication Markets' survey method is -0.006 (t = -0.18, df = 19, p = 0.86), between repliCATS and Replication Markets' market price method is -0.011 (t = -0.30, df = 19, p = 0.76), and between Replication Markets' survey and market price methods is -0.006 (t = -0.28, df = 19, p = 0.78).",
+     "mark": "t = -0.30",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For secondary data replications, the non-significant differences between repliCATS and Replication Markets' survey method is -0.006 (t = -0.18, df = 19, p = 0.86), between repliCATS and Replication Markets' market price method is -0.011 (t = -0.30, df = 19, p = 0.76), and between Replication Markets' survey and market price methods is -0.006 (t = -0.28, df = 19, p = 0.78).",
+     "mark": "t = -0.28",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Of these six aggregation methods only ExperienceWAgg3 (µ = 0.010, t = 3.51, df = 36, p-value = 0.001) and GeoMean (µ = 0.007, t = 2.31, df = 36, p-value = 0.027) had significantly smaller squared errors than ArMean (see Supplementary Table S6 for all results).",
+     "mark": "t = 3.51",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Of these six aggregation methods only ExperienceWAgg3 (µ = 0.010, t = 3.51, df = 36, p-value = 0.001) and GeoMean (µ = 0.007, t = 2.31, df = 36, p-value = 0.027) had significantly smaller squared errors than ArMean (see Supplementary Table S6 for all results).",
+     "mark": "t = 2.31",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Of these aggregation methods only OutWAgg (µ = 0.021, t = 2.70, df = 19, p-value = 0.014) and Median (µ = 0.011, t = 2.16, df = 19, p-value = 0.044) had significantly smaller squared errors than ArMean (see Supplementary Table S7 for all results).",
+     "mark": "t = 2.70",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Of these aggregation methods only OutWAgg (µ = 0.021, t = 2.70, df = 19, p-value = 0.014) and Median (µ = 0.011, t = 2.16, df = 19, p-value = 0.044) had significantly smaller squared errors than ArMean (see Supplementary Table S7 for all results).",
+     "mark": "t = 2.16",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "For the prediction market we find that while final market prices were on average more accurate than the starting prices (mean Brier scores of 0.21 and 0.24, respectively, n = 37), this difference was not statistically significantly different from zero (paired t-tests, difference of brier scores: -0.027, t = -1.02, p = 0.31).",
+     "mark": "t = -1.02",
      "note": "No effect size reported with this test."
     }
    ]

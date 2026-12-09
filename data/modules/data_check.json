@@ -48,6 +48,7 @@
   "tj9n5_v1",
   "uwqxa_v1",
   "vdzwg_v1",
+  "vgyed_v2",
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
@@ -22975,6 +22976,935 @@
    "light": "yellow",
    "summary": "-  We could not list every file of 8 repositories, so the checks did not see all their files: https://osf.io/xxxxx (could not be listed: not found on the OSF (HTTP 404)); https://osf.io/sp2nm (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/58jfn (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/yuvqg (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/yjxcw (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/khtg6 (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/wyg5u (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/8k9vb (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens).\n-  We classified 36 files: 4 data, 5 code, 12 documentation, 2 materials, 1 output, 12 unknown.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We found no readable tabular data files to validate.",
    "findings": []
+  },
+  {
+   "id": "vgyed_v2",
+   "title": "Large-scale human predictions of the replicability of published social and behavioural science papers – a multi- study analysis",
+   "url": "https://osf.io/preprints/metaarxiv/vgyed_v2/",
+   "published": "2026-10-15T18:01:00.825731",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 97 files: 37 data, 6 code, 25 documentation, 29 materials.\n-  We found 35 tabular data files and extracted 794 columns from 33 of them.\n-  We grouped the files into 5 study groups (ex1, ex2, ex3, ex4, ex5), plus 1 collection-level file (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  1 file read as a table but is not a usable rectangular dataset (Exploring Type 1 and Type 2 errors.xlsx: 50% of columns are free text and 75% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Exploring Type 1 and Type 2 errors.xlsx. We ran automated data-quality checks on 794 columns; 98 columns have at least one potential issue (47 columns with inconsistent category casing; 22 columns whose name suggests personal information; 21 columns with leading/trailing whitespace; 17 columns of free text that may contain personal detail; 13 columns whose values look like personal information; 7 columns with numeric values stored as text; 4 columns with no observed values (entirely empty); 4 columns whose name contains file-illegal characters or is excessively long; 1 column whose names become identical when special characters are removed). 4 survey respondents were flagged for possible careless responding. We detected demographic column for Gender. 5 of 7 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "SCORE_Communication_Psychology_AUTHOR-CONTRIBUTIONS.xlsx",
+     "column": "Full Name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: fullname). Review before sharing."
+    },
+    {
+     "file": "SCORE_Communication_Psychology_AUTHOR-CONTRIBUTIONS.xlsx",
+     "column": "Institution Address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "SCORE_Communication_Psychology_AUTHOR-CONTRIBUTIONS.xlsx",
+     "column": "State/Province",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SCORE_Communication_Psychology_AUTHOR-CONTRIBUTIONS.xlsx",
+     "column": "Contribution Explanation",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 123 characters, 91% distinct, 18% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb/RJb"
+    },
+    {
+     "file": "data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "claim_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb_single-trace/RJb_single-trace"
+    },
+    {
+     "file": "data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_sample_size_units",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: participants/Participants; individuals/Individuals; respondents/Respondents; districts/Districts; countries/Countries; country/Country; institutions/Institutions"
+    },
+    {
+     "file": "data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_analysis_type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: structural equation model/Structural Equation Model"
+    },
+    {
+     "file": "data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_pattern_description",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 202 characters, 95% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_interpret_support_notes",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"The replication included 215 participants in the final analytic sample. Following Popper & Amit’s procedure, we first tested a measurement model using confirmatory factor \""
+    },
+    {
+     "file": "data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_interpret_support_notes",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 141 characters, 82% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "data/KeyW_CS_2020-10-19.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb/RJb; PkrZ/PkRz; ZXGQ/ZXgQ; vaWE/VAWE; GYlw/GylW; jad9/Jad9; Bbbx/BbBX; kx1X/kX1X"
+    },
+    {
+     "file": "data/KeyW_CS_2020-10-19.csv",
+     "column": "first_expert_date_m12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3000 values are missing."
+    },
+    {
+     "file": "data/KeyW_CS_2020-10-19.csv",
+     "column": "last_expert_date_m12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3000 values are missing."
+    },
+    {
+     "file": "anon_p1_singletrace_confidence_scores.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: BbBX/Bbbx; GYlw/GylW; PkRz/PkrZ; ZXGQ/ZXgQ; Jad9/jad9; kX1X/kx1X; RJb/rjb; VAWE/vaWE"
+    },
+    {
+     "file": "phase_one_singletrace_reasons_no_ICR_anonymised.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: vaWE/VAWE; rjb/RJb; kx1X/kX1X; PkrZ/PkRz; Jad9/jad9; GylW/GYlw; BbBX/Bbbx"
+    },
+    {
+     "file": "phase_one_singletrace_reasons_no_ICR_anonymised.csv",
+     "column": "user_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: username). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_reasons_no_ICR_anonymised.csv",
+     "column": "RW13_Interval_or_range_measure_for_statistical_uncertainty_(CI,_SD,_etc_)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 73 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "phase_one_singletrace_comments_anonymised.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: kx1X/kX1X"
+    },
+    {
+     "file": "phase_one_singletrace_comments_anonymised.csv",
+     "column": "user_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: username). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_comments_anonymised.csv",
+     "column": "comment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: do you agree with my take?/Do you agree with my take?"
+    },
+    {
+     "file": "phase_one_singletrace_comments_anonymised.csv",
+     "column": "comment",
+     "label": "Whitespace",
+     "detail": "12 values with leading/trailing whitespace: \"they were not randomly assigned to this though, right? \", \"Very interesting claim related with teenage pregnancy, infant mortality, financial condition. \", \"The pin points are -smaller p value, small sample size. \", \"Very good point about this being depe…"
+    },
+    {
+     "file": "phase_one_singletrace_comments_anonymised.csv",
+     "column": "comment",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 116 characters, 100% distinct, 60% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_priors_anonymised.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb/RJb; PkrZ/PkRz; ZXGQ/ZXgQ; vaWE/VAWE; GYlw/GylW; jad9/Jad9; Bbbx/BbBX; kx1X/kX1X"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "author_last_CR",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: de Wit/De Wit; Young/YOUNG; Johnson/JOHNSON; King/KING; Fox/FOX; Li/LI; Xu/XU; Petersen/PETERSEN; KELEMEN/Kelemen; Thomas/THOMAS; LOUGHRAN/Loughran; KIRK/Kirk; Wallace/WALLACE; BERRY/Berry; Papachristos/PAPACHRISTOS; GALASSO/Galasso; Kim/KIM; BATTAGLINI/Battaglini…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "author_first_CR",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Justin T./JUSTIN T.; David S./DAVID S.; Mark D./MARK D.; David/DAVID; Ekaterina V./EKATERINA V.; Katerina/KATERINA; Andrew/ANDREW; Guy/GUY; Jens/JENS; GARY/Gary; Mark/MARK; Timothy/TIMOTHY; Marco/MARCO; Michael/MICHAEL; BRUCE A./Bruce A.; Leslie/LESLIE; Laura/LAUR…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "publication_CR",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Demography/DEMOGRAPHY; Journal of Public Administration Research and Theory/JOURNAL OF PUBLIC ADMINISTRATION RESEARCH AND THEORY"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb/RJb; PkrZ/PkRz; ZXGQ/ZXgQ; vaWE/VAWE; GYlw/GylW; jad9/Jad9; Bbbx/BbBX; kx1X/kX1X"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "title_WOS",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"For Law and Markets: Employment Discrimination Lawsuits, Market Performance, and Managerial Diversity \""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "keywords",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Reading literacy, Source memory, Discrepancy, Plausibility\""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "abstract",
+     "label": "Whitespace",
+     "detail": "24 values with leading/trailing whitespace: \"This article develops and tests a theory to explain why perceptions of good government performance are a necessary but insufficient condition for the poor to trust their local government. The authors theorize that independent of partisan sympathies, the …"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1045 characters, 100% distinct, 62% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "author_address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "author_address",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 177 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "reprint_address",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Loughran, TA (reprint author), Univ Maryland, Dept Criminol & Criminal Justice, 2220 LeFrak Hall, College Pk, MD 20742 USA./Loughran, TA (reprint author), Univ Maryland, Dept Criminol & Criminal Justice, 2220 Lefrak Hall, College Pk, MD 20742 USA."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "reprint_address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "author_email",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Slocuml@umsl.edu/slocuml@umsl.edu; Warwick@sfu.ca/warwick@sfu.ca"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "author_email",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2460 values, 100%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "author_email",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "funding",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ssn (9 values, 1%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "publisher_address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "volume",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 2 values cannot be parsed: \"44-45\", \"92-93\""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "issue",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 4 values cannot be parsed: \"3-Feb\", \"SI\", \"S1\", \"4-5\""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "author_last_WOS",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: de Wit/De Wit; Mclean/McLean"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "author_first_WOS",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Maria del Carmen/Maria Del Carmen"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "published",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: MAY 2010/May 2010"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim2_abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 193 characters, 100% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_claim2",
+     "label": "Whitespace",
+     "detail": "41 values with leading/trailing whitespace: \"Racial prejudice increased from pre- to post-test among those LOW IN IMS (internal motivation to respond without prejudice) who communicated a positive impression of the Black student, compared to those who communicated a positive impression of a White s…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_claim2",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 181 characters, 100% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim2_pg",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 10 values cannot be parsed: \"1 | 1\", \"1 | 2\", \"2 | 3\", \"2 | 16\", \"1 | 1 | 1\", \"1 | 1 | 1 | 1\", \"2 | 2\", \"1 | 2 | 2\", \"1 | 1 | 2\", \"1 | 1 | 25\""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim2_start",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 88 values cannot be parsed: \"891 | 1032\", \"1856 | 2266\", \"1523 | 1606\", \"760 | 871\", \"946 | 1071\", \"1043 | 1253\", \"1228 | 1474\", \"1283 | 19\", \"604 | 881\", \"1020 | 1582\""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim3a_concretehyp",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim3a_concretehyp",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 198 characters, 100% distinct, 34% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_claim3a",
+     "label": "Whitespace",
+     "detail": "180 values with leading/trailing whitespace: \"If, as we predict, people delegate primarily to avoid regret, then they may delegate most when the options are close in appeal and it seems quite possible they might wish they had chosen the other option. | When participants are asked to both make a cho…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_claim3a",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 185 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim3b_testspec",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim3b_testspec",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 500 characters, 100% distinct, 64% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_claim3b",
+     "label": "Whitespace",
+     "detail": "477 values with leading/trailing whitespace: \"This was tested with chi-squared test for a difference between two conditions (healthy-left, healthy-right) on participants’ food choices in study 1a. \", \"An F test on an index for femininity constructed from three rating items, with target’s behavior (…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_claim3b",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 467 characters, 100% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim4_inftest",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Table 4./table 4."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim4_inftest",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "claim4_inftest",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 252 characters, 100% distinct, 18% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_claim4",
+     "label": "Whitespace",
+     "detail": "276 values with leading/trailing whitespace: \"In study 2, the partial correlation (controlling for parents’ materialism) between conditional material rewards at third grade and the success materialism facet yielded partial r = 0.21, where p < 0.001 \", \"Participants in Study 5 in the dark chocolate …"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "sample_size",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Table 1/table 1; Model 3/model 3; table 4/Table 4; table 3/Table 3; model 4/Model 4; model 1/Model 1; table 5/Table 5; table 7/Table 7; Table 2/table 2; N = 37/n = 37"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "sample_size",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (6 values, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_sample_size",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: N = 160/n = 160; N = 110/n = 110; N = 93/n = 93; N = 275/n = 275; N = 85/n = 85; N = 144/n = 144; N = 62/n = 62; N = 102/n = 102; N = 180/n = 180; N = 44/n = 44; n = 201/N = 201; N = 358/n = 358; observations = 64/Observations = 64; n = 1,097/N = 1,097"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_sample_size",
+     "label": "Whitespace",
+     "detail": "21 values with leading/trailing whitespace: \"45 studies, with a harmonic mean of 1,622 participants across the data points of all cells in the intercorrelation matrix included in the analysis. \", \"N is approximately 218 adults, each responding to 30 photos \", \"1,658 subjects \", \"...for the inland s…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_sample_size",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "sample_size_start",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"na\""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "effect_size",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Table 2/table 2; Table 5/table 5; b = .16/B = .16; b = 0.18/B = 0.18; Table 3/TABLE 3"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "effect_size",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (3 values, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_effect_size",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Beta = 0.33/beta = 0.33; Beta = -0.12/beta = -0.12; Beta = 0.42/beta = 0.42; b = .027/B = .027; b = .40/B = .40; Beta = -0.27/beta = -0.27; Partial eta squared = 0.02/partial eta squared = 0.02; b = 0.26/B = 0.26; Delta R squared = 0.04/delta R squared = 0.04; Bet…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_effect_size",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \" The 95% CI around the mean difference between conditions is [.61, .70]\", \"The regression coefficient is -0.094, indicating that minority constituents are almost 10 percentage points less likely to receive a response than non-minority constituents. \", \" c…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "effect_size_start",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"na\""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "p_value",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: results/Results; p b .05/p B .05; p b 0.001/P b 0.001; p ! .05/P ! .05; Table 3/table 3; p < .001./P < .001.; p < .001/P < .001; p ! .01/P ! .01; p < .05./P < .05.; p < .01./P < .01.; p < .01/P < .01; table 4/Table 4; Table 2/table 2; model 1/Model 1; Model 3/mode…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "p_value",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_p_value",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: p < .001/P < .001; p ≤ .001 (two-tailed)/P ≤ .001 (two-tailed); p < .05./P < .05.; p < .001./P < .001.; P < .01 (two-tailed)/p < .01 (two-tailed); p < .01/P < .01; p < .05/P < .05; P ≤ .001/p ≤ .001; p < 0.001/P < 0.001; p < .0001/P < .0001; p < 0.01/P < 0.01; p <…"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_p_value",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" p < 0.01, two tailed test\", \" p, z < .05\""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "coded_p_value",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "corr_author",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Jacob K. Goeree/JACOB K. GOEREE"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "corr_author",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "corr_email",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Slocuml@umsl.edu/slocuml@umsl.edu; TWills@cc.hawaii.edu/twills@cc.hawaii.edu; Warwick@sfu.ca/warwick@sfu.ca; Geoffrey.evans@nuffield.ox.ac.uk/geoffrey.evans@nuffield.ox.ac.uk; Lount@fisher.osu.edu/lount@fisher.osu.edu"
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "corr_email",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" jeannette.mancilla-martinez@vanderbilt.edu\", \" limor.gabay-egozi@biu.ac.il\""
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "corr_email",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2974 values, 99%). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_claims_anonymised.csv",
+     "column": "corr_email",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_justifications_anonymised.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PkRz/PkrZ; rjb/RJb; vaWE/VAWE; jad9/Jad9; GYlw/GylW; Bbbx/BbBX; kx1X/kX1X; ZXGQ/ZXgQ"
+    },
+    {
+     "file": "phase_one_singletrace_justifications_anonymised.csv",
+     "column": "user_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: username). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_justifications_anonymised.csv",
+     "column": "justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: See Q3/See q3/see Q3; See above/see above; no/No; N/A/n/a; same as before/Same as before; group discussion/Group discussion/Group Discussion; no./No.; Large sample size, but Low internal consistency for the SJT. Very subtle manipulation. The p-value is actually no…"
+    },
+    {
+     "file": "phase_one_singletrace_justifications_anonymised.csv",
+     "column": "justification",
+     "label": "Whitespace",
+     "detail": "1010 values with leading/trailing whitespace: \"for reference in discussion Definitions from text: perceived brand foreignness (PBF)refers to a consumer’s perception that a brand is of foreign or non-local origin. As the authors clearly stated, PBF is different from the traditional country-of-origin…"
+    },
+    {
+     "file": "phase_one_singletrace_justifications_anonymised.csv",
+     "column": "justification",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 136 characters, 92% distinct, 34% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_confidence_scores_anonymised.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: BbBX/Bbbx; GYlw/GylW; PkRz/PkrZ; ZXGQ/ZXgQ; Jad9/jad9; kX1X/kx1X; RJb/rjb; VAWE/vaWE"
+    },
+    {
+     "file": "phase_one_singletrace_ratings_anonymised.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PkRz/PkrZ; rjb/RJb; vaWE/VAWE; jad9/Jad9; GYlw/GylW; Bbbx/BbBX; kx1X/kX1X; ZXGQ/ZXgQ"
+    },
+    {
+     "file": "phase_one_singletrace_ratings_anonymised.csv",
+     "column": "user_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: username). Review before sharing."
+    },
+    {
+     "file": "phase_one_singletrace_reasons_anonymised.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: vaWE/VAWE; rjb/RJb; kx1X/kX1X; PkrZ/PkRz; Jad9/jad9; GylW/GYlw; BbBX/Bbbx"
+    },
+    {
+     "file": "phase_one_singletrace_reasons_anonymised.csv",
+     "column": "user_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: username). Review before sharing."
+    },
+    {
+     "file": "dataSIPS.xlsx",
+     "column": "User ID",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "dataACE_GJP.xlsx",
+     "column": "User ID",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "dataACE_IDEA.xlsx",
+     "column": "User ID",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "SIPS_ratings.csv",
+     "column": "user_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: username). Review before sharing."
+    },
+    {
+     "file": "SIPS_justifications.csv",
+     "column": "user_name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: username). Review before sharing."
+    },
+    {
+     "file": "SIPS_justifications.csv",
+     "column": "justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: N/A/n/a; Small effect size/small effect size; Same as before/same as before"
+    },
+    {
+     "file": "SIPS_justifications.csv",
+     "column": "justification",
+     "label": "Whitespace",
+     "detail": "13 values with leading/trailing whitespace: \"Lower: online questionnaire (Mehcanical Turk), effect size not reported Upper: big sample size, converging evidence from 4 different studies using different methodologies. \", \"The concept of sociometric status was new to me, but after briefly reading the…"
+    },
+    {
+     "file": "SIPS_justifications.csv",
+     "column": "justification",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 122 characters, 99% distinct, 42% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "replications_quiz.csv",
+     "column": "user_id",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "forecasts.csv",
+     "column": "ClaimUser",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb-692/RJb-692; PkrZ-946/PkRz-946; PkrZ-237/PkRz-237; Bbbx-114/BbBX-114; Bbbx-692/BbBX-692; Bbbx-1357/BbBX-1357; Bbbx-946/BbBX-946; Bbbx-1257/BbBX-1257; Bbbx-171/BbBX-171; Bbbx-184/BbBX-184; Bbbx-286/BbBX-286; Bbbx-66/BbBX-66; Bbbx-39/BbBX-39; GylW-692/GYlw-692; …"
+    },
+    {
+     "file": "forecasts.csv",
+     "column": "user_id",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "forecasts.csv",
+     "column": "claim_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb/RJb; PkrZ/PkRz; Bbbx/BbBX; GylW/GYlw; ZXgQ/ZXGQ; kx1X/kX1X; Jad9/jad9; vaWE/VAWE"
+    },
+    {
+     "file": "forecasts.csv",
+     "column": "comment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: claim is hard to understand/Claim is hard to understand; na/nA; no/No; how can you test this on new data?/How can you test this on new data?; sample size is not listed in key stats./Sample size is not listed in key stats.; sample size missing in summary/Sample siz…"
+    },
+    {
+     "file": "forecasts.csv",
+     "column": "comment",
+     "label": "Whitespace",
+     "detail": "111 values with leading/trailing whitespace: \"aligns w/ my priors \", \"The sample size is too small. While the experiment is interesting and well designed (though one might want to extend, e.g. have more than 3 people in the committee, varying the stakes), I believe the small sample size creates an …"
+    },
+    {
+     "file": "Claim and Journal Data.csv",
+     "column": "claim_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb/RJb; PkrZ/PkRz; GYlw/GylW; ZXgQ/ZXGQ; Bbbx/BbBX; jad9/Jad9; kx1X/kX1X; vaWE/VAWE"
+    },
+    {
+     "file": "psychometric.csv",
+     "column": "user_id",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "psychometric.csv",
+     "column": "hyp_test_2",
+     "label": "Test on hypothesis test q.2",
+     "detail": "Column name becomes \"hyp_test_2\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "psychometric.csv",
+     "column": "hyp_test_2",
+     "label": "Test on hypothesis test q.2",
+     "detail": "Column name becomes \"hyp_test_2\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "meta.csv",
+     "column": "user_id",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "demographics.csv",
+     "column": "fields_interest_text",
+     "label": "Fields of Interest - OTHER",
+     "detail": "Categories differing only by case: Biology/biology; ecology/Ecology; Machine Learning/Machine learning; Software engineering/software engineering/Software Engineering; Philosophy/philosophy; Data science/Data Science/data science; computer science/Computer Science/Computer science; Health/health; M…"
+    },
+    {
+     "file": "demographics.csv",
+     "column": "fields_interest_text",
+     "label": "Fields of Interest - OTHER",
+     "detail": "3 values with leading/trailing whitespace: \"Literature, history, art \", \"Communications and advocacy, \", \"Working on various problems, usually interdisciplinary to achieve a particular solution (like a product) \""
+    },
+    {
+     "file": "demographics.csv",
+     "column": "Journal_American Economic Journal: Applied Economics",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "demographics.csv",
+     "column": "Journal_Journal of Experimental Psychology: General",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "demographics.csv",
+     "column": "academic_affiliation",
+     "label": "Academic affiliation",
+     "detail": "Categories differing only by case: Stockholm University/Stockholm university; Uppsala University/Uppsala university; University of Cologne/university of cologne; Postdoc/PostDoc; PhD candidate/PhD Candidate; University of Groningen/University of groningen; Research Assistant/Research assistant; PhD…"
+    },
+    {
+     "file": "demographics.csv",
+     "column": "academic_affiliation",
+     "label": "Academic affiliation",
+     "detail": "1 value with leading/trailing whitespace: \"National Research University Higher School of Economics, Russian Federation \""
+    },
+    {
+     "file": "demographics.csv",
+     "column": "department",
+     "label": "Department",
+     "detail": "Categories differing only by case: Economics/economics; Psychology/psychology/PSYCHOLOGY; physics/Physics; Computer Science/Computer science/computer science; applied mathematics/Applied Mathematics; Political science/Political Science/political science; Marketing/marketing; neuroscience/Neuroscien…"
+    },
+    {
+     "file": "demographics.csv",
+     "column": "department",
+     "label": "Department",
+     "detail": "5 values with leading/trailing whitespace: \"Continuing Education, Psychology \", \"Psychology, statistics \", \"Master in Science, Technology and Health Communication - COC / Fiocruz \", \"Sociology, Management and Economics \", \"Children, Childhood and Youth studies \""
+    },
+    {
+     "file": "demographics.csv",
+     "column": "publications_stat_methods",
+     "label": "Publications on Statistics and methods",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"4-10\", \"11-20\", \"21-50\", \"51+\""
+    },
+    {
+     "file": "demographics.csv",
+     "column": "part_score_text",
+     "label": "SCORE project:  Other role please indicate:",
+     "detail": "Categories differing only by case: none/None; N/A/n/a"
+    },
+    {
+     "file": "demographics.csv",
+     "column": "part_score_text",
+     "label": "SCORE project:  Other role please indicate:",
+     "detail": "1 value with leading/trailing whitespace: \"Supporting TA1 by connecting team with economics journals, may eventually coordinate computaional reproductions of studies published in economics journals and provide guidance on how to conduct reproductions. \""
+    },
+    {
+     "file": "demographics.csv",
+     "column": "user_id",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: userid). Review before sharing."
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb/RJb"
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "claim_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb_single-trace/RJb_single-trace"
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_sample_size_units",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: participants/Participants; individuals/Individuals; respondents/Respondents; districts/Districts; countries/Countries; country/Country; institutions/Institutions"
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_analysis_type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: structural equation model/Structural Equation Model"
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_pattern_description",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 202 characters, 95% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_interpret_support_notes",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"The replication included 215 participants in the final analytic sample. Following Popper & Amit’s procedure, we first tested a measurement model using confirmatory factor \""
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/replication_outcomes_2025-05-08_plus_repliCATS_inclusion_columns.csv",
+     "column": "repli_interpret_support_notes",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 141 characters, 82% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/KeyW_CS_2020-10-19.csv",
+     "column": "paper_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: rjb/RJb; PkrZ/PkRz; ZXGQ/ZXgQ; vaWE/VAWE; GYlw/GylW; jad9/Jad9; Bbbx/BbBX; kx1X/kX1X"
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/KeyW_CS_2020-10-19.csv",
+     "column": "first_expert_date_m12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3000 values are missing."
+    },
+    {
+     "file": "SCORE_joint_TA2.zip/SCORE_joint_TA2/Resolution Data/KeyW_CS_2020-10-19.csv",
+     "column": "last_expert_date_m12",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3000 values are missing."
+    },
+    {
+     "file": "SCORE_Communication_Psychology_AUTHOR-CONTRIBUTIONS.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "29 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Exploring Type 1 and Type 2 errors.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (50% of columns are free text and 75% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "Exploring Type 1 and Type 2 errors.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "84 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Exploring Type 1 and Type 2 errors.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "8 merged ranges (J3:L3, J11:L11, A5:D5, A1:D3, A11:D11) break the rectangular grid."
+    },
+    {
+     "file": "Exploring Type 1 and Type 2 errors.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "7 fully empty rows inside the data range."
+    },
+    {
+     "file": "Exploring Type 1 and Type 2 errors.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "Codebook_V8_20191209.xlsx",
+     "column": null,
+     "label": "Codebook V8 FULL",
+     "detail": "36 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Codebook_V8_20191209.xlsx",
+     "column": null,
+     "label": "Codebook V8 FULL",
+     "detail": "21 columns are empty or have a blank header."
+    },
+    {
+     "file": "Codebook_V8_20191209.xlsx",
+     "column": null,
+     "label": "Codebook V8 Short Descriptions",
+     "detail": "12 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Codebook_V8_20191209.xlsx",
+     "column": null,
+     "label": "Codebook V8 Short Descriptions",
+     "detail": "21 columns are empty or have a blank header."
+    },
+    {
+     "file": "Codebook_V8_20191209.xlsx",
+     "column": null,
+     "label": "Codebook V8 MEMOS",
+     "detail": "12 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Codebook_V8_20191209.xlsx",
+     "column": null,
+     "label": "Codebook V8 MEMOS",
+     "detail": "21 columns are empty or have a blank header."
+    },
+    {
+     "file": "Codebook_V8_20191209.xlsx",
+     "column": null,
+     "label": "Codebook V8 Examples",
+     "detail": "18 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Codebook_V8_20191209.xlsx",
+     "column": null,
+     "label": "Codebook V8 Examples",
+     "detail": "21 columns are empty or have a blank header."
+    },
+    {
+     "file": "dataACE_GJP.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "IntakeCodebook20191004.xlsx",
+     "column": null,
+     "label": "varsCodebook",
+     "detail": "4 columns are empty or have a blank header."
+    }
+   ]
   }
  ]
 }

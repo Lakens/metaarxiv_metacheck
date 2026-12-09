@@ -48,6 +48,7 @@
   "tj9n5_v1",
   "uwqxa_v1",
   "vdzwg_v1",
+  "vgyed_v2",
   "vh2jz_v1",
   "wfbd9_v2",
   "whm6a_v1",
@@ -172,6 +173,41 @@
     {
      "sentence": "Prior to the study, we conducted a pilot to estimate the number of papers needed for a statistically sound comparison. In brief, we collected 10 papers with preregistered protocols, and two control groups based on papers published in the same journals or by the same authors. We scored them for reporting compliance the same way we did for phase 1 (see the section 'Scoring of reporting compliance' below). From these data, we ran a power calculation, yielding a minimum sample size of 6 papers per group. A full overview of the pilot, with raw data for each paper, is available in the document link…",
      "note": "Not found: the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "vgyed_v2",
+   "title": "Large-scale human predictions of the replicability of published social and behavioural science papers – a multi- study analysis",
+   "url": "https://osf.io/preprints/metaarxiv/vgyed_v2/",
+   "published": "2026-10-15T18:01:00.825731",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 6 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "The Center for Open Science coordinated replication studies for 164 papers across both phases of SCORE 30 . For the first set of 3000 claims, a total of 84 new data replications and 51 secondary data replications were completed. Full description of these results, including the statistical power of the replication attempts varied for both replication types, sampling plans, and target sample size determination can be found in ref 30. Where possible, six power analyses were conducted for each replication attempt to calculate the power to detect an effect 50%, 75%, or 100% of the size of the orig…",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05. However, there was considerable variation in the statistical power and type of replication attempts coordinated for SCORE 30 . Therefore, analysis of predictive performance was split by replication type, and for each replication type, a set of validation rules based on statistical power was developed. As noted above, where possible, the Center for Open Science coordinated the calcula…",
+     "note": "Not found: the sample size, the software."
+    },
+    {
+     "sentence": "To assess the predictive accuracy of replicability estimates, we assign binary outcomes to the replication attempts, with a replication attempt being considered successful if it identified a statistically significant effect in the same direction as the original study. This is the most commonly used measure, as noted in Tyner et al 30, who discuss additional measures for evaluating replication outcomes. It is out of scope for this paper to discuss alternative approaches. The predictive performance of each teams' group replicability estimates was evaluated at seven levels of power analysis stri…",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "For these analyses we determined prediction accuracy, measured as mean squared error, based on the high-powered replication outcomes (achieving ≥80% power to detect an effect 50% of the size of the original analysis with an alpha level of 0.05). This power analysis threshold was selected as it matched the definition of \"high-powered replication\" provided to participants during the elicitation process. These analyses model judgement-level accuracy rather than participantlevel accuracy as there is insufficient overlap between participants and replication outcomes to accurately assess participan…",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Forecasting studies showed that the replicability of social science research can be predicted, including by non-experts. The DARPA SCORE program tested if the predictive accuracy achieved in these earlier studies could be scaled. Two teams crowdsourced human assessments to forecast the replicability of 3000 social science papers. Replication Markets used incentivized surveys and prediction markets; the repliCATS project used a structured group deliberation protocol, and different mathematical aggregation approaches to generate replication predictions. Predictive accuracy was validated against…",
+     "note": "Not found: the power, the effect size, the software."
+    },
+    {
+     "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05 (see Methods). For the full set of 3000 claims, the arithmetic mean aggregated group prediction was 0.58 for Replication Markets and 0.57 for repliCATS, with a variance of 0.0188 and 0.0183 respectively, showing that participants from both teams forecasted that these claims were more likely to replicate.",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
     }
    ]
   }
