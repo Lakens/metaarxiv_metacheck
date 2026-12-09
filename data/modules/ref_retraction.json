@@ -34,6 +34,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "fqezp_v2",
   "gqdcb_v1",
   "ht2x6_v1",
   "hxq32_v1",
@@ -136,6 +137,53 @@
    "findings": [
     {
      "reference": "Norman C. Wang, \"Diversity, Inclusion, and Equity: Evolution of Race and Ethnicity Considerations for the Cardiology Workforce in the United States of America From 1969 to 2019,\" Journal of the American Heart Association 9 (2020): e015959, https://doi.org/10.1161/JAHA.120.015959 (retracted); see Wang, 2021 WL 6051568, at *2.",
+     "note": "In the RetractionWatch database: Retraction"
+    }
+   ]
+  },
+  {
+   "id": "fqezp_v2",
+   "title": "Examining the Prevalence and Persistence of Data Implicated in Article Retractions",
+   "url": "https://osf.io/preprints/metaarxiv/fqezp_v2/",
+   "published": "2026-10-06T22:06:43.470718",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 9 articles in the RetractionWatch database.",
+   "findings": [
+    {
+     "reference": "Worlds Apart? The Reception of Genetically Modified Foods in Europe and the U.S.15 Science American Association for the Advancement of Science 10.1126/science.285.5426.384 July 16 1999 June 9, 2000 Retraction",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "Nonmetropolitan sex-role ideologies: A longitudinal study16 Rural Sociology Wiley 10.1111/j.1549-0831.1999.tb00004.x March 1999 June 1, 2004 Retraction",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "School social bonds, school climate, and school misbehavior: A multilevel analysis17 Justice Quarterly Routledge, Taylor & Francis 10.1080/07418820300095621 September 2003 January 21, 2021 Retraction",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "Suicide after natural disasters18 The New England Journal of Medicine Massachusetts Medical Society 10.1056/NEJM199802053380607 February 5 1998 January 14, 1999 Retraction",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "Electronic cigarette use and myocardial infarction among adults in the US Population Assessment of Tobacco and Health19 Journal of the American Heart Association Wiley 10.1161/JAHA.119.012317 June 2019 February 16, 2020 Retraction",
+     "note": "In the RetractionWatch database: Correction;Retraction"
+    },
+    {
+     "reference": "The verdict is in: How did they decide? Using drivers' self-reported data to understand officers' decision making during traffic stop encounters20 Psychology, Crime & Law Routledge, Taylor & Francis 10.1080/1068316X.2019.1669599 2020 December 15, 2021 Retraction",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "Chronic adolescent marijuana use as a risk factor for physical and mental health problems in young adult men22 Psychology of Addictive Behaviors Educational Publishing Foundation, American Psychological Association 10.1037/adb0000103 2015 December 1, 2015 Correction",
+     "note": "In the RetractionWatch database: Correction"
+    },
+    {
+     "reference": "Tuning in, not turning out: Evaluating the impact of ethnic television on political participation23 American Journal of Political Science Wiley 10.1111/ajps.12427 October 2019 June 25, 2019 Expression of concern",
+     "note": "In the RetractionWatch database: Expression of concern"
+    },
+    {
+     "reference": "Implications of new hypertension guidelines in the United States21 Hypertension Lippincott, Williams, & Wilkins 10.1161/HYPERTENSIONAHA.111.175463 September 2011 August, 15 2012 Retraction",
      "note": "In the RetractionWatch database: Retraction"
     }
    ]

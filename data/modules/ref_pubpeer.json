@@ -34,6 +34,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "fqezp_v2",
   "gqdcb_v1",
   "ht2x6_v1",
   "hxq32_v1",
@@ -909,6 +910,32 @@
      "reference": "Smaldino, P. E. and McElreath, R. \"The natural selection of bad science\". Royal Society Open Science 3.9 (Sept. 2016), 160384. doi: 10.1098/rsos.160384.",
      "link": "https://pubpeer.com/publications/75CF8A1B2CE4E6B4BE2C97436CFD44",
      "note": "8 comments on PubPeer (by Spilogona novemmaculata, Digitivalva pappella, Anolis jacare, Lydia M. Maniatis, Jose D. Perezgonzalez, Celmisia mackaui, Exobasidium ferrugineae)"
+    }
+   ]
+  },
+  {
+   "id": "fqezp_v2",
+   "title": "Examining the Prevalence and Persistence of Data Implicated in Article Retractions",
+   "url": "https://osf.io/preprints/metaarxiv/fqezp_v2/",
+   "published": "2026-10-06T22:06:43.470718",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "School social bonds, school climate, and school misbehavior: A multilevel analysis17 Justice Quarterly Routledge, Taylor & Francis 10.1080/07418820300095621 September 2003 January 21, 2021 Retraction",
+     "link": "https://pubpeer.com/publications/5846DD1F203C6F188300438A474A82",
+     "note": "3 comments on PubPeer (by JUSTIN T. PICKETT, Moderator, Actinopolyspora biskrensis)"
+    },
+    {
+     "reference": "Electronic cigarette use and myocardial infarction among adults in the US Population Assessment of Tobacco and Health19 Journal of the American Heart Association Wiley 10.1161/JAHA.119.012317 June 2019 February 16, 2020 Retraction",
+     "link": "https://pubpeer.com/publications/F177153E02CA8B3E7B9E70BC8DB204",
+     "note": "9 comments on PubPeer (by Clive Bates, Actinopolyspora biskrensis, Brad Rodu, David B. Abrams, Xenophrys cheni)"
+    },
+    {
+     "reference": "(2019). https://doi.org/10.24318/cope.2019.1.4",
+     "link": "https://pubpeer.com/publications/F679079322AC3CF0CD3A2EDD82CD63",
+     "note": "6 comments on PubPeer (by Dorothy V.M. Bishop, Virginia Barbour, Colocasia esculenta, Guillaume Cabanac, Paralabrax clathratus)"
     }
    ]
   }
