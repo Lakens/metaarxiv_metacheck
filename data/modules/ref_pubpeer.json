@@ -21,6 +21,7 @@
   "6xuhr_v1",
   "7fh5y_v1",
   "7rgsw_v1",
+  "7rgsw_v2",
   "7vsbw_v1",
   "8cws4_v1",
   "8g7ja_v1",
@@ -97,6 +98,22 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "7rgsw_v2",
+   "title": "Whose responsibility is research culture change? Insights from research communities in UK universities",
+   "url": "https://osf.io/preprints/metaarxiv/7rgsw_v2/",
+   "published": "2026-12-10T23:13:39.981078",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Open Science Collaboration (2015). Estimating the reproducibility of psychological science. Science, 349(6251), aac4716. https://doi.org/10.1126/science.aac4716",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Heterorhabditis megidis, Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro)"
+    }
+   ]
+  },
   {
    "id": "np297_v1",
    "title": "FAIR Compliance: A Checklist for Research Publication Data Deposits",
