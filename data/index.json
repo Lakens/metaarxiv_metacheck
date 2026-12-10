@@ -2502,6 +2502,42 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "gfe8s_v1",
+   "base_id": "gfe8s",
+   "version": 1,
+   "title": "ClinSearchBridge: a recall-oriented, auditable clinical search translation framework for Ovid MEDLINE-to-PubMed conversion",
+   "authors": [
+    "zhuang danqi",
+    "Fang Qi",
+    "Xiaoyue Xi",
+    "Chris Robertson",
+    "Martin Halvey",
+    "Yue Wu"
+   ],
+   "published": "2026-09-30T21:01:45.080395",
+   "url": "https://osf.io/preprints/metaarxiv/gfe8s_v1/",
+   "checked": "2026-12-10T03:50:45+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

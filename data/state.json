@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
  "backfill_day": "2026-09-29",
- "backfill_sent": 68,
+ "backfill_sent": 69,
  "queue": [
-  {
-   "id": "gfe8s_v1",
-   "published": "2026-09-30T21:01:45.080395",
-   "source": "older"
-  },
   {
    "id": "7rgsw_v1",
    "published": "2026-09-30T20:58:46.974656",
@@ -37,7 +32,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-10T02:40:07+00:00",
+ "older_sent_at": "2026-12-10T03:50:42+00:00",
  "not_stored": {},
  "restarts": {}
 }
