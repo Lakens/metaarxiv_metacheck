@@ -1,8 +1,44 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
- "backfill_day": "2026-09-20",
+ "backfill_day": "2026-09-15",
  "backfill_sent": 74,
- "queue": [],
+ "queue": [
+  {
+   "id": "ehcvm_v2",
+   "published": "2026-09-16T18:16:19.897272",
+   "source": "older"
+  },
+  {
+   "id": "smxe5_v3",
+   "published": "2026-09-16T18:16:02.264341",
+   "source": "older"
+  },
+  {
+   "id": "cyu3m_v1",
+   "published": "2026-09-16T18:14:32.354007",
+   "source": "older"
+  },
+  {
+   "id": "praxg_v3",
+   "published": "2026-09-16T18:10:44.645503",
+   "source": "older"
+  },
+  {
+   "id": "5wrsm_v2",
+   "published": "2026-09-16T18:08:51.503246",
+   "source": "older"
+  },
+  {
+   "id": "ja7bs_v1",
+   "published": "2026-09-16T18:03:19.823171",
+   "source": "older"
+  },
+  {
+   "id": "xs64q_v1",
+   "published": "2026-09-16T17:59:53.232921",
+   "source": "older"
+  }
+ ],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
