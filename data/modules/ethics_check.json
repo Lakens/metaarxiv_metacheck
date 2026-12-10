@@ -33,6 +33,7 @@
   "aynh6_v2",
   "bfy2x_v1",
   "ctbzg_v1",
+  "ctbzg_v2",
   "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
@@ -91,6 +92,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "ctbzg_v2",
+   "title": "Improving causal inference in neighbourhood-health research by applying target trial emulation to relocation data",
+   "url": "https://osf.io/preprints/metaarxiv/ctbzg_v2/",
+   "published": "2026-12-10T22:42:39.587507",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
   {
    "id": "5qbxe_v1",
    "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",
