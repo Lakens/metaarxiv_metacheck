@@ -33,6 +33,7 @@
   "aynh6_v2",
   "bfy2x_v1",
   "ctbzg_v1",
+  "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
   "d8gcu_v5",
@@ -424,6 +425,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 57 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "cyu3m_v1",
+   "title": "Evaluation of Elicit, SciSpace and Nested Knowledge in replicating three systematic reviews",
+   "url": "https://osf.io/preprints/metaarxiv/cyu3m_v1/",
+   "published": "2026-09-16T18:14:32.354007",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 43 variable definitions from codebook/README files.\n-  20 of 3814 data columns (1%) are documented in a codebook; 3794 are not.\n-  A codebook was found and parsed (43 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 1% of columns matched). For example, the codebook documents `tsMYuTMHtJEJ`, `ftHo3L84JH0J`, `7VJ1tOhNgqkJ` while the data has `Row`, `Title`, `Author`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
    "findings": []
   }
  ]

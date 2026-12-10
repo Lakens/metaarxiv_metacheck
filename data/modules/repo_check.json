@@ -33,6 +33,7 @@
   "aynh6_v2",
   "bfy2x_v1",
   "ctbzg_v1",
+  "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
   "d8gcu_v5",
@@ -414,6 +415,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 2 files in 1 repository. The paper cites https://doi.org/10.5281/zenodo.22047674 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 0 README files and 1 repository without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "cyu3m_v1",
+   "title": "Evaluation of Elicit, SciSpace and Nested Knowledge in replicating three systematic reviews",
+   "url": "https://osf.io/preprints/metaarxiv/cyu3m_v1/",
+   "published": "2026-09-16T18:14:32.354007",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: osf.io/8nf6 (not a valid OSF link).\n-  We found 298 files in 4 repositories. The paper cites https://osf.io/cqa82, osf.io/8nf6 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We found 2 README files and 1 repository without READMEs.\n-  We found 1 archive file.\n-  We found 110 file naming problems to fix.",
    "findings": []
   }
  ]

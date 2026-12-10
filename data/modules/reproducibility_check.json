@@ -33,6 +33,7 @@
   "aynh6_v2",
   "bfy2x_v1",
   "ctbzg_v1",
+  "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
   "d8gcu_v5",
@@ -3458,6 +3459,128 @@
     }
    ],
    "scripts": 60
+  },
+  {
+   "id": "cyu3m_v1",
+   "title": "Evaluation of Elicit, SciSpace and Nested Knowledge in replicating three systematic reviews",
+   "url": "https://osf.io/preprints/metaarxiv/cyu3m_v1/",
+   "published": "2026-09-16T18:14:32.354007",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "checkNKSR1Search.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "clean_SR2_original_studies.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "sr1_elicit_search.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "sr1_nk_search.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "sr2_elicit_check_additional_inclusions.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "sr2_elicit_search.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "check_sr2_elicit_preprint.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "sr2_nk_search.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "sr3_elicit_additional_inclusions.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "sr3_elicit_search_v2.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "sr3_nk_search.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "meta_analysis.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in plot.new() : could not open file '/home/sandbox/forest_plot_locomotor.png'",
+     "missing_files": null
+    },
+    {
+     "file": "2026-08-27/Original SRs/SR2/clean_SR2_original_studies.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ASySD) : there is no package called ‘ASySD’",
+     "missing_files": null
+    },
+    {
+     "file": "LSR3_animal_analysis.Rmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in PRISMA_data(prisma_data) : object 'total_studies_ma_text' not found",
+     "missing_files": null
+    },
+    {
+     "file": "meta_analysis_data (1).py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/home/sandbox/meta_analysis_results.json'",
+     "missing_files": null
+    },
+    {
+     "file": "meta_analysis_python.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/home/sandbox/forest_plot_locomotor.png'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 24
   }
  ]
 }

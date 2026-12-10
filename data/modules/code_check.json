@@ -33,6 +33,7 @@
   "aynh6_v2",
   "bfy2x_v1",
   "ctbzg_v1",
+  "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
   "d8gcu_v5",
@@ -434,6 +435,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
+  },
+  {
+   "id": "cyu3m_v1",
+   "title": "Evaluation of Elicit, SciSpace and Nested Knowledge in replicating three systematic reviews",
+   "url": "https://osf.io/preprints/metaarxiv/cyu3m_v1/",
+   "published": "2026-09-16T18:14:32.354007",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 20 R, 5 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: osf.io/8nf6 (could not be listed: not a valid OSF link).\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {
