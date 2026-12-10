@@ -60,6 +60,7 @@
   "krdpw_v1",
   "my9es_v1",
   "njb39_v1",
+  "np297_v1",
   "nzyx4_v1",
   "pguh7_v1",
   "praxg_v3",
@@ -95,6 +96,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "np297_v1",
+   "title": "FAIR Compliance: A Checklist for Research Publication Data Deposits",
+   "url": "https://osf.io/preprints/metaarxiv/np297_v1/",
+   "published": "2026-12-10T23:08:06.358640",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 6 files in 2 repositories.\n-  We found 1 README file and 1 repository without READMEs.\n-  We found 1 registration-linked OSF project that is closed; its files were retrieved from the OSF registration instead.\n-  We found 3 file naming problems to fix.",
+   "findings": []
+  },
   {
    "id": "rk2up_v1",
    "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",
