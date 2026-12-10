@@ -47,6 +47,7 @@
   "fqezp_v2",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gvfk5_v5",
   "ht2x6_v1",
   "hxq32_v1",
   "ja7bs_v1",
@@ -87,6 +88,100 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gvfk5_v5",
+   "title": "Analyzing the Consistency of Retraction Indexing",
+   "url": "https://osf.io/preprints/metaarxiv/gvfk5_v5/",
+   "published": "2026-12-10T19:13:55.334472",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Step1_DataCollectionFromSources_and_UnionList.ipynb",
+     "outcome": "errored",
+     "reason": "syntax",
+     "message": "SyntaxError: name 'my_email' is assigned to before global declaration",
+     "missing_files": null
+    },
+    {
+     "file": "Step2_HandlingItemsWithoutDOI_ButWithPubMedID.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/core/data/unionlist/unionlist_2024-07-09.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "Step3_DataCollection_of_Indexedasretracted_and_Coveredin.ipynb",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": "unionlist_with_nodoi_2024-07-09.csv"
+    },
+    {
+     "file": "Step4_DataCollection_of_RetractionYear.ipynb",
+     "outcome": "errored",
+     "reason": "syntax",
+     "message": "SyntaxError: name 'my_email' is assigned to before global declaration",
+     "missing_files": null
+    },
+    {
+     "file": "Step5_JournalFieldClassification.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/core/data/journal/ext_list_August_2024.xlsx'",
+     "missing_files": null
+    },
+    {
+     "file": "DropCrossref.ipynb",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'unionlist_completed_old_2024-07-09.csv'",
+     "missing_files": "unionlist_completed_old_2024-07-09.csv"
+    },
+    {
+     "file": "Step6_ DataAnalysis.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'upsetplot'",
+     "missing_files": null
+    },
+    {
+     "file": "Step7_ OtherInPaperAnalysis.ipynb",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'upsetplot'",
+     "missing_files": "2023-09-03_journalcategory_knownretractionlist_updated.csv, nodoi_sti_pmids.txt"
+    },
+    {
+     "file": "a_pubmed_data_collection.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "requests.exceptions.ConnectionError: HTTPSConnectionPool(host='eutils.ncbi.nlm.nih.gov', port=443): Max retries exceeded with url: /entrez/eutils/esearch.fcgi?db=pubmed&term=%27Retracted+Publication%27%5BPT%5D&retmode=json&retmax=10000&mindate=1950&maxdate=1951&email=INSERT_EMAIL_HERE (Caused by Na…",
+     "missing_files": null
+    },
+    {
+     "file": "b_create_initial_unionlist.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '../data/2024-07-03_pubmed.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "c_filter_and_clean_unionlist.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '../data/2_2025-05-09_pubmed_unionlist.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "d_additional_analysis.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '../data/7_2025-05-09_pubmed_unionlist_retraction_notice_filtered.csv'",
+     "missing_files": "unionlist_completed_ria_2024-07-09.csv"
+    }
+   ],
+   "scripts": 12
+  },
   {
    "id": "5qbxe_v1",
    "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",

@@ -47,6 +47,7 @@
   "fqezp_v2",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gvfk5_v5",
   "ht2x6_v1",
   "hxq32_v1",
   "ja7bs_v1",
@@ -87,6 +88,37 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gvfk5_v5",
+   "title": "Analyzing the Consistency of Retraction Indexing",
+   "url": "https://osf.io/preprints/metaarxiv/gvfk5_v5/",
+   "published": "2026-12-10T19:13:55.334472",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 4 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Avenell, A., Bolland, M. J., Gamble, G. D., & Grey, A. (2022). A randomized trial alerting authors, with or without co-authors or editors, that research they cited in systematic reviews and guidelines has been retracted. Accountability in Research, 31(1), 14-37. https://doi.org/10.1080/08989621.2022.2082290",
+     "link": "https://pubpeer.com/publications/16FE217615B0BBB47C11745DCA7DA2",
+     "note": "4 comments on PubPeer (by Hedyotis minutopuberula, Alison Avenell)"
+    },
+    {
+     "reference": "Bakker, C. J., & Riegelman, A. (2018). Retracted publications in mental health literature: Discovery across bibliographic platforms. Journal of Librarianship and Scholarly Communication, 6(1), eP2199. https://doi.org/10.7710/2162-3309.2199",
+     "link": "https://pubpeer.com/publications/0CFB2D972EA76DE92131B4FB6C5270",
+     "note": "2 comments on PubPeer (by Astragalus sitiens, Caitlin Bakker)"
+    },
+    {
+     "reference": "COPE Council. (2025). Retraction guidelines [2025]. Committee on Publication Ethics. https://doi.org/https://doi.org/10.24318/cope.2019.1.4",
+     "link": "https://pubpeer.com/publications/F679079322AC3CF0CD3A2EDD82CD63",
+     "note": "6 comments on PubPeer (by Dorothy V.M. Bishop, Virginia Barbour, Colocasia esculenta, Guillaume Cabanac, Paralabrax clathratus)"
+    },
+    {
+     "reference": "Sebo, P., & Sebo, M. (2025b). RETRACTED ARTICLE: Assessing database accuracy for article retractions: A preliminary study comparing Retraction Watch Database, PubMed, and Web of Science. Accountability in Research, 33(1), 2465621. https://doi.org/10.1080/08989621.2025.2465621 (Retraction published 2026, Accountability in Research, 33(4), 2633865)",
+     "link": "https://pubpeer.com/publications/B9F0034BF35658EFA56CF197C5A82F",
+     "note": "1 comment on PubPeer (by Hoya camphorifolia)"
+    }
+   ]
+  },
   {
    "id": "5qbxe_v1",
    "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",

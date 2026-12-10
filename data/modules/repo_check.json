@@ -47,6 +47,7 @@
   "fqezp_v2",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gvfk5_v5",
   "ht2x6_v1",
   "hxq32_v1",
   "ja7bs_v1",
@@ -87,6 +88,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gvfk5_v5",
+   "title": "Analyzing the Consistency of Retraction Indexing",
+   "url": "https://osf.io/preprints/metaarxiv/gvfk5_v5/",
+   "published": "2026-12-10T19:13:55.334472",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 62 files in 5 repositories. The paper cites osf.io/U7BHK only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 4 README files and 1 repository without READMEs.\n-  We found 5 file naming problems to fix.",
+   "findings": []
+  },
   {
    "id": "5qbxe_v1",
    "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",

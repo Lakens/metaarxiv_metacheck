@@ -47,6 +47,7 @@
   "fqezp_v2",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gvfk5_v5",
   "ht2x6_v1",
   "hxq32_v1",
   "ja7bs_v1",
@@ -87,6 +88,25 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gvfk5_v5",
+   "title": "Analyzing the Consistency of Retraction Indexing",
+   "url": "https://osf.io/preprints/metaarxiv/gvfk5_v5/",
+   "published": "2026-12-10T19:13:55.334472",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 articles in the RetractionWatch database.",
+   "findings": [
+    {
+     "reference": "Sebo, P., & Sebo, M. (2025b). RETRACTED ARTICLE: Assessing database accuracy for article retractions: A preliminary study comparing Retraction Watch Database, PubMed, and Web of Science. Accountability in Research, 33(1), 2465621. https://doi.org/10.1080/08989621.2025.2465621 (Retraction published 2026, Accountability in Research, 33(4), 2633865)",
+     "note": "In the RetractionWatch database: Expression of concern;Retraction"
+    },
+    {
+     "reference": "J E Foweraker;S Jalili;V Athithan;D Grogono;M ... NEW APPROACH ES TO THE CULTURE OF MYCOBACT ERIUM... 2014 THORAX Retraction Watch; WoS_Core; PubMed; Medline 25897436 10.1136/thora xjnl-2014- 206260.301 G Bettini;M. A Mazzei;D Castria;E Kacerja;R.",
+     "note": "In the RetractionWatch database: Retraction"
+    }
+   ]
+  },
   {
    "id": "zfw8n_v1",
    "title": "Six years of unacknowledged citation of a retracted meta-analysis on physician burnout and patient safety: a cross-sectional citation-context study",
