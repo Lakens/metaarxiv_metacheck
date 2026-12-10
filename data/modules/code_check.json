@@ -4,6 +4,7 @@
  "looked_at": [
   "26zag_v2",
   "3gd2x_v1",
+  "3x2zw_v1",
   "468vt_v1",
   "4qmua_v4",
   "4vsny_v1",
@@ -384,6 +385,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 4 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "3x2zw_v1",
+   "title": "From ban to boundaries: how 100 high-impact journals regulate AI-generated images after the 2026 policy shift",
+   "url": "https://osf.io/preprints/metaarxiv/3x2zw_v1/",
+   "published": "2026-09-30T18:48:33.586964",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 7 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  4 code files (frame.py, publishers.py, fig_journals.py, extract.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

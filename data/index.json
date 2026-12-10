@@ -2569,6 +2569,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "3x2zw_v1",
+   "base_id": "3x2zw",
+   "version": 1,
+   "title": "From ban to boundaries: how 100 high-impact journals regulate AI-generated images after the 2026 policy shift",
+   "authors": [
+    "Shirley Yang"
+   ],
+   "published": "2026-09-30T18:48:33.586964",
+   "url": "https://osf.io/preprints/metaarxiv/3x2zw_v1/",
+   "checked": "2026-12-10T06:29:10+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

@@ -4,6 +4,7 @@
  "looked_at": [
   "26zag_v2",
   "3gd2x_v1",
+  "3x2zw_v1",
   "468vt_v1",
   "4qmua_v4",
   "4vsny_v1",
@@ -2998,6 +2999,37 @@
     }
    ],
    "scripts": 5
+  },
+  {
+   "id": "3x2zw_v1",
+   "title": "From ban to boundaries: how 100 high-impact journals regulate AI-generated images after the 2026 policy shift",
+   "url": "https://osf.io/preprints/metaarxiv/3x2zw_v1/",
+   "published": "2026-09-30T18:48:33.586964",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "frame.py",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "NameError: name 'd' is not defined. Did you mean: 'id'?",
+     "missing_files": null
+    },
+    {
+     "file": "publishers.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'P-elsevier.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "journals.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'P-elsevier.txt'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 7
   }
  ]
 }

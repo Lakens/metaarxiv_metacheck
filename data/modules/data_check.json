@@ -4,6 +4,7 @@
  "looked_at": [
   "26zag_v2",
   "3gd2x_v1",
+  "3x2zw_v1",
   "468vt_v1",
   "4qmua_v4",
   "4vsny_v1",
@@ -25727,6 +25728,29 @@
      "column": "Legislative Body",
      "label": "Empty column",
      "detail": "Column is empty: all 78 values are missing."
+    }
+   ]
+  },
+  {
+   "id": "3x2zw_v1",
+   "title": "From ban to boundaries: how 100 high-impact journals regulate AI-generated images after the 2026 policy shift",
+   "url": "https://osf.io/preprints/metaarxiv/3x2zw_v1/",
+   "published": "2026-09-30T18:48:33.586964",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 19 files: 7 data, 10 code, 2 documentation.\n-  We found 5 tabular data files and extracted 49 columns from 4 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (wayback_captures.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: wayback_captures.csv. We ran automated data-quality checks on 49 columns; 2 columns have at least one potential issue (1 column whose values look like personal information; 1 column with leading/trailing whitespace).",
+   "findings": [
+    {
+     "file": "journal_sources.csv",
+     "column": "journal_specific_ai_image_text",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (4 values, 10%). Review before sharing."
+    },
+    {
+     "file": "journal_sources.csv",
+     "column": "notes",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"Elsevier Guide for Authors (sciencedirect.com). Contains: generic AI-images accountability bullet (\"\"Ensuring accuracy and originality of any AI generated images\"\"), primary-research-images AI prohibition in figure/image section, \"\"Generative AI and figur…"
     }
    ]
   }
