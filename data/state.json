@@ -2,22 +2,16 @@
  "newest": "2026-12-08T19:33:56.868644",
  "backfill_day": "2026-09-30",
  "backfill_sent": 67,
- "queue": [
-  {
-   "id": "d7sqr_v3",
-   "published": null,
-   "source": "redo"
-  }
- ],
- "tries": {
-  "d7sqr_v3": 1
- },
+ "queue": [],
+ "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
   "4qk3v_v1": "file type .doc",
   "4qmua_v3": "not the newest version"
  },
- "failed": {},
+ "failed": {
+  "d7sqr_v3": "The job took longer than 70 minutes and was stopped. Its last step was: Data Check (step 15 of 16): PE_QJE_final.dta 3619/3624."
+ },
  "rerun_failed": {},
  "again": {
   "ruw7p_v4": {
