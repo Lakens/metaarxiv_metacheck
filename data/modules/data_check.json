@@ -22,6 +22,7 @@
   "7rgsw_v1",
   "7vsbw_v1",
   "8cws4_v1",
+  "8g7ja_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -40663,6 +40664,16 @@
      "detail": "1 column is empty or has a blank header."
     }
    ]
+  },
+  {
+   "id": "8g7ja_v1",
+   "title": "Toward Reproducible Research with LLMs: Guidance for Documentation, Reporting, and Transparency",
+   "url": "https://osf.io/preprints/metaarxiv/8g7ja_v1/",
+   "published": "2026-09-21T22:39:12.528855",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
   }
  ]
 }

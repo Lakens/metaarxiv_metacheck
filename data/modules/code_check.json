@@ -22,6 +22,7 @@
   "7rgsw_v1",
   "7vsbw_v1",
   "8cws4_v1",
+  "8g7ja_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -417,6 +418,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 106 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files were not checked; the report names them and says why.\n-  7 code files (create_compact_results_table.R, test_combined.R, create_compact_results_table.R, test_combined.R, testthat.R, test_higher_level_functions.R, test_tokenization.R) had no comments.\n-  setwd() calls were found.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (renv.lock, sessionInfo).",
+   "findings": []
+  },
+  {
+   "id": "8g7ja_v1",
+   "title": "Toward Reproducible Research with LLMs: Guidance for Documentation, Reporting, and Transparency",
+   "url": "https://osf.io/preprints/metaarxiv/8g7ja_v1/",
+   "published": "2026-09-21T22:39:12.528855",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
   }
  ]

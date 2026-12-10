@@ -22,6 +22,7 @@
   "7rgsw_v1",
   "7vsbw_v1",
   "8cws4_v1",
+  "8g7ja_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -1140,6 +1141,27 @@
      "reference": "Ioannidis, John P. A. 2005. \"Why Most Published Research Findings Are False.\" PLOS Medicine 2 (8): e124. https://doi.org/10.1371/journal.pmed.0020124.",
      "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
      "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
+    }
+   ]
+  },
+  {
+   "id": "8g7ja_v1",
+   "title": "Toward Reproducible Research with LLMs: Guidance for Documentation, Reporting, and Transparency",
+   "url": "https://osf.io/preprints/metaarxiv/8g7ja_v1/",
+   "published": "2026-09-21T22:39:12.528855",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Chen, L., Zaharia, M., & Zou, J. (2023). How is ChatGPT's behavior changing over time? (arXiv:2307.09009). arXiv. https://doi.org/10.48550/arXiv.2307.09009",
+     "link": "https://pubpeer.com/publications/9A450D5A141ED979A0961D7DB0691D",
+     "note": "1 comment on PubPeer (by Micropsectra kamisecunda)"
+    },
+    {
+     "reference": "Lu, C., Lu, C., Lange, R. T., Yamada, Y., Hu, S., Foerster, J., Ha, D., & Clune, J. (2026). Towards end-to-end automation of AI research. Nature, 651(8107), 914-919. https://doi.org/10.1038/s41586-026-10265-5",
+     "link": "https://pubpeer.com/publications/9A99D1F0CD7B0CED1A426283E94054",
+     "note": "2 comments on PubPeer (by Gobiobotia meridionalis, Dasispermum capense)"
     }
    ]
   }

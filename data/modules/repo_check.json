@@ -22,6 +22,7 @@
   "7rgsw_v1",
   "7vsbw_v1",
   "8cws4_v1",
+  "8g7ja_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -387,6 +388,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1372 files in 4 repositories. The paper cites https://doi.org/10.5281/zenodo.19184004, https://doi.org/10.5281/zenodo.15555546 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  The paper links to or names a repository registered at re3data.org (RCSB Protein Data Bank), which we list but cannot read.\n-  We found 65 README files and 1 repository without READMEs.\n-  We could not classify 2 files.\n-  We found 90 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "8g7ja_v1",
+   "title": "Toward Reproducible Research with LLMs: Guidance for Documentation, Reporting, and Transparency",
+   "url": "https://osf.io/preprints/metaarxiv/8g7ja_v1/",
+   "published": "2026-09-21T22:39:12.528855",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f (invalid or inaccessible GitHub repository).\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]
