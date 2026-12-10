@@ -48,6 +48,7 @@
   "gqdcb_v1",
   "ht2x6_v1",
   "hxq32_v1",
+  "ja7bs_v1",
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
@@ -272,6 +273,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "ja7bs_v1",
+   "title": "Automatic Prompt Optimization for Policy Documents Classification",
+   "url": "https://osf.io/preprints/metaarxiv/ja7bs_v1/",
+   "published": "2026-09-16T18:03:19.823171",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

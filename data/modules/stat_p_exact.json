@@ -48,6 +48,7 @@
   "gqdcb_v1",
   "ht2x6_v1",
   "hxq32_v1",
+  "ja7bs_v1",
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
@@ -437,6 +438,32 @@
     {
      "sentence": "All effects within a 95%CI have p>0.05.",
      "mark": "p>0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "ja7bs_v1",
+   "title": "Automatic Prompt Optimization for Policy Documents Classification",
+   "url": "https://osf.io/preprints/metaarxiv/ja7bs_v1/",
+   "published": "2026-09-16T18:03:19.823171",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 imprecise *p* values out of 13 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "However, the overlapping intervals, combined with pairwise comparisons yielding small differences in correlation coefficients, suggest that no single metric is significantly better than the others (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, the overlapping intervals, combined with pairwise comparisons yielding small differences in correlation coefficients, suggest that no single metric is significantly better than the others (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, the overlapping intervals, combined with pairwise comparisons yielding small differences in correlation coefficients, suggest that no single metric is significantly better than the others (p > 0.05).",
+     "mark": "p > 0.05",
      "note": "imprecise"
     }
    ]
