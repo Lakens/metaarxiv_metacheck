@@ -1,8 +1,24 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
- "backfill_day": "2026-09-30",
- "backfill_sent": 67,
- "queue": [],
+ "backfill_day": "2026-09-29",
+ "backfill_sent": 68,
+ "queue": [
+  {
+   "id": "gfe8s_v1",
+   "published": "2026-09-30T21:01:45.080395",
+   "source": "older"
+  },
+  {
+   "id": "7rgsw_v1",
+   "published": "2026-09-30T20:58:46.974656",
+   "source": "older"
+  },
+  {
+   "id": "3x2zw_v1",
+   "published": "2026-09-30T18:48:33.586964",
+   "source": "older"
+  }
+ ],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
@@ -21,7 +37,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-10T01:21:52+00:00",
+ "older_sent_at": "2026-12-10T02:40:07+00:00",
  "not_stored": {},
  "restarts": {}
 }

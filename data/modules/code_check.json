@@ -54,6 +54,7 @@
   "s9fy5_v2",
   "syfkn_v1",
   "szuh5_v1",
+  "t2p56_v5",
   "t3nmr_v1",
   "t8cm5_v1",
   "tj9n5_v1",
@@ -371,6 +372,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  All your code files had comments.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "t2p56_v5",
+   "title": "Applicants as reviewers: A mixed methods evaluation of the risks, benefits, and potential of distributed peer review for grant funding allocations",
+   "url": "https://osf.io/preprints/metaarxiv/t2p56_v5/",
+   "published": "2026-09-30T21:37:20.357485",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 4 R, 1 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

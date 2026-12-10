@@ -54,6 +54,7 @@
   "s9fy5_v2",
   "syfkn_v1",
   "szuh5_v1",
+  "t2p56_v5",
   "t3nmr_v1",
   "t8cm5_v1",
   "tj9n5_v1",
@@ -361,6 +362,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 9 files in 1 repository. The paper cites https://doi.org/10.5281/zenodo.20405512 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 1 archive file.\n-  We could not classify 4 files.",
+   "findings": []
+  },
+  {
+   "id": "t2p56_v5",
+   "title": "Applicants as reviewers: A mixed methods evaluation of the risks, benefits, and potential of distributed peer review for grant funding allocations",
+   "url": "https://osf.io/preprints/metaarxiv/t2p56_v5/",
+   "published": "2026-09-30T21:37:20.357485",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 48 files in 2 repositories.\n-  The paper links to 4 file-sharing services (Google Drive), which are not repositories; share data and code in a stable repository such as Zenodo.\n-  We found 0 README files and 2 repositories without READMEs.\n-  We found 38 file naming problems to fix.",
    "findings": []
   }
  ]

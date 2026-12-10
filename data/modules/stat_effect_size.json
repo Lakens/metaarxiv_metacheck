@@ -54,6 +54,7 @@
   "s9fy5_v2",
   "syfkn_v1",
   "szuh5_v1",
+  "t2p56_v5",
   "t3nmr_v1",
   "t8cm5_v1",
   "tj9n5_v1",
@@ -264,6 +265,22 @@
     {
      "sentence": "Remarkably, the study concluded that listening to \"When I'm Sixty-Four\" by the Beatles makes people younger (adjusted mean age = 20.1 years) as compared to when they listen to \"Kalimba\"foot_0 (adjusted mean age = 21.5 years), F(1, 17) = 4.92, p = .040 (Simmons, Nelson & Simonsohn, 2011 : 1360).",
      "mark": "F(1, 17) = 4.92",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "t2p56_v5",
+   "title": "Applicants as reviewers: A mixed methods evaluation of the risks, benefits, and potential of distributed peer review for grant funding allocations",
+   "url": "https://osf.io/preprints/metaarxiv/t2p56_v5/",
+   "published": "2026-09-30T21:37:20.357485",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "In fact, outside of discipline reviewers awarded slightly higher scores (F(1, 1385) = 6.48, p = .011), suggesting homogeneity of the applicant pool is not a prerequisite for DPR, at least in interdisciplinary schemes.",
+     "mark": "F(1, 1385) = 6.48",
      "note": "No effect size reported with this test."
     }
    ]

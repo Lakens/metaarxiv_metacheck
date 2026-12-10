@@ -2463,6 +2463,45 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "t2p56_v5",
+   "base_id": "t2p56",
+   "version": 5,
+   "title": "Applicants as reviewers: A mixed methods evaluation of the risks, benefits, and potential of distributed peer review for grant funding allocations",
+   "authors": [
+    "Anna Butters",
+    "Melanie Benson Marshall",
+    "Stephen Pinfield",
+    "Tom Stafford",
+    "Alexander Bondarenko",
+    "Barbara Neubauer",
+    "Robert Nuske",
+    "Pierre Schwidlinski",
+    "Hanna Denecke"
+   ],
+   "published": "2026-09-30T21:37:20.357485",
+   "url": "https://osf.io/preprints/metaarxiv/t2p56_v5/",
+   "checked": "2026-12-10T02:40:26+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "green",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "yellow",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "green",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

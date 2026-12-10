@@ -54,6 +54,7 @@
   "s9fy5_v2",
   "syfkn_v1",
   "szuh5_v1",
+  "t2p56_v5",
   "t3nmr_v1",
   "t8cm5_v1",
   "tj9n5_v1",
@@ -2950,6 +2951,51 @@
     }
    ],
    "scripts": 41
+  },
+  {
+   "id": "t2p56_v5",
+   "title": "Applicants as reviewers: A mixed methods evaluation of the risks, benefits, and potential of distributed peer review for grant funding allocations",
+   "url": "https://osf.io/preprints/metaarxiv/t2p56_v5/",
+   "published": "2026-09-30T21:37:20.357485",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "DPR_working_paper_analysisV2.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'internal_selection.csv' does not exist in current working directory: '/sandbox'.",
+     "missing_files": "internal_selection.csv, panel_quick_assessments.csv, panel_meeting.csv, review_data.csv, review_disciplines.rdata, reviewer_characteristics.csv, feedback.xlsx, expectations.xlsx"
+    },
+    {
+     "file": "DPR_WP_2425.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘disciplines_proposals.xlsx’",
+     "missing_files": "disciplines_proposals.xlsx, disciplines_applicants.xlsx, reviewer_characteristics.csv, expectations.csv, review_data.csv, ratings_selections.csv, review_pre-panel.csv, discussed_panel.csv, feedback.csv, dpr_2024.csv, panel_shortlisted24.csv, feedback_2024.xlsx"
+    },
+    {
+     "file": "classification_24_25.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ggradar) : there is no package called ‘ggradar’",
+     "missing_files": "dpr_funded2024.csv, dpr_classified_2024.csv, dpr_processed2025.csv, dpr_classified.csv"
+    },
+    {
+     "file": "DPR_data_prep2025.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘disciplines_proposals_2025.xlsx’",
+     "missing_files": "disciplines_proposals_2025.xlsx, disciplines_applicants_2025.xlsx, reviewer_characteristics_2025.csv, expectations_2025.csv, review_data_2025.csv, ratings_selections_2025.csv, review_panel_2025.csv, discussed_panel_2025.csv, feedback_2025.csv"
+    },
+    {
+     "file": "snsf_classifiers.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'langdetect'",
+     "missing_files": "review_data.csv"
+    }
+   ],
+   "scripts": 5
   }
  ]
 }
