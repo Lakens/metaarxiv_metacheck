@@ -55,6 +55,7 @@
   "gvfk5_v5",
   "ht2x6_v1",
   "hxq32_v1",
+  "j64ct_v1",
   "j9dv7_v1",
   "ja7bs_v1",
   "jhxqv_v1",
@@ -488,6 +489,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 43 variable definitions from codebook/README files.\n-  20 of 3814 data columns (1%) are documented in a codebook; 3794 are not.\n-  A codebook was found and parsed (43 variable definitions), but its variable names do not match the data columns, so the documentation could not be linked automatically (only 1% of columns matched). For example, the codebook documents `tsMYuTMHtJEJ`, `ftHo3L84JH0J`, `7VJ1tOhNgqkJ` while the data has `Row`, `Title`, `Author`. This often means the data holds computed scores or subscales while the codebook lists the underlying items. To make the codebook usable automatically, document variables under the exact names used in the data file (one row per data column), with a label and, for rating items, the response scale.",
+   "findings": []
+  },
+  {
+   "id": "j64ct_v1",
+   "title": "Registered Revisions Meta Trial Pilot Report",
+   "url": "https://osf.io/preprints/metaarxiv/j64ct_v1/",
+   "published": "2026-09-08T20:00:40.591852",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 176 extracted data columns.",
    "findings": []
   }
  ]

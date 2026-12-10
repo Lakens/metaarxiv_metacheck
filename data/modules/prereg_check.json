@@ -55,6 +55,7 @@
   "gvfk5_v5",
   "ht2x6_v1",
   "hxq32_v1",
+  "j64ct_v1",
   "j9dv7_v1",
   "ja7bs_v1",
   "jhxqv_v1",
@@ -248,6 +249,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 1 preregistration.",
+   "findings": []
+  },
+  {
+   "id": "j64ct_v1",
+   "title": "Registered Revisions Meta Trial Pilot Report",
+   "url": "https://osf.io/preprints/metaarxiv/j64ct_v1/",
+   "published": "2026-09-08T20:00:40.591852",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 2 preregistrations.",
    "findings": []
   }
  ]

@@ -55,6 +55,7 @@
   "gvfk5_v5",
   "ht2x6_v1",
   "hxq32_v1",
+  "j64ct_v1",
   "j9dv7_v1",
   "ja7bs_v1",
   "jhxqv_v1",
@@ -478,6 +479,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: osf.io/8nf6 (not a valid OSF link).\n-  We found 298 files in 4 repositories. The paper cites https://osf.io/cqa82, osf.io/8nf6 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We found 2 README files and 1 repository without READMEs.\n-  We found 1 archive file.\n-  We found 110 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "j64ct_v1",
+   "title": "Registered Revisions Meta Trial Pilot Report",
+   "url": "https://osf.io/preprints/metaarxiv/j64ct_v1/",
+   "published": "2026-09-08T20:00:40.591852",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 71 files in 1 repository.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 68 file naming problems to fix.\n-  We left out 14 files that do not belong in a repository: operating system (14). Remove them from the repository.",
    "findings": []
   }
  ]

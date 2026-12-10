@@ -55,6 +55,7 @@
   "gvfk5_v5",
   "ht2x6_v1",
   "hxq32_v1",
+  "j64ct_v1",
   "j9dv7_v1",
   "ja7bs_v1",
   "jhxqv_v1",
@@ -53745,6 +53746,953 @@
      "column": null,
      "label": "Indir",
      "detail": "1 merged range (J5:J6) breaks the rectangular grid."
+    }
+   ]
+  },
+  {
+   "id": "j64ct_v1",
+   "title": "Registered Revisions Meta Trial Pilot Report",
+   "url": "https://osf.io/preprints/metaarxiv/j64ct_v1/",
+   "published": "2026-09-08T20:00:40.591852",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 71 files: 7 data, 20 code, 42 documentation, 2 materials.\n-  We found 7 tabular data files and extracted 326 columns from 7 of them.\n-  We grouped the files into 1 study group (pilot1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 326 columns; 153 columns have at least one potential issue (132 columns with no observed values (entirely empty); 15 columns whose name contains file-illegal characters or is excessively long; 3 columns with inconsistent category casing; 3 columns whose name suggests personal information; 2 columns with numeric values stored as text; 1 column whose values look like personal information). We detected demographic columns for Age, Gender, Race.",
+   "findings": [
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.author.response.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.reviewer.report.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.author.response.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.reviewer.report.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.author.response.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.reviewer.report.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.author.response.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.reviewer.report.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.author.response.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.reviewer.report.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.author.response.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "date.revision.reviewer.report.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2025-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2027-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2027-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2028-02-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2028-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2028-08-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2028-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2029-02-15",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2029-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData",
+     "column": "survey.satisfied.2029-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.author.response.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.reviewer.report.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.author.response.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.reviewer.report.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.author.response.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.reviewer.report.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.author.response.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.reviewer.report.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.author.response.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.reviewer.report.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.author.response.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "date.revision.reviewer.report.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2025-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2027-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2027-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2028-02-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2028-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2028-08-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2028-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2029-02-15",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2029-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #1",
+     "column": "survey.satisfied.2029-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.author.response.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.reviewer.report.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.author.response.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.reviewer.report.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.author.response.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.reviewer.report.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.author.response.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.reviewer.report.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.author.response.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.reviewer.report.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.author.response.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "date.revision.reviewer.report.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2025-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2027-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2027-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2028-02-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2028-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2028-08-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2028-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2029-02-15",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2029-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #2",
+     "column": "survey.satisfied.2029-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.author.response.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.reviewer.report.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.author.response.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.reviewer.report.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.author.response.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.reviewer.report.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.author.response.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.reviewer.report.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.author.response.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.reviewer.report.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.author.response.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "date.revision.reviewer.report.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2025-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2027-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2027-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2028-02-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2028-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2028-08-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2028-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2029-02-15",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2029-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "overview: example simulated data.RData #3",
+     "column": "survey.satisfied.2029-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2025-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2027-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2027-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2028-02-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2028-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2028-08-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2028-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2029-02-15",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2029-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2029-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.5",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.6",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.7",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.author.response.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "date.revision.reviewer.report.10",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2025-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2027-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2027-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2028-02-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2028-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2028-08-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2028-11-16",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2029-02-15",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2029-05-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "Protocols and organizational documents.zip/Protocols and organizational documents/Preregistration/example simulated data.RData",
+     "column": "survey.satisfied.2029-08-17",
+     "label": "Empty column",
+     "detail": "Column is empty: all 144 values are missing."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Email Address",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: not@real.com/NOT@real.com"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Email Address",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (138 values, 100%). Review before sharing."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Email Address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email, address). Review before sharing."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Have you read the statements above and agree to participate in the trial?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 73 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: professor/Professor; Dr./dr.; PhD Student/PhD student"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "First name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: firstname). Review before sharing."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Last name",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: lastname). Review before sharing."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Which of the following response options describe your gender identity? Select all that apply.",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 93 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Do you identify as transgender?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "What is your age in years as of today?",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \"NA\", \"forty-five\""
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "What is your age in years as of today?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "There is substantial variation in how people think about race and ethnicity around the world. Do any of these response options describe your racial or ethnic identity? If so, select all that apply. If not, please provide your racial or ethnic identity in “Other.” If you do not have a racial or ethnic identity, select “Non-identifying.\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\", \"\"\"); a length of 337 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Year of highest degree",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 8 values cannot be parsed: \"NA\", \"PhD\", \"Fellow Program in Management\", \"Masters of Arts in Psychology\", \"2017 (habilitation)\", \"PhD in communication\", \"M.A.\", \"I'm not sure what this question is asking--I graduated college in 2021?\""
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Primary position or title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PhD student/PhD Student"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Approximately how many DOI-traceable scholarly publications (e.g. peer-reviewed journal publications, pre-prints, etc) have you authored or co-authored?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 152 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Approximately how many preprints have you authored or co-authored?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "How strongly do you agree or disagree with the following statement:\n\"The existing publication system works well for most researchers.\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"\"\"); 1 control character (tab/newline); a length of 134 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short name…"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "How much trust do you have in the publication system as it is today?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Prior to participating in this survey, how familiar had you been with the concept of preregistration?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 101 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Have you preregistered research before?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "What is your opinion of preregistration?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Prior to participating in this survey, how familiar had you been with the concept of Registered Reports?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 104 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "What is your opinion of Registered Reports?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "all participants and events data.RData",
+     "column": "Have you ever submitted a stage 1 Registered Report manuscript for publication at a journal before?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 99 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
     }
    ]
   }
