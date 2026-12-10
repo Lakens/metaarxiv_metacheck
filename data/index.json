@@ -160,6 +160,37 @@
    }
   },
   {
+   "id": "djrtv_v1",
+   "base_id": "djrtv",
+   "version": 1,
+   "title": "PubEvi: an open, automatically updated index of retracted papers and the reviews and guidelines that cite them",
+   "authors": [
+    "Amos Grünebaum"
+   ],
+   "published": "2026-12-10T22:48:30.442582",
+   "url": "https://osf.io/preprints/metaarxiv/djrtv_v1/",
+   "checked": "2026-12-10T23:19:35+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "na",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "ctbzg_v2",
    "base_id": "ctbzg",
    "version": 2,

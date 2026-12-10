@@ -40,6 +40,7 @@
   "d5hsu_v1",
   "d8gcu_v5",
   "deg87_v1",
+  "djrtv_v1",
   "dntmq_v1",
   "dv69t_v1",
   "ehcvm_v2",
@@ -106,6 +107,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 47 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  25 code files (oai_fallback.py, fetch_annotations.py, fetch.py, summarize.py, versions.py, replacements.py, cohort.py, summarize.py, digitize_panel.py, analyze.py, case_bibliography.py, check_citations.py, check_extents.py, check_followup.py, check_legacy_window.py, check_text_window.py, common.py, fetch_evidence.py, freeze_sample.py, gene_date_screen.py, sheet_screen.py, search_literature.py, trace_articles.py, verify.py, data.py) had no comments.\n-  Libraries/imports were loaded in multiple places in cohort.py, summarize.py, check_top_cases.py, check_citations.py, check_followup.py, freeze_sample.py, measure.py, gene_date_screen.py, sheet_screen.py.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "djrtv_v1",
+   "title": "PubEvi: an open, automatically updated index of retracted papers and the reviews and guidelines that cite them",
+   "url": "https://osf.io/preprints/metaarxiv/djrtv_v1/",
+   "published": "2026-12-10T22:48:30.442582",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 16 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  4 code files (make_jabbr.py, sanity.py, make_jabbr.py, sanity.py) had no comments.\n-  Libraries/imports were loaded in multiple places in orcid.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {

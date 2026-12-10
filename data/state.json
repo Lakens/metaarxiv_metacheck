@@ -4,11 +4,6 @@
  "backfill_sent": 84,
  "queue": [
   {
-   "id": "djrtv_v1",
-   "published": "2026-12-10T22:48:30.442582",
-   "source": "new"
-  },
-  {
    "id": "b78x2_v1",
    "published": "2026-12-10T22:46:37.232934",
    "source": "new"

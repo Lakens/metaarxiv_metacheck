@@ -40,6 +40,7 @@
   "d5hsu_v1",
   "d8gcu_v5",
   "deg87_v1",
+  "djrtv_v1",
   "dntmq_v1",
   "dv69t_v1",
   "ehcvm_v2",
@@ -127,6 +128,27 @@
      "reference": "Wilkinson, M. D., Dumontier, M., Aalbersberg, Ij. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., Silva Santos, L. B. da, Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., . . . Mons, B. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3 (1), 160018. https://doi.org/10.1038/sdata.2016.18",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "djrtv_v1",
+   "title": "PubEvi: an open, automatically updated index of retracted papers and the reviews and guidelines that cite them",
+   "url": "https://osf.io/preprints/metaarxiv/djrtv_v1/",
+   "published": "2026-12-10T22:48:30.442582",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Avenell A, Stewart F, Grey A, Gamble G, Bolland M. An investigation into the impact and implications of published papers from retracted research: systematic search of affected literature. BMJ Open. 2019;9(10):e031909. doi:10.1136/bmjopen-2019-031909",
+     "link": "https://pubpeer.com/publications/FA7235C0591D5DACC96525BFDEEE0C",
+     "note": "1 comment on PubPeer (by Isothrix sinnamariensis)"
+    },
+    {
+     "reference": "Fang FC, Steen RG, Casadevall A. Misconduct accounts for the majority of retracted scientific publications. Proc Natl Acad Sci U S A. 2012;109(42):17028-33. doi:10.1073/pnas.1212247109",
+     "link": "https://pubpeer.com/publications/3AD23BB7F25F1C1F4C632EE71A1D5E",
+     "note": "1 comment on PubPeer (by Antithamnion erucacladellum)"
     }
    ]
   },
