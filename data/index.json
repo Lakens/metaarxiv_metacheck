@@ -2807,6 +2807,55 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "5wrsm_v2",
+   "base_id": "5wrsm",
+   "version": 2,
+   "title": "Guidance for defining outcomes in clinical trials",
+   "authors": [
+    "Xiangji Ying",
+    "Tianjing Li",
+    "Joanne McKenzie",
+    "Matthew James Page",
+    "Kiran Ninan",
+    "Jean-Pierre Oberste",
+    "Colby J. Vorland",
+    "Andrew W. Brown",
+    "Riaz Qureshi",
+    "Nicholas J DeVito",
+    "Ian Saldanha",
+    "Martin Offringa",
+    "Nancy J. Butcher",
+    "Sirui Zhang",
+    "Phi-Yen Nguyen",
+    "Joe Menke",
+    "Veronica Ka Wai Lai",
+    "Halil Kilicoglu",
+    "Evan Mayo-Wilson"
+   ],
+   "published": "2026-09-16T18:08:51.503246",
+   "url": "https://osf.io/preprints/metaarxiv/5wrsm_v2/",
+   "checked": "2026-12-10T15:58:53+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
