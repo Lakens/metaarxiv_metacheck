@@ -2764,6 +2764,49 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "praxg_v3",
+   "base_id": "praxg",
+   "version": 3,
+   "title": "Credit, recognition, and reward for non-traditional research artefacts in the Life Sciences",
+   "authors": [
+    "Gavin Farrell",
+    "Eva Alloza",
+    "Adel Bouhraoua",
+    "Salvador Capella-Gutierrez",
+    "Carole Goble",
+    "Henning Hermjakob",
+    "Maria Makaronidou",
+    "Andrew Smith",
+    "Shoaib Sufi",
+    "Thanasis Vergoulis",
+    "Mehdi Zoubiri",
+    "Federica Quaglia",
+    "Silvio C.E. Tosatto"
+   ],
+   "published": "2026-09-16T18:10:44.645503",
+   "url": "https://osf.io/preprints/metaarxiv/praxg_v3/",
+   "checked": "2026-12-10T14:55:14+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "na",
+    "reproducibility_check": "green",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

@@ -53,6 +53,7 @@
   "njb39_v1",
   "nzyx4_v1",
   "pguh7_v1",
+  "praxg_v3",
   "ps6vq_v1",
   "qf9ze_v1",
   "ruw7p_v4",
@@ -430,6 +431,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
+  },
+  {
+   "id": "praxg_v3",
+   "title": "Credit, recognition, and reward for non-traditional research artefacts in the Life Sciences",
+   "url": "https://osf.io/preprints/metaarxiv/praxg_v3/",
+   "published": "2026-09-16T18:10:44.645503",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

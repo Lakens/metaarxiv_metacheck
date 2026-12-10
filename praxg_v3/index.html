@@ -1,0 +1,2181 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Credit, recognition, and reward for
+non-traditional research outputs in the life sciences</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Credit, recognition, and reward for non-traditional research artefacts in the Life Sciences">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/metaarxiv_metacheck/praxg_v3/">
+<meta property="og:image" content="https://lakens.github.io/metaarxiv_metacheck/praxg_v3/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Credit, recognition, and reward for non-traditional research artefacts in the Life Sciences">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Credit, recognition, and reward for non-traditional research outputs in
+the life sciences
+</p>
+<p class="meta">
+2026-12-10 · Metacheck 0.5.2.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>2</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by
+hand</span></span><a class="count fine" href="#fine"><b>2</b><span>fine</span></a><a class="count na" href="#na"><b>11</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(2)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Ethics Approval Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>For 1 of 1 paper we could not tell whether it reports data about
+people or animals, and found no ethics statement.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>We could not tell whether this paper reports data about people or
+animals: the signs we look for were missing or pointed both ways. If it
+does, it needs an ethics statement, and we found none.</p>
+<p>We based this on: a named study, survey or cohort.</p>
+</div>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Code Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 0 R, 2 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</li>
+<li>All your code files had comments.</li>
+<li>All libraries/imports were loaded in one block.</li>
+<li>No list of Python package versions (requirements.txt or similar) was
+found. Consider adding one to improve computational
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Below, we describe some best coding practices and give the results of
+automatic evaluation of these practices in the code files below. This
+check may miss things or produce false positives if your scripts are
+less typical.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File Name</th><th>% Comments</th><th class="dt-right">Missing Files</th><th class="dt-right">Absolute Paths</th><th class="dt-right">Code Between Libraries</th></tr></thead><tbody><tr><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/scripts/validate_yaml.py" target="_blank">validate_yaml.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/scripts/validate_yaml.py</td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr></tbody></table></div>
+<h4 id="code-comments">Code Comments</h4>
+<p>Best programming practice is to add comments to code, to explain what
+the code does (to yourself in the future, or peers who want to re-use
+your code). All your code files had comments.</p>
+<h4 id="missing-files">Missing Files</h4>
+<p>All files loaded in the code were present in the repository.</p>
+<h4 id="absolute-paths">Absolute Paths</h4>
+<p>Best programming practice is to use relative file paths (e.g.,
+‘./files’) instead of absolute file paths (e.g.,
+‘C://Lakens/project_dir/files’) as these folder names do not exist on
+other computers. No absolute file paths were found in any of the code
+files.</p>
+<h4 id="working-directory-setwd">Working Directory (setwd)</h4>
+<p>Best programming practice is to avoid <code>setwd()</code> in
+analysis code: it hardcodes an assumption about the working directory
+(often an absolute path on the author’s own machine), so the code breaks
+when run anywhere else. Keep the working directory as the caller sets it
+and use relative paths. No <code>setwd()</code> calls were found in any
+of the code files.</p>
+<h4 id="package-installation-install.packages">Package Installation
+(install.packages)</h4>
+<p>Best programming practice is to avoid <code>install.packages()</code>
+in analysis code: it installs software on whoever runs the script
+without asking, which is at minimum disruptive (an unexpected install,
+network access, a package version the author never tested against) and
+at worst a security risk if it points at an untrusted repository.
+Document required packages instead (a README, or a list of them: an
+<code>renv.lock</code>/<code>DESCRIPTION</code> for R, a
+<code>requirements.txt</code> for Python). No
+<code>install.packages()</code> calls were found in any of the code
+files.</p>
+<h4 id="libraries-imports">Libraries / Imports</h4>
+<p>Best programming practice is to load all required libraries/imports
+in one block near the top of the code. In all code files,
+libraries/imports were loaded in one block.</p>
+<h4 id="packages-dependencies">Packages / Dependencies</h4>
+<p>The code files load 4 distinct packages/libraries: pathlib, re, sys,
+yaml. These are the names found in the source (no version information is
+available from static analysis).</p>
+<h4 id="reproducible-environment">Reproducible Environment</h4>
+<p>No list of the Python packages the code needs (a
+<code>requirements.txt</code>, <code>environment.yml</code>,
+<code>Pipfile.lock</code>, <code>poetry.lock</code>,
+<code>uv.lock</code> or <code>pyproject.toml</code>) was found anywhere
+in the repository. Without one, the package versions used for the
+analysis are not recoverable, and they may drift between when this
+analysis was run and any later reproduction attempt. Consider depositing
+a <code>requirements.txt</code> that lists each package with its version
+(for example the output of <code>pip freeze</code>).</p>
+<h4 id="parsable-code">Parsable code</h4>
+<p>All R-type code files (.R, .Rmd, .qmd) could be read in. There were
+no parsing issues.</p>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 2 references with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="fine">Fine <span class="n">(2)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-10">Repository Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We found 152 files in 2 repositories.</li>
+<li>We found 4 README files and 0 repositories without READMEs.</li>
+<li>We could not classify 18 files.</li>
+<li>We found 3 files with a naming suggestion.</li>
+<li>We left out 1 symbolic link: a link is stored as a small text file
+holding the path of the file it points to, so the checks would read that
+path as the file’s content.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We assessed 1 Python code file for reproducibility and ran it.</li>
+<li>1 Python file skipped as byte-identical duplicate of another file
+already in the run.</li>
+<li>1 of 1 Python script ran without error when executed.</li>
+<li>1 installable Python dependency detected.</li>
+</ul>
+<p>See the section <a href="#section-reproducibility_check">Reproducibility Check</a> below
+for the details.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(11)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-12">Data Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We classified 152 files: 8 data, 41 code, 29 documentation, 54
+materials, 20 unknown.</li>
+<li>We found 0 tabular data files and extracted 0 columns from 0 of
+them.</li>
+<li>We grouped the files into 2 study groups (ex1, ex2), plus 4
+collection-level files (README/ro-crate metadata). We found no readable
+tabular data files to validate.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="section-reproducibility_check">Reproducibility Check</h2>
+<p>We ran the paper’s 1 Python script in the order they depend on each
+other, each in an isolated container, for at most 5 minutes per script.
+1 identical copy of these scripts, which other links in the paper lead
+to, was not run again.</p>
+<p><strong>1 of 1 script ran to the end</strong>.</p>
+<table>
+<thead>
+<tr class="header">
+<th>Script</th>
+<th>Result</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>validate_yaml.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="comparison-with-the-paper">Comparison with the paper</h3>
+<p>We found no statistical tests in the paper to compare with the output
+of the code.</p>
+<details>
+<summary>
+All details of the Reproducibility Check
+</summary>
+<div id="python-code" class="fold">
+<h3>Python code</h3>
+<p>This module also assesses whether the paper’s Python code could be
+run on its data, and — because <code>execute = TRUE</code> —
+<strong>actually ran it</strong>. We examined 1 Python code file.</p>
+<h4 id="run-order">Run order</h4>
+<p>The scripts were ordered by their data dependencies (a script writing
+a file another reads runs first) and numeric filename prefixes. Python
+has no <code>source()</code>-equivalent import-based ordering signal (an
+<code>import</code> loads a module, not the paper’s own analysis flow),
+so that basis never applies here.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th class="dt-right">Order</th><th>File</th><th>Runs after</th><th>Basis</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>validate_yaml.py</td><td>—</td><td>none</td></tr></tbody></table></div>
+<h4 id="file-paths">File paths</h4>
+<p>Every data path in the code works in the repository as deposited. The
+code reads files that are only inside
+<code>BioComputingUP/nto-registry-v2.6.0.zip</code>, and no script
+unpacks it. We unpacked it in its folder before the run. So that others
+can run the code as deposited, start the code with a line that unpacks
+it (such as
+<code>zipfile.ZipFile(&quot;nto-registry-v2.6.0.zip&quot;).extractall()</code> in
+Python), or upload the files unpacked.</p>
+<h4 id="execution">Execution</h4>
+<p><strong>The Python code was run.</strong> Each script ran in an
+isolated Docker container against a throwaway copy of the repository, in
+the run order above, with a 300-second per-script timeout. Of 1 script:
+1 ran without error, 0 errored, 0 timed out, 0 could not run because one
+of its own dependencies is unavailable, 0 did not parse, and 0 are
+written for Python 2 and not run. Running against current package
+versions: a break can reflect version drift, which argues for pinning
+versions (e.g. in a <code>requirements.txt</code>).</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>validate_yaml.py</td><td>ran_ok</td><td></td><td class="dt-right">0.6</td></tr></tbody></table></div>
+<p><em>Expand a row below to see the output each script
+produced.</em></p>
+<details>
+<summary>
+Output — validate_yaml.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">validate_yaml.py: OK</pre>
+</details>
+<p>Dependencies were installed into a throwaway library before running
+(<code>pip install</code>): 1 succeeded, 0 failed. PyYAML was
+installed.</p>
+<h4 id="duplicate-files-across-repo-mirrors">Duplicate files across repo
+mirrors</h4>
+<p>1 file is byte-identical to another file already in the run (the
+paper links more than one repository/component that mirrors the same
+materials). It was only run once, from its first occurrence, to avoid
+wasted duplicate execution: <code>validate_yaml.py</code> at
+<code>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/scripts/validate_yaml.py</code>
+(same as <code>validate_yaml.py</code> at
+<code>https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/scripts/validate_yaml.py</code>).</p>
+</div>
+</details>
+<h2 id="files">Files in the repository</h2>
+<p>Where the files sit within each repository. Each file is followed by
+how it was classified, which study it belongs to; junk files, hidden
+files and empty folders are marked.</p>
+<p><strong>Repository: <a href="https://github.com/BioComputingUP/nto-registry" class="uri">https://github.com/BioComputingUP/nto-registry</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>├── .claude/
+│   └── skills/
+│       ├── add-nto-entry/
+│       │   └── SKILL.md                            📖 documentation ex1
+│       ├── cut-release/
+│       │   └── SKILL.md                            📖 documentation ex1
+│       └── semver-maintenance/
+│           └── SKILL.md                            📖 documentation ex1
+├── .github/
+│   ├── ISSUE_TEMPLATE/
+│   │   ├── config.yml                              💻 code          ex1
+│   │   ├── general_suggestion.yml                  💻 code          ex1
+│   │   ├── submit_infrastructure.yml               💻 code          ex1
+│   │   ├── submit_nto.yml                          💻 code          ex1
+│   │   └── submit_reform.yml                       💻 code          ex1
+│   ├── workflows/
+│   │   ├── deploy-site.yml                         💻 code          ex1
+│   │   └── validate.yml                            💻 code          ex1
+│   └── PULL_REQUEST_TEMPLATE.md                    📖 documentation ex1
+├── data/
+│   ├── CONTRIBUTORS.yml                            💻 code          ex1
+│   ├── infrastructure_catalogue.yml                💻 code          ex1
+│   ├── nto_catalogue.yml                           💻 code          ex1
+│   └── reform_initiatives.yml                      💻 code          ex1
+├── scripts/
+│   └── validate_yaml.py                            💻 code          ex1
+├── site/
+│   ├── public/
+│   │   ├── img/
+│   │   │   ├── authors/
+│   │   │   │   ├── adel-bouhraoua.jpg              📁 materials     ex1
+│   │   │   │   ├── andrew-smith.jpg                📁 materials     ex1
+│   │   │   │   ├── carole-goble.jpg                📁 materials     ex1
+│   │   │   │   ├── eva-alloza.jpg                  📁 materials     ex1
+│   │   │   │   ├── federica-quaglia.jpg            📁 materials     ex1
+│   │   │   │   ├── gavin.jpeg                      📁 materials     ex1
+│   │   │   │   ├── henning-hermjakob.jpg           📁 materials     ex1
+│   │   │   │   ├── maria-makaronidou.jpg           📁 materials     ex1
+│   │   │   │   ├── mehdi-zoubiri.jpg               📁 materials     ex1
+│   │   │   │   ├── salvador-capella-gutierrez.jpg  📁 materials     ex1
+│   │   │   │   ├── shoaib-sufi.jpg                 📁 materials     ex1
+│   │   │   │   ├── silvio-tosatto.jpg              📁 materials     ex1
+│   │   │   │   └── thanasis-vergoulis.jpg          📁 materials     ex1
+│   │   │   ├── brand/
+│   │   │   │   └── nto-registry-mark.png           📁 materials     ex1
+│   │   │   └── logos/
+│   │   │       ├── apicuron.png                    📁 materials     ex1
+│   │   │       ├── bio-tools.png                   📁 materials     ex1
+│   │   │       ├── bip.png                         📁 materials     ex1
+│   │   │       ├── credit.png                      📁 materials     ex1
+│   │   │       ├── dmponline.png                   📁 materials     ex1
+│   │   │       ├── elixir-edd.png                  📁 materials     ex1
+│   │   │       ├── elixir-tess.png                 📁 materials     ex1
+│   │   │       ├── fairsharing.png                 📁 materials     ex1
+│   │   │       ├── openaire-graph.png              📁 materials     ex1
+│   │   │       ├── openebench.png                  📁 materials     ex1
+│   │   │       ├── prereview.svg                   📁 materials     ex1
+│   │   │       ├── rsec.svg                        📁 materials     ex1
+│   │   │       ├── software-heritage.png           📁 materials     ex1
+│   │   │       ├── workflowhub.png                 📁 materials     ex1
+│   │   │       ├── zenodo-wordmark-white.svg       📁 materials     ex1
+│   │   │       ├── zenodo-wordmark.svg             📁 materials     ex1
+│   │   │       └── zenodo.svg                      📁 materials     ex1
+│   │   └── CNAME                                   ❓ unknown       ex1
+│   ├── scripts/
+│   │   └── build-data.mjs                          💻 code          ex1
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── InfraCard.astro                     ❓ unknown       ex1
+│   │   │   └── RegistryExplorer.tsx                💻 code          ex1
+│   │   ├── layouts/
+│   │   │   └── BaseLayout.astro                    ❓ unknown       ex1
+│   │   ├── lib/
+│   │   │   ├── icons.ts                            💻 code          ex1
+│   │   │   ├── links.ts                            💻 code          ex1
+│   │   │   └── types.ts                            💻 code          ex1
+│   │   ├── pages/
+│   │   │   ├── about.astro                         ❓ unknown       ex1
+│   │   │   ├── get-started.astro                   ❓ unknown       ex1
+│   │   │   ├── index.astro                         ❓ unknown       ex1
+│   │   │   ├── infrastructure.astro                ❓ unknown       ex1
+│   │   │   ├── reforms.astro                       ❓ unknown       ex1
+│   │   │   └── registry.astro                      ❓ unknown       ex1
+│   │   └── styles/
+│   │       └── tokens.css                          📖 documentation ex1
+│   ├── .dockerignore                               ❓ unknown       ex1
+│   ├── .gitignore                                  📁 materials     ex1
+│   ├── AGENTS.md                                   📖 documentation ex1
+│   ├── astro.config.mjs                            💻 code          ex1
+│   ├── docker-compose.yml                          💻 code          ex1
+│   ├── Dockerfile                                  💻 code          ex1
+│   ├── package-lock.json                           📊 data          ex1
+│   ├── package.json                                📊 data          ex1
+│   ├── README.md                                   📄 readme
+│   └── tsconfig.json                               📊 data          ex1
+├── .gitignore                                      📁 materials     ex1
+├── .zenodo.json                                    📊 data          ex1
+├── AGENTS.md                                       📖 documentation ex1
+├── ARTEFACT_TAXONOMY.md                            📖 documentation ex1
+├── CHANGELOG.md                                    📖 documentation ex1
+├── CITATION.cff                                    📖 documentation ex1
+├── CODE_OF_CONDUCT.md                              💻 code          ex1
+├── CONTRIBUTING.md                                 📖 documentation ex1
+├── LICENSE.md                                      📖 documentation
+└── README.md                                       📄 readme</code></pre>
+</div>
+<p><strong>Repository: <a href="https://doi.org/10.5281/zenodo.22306726" class="uri">https://doi.org/10.5281/zenodo.22306726</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── BioComputingUP/
+    └── nto-registry-v2.6.0.zip/
+        └── BioComputingUP-nto-registry-a9666de/
+            ├── .claude/
+            │   └── skills/
+            │       ├── add-nto-entry/
+            │       │   └── SKILL.md                   📖 documentation ex2
+            │       ├── cut-release/
+            │       │   └── SKILL.md                   📖 documentation ex2
+            │       └── semver-maintenance/
+            │           └── SKILL.md                   📖 documentation ex2
+            ├── .github/
+            │   ├── ISSUE_TEMPLATE/
+            │   │   ├── config.yml                     💻 code          ex2
+            │   │   ├── general_suggestion.yml         💻 code          ex2
+            │   │   ├── submit_infrastructure.yml      💻 code          ex2
+            │   │   ├── submit_nto.yml                 💻 code          ex2
+            │   │   └── submit_reform.yml              💻 code          ex2
+            │   ├── workflows/
+            │   │   ├── deploy-site.yml                💻 code          ex2
+            │   │   └── validate.yml                   💻 code          ex2
+            │   └── PULL_REQUEST_TEMPLATE.md           📖 documentation ex2
+            ├── data/
+            │   ├── CONTRIBUTORS.yml                   💻 code          ex2
+            │   ├── infrastructure_catalogue.yml       💻 code          ex2
+            │   ├── nto_catalogue.yml                  💻 code          ex2
+            │   └── reform_initiatives.yml             💻 code          ex2
+            ├── scripts/
+            │   └── validate_yaml.py                   💻 code          ex2
+            ├── site/
+            │   ├── public/
+            │   │   ├── img/
+            │   │   │   ├── authors/
+            │   │   │   │   ├── gavin.jpeg             📁 materials     ex2
+            │   │   │   │   └── silvio-tosatto.jpg     📁 materials     ex2
+            │   │   │   ├── brand/
+            │   │   │   │   └── nto-registry-mark.png  📁 materials     ex2
+            │   │   │   └── logos/
+            │   │   │       ├── apicuron.png           📁 materials     ex2
+            │   │   │       ├── bio-tools.png          📁 materials     ex2
+            │   │   │       ├── bip.png                📁 materials     ex2
+            │   │   │       ├── credit.png             📁 materials     ex2
+            │   │   │       ├── dmponline.png          📁 materials     ex2
+            │   │   │       ├── elixir-edd.png         📁 materials     ex2
+            │   │   │       ├── elixir-tess.png        📁 materials     ex2
+            │   │   │       ├── fairsharing.png        📁 materials     ex2
+            │   │   │       ├── metaarxiv.png          📁 materials     ex2
+            │   │   │       ├── openaire-graph.png     📁 materials     ex2
+            │   │   │       ├── openebench.png         📁 materials     ex2
+            │   │   │       ├── prereview.svg          📁 materials     ex2
+            │   │   │       ├── rsec.svg               📁 materials     ex2
+            │   │   │       ├── software-heritage.png  📁 materials     ex2
+            │   │   │       ├── workflowhub.png        📁 materials     ex2
+            │   │   │       └── zenodo.svg             📁 materials     ex2
+            │   │   └── CNAME                          ❓ unknown       ex2
+            │   ├── scripts/
+            │   │   └── build-data.mjs                 💻 code          ex2
+            │   ├── src/
+            │   │   ├── components/
+            │   │   │   ├── InfraCard.astro            ❓ unknown       ex2
+            │   │   │   └── RegistryExplorer.tsx       💻 code          ex2
+            │   │   ├── layouts/
+            │   │   │   └── BaseLayout.astro           ❓ unknown       ex2
+            │   │   ├── lib/
+            │   │   │   ├── icons.ts                   💻 code          ex2
+            │   │   │   └── types.ts                   💻 code          ex2
+            │   │   ├── pages/
+            │   │   │   ├── about.astro                ❓ unknown       ex2
+            │   │   │   ├── get-started.astro          ❓ unknown       ex2
+            │   │   │   ├── index.astro                ❓ unknown       ex2
+            │   │   │   ├── infrastructure.astro       ❓ unknown       ex2
+            │   │   │   ├── reforms.astro              ❓ unknown       ex2
+            │   │   │   └── registry.astro             ❓ unknown       ex2
+            │   │   └── styles/
+            │   │       └── tokens.css                 📖 documentation ex2
+            │   ├── .dockerignore                      ❓ unknown       ex2
+            │   ├── .gitignore                         📁 materials     ex2
+            │   ├── AGENTS.md                          📖 documentation ex2
+            │   ├── astro.config.mjs                   💻 code          ex2
+            │   ├── CLAUDE.md                          📖 documentation ex2
+            │   ├── docker-compose.yml                 💻 code          ex2
+            │   ├── Dockerfile                         💻 code          ex2
+            │   ├── package-lock.json                  📊 data          ex2
+            │   ├── package.json                       📊 data          ex2
+            │   ├── README.md                          📄 readme
+            │   └── tsconfig.json                      📊 data          ex2
+            ├── .gitignore                             📁 materials     ex2
+            ├── .zenodo.json                           📊 data          ex2
+            ├── AGENTS.md                              📖 documentation ex2
+            ├── ARTEFACT_TAXONOMY.md                   📖 documentation ex2
+            ├── CHANGELOG.md                           📖 documentation ex2
+            ├── CITATION.cff                           📖 documentation ex2
+            ├── CODE_OF_CONDUCT.md                     💻 code          ex2
+            ├── CONTRIBUTING.md                        📖 documentation ex2
+            ├── LICENSE.md                             📖 documentation
+            └── README.md                              📄 readme</code></pre>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-10">
+<summary>
+Repository Check
+</summary>
+<div class="fold">
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://github.com/BioComputingUP/nto-registry" target="_blank">github.com/BioComputingUP/nto-registry</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>the deposit names this paper (its DOI, its title, or a link to it)</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.22306726" target="_blank">doi.org/10.5281/zenodo.22306726</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.6245666" target="_blank">doi.org/10.5281/zenodo.6245666</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication: a preprint, an article or a manuscript, not a deposit</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.14978473" target="_blank">doi.org/10.5281/zenodo.14978473</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.14672475" target="_blank">doi.org/10.5281/zenodo.14672475</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.14017750" target="_blank">doi.org/10.5281/zenodo.14017750</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.18402099" target="_blank">doi.org/10.5281/zenodo.18402099</a></td><td>reference list</td><td>others&#39; data</td><td>a reference by others</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.15791065" target="_blank">doi.org/10.5281/zenodo.15791065</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.17076987" target="_blank">doi.org/10.5281/zenodo.17076987</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.15297694" target="_blank">doi.org/10.5281/zenodo.15297694</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://github.com/BioComputingUP/nto-registry" target="_blank">github.com/BioComputingUP/nto-registry</a></td><td>github</td><td class="dt-right">82</td><td class="dt-right">4</td><td class="dt-right">21</td><td class="dt-right">2</td><td class="dt-right">0</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.22306726" target="_blank">doi.org/10.5281/zenodo.22306726</a></td><td>zenodo</td><td class="dt-right">70</td><td class="dt-right">4</td><td class="dt-right">20</td><td class="dt-right">2</td><td class="dt-right">0</td></tr></tbody></table></div>
+<h4 id="files-1">Files</h4>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.claude/skills/add-nto-entry/SKILL.md" target="_blank">SKILL.md</a></td><td>13.7 kB</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.claude/skills/cut-release/SKILL.md" target="_blank">SKILL.md</a></td><td>11.3 kB</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.claude/skills/semver-maintenance/SKILL.md" target="_blank">SKILL.md</a></td><td>5 kB</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.github/ISSUE_TEMPLATE/config.yml" target="_blank">config.yml</a></td><td>407 B</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.github/ISSUE_TEMPLATE/general_suggestion.yml" target="_blank">general_suggestion.yml</a></td><td>1.3 kB</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.github/ISSUE_TEMPLATE/submit_infrastructure.yml" target="_blank">submit_infrastructure.yml</a></td><td>4.3 kB</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.github/ISSUE_TEMPLATE/submit_nto.yml" target="_blank">submit_nto.yml</a></td><td>3.9 kB</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.github/ISSUE_TEMPLATE/submit_reform.yml" target="_blank">submit_reform.yml</a></td><td>2.8 kB</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.github/PULL_REQUEST_TEMPLATE.md" target="_blank">PULL_REQUEST_TEMPLATE.md</a></td><td>675 B</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.github/workflows/deploy-site.yml" target="_blank">deploy-site.yml</a></td><td>1.1 kB</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.github/workflows/validate.yml" target="_blank">validate.yml</a></td><td>527 B</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.gitignore" target="_blank">.gitignore</a></td><td>64 B</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/.zenodo.json" target="_blank">.zenodo.json</a></td><td>5.2 kB</td><td>data</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/AGENTS.md" target="_blank">AGENTS.md</a></td><td>12.3 kB</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/ARTEFACT_TAXONOMY.md" target="_blank">ARTEFACT_TAXONOMY.md</a></td><td>10.5 kB</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/CHANGELOG.md" target="_blank">CHANGELOG.md</a></td><td>18.6 kB</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/CITATION.cff" target="_blank">CITATION.cff</a></td><td>2.8 kB</td><td>reference</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/CODE_OF_CONDUCT.md" target="_blank">CODE_OF_CONDUCT.md</a></td><td>8.9 kB</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/CONTRIBUTING.md" target="_blank">CONTRIBUTING.md</a></td><td>7.2 kB</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/LICENSE.md" target="_blank">LICENSE.md</a></td><td>642 B</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/README.md" target="_blank">README.md</a></td><td>9.2 kB</td><td>readme</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/data/CONTRIBUTORS.yml" target="_blank">CONTRIBUTORS.yml</a></td><td>3.4 kB</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/data/infrastructure_catalogue.yml" target="_blank">infrastructure_catalogue.yml</a></td><td>12.3 kB</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/data/nto_catalogue.yml" target="_blank">nto_catalogue.yml</a></td><td>28.3 kB</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/data/reform_initiatives.yml" target="_blank">reform_initiatives.yml</a></td><td>5.5 kB</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/scripts/validate_yaml.py" target="_blank">validate_yaml.py</a></td><td>11.2 kB</td><td>code</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/.dockerignore" target="_blank">.dockerignore</a></td><td>44 B</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/.gitignore" target="_blank">.gitignore</a></td><td>357 B</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/AGENTS.md" target="_blank">AGENTS.md</a></td><td>1.2 kB</td><td>text</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/Dockerfile" target="_blank">Dockerfile</a></td><td>350 B</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/README.md" target="_blank">README.md</a></td><td>2.3 kB</td><td>readme</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/astro.config.mjs" target="_blank">astro.config.mjs</a></td><td>265 B</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/docker-compose.yml" target="_blank">docker-compose.yml</a></td><td>568 B</td><td>config</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/package-lock.json" target="_blank">package-lock.json</a></td><td>172.1 kB</td><td>data</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/package.json" target="_blank">package.json</a></td><td>652 B</td><td>data</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/CNAME" target="_blank">CNAME</a></td><td>17 B</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/adel-bouhraoua.jpg" target="_blank">adel-bouhraoua.jpg</a></td><td>10.9 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/andrew-smith.jpg" target="_blank">andrew-smith.jpg</a></td><td>8.2 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/carole-goble.jpg" target="_blank">carole-goble.jpg</a></td><td>13.3 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/eva-alloza.jpg" target="_blank">eva-alloza.jpg</a></td><td>20.6 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/federica-quaglia.jpg" target="_blank">federica-quaglia.jpg</a></td><td>25.7 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/gavin.jpeg" target="_blank">gavin.jpeg</a></td><td>41.2 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/henning-hermjakob.jpg" target="_blank">henning-hermjakob.jpg</a></td><td>6.1 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/maria-makaronidou.jpg" target="_blank">maria-makaronidou.jpg</a></td><td>37.8 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/mehdi-zoubiri.jpg" target="_blank">mehdi-zoubiri.jpg</a></td><td>51.9 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/salvador-capella-gutierrez.jpg" target="_blank">salvador-capella-gutierrez.jpg</a></td><td>10.2 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/shoaib-sufi.jpg" target="_blank">shoaib-sufi.jpg</a></td><td>34.3 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/silvio-tosatto.jpg" target="_blank">silvio-tosatto.jpg</a></td><td>28.2 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/authors/thanasis-vergoulis.jpg" target="_blank">thanasis-vergoulis.jpg</a></td><td>23.5 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/brand/nto-registry-mark.png" target="_blank">nto-registry-mark.png</a></td><td>34.4 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/apicuron.png" target="_blank">apicuron.png</a></td><td>3 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/bio-tools.png" target="_blank">bio-tools.png</a></td><td>704 B</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/bip.png" target="_blank">bip.png</a></td><td>1.6 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/credit.png" target="_blank">credit.png</a></td><td>16.6 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/dmponline.png" target="_blank">dmponline.png</a></td><td>18.6 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/elixir-edd.png" target="_blank">elixir-edd.png</a></td><td>15.5 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/elixir-tess.png" target="_blank">elixir-tess.png</a></td><td>16.2 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/fairsharing.png" target="_blank">fairsharing.png</a></td><td>5.1 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/openaire-graph.png" target="_blank">openaire-graph.png</a></td><td>1.7 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/openebench.png" target="_blank">openebench.png</a></td><td>33.2 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/prereview.svg" target="_blank">prereview.svg</a></td><td>3.2 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/rsec.svg" target="_blank">rsec.svg</a></td><td>1.7 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/software-heritage.png" target="_blank">software-heritage.png</a></td><td>39.2 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/workflowhub.png" target="_blank">workflowhub.png</a></td><td>2 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/zenodo-wordmark-white.svg" target="_blank">zenodo-wordmark-white.svg</a></td><td>6.8 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/zenodo-wordmark.svg" target="_blank">zenodo-wordmark.svg</a></td><td>6.9 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/public/img/logos/zenodo.svg" target="_blank">zenodo.svg</a></td><td>7 kB</td><td>image</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/scripts/build-data.mjs" target="_blank">build-data.mjs</a></td><td>2.9 kB</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/components/InfraCard.astro" target="_blank">InfraCard.astro</a></td><td>6.1 kB</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/components/RegistryExplorer.tsx" target="_blank">RegistryExplorer.tsx</a></td><td>16.4 kB</td><td>code</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/layouts/BaseLayout.astro" target="_blank">BaseLayout.astro</a></td><td>9.9 kB</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/lib/icons.ts" target="_blank">icons.ts</a></td><td>5 kB</td><td>code</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/lib/links.ts" target="_blank">links.ts</a></td><td>483 B</td><td>code</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/lib/types.ts" target="_blank">types.ts</a></td><td>2.3 kB</td><td>code</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/pages/about.astro" target="_blank">about.astro</a></td><td>28.6 kB</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/pages/get-started.astro" target="_blank">get-started.astro</a></td><td>34.6 kB</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/pages/index.astro" target="_blank">index.astro</a></td><td>13.1 kB</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/pages/infrastructure.astro" target="_blank">infrastructure.astro</a></td><td>43.9 kB</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/pages/reforms.astro" target="_blank">reforms.astro</a></td><td>7.8 kB</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/pages/registry.astro" target="_blank">registry.astro</a></td><td>4.3 kB</td><td>other</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/src/styles/tokens.css" target="_blank">tokens.css</a></td><td>21.1 kB</td><td>web</td></tr><tr><td>https://github.com/BioComputingUP/nto-registry</td><td><a href="https://raw.githubusercontent.com/BioComputingUP/nto-registry/main/site/tsconfig.json" target="_blank">tsconfig.json</a></td><td>211 B</td><td>data</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>SKILL.md</td><td>13.6 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>SKILL.md</td><td>11.3 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>SKILL.md</td><td>5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>config.yml</td><td>407 B</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>general_suggestion.yml</td><td>1.3 kB</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>submit_infrastructure.yml</td><td>4.3 kB</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>submit_nto.yml</td><td>3.9 kB</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>submit_reform.yml</td><td>2.8 kB</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>PULL_REQUEST_TEMPLATE.md</td><td>675 B</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>deploy-site.yml</td><td>1.1 kB</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>validate.yml</td><td>527 B</td><td>config</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>.gitignore</td><td>64 B</td><td>other</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>.zenodo.json</td><td>5.2 kB</td><td>data</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>AGENTS.md</td><td>12.3 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>ARTEFACT_TAXONOMY.md</td><td>10.5 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>CHANGELOG.md</td><td>18.6 kB</td><td>text</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>CITATION.cff</td><td>3 kB</td><td>reference</td></tr><tr><td>https://doi.org/10.5281/zenodo.22306726</td><td>CODE_OF_CONDUCT.md</td><td>8.9 kB</td><td>text</td></tr></tbody></table></div></div>
+<p><em>Showing the first 100 of 152 rows.</em></p>
+<p>README files were found in all repositories.</p>
+<h4 id="unclassified-files">Unclassified Files</h4>
+<p>18 files are of a kind metacheck does not know, so they are not
+counted as data, code or documentation: CNAME, InfraCard.astro,
+BaseLayout.astro, about.astro, get-started.astro, index.astro,
+infrastructure.astro, reforms.astro, registry.astro, CNAME. This is no
+problem in itself.</p>
+<h4 id="file-naming">File Naming</h4>
+<p>File names are broadly machine-parseable. We found 0 naming problems
+that should be fixed, and 3 files with a naming suggestion (not
+required, but a good habit).</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Rule</th><th>Severity</th><th>Detail</th></tr></thead><tbody><tr><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.claude/skills/add-nto-entry/SKILL.md</td><td>directory-length-100</td><td>Suggestion</td><td>The folder path is 103 characters, over the recommended 100</td></tr><tr><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.claude/skills/cut-release/SKILL.md</td><td>directory-length-100</td><td>Suggestion</td><td>The folder path is 101 characters, over the recommended 100</td></tr><tr><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.claude/skills/semver-maintenance/SKILL.md</td><td>directory-length-100</td><td>Suggestion</td><td>The folder path is 108 characters, over the recommended 100</td></tr></tbody></table></div>
+<h4 id="symbolic-links">Symbolic links</h4>
+<p>We left out 1 symbolic link: a link is stored as a small text file
+holding the path of the file it points to, so the checks would read that
+path as the file’s content. Put the file itself in the repository
+instead of a link to it.</p>
+<ul>
+<li><code>site/CLAUDE.md</code> (<a href="https://github.com/BioComputingUP/nto-registry" class="uri">https://github.com/BioComputingUP/nto-registry</a>) points
+to <code>AGENTS.md</code></li>
+</ul>
+<h4 id="file-classification">File Classification</h4>
+<details>
+<summary>
+See how every file was classified and grouped
+</summary>
+<p><strong>code</strong> (41 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>config.yml</td><td>ex1</td><td>.github/ISSUE_TEMPLATE/config.yml</td></tr><tr><td>general_suggestion.yml</td><td>ex1</td><td>.github/ISSUE_TEMPLATE/general_suggestion.yml</td></tr><tr><td>submit_infrastructure.yml</td><td>ex1</td><td>.github/ISSUE_TEMPLATE/submit_infrastructure.yml</td></tr><tr><td>submit_nto.yml</td><td>ex1</td><td>.github/ISSUE_TEMPLATE/submit_nto.yml</td></tr><tr><td>submit_reform.yml</td><td>ex1</td><td>.github/ISSUE_TEMPLATE/submit_reform.yml</td></tr><tr><td>deploy-site.yml</td><td>ex1</td><td>.github/workflows/deploy-site.yml</td></tr><tr><td>validate.yml</td><td>ex1</td><td>.github/workflows/validate.yml</td></tr><tr><td>CODE_OF_CONDUCT.md</td><td>ex1</td><td>CODE_OF_CONDUCT.md</td></tr><tr><td>CONTRIBUTORS.yml</td><td>ex1</td><td>data/CONTRIBUTORS.yml</td></tr><tr><td>infrastructure_catalogue.yml</td><td>ex1</td><td>data/infrastructure_catalogue.yml</td></tr><tr><td>nto_catalogue.yml</td><td>ex1</td><td>data/nto_catalogue.yml</td></tr><tr><td>reform_initiatives.yml</td><td>ex1</td><td>data/reform_initiatives.yml</td></tr><tr><td>validate_yaml.py</td><td>ex1</td><td>scripts/validate_yaml.py</td></tr><tr><td>Dockerfile</td><td>ex1</td><td>site/Dockerfile</td></tr><tr><td>astro.config.mjs</td><td>ex1</td><td>site/astro.config.mjs</td></tr><tr><td>docker-compose.yml</td><td>ex1</td><td>site/docker-compose.yml</td></tr><tr><td>build-data.mjs</td><td>ex1</td><td>site/scripts/build-data.mjs</td></tr><tr><td>RegistryExplorer.tsx</td><td>ex1</td><td>site/src/components/RegistryExplorer.tsx</td></tr><tr><td>icons.ts</td><td>ex1</td><td>site/src/lib/icons.ts</td></tr><tr><td>links.ts</td><td>ex1</td><td>site/src/lib/links.ts</td></tr><tr><td>types.ts</td><td>ex1</td><td>site/src/lib/types.ts</td></tr><tr><td>config.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.github/ISSUE_TEMPLATE/config.yml</td></tr><tr><td>general_suggestion.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.github/ISSUE_TEMPLATE/general_suggestion.yml</td></tr><tr><td>submit_infrastructure.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.github/ISSUE_TEMPLATE/submit_infrastructure.yml</td></tr><tr><td>submit_nto.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.github/ISSUE_TEMPLATE/submit_nto.yml</td></tr><tr><td>submit_reform.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.github/ISSUE_TEMPLATE/submit_reform.yml</td></tr><tr><td>deploy-site.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.github/workflows/deploy-site.yml</td></tr><tr><td>validate.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.github/workflows/validate.yml</td></tr><tr><td>CODE_OF_CONDUCT.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/CODE_OF_CONDUCT.md</td></tr><tr><td>CONTRIBUTORS.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/data/CONTRIBUTORS.yml</td></tr><tr><td>infrastructure_catalogue.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/data/infrastructure_catalogue.yml</td></tr><tr><td>nto_catalogue.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/data/nto_catalogue.yml</td></tr><tr><td>reform_initiatives.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/data/reform_initiatives.yml</td></tr><tr><td>validate_yaml.py</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/scripts/validate_yaml.py</td></tr><tr><td>Dockerfile</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/Dockerfile</td></tr><tr><td>astro.config.mjs</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/astro.config.mjs</td></tr><tr><td>docker-compose.yml</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/docker-compose.yml</td></tr><tr><td>build-data.mjs</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/scripts/build-data.mjs</td></tr><tr><td>RegistryExplorer.tsx</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/components/RegistryExplorer.tsx</td></tr><tr><td>icons.ts</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/lib/icons.ts</td></tr><tr><td>types.ts</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/lib/types.ts</td></tr></tbody></table></div></div>
+<p><strong>data</strong> (8 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>.zenodo.json</td><td>ex1</td><td>.zenodo.json</td></tr><tr><td>package-lock.json</td><td>ex1</td><td>site/package-lock.json</td></tr><tr><td>package.json</td><td>ex1</td><td>site/package.json</td></tr><tr><td>tsconfig.json</td><td>ex1</td><td>site/tsconfig.json</td></tr><tr><td>.zenodo.json</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.zenodo.json</td></tr><tr><td>package-lock.json</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/package-lock.json</td></tr><tr><td>package.json</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/package.json</td></tr><tr><td>tsconfig.json</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/tsconfig.json</td></tr></tbody></table></div>
+<p><strong>documentation</strong> (29 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>SKILL.md</td><td>ex1</td><td>.claude/skills/add-nto-entry/SKILL.md</td></tr><tr><td>SKILL.md</td><td>ex1</td><td>.claude/skills/cut-release/SKILL.md</td></tr><tr><td>SKILL.md</td><td>ex1</td><td>.claude/skills/semver-maintenance/SKILL.md</td></tr><tr><td>PULL_REQUEST_TEMPLATE.md</td><td>ex1</td><td>.github/PULL_REQUEST_TEMPLATE.md</td></tr><tr><td>AGENTS.md</td><td>ex1</td><td>AGENTS.md</td></tr><tr><td>ARTEFACT_TAXONOMY.md</td><td>ex1</td><td>ARTEFACT_TAXONOMY.md</td></tr><tr><td>CHANGELOG.md</td><td>ex1</td><td>CHANGELOG.md</td></tr><tr><td>CITATION.cff</td><td>ex1</td><td>CITATION.cff</td></tr><tr><td>CONTRIBUTING.md</td><td>ex1</td><td>CONTRIBUTING.md</td></tr><tr><td>LICENSE.md</td><td>—</td><td>LICENSE.md</td></tr><tr><td>README.md</td><td>—</td><td>README.md</td></tr><tr><td>AGENTS.md</td><td>ex1</td><td>site/AGENTS.md</td></tr><tr><td>README.md</td><td>—</td><td>site/README.md</td></tr><tr><td>tokens.css</td><td>ex1</td><td>site/src/styles/tokens.css</td></tr><tr><td>SKILL.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.claude/skills/add-nto-entry/SKILL.md</td></tr><tr><td>SKILL.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.claude/skills/cut-release/SKILL.md</td></tr><tr><td>SKILL.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.claude/skills/semver-maintenance/SKILL.md</td></tr><tr><td>PULL_REQUEST_TEMPLATE.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.github/PULL_REQUEST_TEMPLATE.md</td></tr><tr><td>AGENTS.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/AGENTS.md</td></tr><tr><td>ARTEFACT_TAXONOMY.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/ARTEFACT_TAXONOMY.md</td></tr><tr><td>CHANGELOG.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/CHANGELOG.md</td></tr><tr><td>CITATION.cff</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/CITATION.cff</td></tr><tr><td>CONTRIBUTING.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/CONTRIBUTING.md</td></tr><tr><td>LICENSE.md</td><td>—</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/LICENSE.md</td></tr><tr><td>README.md</td><td>—</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/README.md</td></tr><tr><td>AGENTS.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/AGENTS.md</td></tr><tr><td>CLAUDE.md</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/CLAUDE.md</td></tr><tr><td>README.md</td><td>—</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/README.md</td></tr><tr><td>tokens.css</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/styles/tokens.css</td></tr></tbody></table></div></div>
+<p><strong>materials</strong> (54 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>.gitignore</td><td>ex1</td><td>.gitignore</td></tr><tr><td>.gitignore</td><td>ex1</td><td>site/.gitignore</td></tr><tr><td>adel-bouhraoua.jpg</td><td>ex1</td><td>site/public/img/authors/adel-bouhraoua.jpg</td></tr><tr><td>andrew-smith.jpg</td><td>ex1</td><td>site/public/img/authors/andrew-smith.jpg</td></tr><tr><td>carole-goble.jpg</td><td>ex1</td><td>site/public/img/authors/carole-goble.jpg</td></tr><tr><td>eva-alloza.jpg</td><td>ex1</td><td>site/public/img/authors/eva-alloza.jpg</td></tr><tr><td>federica-quaglia.jpg</td><td>ex1</td><td>site/public/img/authors/federica-quaglia.jpg</td></tr><tr><td>gavin.jpeg</td><td>ex1</td><td>site/public/img/authors/gavin.jpeg</td></tr><tr><td>henning-hermjakob.jpg</td><td>ex1</td><td>site/public/img/authors/henning-hermjakob.jpg</td></tr><tr><td>maria-makaronidou.jpg</td><td>ex1</td><td>site/public/img/authors/maria-makaronidou.jpg</td></tr><tr><td>mehdi-zoubiri.jpg</td><td>ex1</td><td>site/public/img/authors/mehdi-zoubiri.jpg</td></tr><tr><td>salvador-capella-gutierrez.jpg</td><td>ex1</td><td>site/public/img/authors/salvador-capella-gutierrez.jpg</td></tr><tr><td>shoaib-sufi.jpg</td><td>ex1</td><td>site/public/img/authors/shoaib-sufi.jpg</td></tr><tr><td>silvio-tosatto.jpg</td><td>ex1</td><td>site/public/img/authors/silvio-tosatto.jpg</td></tr><tr><td>thanasis-vergoulis.jpg</td><td>ex1</td><td>site/public/img/authors/thanasis-vergoulis.jpg</td></tr><tr><td>nto-registry-mark.png</td><td>ex1</td><td>site/public/img/brand/nto-registry-mark.png</td></tr><tr><td>apicuron.png</td><td>ex1</td><td>site/public/img/logos/apicuron.png</td></tr><tr><td>bio-tools.png</td><td>ex1</td><td>site/public/img/logos/bio-tools.png</td></tr><tr><td>bip.png</td><td>ex1</td><td>site/public/img/logos/bip.png</td></tr><tr><td>credit.png</td><td>ex1</td><td>site/public/img/logos/credit.png</td></tr><tr><td>dmponline.png</td><td>ex1</td><td>site/public/img/logos/dmponline.png</td></tr><tr><td>elixir-edd.png</td><td>ex1</td><td>site/public/img/logos/elixir-edd.png</td></tr><tr><td>elixir-tess.png</td><td>ex1</td><td>site/public/img/logos/elixir-tess.png</td></tr><tr><td>fairsharing.png</td><td>ex1</td><td>site/public/img/logos/fairsharing.png</td></tr><tr><td>openaire-graph.png</td><td>ex1</td><td>site/public/img/logos/openaire-graph.png</td></tr><tr><td>openebench.png</td><td>ex1</td><td>site/public/img/logos/openebench.png</td></tr><tr><td>prereview.svg</td><td>ex1</td><td>site/public/img/logos/prereview.svg</td></tr><tr><td>rsec.svg</td><td>ex1</td><td>site/public/img/logos/rsec.svg</td></tr><tr><td>software-heritage.png</td><td>ex1</td><td>site/public/img/logos/software-heritage.png</td></tr><tr><td>workflowhub.png</td><td>ex1</td><td>site/public/img/logos/workflowhub.png</td></tr><tr><td>zenodo-wordmark-white.svg</td><td>ex1</td><td>site/public/img/logos/zenodo-wordmark-white.svg</td></tr><tr><td>zenodo-wordmark.svg</td><td>ex1</td><td>site/public/img/logos/zenodo-wordmark.svg</td></tr><tr><td>zenodo.svg</td><td>ex1</td><td>site/public/img/logos/zenodo.svg</td></tr><tr><td>.gitignore</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/.gitignore</td></tr><tr><td>.gitignore</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/.gitignore</td></tr><tr><td>gavin.jpeg</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/authors/gavin.jpeg</td></tr><tr><td>silvio-tosatto.jpg</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/authors/silvio-tosatto.jpg</td></tr><tr><td>nto-registry-mark.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/brand/nto-registry-mark.png</td></tr><tr><td>apicuron.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/apicuron.png</td></tr><tr><td>bio-tools.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/bio-tools.png</td></tr><tr><td>bip.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/bip.png</td></tr><tr><td>credit.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/credit.png</td></tr><tr><td>dmponline.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/dmponline.png</td></tr><tr><td>elixir-edd.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/elixir-edd.png</td></tr><tr><td>elixir-tess.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/elixir-tess.png</td></tr><tr><td>fairsharing.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/fairsharing.png</td></tr><tr><td>metaarxiv.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/metaarxiv.png</td></tr><tr><td>openaire-graph.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/openaire-graph.png</td></tr><tr><td>openebench.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/openebench.png</td></tr><tr><td>prereview.svg</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/prereview.svg</td></tr><tr><td>rsec.svg</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/rsec.svg</td></tr><tr><td>software-heritage.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/software-heritage.png</td></tr><tr><td>workflowhub.png</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/workflowhub.png</td></tr><tr><td>zenodo.svg</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/img/logos/zenodo.svg</td></tr></tbody></table></div></div>
+<p><strong>unknown</strong> (20 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>.dockerignore</td><td>ex1</td><td>site/.dockerignore</td></tr><tr><td>CNAME</td><td>ex1</td><td>site/public/CNAME</td></tr><tr><td>InfraCard.astro</td><td>ex1</td><td>site/src/components/InfraCard.astro</td></tr><tr><td>BaseLayout.astro</td><td>ex1</td><td>site/src/layouts/BaseLayout.astro</td></tr><tr><td>about.astro</td><td>ex1</td><td>site/src/pages/about.astro</td></tr><tr><td>get-started.astro</td><td>ex1</td><td>site/src/pages/get-started.astro</td></tr><tr><td>index.astro</td><td>ex1</td><td>site/src/pages/index.astro</td></tr><tr><td>infrastructure.astro</td><td>ex1</td><td>site/src/pages/infrastructure.astro</td></tr><tr><td>reforms.astro</td><td>ex1</td><td>site/src/pages/reforms.astro</td></tr><tr><td>registry.astro</td><td>ex1</td><td>site/src/pages/registry.astro</td></tr><tr><td>.dockerignore</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/.dockerignore</td></tr><tr><td>CNAME</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/public/CNAME</td></tr><tr><td>InfraCard.astro</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/components/InfraCard.astro</td></tr><tr><td>BaseLayout.astro</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/layouts/BaseLayout.astro</td></tr><tr><td>about.astro</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/pages/about.astro</td></tr><tr><td>get-started.astro</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/pages/get-started.astro</td></tr><tr><td>index.astro</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/pages/index.astro</td></tr><tr><td>infrastructure.astro</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/pages/infrastructure.astro</td></tr><tr><td>reforms.astro</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/pages/reforms.astro</td></tr><tr><td>registry.astro</td><td>ex2</td><td>BioComputingUP/nto-registry-v2.6.0.zip/BioComputingUP-nto-registry-a9666de/site/src/pages/registry.astro</td></tr></tbody></table></div></div>
+</details>
+</div>
+</details>
+<details id="detail-12">
+<summary>
+Data Check
+</summary>
+<div class="fold">
+<p>This module classifies repository files and, for tabular data files
+available locally, extracts each column’s type and summary
+statistics.</p>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 37 references with DOIs. You cited 2 references with
+comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Wilkinson, M. D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci. Data 3, 160018 (2016). https://doi.org/10.1038/sdata.2016.18</td><td class="dt-right">5</td><td>Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell</td><td><a href="https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0" target="_blank">link</a></td></tr><tr><td>Moher, D. et al. The Hong Kong Principles for assessing researchers: fostering research integrity. PLoS Biol. 18, e3000737 (2020). https://doi.org/10.1371/journal.pbio.3000737</td><td class="dt-right">2</td><td>Sinskea flammea, David Moher</td><td><a href="https://pubpeer.com/publications/C42BAC526414A0C5F4F5DFC02A5B26" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 37 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 37 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Publication metrics act as the primary research performance indicator in modern academia. Consequently, a gap exists in the recognition and reward of increasingly impactful non-traditional outputs (NTOs), such as curated datasets, research software, and training materials. To address this, we examine the technical solutions to help attribute researcher credit as well as the social barriers to recognition and reward. Furthermore, we discuss policy and funder mandate reforms needed to ensure those responsible for NTOs are properly recognized and rewarded in order to accelerate global scientific discovery. Through a first mapping of NTOs illustrated by life science examples of ELIXIR Europe, we have created a digital registry (https://nto-registry.org/) capturing the diversity of NTOs produced by life science researchers to highlight their value for wider consideration in research assessment. This digital resource is hoped to support the understanding of NTOs and related credit capture solutions to foster a productive and sustainable scientific ecosystem.</p>
+<h3>Introduction</h3>
+<p>The traditional research output of scientific progress has historically been produced in the form of a narrative-style publication. This system of scientific publishing dates back to the 17th century 1 , a time when the dissemination of scientific work was only possible through such formats, including oral presentations, demonstrations, and letters. Research publications have since persisted into the digital age, where sharing is made possible at a global scale through online media. However, beyond their original purpose of facilitating the dissemination of scientific work, publications and their associated metrics have also come to serve as proxies for academic impact and performance. This is reflected in author-level scientometrics and composite metrics such as the H-index, and adaptations such as i10-index, m-index, and g-index 2 . Such metrics have become practical to calculate at scale due to extensive bibliographic and citation database coverage, and the fact that these indicators are defined by a single corresponding unit of output (a publication), which has aided their widespread adoption in researcher assessment 3 . This has in turn led to an overreliance on, and rise in, unethical cases of scientometrics manipulation, such as H-index fraud 4 . For example, commonly observed cases of H-index metric manipulation include conflicted journal editors or reviewers coercing citations in order to artificially boost their personal citation metrics 5.</p>
+<p>Researchers are increasingly subject to pressure to perform well on citation-based metrics in research assessment, which can, in some cases, encourage practices that prioritize the rapid production of publications over spending more time required to produce higher-quality research outputs. For example, adherence to FAIR 6 and Open Science 7 principles -which can be inherently time-consuming -may be bypassed in favour of publishing faster, prioritizing narrative text over sharing open and FAIR data. Therefore, any citation metrics considered in researcher assessment require responsible use, and must not be applied as blunt shortcuts to base important evaluation decisions upon. This fixation on traditional metrics also obscures the fact that modern research ecosystems depend on a wide range of research activities producing outputs that extend beyond the creation of scholarly publications. These can be collectively defined as non-traditional outputs (NTOs) and form the critical foundations for contemporary science, particularly in data-intensive domains such as the life sciences. Despite their importance in research, covering vital research databases, computational tools, and educational resources, NTOs remain systematically underrepresented in research assessment, career progression, and funding systems. This gap has motivated a number of initiatives, such as the Coalition for Advancing Research Assessment (CoARA) 8 and Hidden REF 9 , which explicitly seek to recognize and celebrate contributions beyond traditional publication metrics.</p>
+<p>However, factoring NTOs into updated researcher assessment approaches is a highly complex area, requiring systemic change across the academic sphere through education, social reform, policy updates, and technical solutions. Herein we discuss these aspects and the international initiatives underway to reform academic recognition of diverse NTOs. To provide actionable insights for key stakeholders while acknowledging the broader ecosystem of NTOs, our publication focuses primarily on the life science NTO categories of data, software, and training -alongside a secondary, less-targeted consideration of peer review and research support. Finally, we present the NTO Registry (https://nto-registry.org/), a digital resource designed to support the understanding of NTOs and their related credit capture infrastructure solutions in the life sciences in order to promote their consideration in research assessment processes.</p>
+<h3>Credit, Recognition &amp; Reward</h3>
+<p>Addressing the misalignment in consideration of NTOs in academic assessment requires distinguishing three closely related but distinct processes: credit, recognition, and reward 10 . In the context of this work, we refer to credit as the formal attribution of roles and contributions to individuals who participate in research activities or generate research outputs. This includes traditional authorship of publications as well as acknowledgements of contributions to outputs such as datasets, software, and training materials. Structured taxonomies -such as CRediT 11 -enable increasingly granular specification of individual roles within collaborative research outputs, making contributions machine-readable and interoperable across systems. Recognition encompasses the broader social and institutional processes through which contributions acquire visibility within the research system. It extends beyond formal attribution to shape how contributions are interpreted and incorporated into assessment practices. Reward refers to the material and structural consequences that come from recognition, including hiring, promotion, grant success, salary progression, and long-term career stability and mobility. Rewards determine how resources, opportunities, and role security are distributed within academic systems.</p>
+<p>Although frequently conflated, these processes operate sequentially and asymmetrically; formal credit conditions recognition, and recognition in turn shapes the allocation of rewards (Figure 1). When contributions fail to enter this pathway at the level of credit, they are unlikely to acquire institutional relevance. Most research assessment systems rely on units of evaluation that can be clearly bounded, counted, and attributed to individuals. Journal articles fit this model perfectly as they are discrete products, formally authored, and easily incorporated into comparative metrics. In contrast, much of the effort that sustains modern research is cumulative, collaborative, and infrastructural. In this scenario, outputs such as databases, research software, and training material production are only partially visible within evaluation frameworks and struggle to translate into institutional consequences.</p>
+<h3>Importance of Digital Research Technical Professionals</h3>
+<p>While the outputs described are often produced by researchers as part of their broader remit, the increasing complexity of data-intensive science has necessitated the emergence of specialist roles. Initially, these tasks were typically absorbed by researchers within traditional pathways, but as the scale of research has grown, dedicated expertise becomes essential for maintaining high-quality, reproducible research outputs that can be built upon. This has led to the formalization of digital research technical professionals (dRTPs), including academic data curators, research software engineers, and domain-expert trainers. The value of these roles is increasingly recognized by funders, exemplified by the UKRI-funded STEP-UP projects 12 . However, as these specialist positions are not yet universally established across all institutions, many researchers continue to balance these technical demands without formal support or designated career structures.</p>
+<p>For dRTPs, the misalignment between contribution and reward is particularly noticeable. Since their primary outputs are NTOs rather than narrative publications, they are often overlooked in the established pipeline of credit, recognition, and reward. This creates a critical vulnerability in the scientific ecosystem. For example, the AlphaFold3 case 13 , where the initial absence of open-source software limited the community&#x27;s ability to build upon the findings, highlights how a publication alone can have reduced value when the underlying technical output is not made available.</p>
+<p>When the dRTPs responsible for impactful scientific outputs are excluded from clear pathways for progression, the result is a loss of vital talent to non-academic sectors. The TALENT workforce report 14 highlights this group as an invisible workforce and these roles often suffer from tenuous funding and a lack of institutional role security, as they cannot be evaluated by the same countable metric of the H-index. Addressing this is central to the first commitment of the CoARA Agreement, which seeks to &#x27;Recognize the diversity of contributions to, and careers in, research in accordance with the needs and nature of the research&#x27; 8 . Shifting the focus from solely rewarding narrative publications to valuing the diverse roles also contributing outputs that enable modern discovery is essential for a sustainable research future.</p>
+<h3>Global reform efforts for diverse research assessment</h3>
+<p>In recognition of the growing pressures on traditional metrics, international reform initiatives have emerged over the past decade calling for more inclusive and responsible approaches to evaluation (Table 1). Broad policy movements are actively working to eliminate the misuse of journal-based metrics and instead reward diverse Open Science practices core to the generation of high quality NTOs -one example being the Open and Universal Science (OPUS) 15 Researcher Assessment Framework (RAF). Complementary grassroots efforts like the Hidden REF 9 have also developed practical frameworks that celebrate the diverse people and outputs that make research possible but frequently fall outside traditional assessments.</p>
+<p>Table 1. Key international reform initiatives supporting non-traditional research assessment reform Initiative Year Core Philosophy Relevance to Non-Traditional Outputs DORA 16 (San Francisco Declaration on Research Assessment) 2013 Eliminate the use of journal-based metrics (e.g., Journal Impact Factor) for funding, appointment, and promotion decisions.</p>
+<p>Shifts the assessment focus from where work is published to the intrinsic quality of the research itself, opening the door for assessing diverse outputs like software and data on their own merit.</p>
+<h3>Leiden</h3>
+<p>Manifesto 17 2015 Ten principles to guide the responsible use of bibliometrics and prevent the abuse of quantitative indicators.</p>
+<p>Emphasizes that quantitative metrics must support (not replace) qualitative expert assessment and must respect the specific nature of different research fields (e.g., computational biology vs. clinical medicine).</p>
+<h3>Hong Kong Principles 18 2020</h3>
+<p>Fosters research integrity by assessing responsible research practices rather than just publication counts.</p>
+<p>Explicitly calls for rewarding Open Science practices, including the complete reporting of methods and the sharing of reliable data, software, code, and protocols (Principle 4).</p>
+<p>Hidden REF 9 2020 A grassroots competition and campaign designed to celebrate all research outputs and the diverse people (e.g., technicians, dRTPs, and librarians) who make research possible. Provides a practical framework for recognizing Non-Traditionally Submitted Outputs, such as code, datasets, and exhibitions, which are essential to the research ecosystem but ignored by traditional REF metrics. CoARA 8 (Coalition for Advancing Research Assessment) 2022 A global coalition of organizations committing to systemic reform of research assessment based on qualitative judgement. The agreement includes specific commitments to recognize the &quot;diversity of contributions to, and careers in, research,&quot; providing a direct policy mandate for supporting dRTP roles and their outputs. United Nations Open Source Principles 19 2025 A set of eight guidelines forming global principles from the United Nations to support and promote Open Source. The principles support open source software NTO recognition. Guideline 7 focuses on &quot;RISE (recognize, incentivize, support, empower) Empowering individuals and communities to actively participate&quot;. OPUS RAF 15 (Open and Universal Science Researcher Assessment Framework) 2026 A framework to move researcher evaluation away from traditional metrics by incentivizing, implementing, and rewarding Open Science practices across institutions. Integrates processes, outputs, and outcomes in its proposed RAF. OPUS recognizes diverse outputs, including data, software, educational materials, and open peer review reports for formal evaluation metric consideration, ensuring researchers are rewarded for generating transparent and reproducible NTOs.</p>
+<h3>Technical supports for structured research credit</h3>
+<p>While international initiatives in recent years have provided the necessary catalysts to spark discussion and consideration around research assessment changes, the technical capacity -key to actualizing the capture and representation of credit for NTOs -has also matured substantially. Implementation is no longer a question of feasibility but now of technological adoption and integration. As highlighted by the Metric Tide report 20 , impact indicators can only meet their potential when underpinned by an open and interoperable data infrastructure. This requires the research community to move beyond blunt quantitative bibliometric indicator counts and embrace more nuanced digital tracking of NTOs assigned unique identifiers. This can be achieved through extending the use of research infrastructure to cover essential functions such as the provision of persistent identifiers (PIDs) for all digital research outputs, including data, software, training materials, peer review, and research support categories.</p>
+<p>Highlighted in Table 2 are proposed technical infrastructure components needed to support the core functions of academic NTO credit capture. It is adapted from the technical credit capture ecosystem model initially proposed in the ELIXIR STEERS Strategy for Inclusion of Credit for Research Assets 21 . It provides an architectural breakdown for each function necessary for this technological shift, aiding NTOs in entering the pathway of credit to be subsequently recognized and rewarded. This ecosystem consists of several interconnected technical components, with a breakdown across the categories of essential and intermediary infrastructure. Essential infrastructure covers the start and the end of the NTO credit capture chain: an NTO must first be registered in a public digital venue with a unique PID (e.g., database registered on FAIRsharing 22 ); this can then be ingested at the gateway point from credit into recognition through visibility on an academic profile (e.g., ORCID 23 ). Intermediary infrastructure fulfils the central roles between the initial NTO registration and final academic profile representation stages by supporting key functions that ensure the system is reliable and robust. Intermediary components cover the need for interoperable vocabularies which are necessary to align semantic understanding around NTOs registered across different platforms; aggregation and deduplication is vital to avoid double counting; active contribution tracking helps quantify cumulative effort breakdown resulting in an NTO; and metadata enrichment allows the attribution of NTO quality indicators to avoid a harmful quantity-over-quality focus.</p>
+<p>Table 2. Key technical components necessary for a functional NTO credit capture ecosystem Technical Component Example Platforms Importance Essential Infrastructure Publishing &amp; Persistent Identifier Provision FAIRsharing 22 (Data repositories) bio.tools 24 (Software &amp; tools)</p>
+<h3>ELIXIR TeSS 25 (Training materials)</h3>
+<p>These platforms can provide the initial hosting and registration for NTOs and assign the unique persistent identifiers (PIDs) necessary for their discovery, metadata hosting, and subsequent citation.</p>
+<p>Not all NTOs will have a suitable publishing venue to secure a PID, and in such cases output agnostic venues such as Zenodo 26 can instead be used to publish them.</p>
+<h3>Academic Profiles &amp; Representation</h3>
+<p>ORCID 23 (Broad output profiles) BIP! Scholar 27 (Track-based, narrative-style &amp; hybrid profiles)</p>
+<p>These systems can aggregate data from all other technical components to comprehensively host and represent PID-associated NTOs. This translates highly granular research activities into meaningful, human-readable profiles suitable for formal academic assessment.</p>
+<p>Additionally, academic profile platforms also serve a role to provision PIDs to uniquely identify researchers.</p>
+<h3>Intermediary Infrastructure</h3>
+<h3>Aggregation &amp; Deduplication</h3>
+<p>OpenAIRE Graph 28 Aggregation services can merge PID-assigned NTO metadata from diverse sources into a unified, searchable resource. This process is essential for deduplicating records to prevent double-counting across platforms, ensuring that clean, verified data feeds into academic profiling systems.</p>
+<h3>Metadata Enrichment &amp; Quality Context</h3>
+<p>BIP! 29</p>
+<h3>(Research output impact indicators)</h3>
+<p>OpenEBench 30 (Software uptime &amp; model benchmarking)</p>
+<p>These technical components enrich basic NTO metadata by appending key information, such as technical quality or other such contextual indicators. This enrichment is crucial for establishing the qualitative value of NTOs using relevant indicators, helping to prevent the replication of a quantity-over-quality assessment model.</p>
+<h3>Active Contribution Tracking</h3>
+<p>APICURON 31 Active tracking platforms can capture granular NTO contributions at scale. This functionality is essential for recording vital, ongoing research labour (e.g., data curation) that holds significant aggregate value towards an NTO but remains entirely invisible within publications.</p>
+<h3>Ontologies &amp; Controlled Vocabularies</h3>
+<p>CRediT 11</p>
+<h3>(Contributor roles)</h3>
+<p>Structured ontologies and controlled vocabularies provide the essential semantic foundation for ecosystem interoperability. They enable granular, machine-readable specifications, ensuring that data can flow cohesively between credit capture platforms supporting NTOs.</p>
+<p>However, a major gap exists for NTO-focused ontologies.</p>
+<p>The technical components of this credit capture architecture are already operational to varying degrees within pioneering life science research infrastructures like ELIXIR Europe 32 . Figure 2 highlights the operational publishing and PID support technical components enabling credit capture of diverse life science NTOs, which was originally landscaped as part of the ELIXIR STEERS report on inclusive research assessment 33 . A key example of this operationalization is the integration of the APICURON 31 credit capture service across several ELIXIR flagship curated databases allows biodata curators to receive credit for curated knowledgebase annotation entries that would otherwise be invisible in a traditional author list. Such technical credit capture support can be further enhanced when the exact nature of an individual&#x27;s role becomes machine-readable through the application of taxonomies like the Contributor Role Ontology 34 . However, there is an ontology gap for coverage and common agreement of NTOs across all domains. Furthermore, certain research outputs may be irrelevant for public sharing and consumption facing barriers to public release due to internal or sensitive information contents. This helps explain gaps for credit capture infrastructure around grant evaluations, proposals, and compliance records.</p>
+<h3>Social dimensions of reward and recognition</h3>
+<p>To bridge the gap between technical credit capture capacity and the reality of research assessment, we must also address the social and institutional barriers that currently obscure the value of NTOs. While the technical foundations required to track NTOs are rapidly expanding in capability to address historical gaps, recent works highlight that remaining barriers are highly social in nature 35 . Even though institutional adoption of broad policy mandates -such as those highlighted in Table 1 -can provide the intent, and digital platforms can supply the supporting data to enable recognition and reward of NTOs, impactful reform will depend on how institutions choose to interpret and consider NTO-related information during their formal research assessment processes.</p>
+<p>As emphasized in the ELIXIR STEERS Policy Brief for enhancing the credit and recognition of research artefacts 35 , technical solutions alone providing NTO credit capture information must be aligned coherently to feed into socially-driven organizational frameworks to have a meaningful impact. For example, wider NTO consideration in progression through formalized career paths represents a primary mechanism for recognizing and rewarding NTO-driven work within institutions. By establishing designated roles and progression routes for researchers in positions producing NTOs such as data stewardship, research software engineering, and advanced training, institutions can move beyond treating such work as a hidden service. However, this reform must be inclusive of the wider research community and also respect researchers on the traditional academic pathway who may not wish to enter such dedicated roles but nonetheless dedicate significant effort to creating these foundational NTOs as part of their research. Recognizing NTOs across all career tracks ensures that reward systems value the labour behind scientific outputs, regardless of whether it is performed by a dedicated dRTP or a researcher on the traditional academic path. Addressing the cultural shift needed to adopt a higher NTO weighting in research assessment is the other major link in the chain to translate credit capture information into institutional recognition and reward.</p>
+<h3>Life science NTO mapping and registry</h3>
+<p>In order to map and understand the landscape of NTOs in the life sciences, significant effort was made to engage the life science data community of ELIXIR Europe 32 , a distributed research infrastructure bringing together more than 250 European organizations. This work was undertaken through open calls for contribution, community surveyance, and workshops, which yielded the core Tables (1, 2) and Figure 2. Collectively they reflect the landscaping efforts by capturing NTO-relevant reform initiatives, NTO categorizations, and infrastructure supporting the credit capture ecosystem. Additionally, the landscaping draws upon knowledge of cross-domain initiatives such as the European Open Science Cloud (EOSC) 36 and projects within its remit -for example, EVERSE 37 and GraspOS 38 -alongside perspectives from authors participating in established dRTP organizations such as the Institute for Research Software (previously named the Software Sustainability Institute) 39 and the International Society for Biocuration (ISB) 40.</p>
+<p>This landscaping was undertaken to provide concrete grounding and visibility of important NTO facets to aid their understanding and support research assessment inclusion of more diverse research outputs. However, to resolve the inevitable issue of the landscaping and mapping becoming outdated from the point of publication -and in recognition of the dynamic nature of NTO categorization with the need for further discussion, extension and amendments -a digital NTO Registry (https://nto-registry.org/) was built to directly address these shortcomings.</p>
+<p>The NTO Registry is designed to be a lightweight, interactive digital resource that could act as a supporting venue for community alignment. It is intended to act as an aid for future harmonized NTO understanding, visibility, and adoption of credit capture infrastructure. As outlined in Figure 3, the registry captures three NTO-focused areas: Assessment Reforms, Catalogued NTOs, and Credit Capture Infrastructure. The underlying data consists of human-and machine-readable YAML files, openly available and freely licensed on GitHub with various Git issue templates to facilitate discussion, feedback, and suggestions to improve and expand the NTO Registry with versioning in mind. The Git issue templates enable easy community feedback from stakeholders in the format of simple submission forms tailored to the three specific content areas of the registry. Furthermore, the information it hosts on key credit capture infrastructure is cross-linked back to the NTOs they support, thereby connecting researchers with ways to register and publish their outputs. This allows these NTOs to enter into the chain of credit to support future recognition and reward possibilities. Versioning is managed through strict adherence to semantic versioning 41 , ensuring that iterative updates to the catalogue maintain backward compatibility and machine-readable provenance. To guarantee long-term preservation and a PID for the resource, there is archiving built in with connected Zenodo releases which covers both the software and data under a citable DOI. The underlying data and software infrastructure operates openly on GitHub Pages hosting, offering a low-barrier solution with the possibility for rapid uptake and adoption by other research domains. The repository can be easily forked and the framework restructured as a tailored version aiding visibility of another domain&#x27;s NTO ecosystem outside of the life sciences.</p>
+<p>A long-term goal is to address a remaining gap in the NTO Registry&#x27;s design: catalogued NTOs are not yet ontologically aligned to use optimal terminologies which will require broad international input and consensus building, with a need to align on this both within and beyond the life sciences. One clear opportunity exists to explore the alignment with other European research infrastructures such as DARIAH 42 on work such as their framework TaDiRAH 43 which classifies digital humanities activities which produce NTOs. Prominent domain-agnostic initiatives such as Hidden REF 9 also share various NTO competition categorizations 44 that could be mapped to. Already in place on the NTO Registry are cross-walk filters to toggle on domain-agnostic re-categorizations. For example, the NTO catalogue page allows a user to view the life science NTOs under the OPUS project&#x27;s RAF 15 . This framework offers a similar but divergent lens to the life science NTO centric mapping in Figure 2. Additionally, a similar filter allows a breakdown of the credit capture infrastructure categorization under other conceptual architectural frameworks that have been proposed in output reports by the CoARA working group on Open Infrastructures for Responsible Research Assessment (OI4RRA) 45 . Both cases stress the importance of interoperability and alignment through cross-walks to support frictionless uptake.</p>
+<p>It is hoped that the NTO Registry will pilot real-world adoption and integration into organizational frameworks through the recently launched ELIXIR Europe Credit, Recognition and Usage Focus Group 46 . The group will be responsible for helping define credit and recognition strategies across ELIXIR Europe 32 , and offers possibilities to explore adoption with international stakeholders. The group will offer a sounding board and provide expert guidance for the NTO Registry&#x27;s future development direction. As the group will feed into ELIXIR&#x27;s strategic credit and recognition guidelines for its 24 member states, this offers additional scope for further awareness and adoption by exposure to institutes participating in ELIXIR national Nodes across Europe. Other venues where the NTO Registry is planning engagement include relevant CoARA working groups and those of the Research Data Alliance (RDA) 47 , such as the Non-Traditional Research Outputs and Processes (Infra4NTROs) 48 group, which offer a more global engagement scope. Furthermore, the developing EOSC Nodes Federation 49 represents another potential venue to promote uptake and adoption of the NTO Registry in key Open Science infrastructure circles.</p>
+<h3>The road ahead</h3>
+<p>While global research assessment reform is accelerating, significant challenges remain in bridging the gap between policy intent and institutional implementation. A primary consideration is the need to build capacity within assessment bodies to integrate NTOs into formal evaluation. To mitigate this, institutions must diversify the expertise on their panels, ensuring that reviewers are equipped to leverage the verified evidence provided by modern technical credit capture platforms such as ORCID. Adoption of such technical components will allow for a transition away from static documents and citation metrics towards a scalable evidence base that facilitates more inclusive NTO consideration during evaluation processes.</p>
+<p>To advance these calls for reform, the global community should prioritize the development of a controlled vocabulary and a comprehensive ontology for NTOs. Such standardization will be essential for international and technical alignment to ensure that community uptake remains consistent and interoperable across different regions. While this work is grounded in the life sciences, the underlying principles are domain-agnostic. However, it is important to acknowledge that the current NTO mapping reflects a skew towards computational outputs as it originated from ELIXIR&#x27;s life science data focused body of work. Future efforts and community engagement will expand to capture more diverse, often less structurally defined outputs of laboratory-based research, as well as those of research support, which also face major hurdles to equitable visibility. Furthermore, while this work is focused on NTOs, expanding to map research activities which result in NTOs could be integrated as a future step.</p>
+<p>Future consideration must also be given to the impact of generative artificial intelligence (AI) on credit, recognition, and reward. As AI systems become increasingly capable of generating NTOs and are involved in areas such as research software development and complex data curation, measuring the true value and original authorship of these outputs becomes significantly harder. Addressing these challenges will require robust solutions with a clear record of provenance to clarify the complex degree of AI use. Emerging frameworks like the DANS Netherlands FAIR AI Attribution (FAIA) 50 initiative show promise in providing a framework that captures the necessary transparency to tag and identify human-authored, AI-assisted, and AI-generated outputs. Furthermore, emergent AI-focused NTOs that may be transient, such as Model Context Protocol 51 servers, which see public registration as unique AI-focused software outputs in the BiocontextAI registry 52 , could be considered during future extensions of the NTO Registry. Care will be taken to identify how to incorporate these possibly short-lived NTOs, given the rapid pace of AI technology change and regularly observed obsolescence.</p>
+<p>Navigating the transition to a broader inclusion of NTOs in research assessment will also require careful consideration of many sensitivities and constraints. The reality exists that not all NTOs are suitable for open disclosure and public sharing: grant applications may contain proprietary information or require concept reuse in other funding applications, and open peer review reports may carry risks of professional backlash if shared without sufficient safeguards. Addressing these gaps will require refined and nuanced technical solutions that can allow for credit capture without compromising necessary privacy or security. Furthermore, caution is needed regarding credit capture solution coverage: while registries for credit capture around data, software, and training are mature, other NTO types still lack structured digital points of standardized deposition and exposure.</p>
+<p>Realigning the global focus towards valuing diverse NTOs is a strategic necessity to ensure the delivery of high-quality research that is not hindered by scientometric demands. Ultimately, recognition of NTOs will require coordinated adoption via supporting institutional policies, active funder mandates, and the expansion of stable career pathways for both researchers and dRTPs. This work serves as a step towards wider output consideration beyond traditional publications, aiming to identify NTOs across the scientific chain in a sustainable framework. By formalizing the entry of these NTOs into the sequence of credit, recognition, and reward, we can better sustain the expertise required to accelerate the pace of scientific discovery.</p>
+<h3>Acknowledgements</h3>
+<p>This work has been supported by Horizon Europe projects EOSC EVERSE (GA 101129744) [C.G., S.C.G., T.V., S.C.E.T] and ELIXIR STEERS (GA 101131096) [A.S., C.G., E.A., S.C.E.T., S.C.G., T.V.]. Views and opinions expressed are those of the author(s) only and do not necessarily reflect those of the European Union or the European Research Executive Agency. Neither the European Union nor the granting authority can be held responsible for them.</p>
+<h3>Data Availability</h3>
+<p>All data for the NTO Registry are openly available on GitHub in YAML files at: https://github.com/BioComputingUP/nto-registry. All data are archived via Zenodo versioned releases alongside the code: https://doi.org/10.5281/zenodo.22306726.</p>
+<h3>Code Availability</h3>
+<p>All code for the NTO Registry is openly available on GitHub at: https://github.com/BioComputingUP/nto-registry. All code is archived via Zenodo versioned releases alongside the data: https://doi.org/10.5281/zenodo.22306726.</p>
+<h3>Competing interests</h3>
+<p>All authors declare no competing interests or ethical conflicts.</p>
+<h3>Author contributions</h3>
+<p>All authors contributed to the discussion, landscaping mapping, figures, as well as the initial draft of this manuscript. G.F., F.Q. wrote the final draft with the help of the co-authors. All authors edited and refined the final manuscript. G.F., F.Q. and S.C.E.T. initiated and coordinated the project.</p>
+<h3>References</h3>
+<p>Ghasemi, A., Mirmiran, P., Kashfi, K. &amp; Bahadoran, Z. Scientific publishing in biomedicine: a brief history of scientific journals. Int. J. Endocrinol. Metab. 21, e131812 (2022). https://doi.org/10.5812/ijem-131812</p>
+<p>Shah, F. A. &amp; Jawaid, S. A. The h-index: an indicator of research and publication output. Pak. J. Med. Sci. 39, 315-316 (2023). https://doi.org/10.12669/pjms.39.2.7398</p>
+<p>Strinzel, M., Brown, J., Kaltenbrunner, W., de Rijcke, S. &amp; Hill, M. Ten ways to improve academic CVs for fairer research assessment. Humanit. Soc. Sci. Commun. 8, 251 (2021). https://doi.org/10.1057/s41599-021-00929-0</p>
+<p>Quaia, E. &amp; Vernuccio, F. The h index myth: a form of fanaticism or a simple misconception? Tomography 8, 1241-1243 (2022). https://doi.org/10.3390/tomography8030102</p>
+<p>Fong, E. A. &amp; Wilhite, A. W. Authorship and citation manipulation in academic research. PLoS ONE 12, e0187394 (2017). https://doi.org/10.1371/journal.pone.0187394</p>
+<p>Wilkinson, M. D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci. Data 3, 160018 (2016). https://doi.org/10.1038/sdata.2016.18</p>
+<p>UNESCO. UNESCO Recommendation on Open Science (UNESCO, 2021). https://doi.org/10.54677/mnmh8546</p>
+<p>CoARA. The commitments. Coalition for Advancing Research Assessment https://www.coara.org/agreement/the-commitments/ (2022).</p>
+<p>Herterich, P. Celebrating all research outputs and the people who generate them: the Hidden REF. Zenodo https://doi.org/10.5281/zenodo.6245666 (2022).</p>
+<p>Vergoulis, T. et al. D5.1 Landscape analysis of existing rewards and mechanisms for research software and training activities. Zenodo https://doi.org/10.5281/zenodo.14978473 (2025).</p>
+<p>NISO CRediT Working Group. ANSI/NISO Z39.104-2022, CRediT, Contributor Roles Taxonomy (NISO, 2022). https://doi.org/10.3789/ansi.niso.z39.104-2022</p>
+<p>UK Research and Innovation. New funding to support research technical professionals. UKRI https://www.ukri.org/news/new-funding-to-support-research-technical-professionals/ (2024).</p>
+<p>Editorial. AlphaFold3 -why did Nature publish it without its code? Nature 629, 728 (2024). https://doi.org/10.1038/d41586-024-01463-0</p>
+<p>TALENT Commission. The TALENT Commission: Technical Skills, Roles and Careers in UK Higher Education and Research (UKRI Research England, 2022). https://itss.org.uk/wp-content/uploads/2024/12/The-TALENT-Commission-Report.pdf</p>
+<p>O&#x27;Neill, G. OPUS Deliverable 3.5 OPUS Researcher Assessment Framework (RAF). Zenodo https://doi.org/10.5281/zenodo.14672475 (2026).</p>
+<p>Cagan, R. The San Francisco Declaration on Research Assessment. Dis. Model. Mech. 6, 869-870 (2013). https://doi.org/10.1242/dmm.012955</p>
+<p>Hicks, D., Wouters, P., Waltman, L., de Rijcke, S. &amp; Rafols, I. Bibliometrics: the Leiden Manifesto for research metrics. Nature 520, 429-431 (2015). https://doi.org/10.1038/520429a</p>
+<p>Moher, D. et al. The Hong Kong Principles for assessing researchers: fostering research integrity. PLoS Biol. 18, e3000737 (2020). https://doi.org/10.1371/journal.pbio.3000737</p>
+<p>Wilsdon, J. et al. The Metric Tide: Report of the Independent Review of the Role of Metrics in Research Assessment and Management (HEFCE, 2015). https://doi.org/10.13140/rg.2.1.4929.1363</p>
+<p>Bouhraoua, A., Vergoulis, T., Makaronidou, M., Quaglia, F. &amp; Tosatto, S. C. E. ELIXIR-STEERS Report M3.1 Strategy for inclusion of credit for research assets decided. Zenodo https://doi.org/10.5281/zenodo.14017750 (2024).</p>
+<p>Sansone, S.-A. et al. FAIRsharing as a community approach to standards, repositories and policies. Nat. Biotechnol. 37, 358-367 (2019). https://doi.org/10.1038/s41587-019-0080-8</p>
+<p>ORCID. ORCID Registry. ORCID https://orcid.org/ (2012).</p>
+<p>Ison, J. et al. The bio.tools registry of software tools and data resources for the life sciences. Genome Biol. 20, 164 (2019). https://doi.org/10.1186/s13059-019-1772-6</p>
+<p>Beard, N. et al. TeSS: a platform for discovering life-science training opportunities. Bioinformatics 36, 3290-3291 (2020). https://doi.org/10.1093/bioinformatics/btaa047</p>
+<p>European Organization for Nuclear Research &amp; OpenAIRE. Zenodo. CERN https://doi.org/10.25495/7gxk-rd71 (2013).</p>
+<p>Vergoulis, T. et al. BIP! Scholar: a service to facilitate fair researcher assessment. in Proceedings of the 22nd ACM/IEEE Joint Conference on Digital Libraries 1-5 (ACM, Cologne, 2022). https://doi.org/10.1145/3529372.3533296</p>
+<p>Skarding, J. &amp; Sanda, P. Compact representation of the OpenAIRE citation graph. Zenodo https://doi.org/10.5281/zenodo.18402099 (2026).</p>
+<p>Kanellos, I., Chatzopoulos, S. &amp; Vergoulis, T. BIP! Ranker: a software library for citation-based impact indicators on large-scale graphs. Preprint at https://doi.org/10.48550/arxiv.2608.02004 (2026).</p>
+<p>Capella-Gutierrez, S. et al. Lessons learned: recommendations for establishing critical periodic scientific benchmarking. Preprint at https://doi.org/10.1101/181677 (2017).</p>
+<p>Hatos, A., Quaglia, F., Piovesan, D. &amp; Tosatto, S. C. E. APICURON: a database to credit and acknowledge the work of biocurators. Database 2021, baab019 (2021). https://doi.org/10.1093/database/baab019</p>
+<p>Harrow, J. et al. ELIXIR: providing a sustainable infrastructure for life science data at European scale. Bioinformatics 37, 2506-2511 (2021). https://doi.org/10.1093/bioinformatics/btab481</p>
+<p>Farrell, G. et al. Towards inclusive research assessment: recognizing research artefacts beyond publications. Zenodo https://doi.org/10.5281/zenodo.15791065 (2025).</p>
+<p>Hosseini, M., Gordijn, B., Wafford, Q. E. &amp; Holmes, K. L. A systematic scoping review of the ethics of contributor role ontologies and taxonomies. Account. Res. 31, 678-705 (2024). https://doi.org/10.1080/08989621.2022.2161049</p>
+<p>Quaglia, F. et al. ELIXIR-STEERS D1.9 Strategies for enhancing the credit and recognition of research artefacts. Zenodo https://doi.org/10.5281/zenodo.17076987 (2025).</p>
+<p>Editorial. European Open Science Cloud. Nat. Genet. 48, 821 (2016). https://doi.org/10.1038/ng.3642</p>
+<p>EVERSE Consortium. EOSC EVERSE. EVERSE https://everse.software/ (2024).</p>
+<p>GraspOS Consortium. GraspOS. GraspOS https://graspos.eu/ (2023).</p>
+<p>Crouch, S. et al. The Software Sustainability Institute: changing research software attitudes and practices. Comput. Sci. Eng. 15, 74-80 (2013). https://doi.org/10.1109/mcse.2013.133</p>
+<p>International Society for Biocuration. Biocuration: distilling data into knowledge. PLoS Biol. 16, e2002846 (2018). https://doi.org/10.1371/journal.pbio.2002846</p>
+<p>Preston-Werner, T. Semantic Versioning 2.0.0. Semantic Versioning https://semver.org/ (2013).</p>
+<p>DARIAH ERIC. DARIAH. Digital Research Infrastructure for the Arts and Humanities https://www.dariah.eu/ (2026).</p>
+<p>Borek, L., Hastik, C., Khramova, V., Illmayer, K. &amp; Geiger, J. D. Information organization and access in digital humanities: TaDiRAH revised, formalized and FAIR. in Information Between Data and Knowledge: Proceedings of the 16th International Symposium of Information Science (ISI 2021) 321-332 (Verlag Werner Hülsbusch, Glückstadt, 2021). https://doi.org/10.5283/epub.44951</p>
+<p>Hidden REF. Hidden REF categories. Hidden REF https://hidden-ref.org/hidden-ref-competition/categories/ (2026).</p>
+<p>Manola, N., Vergoulis, T., Tzouganatou, A. &amp; CoARA WG on OI4RRA. Conceptual architecture for the implementation of a responsible research assessment framework built on open infrastructures. Zenodo https://doi.org/10.5281/zenodo.15297694 (2025).</p>
+<p>ELIXIR Europe. Credit, Recognition and Usage Focus Group. ELIXIR https://elixir-europe.org/focus-groups/credit-recognition-usage (2026).</p>
+<p>Research Data Alliance. Research Data Alliance. RDA https://www.rd-alliance.org/ (2013).</p>
+<p>Research Data Alliance. Infrastructure for Non-Traditional Research Outputs and Processes (Infra4NTROs) Interest Group. RDA https://www.rd-alliance.org/groups/infrastructure-for-non-traditional-research-outputs-and-pro cesses-infra4ntros/activity/ (2026).</p>
+<p>DANS. DANS FAIR AI Attribution. FAIA https://faia.liccium.com/ (2026).</p>
+<p>Hasan, M. M. et al. Model Context Protocol (MCP) at first glance: studying the security and maintainability of MCP servers. Preprint at https://doi.org/10.48550/arxiv.2506.13538 (2025).</p>
+<p>Kuehl, M. et al. BioContextAI is a community hub for agentic biomedical systems. Nat. Biotechnol. 43, 1755-1757 (2025). https://doi.org/10.1038/s41587-025-02900-9</p>
+<p>Figure 1. Pathway of credit, recognition, and reward. The sequence of credit, recognition, and reward which highlights the progression of credit capture across example research outputs, their consideration during recognition processes such as institutional appraisals, and ultimate consideration for their translation into rewards, such as researcher promotion.</p>
+<p>Figure 2. Essential infrastructure for publishing and persistent identifier provision supporting structured credit capture of NTOs in the life sciences. The inner ring covers the main categories of NTO groupings captured in NTO Registry, the central ring covers primary NTOs, and the outermost ring highlights technical solutions capable of registering a persistent identifier to support credit capture usable for subsequent recognition and reward steps of researcher assessment.</p>
+<p>Figure 3. NTO Registry stakeholders and architecture. The interactive NTO Registry connects key stakeholders to its information provided across the areas of: Assessment Reform, Catalogued NTOs, and Credit Capture Infrastructure. It is sustained by an open-source technical foundation, utilizing a YAML data format, Git-driven community feedback, and semantic versioning with Zenodo releases for long-term preservation.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>

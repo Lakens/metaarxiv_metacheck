@@ -53,6 +53,7 @@
   "njb39_v1",
   "nzyx4_v1",
   "pguh7_v1",
+  "praxg_v3",
   "ps6vq_v1",
   "qf9ze_v1",
   "ruw7p_v4",
@@ -1164,6 +1165,27 @@
      "reference": "Lu, C., Lu, C., Lange, R. T., Yamada, Y., Hu, S., Foerster, J., Ha, D., & Clune, J. (2026). Towards end-to-end automation of AI research. Nature, 651(8107), 914-919. https://doi.org/10.1038/s41586-026-10265-5",
      "link": "https://pubpeer.com/publications/9A99D1F0CD7B0CED1A426283E94054",
      "note": "2 comments on PubPeer (by Gobiobotia meridionalis, Dasispermum capense)"
+    }
+   ]
+  },
+  {
+   "id": "praxg_v3",
+   "title": "Credit, recognition, and reward for non-traditional research artefacts in the Life Sciences",
+   "url": "https://osf.io/preprints/metaarxiv/praxg_v3/",
+   "published": "2026-09-16T18:10:44.645503",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Wilkinson, M. D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci. Data 3, 160018 (2016). https://doi.org/10.1038/sdata.2016.18",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    },
+    {
+     "reference": "Moher, D. et al. The Hong Kong Principles for assessing researchers: fostering research integrity. PLoS Biol. 18, e3000737 (2020). https://doi.org/10.1371/journal.pbio.3000737",
+     "link": "https://pubpeer.com/publications/C42BAC526414A0C5F4F5DFC02A5B26",
+     "note": "2 comments on PubPeer (by Sinskea flammea, David Moher)"
     }
    ]
   }
