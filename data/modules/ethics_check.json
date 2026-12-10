@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ethics_check",
  "looked_at": [
+  "26zag_v2",
   "3gd2x_v1",
   "468vt_v1",
   "4qmua_v4",
@@ -257,6 +258,16 @@
    "title": "A stroll through the garden of forking paths of corpus linguistics: On the ease of (deliberately or inadvertently) manipulating corpus findings",
    "url": "https://osf.io/preprints/metaarxiv/468vt_v1/",
    "published": "2026-10-02T21:42:52.835317",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "26zag_v2",
+   "title": "Computer-generated content as a structural cause of journal retractions, 2020–2026",
+   "url": "https://osf.io/preprints/metaarxiv/26zag_v2/",
+   "published": "2026-10-01T17:28:09.801937",
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",

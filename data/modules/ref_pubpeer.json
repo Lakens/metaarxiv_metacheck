@@ -2,6 +2,7 @@
  "format": 2,
  "module": "ref_pubpeer",
  "looked_at": [
+  "26zag_v2",
   "3gd2x_v1",
   "468vt_v1",
   "4qmua_v4",
@@ -1028,6 +1029,32 @@
      "reference": "Röseler, L., Kaiser, L., Doetsch, C., Klett, N., Seida, C., Schütz, A., Aczel, B., Adelina, N., Agostini, V., Alarie, S., Albayrak-Aydemir, N., Aldoh, A., Al-Hoorie, A. H., Azevedo, F., Baker, B. J., Barth, C. L., Beitner, J., Brick, C., Brohmer, H., … Zhang, Y. (2024). The replication database: Documenting the replicability of psychological science. Journal of Open Psychology Data, 12(1), Article 8. https://doi.org/10.5334/jopd.101",
      "link": "https://pubpeer.com/publications/319B21338AFE15250027665DC7F27D",
      "note": "2 comments on PubPeer (by Lukas Röseler)"
+    }
+   ]
+  },
+  {
+   "id": "26zag_v2",
+   "title": "Computer-generated content as a structural cause of journal retractions, 2020–2026",
+   "url": "https://osf.io/preprints/metaarxiv/26zag_v2/",
+   "published": "2026-10-01T17:28:09.801937",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Fang FC, Steen RG, Casadevall A. Misconduct accounts for the majority of retracted sci- entific publications. Proceedings of the National Academy of Sciences 109(42):17028-17033 (2012). DOI: 10.1073/pnas.1212247109.",
+     "link": "https://pubpeer.com/publications/3AD23BB7F25F1C1F4C632EE71A1D5E",
+     "note": "1 comment on PubPeer (by Antithamnion erucacladellum)"
+    },
+    {
+     "reference": "Lei F, Du L, Dong M, Liu X. Global retractions due to randomly generated content: Charac- terization and trends. Scientometrics 129(15):7943-7958 (2024). DOI: 10.1007/s11192-024-05172-3.",
+     "link": "https://pubpeer.com/publications/E1371B267F52C7754CDBECF6D21584",
+     "note": "1 comment on PubPeer (by Reese Richardson)"
+    },
+    {
+     "reference": "Bik EM, Casadevall A, Fang FC. The Prevalence of Inappropriate Image Duplication in Biomedical Research Publications. mBio 7(3) (2016). DOI: 10.1128/mBio.00809-16.",
+     "link": "https://pubpeer.com/publications/D351CE1CAF9F406366852F9CEF5B8E",
+     "note": "19 comments on PubPeer (by Carabus intricatus, Elisabeth M Bik, Unregistered Submission, Peer 2, Trechus flavocinctus, Polistes crinitus)"
     }
    ]
   }
