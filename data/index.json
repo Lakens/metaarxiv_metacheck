@@ -1,6 +1,40 @@
 {
  "papers": [
   {
+   "id": "j9dv7_v1",
+   "base_id": "j9dv7",
+   "version": 1,
+   "title": "TRACE-SR: A Transparent, Reproducible, and Auditable Human-in-the-Loop Agentic Framework for Systematic Evidence Synthesis: Development and Multi-Stage Validation",
+   "authors": [
+    "Sunny Ssu-Yu Chen",
+    "Ting-An Lin",
+    "Chen-En Lin",
+    "Yee Hui Yeo"
+   ],
+   "published": "2026-12-10T22:37:23.229801",
+   "url": "https://osf.io/preprints/metaarxiv/j9dv7_v1/",
+   "checked": "2026-12-10T22:41:53+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "gvfk5_v5",
    "base_id": "gvfk5",
    "version": 5,

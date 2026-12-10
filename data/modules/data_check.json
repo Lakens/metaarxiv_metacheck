@@ -50,6 +50,7 @@
   "gvfk5_v5",
   "ht2x6_v1",
   "hxq32_v1",
+  "j9dv7_v1",
   "ja7bs_v1",
   "jz6tv_v1",
   "knjea_v2",
@@ -89,6 +90,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "j9dv7_v1",
+   "title": "TRACE-SR: A Transparent, Reproducible, and Auditable Human-in-the-Loop Agentic Framework for Systematic Evidence Synthesis: Development and Multi-Stage Validation",
+   "url": "https://osf.io/preprints/metaarxiv/j9dv7_v1/",
+   "published": "2026-12-10T22:37:23.229801",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/ssycmd/TRACE-SR (could not be listed: invalid or inaccessible GitHub repository).",
+   "findings": []
+  },
   {
    "id": "gvfk5_v5",
    "title": "Analyzing the Consistency of Retraction Indexing",
