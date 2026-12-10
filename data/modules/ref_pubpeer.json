@@ -54,6 +54,7 @@
   "jz6tv_v1",
   "knjea_v2",
   "krdpw_v1",
+  "my9es_v1",
   "njb39_v1",
   "nzyx4_v1",
   "pguh7_v1",
@@ -1254,6 +1255,32 @@
      "reference": "Liang, W., Yuksekgonul, M., Mao, Y., Wu, E., & Zou, J. (2023). GPT detectors are biased against non-native English writers. Patterns, 4(7), 100779. https://doi.org/10.1016/j.patter.2023.100779",
      "link": "https://pubpeer.com/publications/AFD93AFE8DEBEE149204AAF6F03895",
      "note": "2 comments on PubPeer (by Myrceugenia oxysepala, Acacia lysiphloia)"
+    }
+   ]
+  },
+  {
+   "id": "my9es_v1",
+   "title": "Transforming Research through Open Data: A Cyclical Model for Emerging Data-Driven Research",
+   "url": "https://osf.io/preprints/metaarxiv/my9es_v1/",
+   "published": "2026-09-08T20:07:56.703847",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "C. G. Begley, L. M. Ellis. (2012). Raise standards for preclinical cancer research. Nature, 483(7391), 531-533. https://doi.org/10.1038/483531a",
+     "link": "https://pubpeer.com/publications/B8424FEEC8B75D44CAAB6F9B272982",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Hoya telosmoides)"
+    },
+    {
+     "reference": "Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. Science, 349(6251). https://doi.org/10.1126/SCIENCE.AAC4716",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Heterorhabditis megidis, Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro)"
+    },
+    {
+     "reference": "M. D. Wilkinson, M. Dumontier, I. J. Aalbersberg, G. Appleton, M. Axton, A. Baak, ..., B. Mons. (2016). The FAIR guiding principles for scientific data management and stewardship. Scientific Data, 3, 160018. https://doi.org/10.1038/sdata.2016.18",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   }

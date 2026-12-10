@@ -2997,6 +2997,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "my9es_v1",
+   "base_id": "my9es",
+   "version": 1,
+   "title": "Transforming Research through Open Data: A Cyclical Model for Emerging Data-Driven Research",
+   "authors": [
+    "Honami Numajiri",
+    "Thed N van Leeuwen",
+    "Takayuki Hayashi"
+   ],
+   "published": "2026-09-08T20:07:56.703847",
+   "url": "https://osf.io/preprints/metaarxiv/my9es_v1/",
+   "checked": "2026-12-10T20:13:26+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
