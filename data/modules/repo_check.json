@@ -64,6 +64,7 @@
   "ps6vq_v1",
   "qf9ze_v1",
   "re49n_v1",
+  "rk2up_v1",
   "ruw7p_v4",
   "s6tj8_v1",
   "s9fy5_v2",
@@ -92,6 +93,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "rk2up_v1",
+   "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",
+   "url": "https://osf.io/preprints/metaarxiv/rk2up_v1/",
+   "published": "2026-12-10T22:40:48.500884",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 83 files in 2 repositories.\n-  We found 2 README files and 1 repository without READMEs.\n-  We found 1 registration-linked OSF project that is closed; its files were retrieved from the OSF registration instead.\n-  We could not classify 8 files.\n-  We found 1 file with a naming suggestion.",
+   "findings": []
+  },
   {
    "id": "j9dv7_v1",
    "title": "TRACE-SR: A Transparent, Reproducible, and Auditable Human-in-the-Loop Agentic Framework for Systematic Evidence Synthesis: Development and Multi-Stage Validation",

@@ -64,6 +64,7 @@
   "ps6vq_v1",
   "qf9ze_v1",
   "re49n_v1",
+  "rk2up_v1",
   "ruw7p_v4",
   "s6tj8_v1",
   "s9fy5_v2",
@@ -92,6 +93,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "rk2up_v1",
+   "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",
+   "url": "https://osf.io/preprints/metaarxiv/rk2up_v1/",
+   "published": "2026-12-10T22:40:48.500884",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 12 R, 8 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  5 code files (fig1_flow.py, recompute_core.py, tssem_reps.R, dbg.R, try_ram.R) had no comments.\n-  Libraries/imports were loaded in multiple places in calibration_agreement.py, recompute_recall.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
   {
    "id": "j9dv7_v1",
    "title": "TRACE-SR: A Transparent, Reproducible, and Auditable Human-in-the-Loop Agentic Framework for Systematic Evidence Synthesis: Development and Multi-Stage Validation",

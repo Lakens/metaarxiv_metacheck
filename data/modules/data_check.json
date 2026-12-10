@@ -64,6 +64,7 @@
   "ps6vq_v1",
   "qf9ze_v1",
   "re49n_v1",
+  "rk2up_v1",
   "ruw7p_v4",
   "s6tj8_v1",
   "s9fy5_v2",
@@ -92,6 +93,77 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "rk2up_v1",
+   "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",
+   "url": "https://osf.io/preprints/metaarxiv/rk2up_v1/",
+   "published": "2026-12-10T22:40:48.500884",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 83 files: 16 data, 20 code, 35 documentation, 2 materials, 10 unknown.\n-  We found 12 tabular data files and extracted 143 columns from 12 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 2 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 143 columns; 6 columns have at least one potential issue (5 columns with inconsistent category casing; 3 columns whose values look like personal information; 1 column with no observed values (entirely empty); 1 column whose name suggests personal information).",
+   "findings": [
+    {
+     "file": "screening_records_2026-11-14_no_abstracts.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Introduction/INTRODUCTION; EDITORIAL/Editorial; Impact of facebook as a learning tool on learning outcomes, technology acceptance, and attitude/Impact of Facebook as a Learning Tool on Learning Outcomes, Technology Acceptance, and Attitude; Asia-Pacific students' …"
+    },
+    {
+     "file": "screening_records_2026-11-14_no_abstracts.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "screening_records_2026-11-14_no_abstracts.csv",
+     "column": "first_author_surname",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: McDaniel/Mcdaniel; Leblanc/LeBlanc; ALTamimi/Altamimi; Elsayed/ElSayed; Le Roux/le Roux; Van Adrichem/van Adrichem; Demartini/DeMartini; da Silva/Da Silva; Fernández-de-las-Peñas/Fernández-de-Las-Peñas; Van Schalkwyk/van Schalkwyk; van Cleemput/Van Cleemput; Seyye…"
+    },
+    {
+     "file": "screening_records_2026-11-14_no_abstracts.csv",
+     "column": "first_author_surname",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "screening_records_2026-11-14_no_abstracts.csv",
+     "column": "first_author_surname",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: surname). Review before sharing."
+    },
+    {
+     "file": "screening_records_2026-11-14_no_abstracts.csv",
+     "column": "doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.4088/JCP.14m09197/10.4088/jcp.14m09197; 10.3233/SHTI251344/10.3233/shti251344; 10.1109/BigData55660.2022.10020853/10.1109/bigdata55660.2022.10020853; 10.1097/WNO.0000000000001650/10.1097/wno.0000000000001650; 10.47391/JPMA.AKU-07/10.47391/jpma.aku-07; 10.1097/T…"
+    },
+    {
+     "file": "screening_records_2026-11-14_no_abstracts.csv",
+     "column": "doi",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ssn (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "screening_records_2026-11-14_no_abstracts.csv",
+     "column": "venue",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Addictive Behaviors Reports/Addictive behaviors reports/ADDICTIVE BEHAVIORS REPORTS; BMC Psychology/BMC psychology/BMC PSYCHOLOGY; Acta Psychologica/Acta psychologica/ACTA PSYCHOLOGICA; BMC Psychiatry/BMC psychiatry/BMC PSYCHIATRY; Current Pediatrics Reports/CURRE…"
+    },
+    {
+     "file": "screening_records_2026-11-14_no_abstracts.csv",
+     "column": "pub_type",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Article/article; Preprint/preprint"
+    },
+    {
+     "file": "sim_tssem_v03_raw_k30_miss0.2.csv",
+     "column": "boundaryA",
+     "label": "Empty column",
+     "detail": "Column is empty: all 200 values are missing."
+    }
+   ]
+  },
   {
    "id": "j9dv7_v1",
    "title": "TRACE-SR: A Transparent, Reproducible, and Auditable Human-in-the-Loop Agentic Framework for Systematic Evidence Synthesis: Development and Multi-Stage Validation",

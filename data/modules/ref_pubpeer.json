@@ -64,6 +64,7 @@
   "ps6vq_v1",
   "qf9ze_v1",
   "re49n_v1",
+  "rk2up_v1",
   "ruw7p_v4",
   "s6tj8_v1",
   "s9fy5_v2",
@@ -92,6 +93,22 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "rk2up_v1",
+   "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",
+   "url": "https://osf.io/preprints/metaarxiv/rk2up_v1/",
+   "published": "2026-12-10T22:40:48.500884",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Holst D, Moenck K, Koch J, Schmedemann O, Schüppstuhl T. Transparent reporting of AI in systematic literature reviews: development of the PRISMA-trAIce checklist. JMIR AI. 2025;4:e80247. doi:10.2196/80247",
+     "link": "https://pubpeer.com/publications/3D96E0CF1DB100E486626D14B69179",
+     "note": "1 comment on PubPeer (by Orestias gloriae)"
+    }
+   ]
+  },
   {
    "id": "j9dv7_v1",
    "title": "TRACE-SR: A Transparent, Reproducible, and Auditable Human-in-the-Loop Agentic Framework for Systematic Evidence Synthesis: Development and Multi-Stage Validation",

@@ -64,6 +64,7 @@
   "ps6vq_v1",
   "qf9ze_v1",
   "re49n_v1",
+  "rk2up_v1",
   "ruw7p_v4",
   "s6tj8_v1",
   "s9fy5_v2",
@@ -92,6 +93,93 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "rk2up_v1",
+   "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",
+   "url": "https://osf.io/preprints/metaarxiv/rk2up_v1/",
+   "published": "2026-12-10T22:40:48.500884",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "tssem_reps.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in 1:reps : NA/NaN argument",
+     "missing_files": null
+    },
+    {
+     "file": "sim_tssem_v0.2.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in set.seed(1000 + k) : supplied seed is not a valid integer",
+     "missing_files": null
+    },
+    {
+     "file": "dbg.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in fit_tssem(covs, rep(200, 10)) : argument \"ids\" is missing, with no default",
+     "missing_files": null
+    },
+    {
+     "file": "seedcheck.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in set.seed(1000 + k) : supplied seed is not a valid integer",
+     "missing_files": null
+    },
+    {
+     "file": "sim_rve.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in 1:reps : NA/NaN argument",
+     "missing_files": null
+    },
+    {
+     "file": "sim_tssem.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in set.seed(2000 + k) : supplied seed is not a valid integer",
+     "missing_files": null
+    },
+    {
+     "file": "calibration_agreement.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'search/screening/calibration_2026-11-14/calibration_form_WongSoiPo.xlsx.bak2'",
+     "missing_files": null
+    },
+    {
+     "file": "recompute_core.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'search/screening/screening_input_2026-11-14.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "recompute_recall.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'search/screening/v2_pilot/labels.json'",
+     "missing_files": "refset_selected.csv"
+    },
+    {
+     "file": "recompute_supplement.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'search/dedup/dedup_report.md'",
+     "missing_files": "dedup_report.md, screening_pool_2026-11-14.csv"
+    },
+    {
+     "file": "bulk_extract.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "bulk_extract.py: error: the following arguments are required: input_dir, --prompt, --out",
+     "missing_files": null
+    }
+   ],
+   "scripts": 20
+  },
   {
    "id": "gvfk5_v5",
    "title": "Analyzing the Consistency of Retraction Indexing",
