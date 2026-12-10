@@ -2732,6 +2732,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "smxe5_v3",
+   "base_id": "smxe5",
+   "version": 3,
+   "title": "Crossref as a source of open bibliographic metadata",
+   "authors": [
+    "Nees Jan van Eck",
+    "Ludo Waltman"
+   ],
+   "published": "2026-09-16T18:16:02.264341",
+   "url": "https://osf.io/preprints/metaarxiv/smxe5_v3/",
+   "checked": "2026-12-10T12:31:17+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

@@ -58,6 +58,7 @@
   "ruw7p_v4",
   "s6tj8_v1",
   "s9fy5_v2",
+  "smxe5_v3",
   "syfkn_v1",
   "szuh5_v1",
   "t2p56_v5",
@@ -409,6 +410,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 52 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "smxe5_v3",
+   "title": "Crossref as a source of open bibliographic metadata",
+   "url": "https://osf.io/preprints/metaarxiv/smxe5_v3/",
+   "published": "2026-09-16T18:16:02.264341",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 57 extracted data columns.",
    "findings": []
   }
  ]

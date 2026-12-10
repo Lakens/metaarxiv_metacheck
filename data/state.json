@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
  "backfill_day": "2026-09-15",
- "backfill_sent": 75,
+ "backfill_sent": 76,
  "queue": [
-  {
-   "id": "smxe5_v3",
-   "published": "2026-09-16T18:16:02.264341",
-   "source": "older"
-  },
   {
    "id": "cyu3m_v1",
    "published": "2026-09-16T18:14:32.354007",
@@ -52,7 +47,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-10T11:25:50+00:00",
+ "older_sent_at": "2026-12-10T12:30:54+00:00",
  "not_stored": {},
  "restarts": {}
 }
