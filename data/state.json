@@ -31,9 +31,9 @@
  "rerun_failed": {},
  "again": {
   "ruw7p_v4": {
-   "tries": 1,
-   "checked": "2026-12-09T20:58:01+00:00",
-   "why": "We could not check 17 repositories: https://doi.org/10.17605/OSF.IO/GMCU7 (API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/2w4pq (API rate limit exhausted: Your OSF key has reached OSF's limit. Check "
+   "tries": 2,
+   "checked": "2026-12-10T03:48:20+00:00",
+   "why": "We could not check 17 repositories: https://doi.org/10.17605/OSF.IO/GMCU7 (API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/4f97b (API rate limit exhausted: Your OSF key has reached OSF's limit. Check "
   }
  },
  "again_search": 2,
