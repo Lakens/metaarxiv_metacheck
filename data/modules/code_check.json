@@ -29,6 +29,7 @@
   "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
+  "bfy2x_v1",
   "ctbzg_v1",
   "cz2tr_v1",
   "d5hsu_v1",
@@ -395,6 +396,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 7 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  4 code files (frame.py, publishers.py, fig_journals.py, extract.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "bfy2x_v1",
+   "title": "A Knowledge Graph Framework for Systematic Collaboration Intelligence in Biomedical Research Portfolios",
+   "url": "https://osf.io/preprints/metaarxiv/bfy2x_v1/",
+   "published": "2026-09-21T23:18:34.334502",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 38 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  8 code files (__init__.py, dmp_schema.py, ids.py, pdf.py, scorers_metapath.py, scorers_tfidf.py, scoring_contracts.py, utils.py) had no comments.\n-  Libraries/imports were loaded in multiple places in generate_paper_figures.py, run_embedding_benchmark.py, run_gepris_comparison.py, run_pseudo_benchmark.py, run_scoring_analysis.py, pdf.py, embedding_similarity.py, scorers_tfidf.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   }
  ]

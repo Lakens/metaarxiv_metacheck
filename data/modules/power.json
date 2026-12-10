@@ -29,6 +29,7 @@
   "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
+  "bfy2x_v1",
   "ctbzg_v1",
   "cz2tr_v1",
   "d5hsu_v1",
@@ -213,6 +214,16 @@
      "note": "Not found: the sample size, the effect size, the effect size metric, the software."
     }
    ]
+  },
+  {
+   "id": "bfy2x_v1",
+   "title": "A Knowledge Graph Framework for Systematic Collaboration Intelligence in Biomedical Research Portfolios",
+   "url": "https://osf.io/preprints/metaarxiv/bfy2x_v1/",
+   "published": "2026-09-21T23:18:34.334502",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "No power analyses were detected. 1 of 2 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
+   "findings": []
   }
  ]
 }

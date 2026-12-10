@@ -29,6 +29,7 @@
   "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
+  "bfy2x_v1",
   "ctbzg_v1",
   "cz2tr_v1",
   "d5hsu_v1",
@@ -3030,6 +3031,93 @@
     }
    ],
    "scripts": 7
+  },
+  {
+   "id": "bfy2x_v1",
+   "title": "A Knowledge Graph Framework for Systematic Collaboration Intelligence in Biomedical Research Portfolios",
+   "url": "https://osf.io/preprints/metaarxiv/bfy2x_v1/",
+   "published": "2026-09-21T23:18:34.334502",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "generate_paper_figures.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing Project.csv under /sandbox/BarisYapici/data/graph_db/ihi-full-20260429-dmp/nodes",
+     "missing_files": null
+    },
+    {
+     "file": "generate_tables.py",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "run_embedding_benchmark.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing Project.csv under /sandbox/BarisYapici/data/graph_db/ihi-full-20260429-dmp/nodes",
+     "missing_files": null
+    },
+    {
+     "file": "run_gepris_comparison.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/BarisYapici/data/graph_db/ihi-full-20260429-dmp/nodes/Project.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "run_pseudo_benchmark.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "run_scoring_analysis.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Missing Project.csv under /sandbox/BarisYapici/data/graph_db/ihi-full-20260429-dmp/nodes",
+     "missing_files": null
+    },
+    {
+     "file": "cli.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: cannot import name 'GenericAlias' from partially initialized module 'types' (most likely due to a circular import) (/sandbox/BarisYapici/BarisYapici-Systematic-Collaboration-Intelligence-in-Biomedical-Research-Portfolios-8193cef/code/raxkg/agentic_asset_enrichment/types.py)",
+     "missing_files": null
+    },
+    {
+     "file": "types.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: cannot import name 'asdict' from partially initialized module 'dataclasses' (most likely due to a circular import) (/usr/local/lib/python3.11/dataclasses.py)",
+     "missing_files": null
+    },
+    {
+     "file": "build_graph_db.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "cordis_xml_to_csv.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "cordis_xml_to_csv.py: error: the following arguments are required: --schema, --xml, --output",
+     "missing_files": null
+    },
+    {
+     "file": "schema_to_csv.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "schema_to_csv.py: error: the following arguments are required: --schema, --output",
+     "missing_files": null
+    }
+   ],
+   "scripts": 38
   }
  ]
 }

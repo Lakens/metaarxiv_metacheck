@@ -29,6 +29,7 @@
   "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
+  "bfy2x_v1",
   "ctbzg_v1",
   "cz2tr_v1",
   "d5hsu_v1",
@@ -1101,6 +1102,22 @@
      "reference": "Wang, Z., & Gong, M. (2026). A cross-disciplinary analysis of AI policies in academic peer review. Learned Publishing, 39(1), e2035. https://doi.org/10.1002/leap.2035",
      "link": "https://pubpeer.com/publications/33B4E935C298CE0C310BE17FE151F4",
      "note": "1 comment on PubPeer (by Keratella quadrata)"
+    }
+   ]
+  },
+  {
+   "id": "bfy2x_v1",
+   "title": "A Knowledge Graph Framework for Systematic Collaboration Intelligence in Biomedical Research Portfolios",
+   "url": "https://osf.io/preprints/metaarxiv/bfy2x_v1/",
+   "published": "2026-09-21T23:18:34.334502",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Wilkinson, M. D., Dumontier, M., Aalbersberg, I. J., Appleton, G., Axton, M., Baak, A., Blomberg, N., Boiten, J.-W., Santos, L. B. d. S., Bourne, P. E., Bouwman, J., Brookes, A. J., Clark, T., Crosas, M., Dillo, I., Dumon, O., Edmunds, S., Evelo, C. T., Finkers, R., Gonzalez-Beltran, A., Gray, A. J. G., Groth, P., Goble, C., Grethe, J. S., Heringa, J., Hoen, P. A. C. t., Hooft, R., Kuhn, T., Kok, R., Kok, J., Lusher, S. J., Martone, M. E., Mons, A., Packer, A. L., Persson, B., Rocca-Serra, P., Roos, M., van Schaik, R., Sansone, S.-A., Schultes, E., Sengstag, T., Slater, T., Strawn, G., Swertz, M. A., Thompson, M., van der Lei, J., van Mulligen, E., Velterop, J., Waagmeester, A., Wittenburg, P., Wolstencroft, K., Zhao, J., and Mons, B. (2016). The fair guiding principles for scientific data management and stewardship. Scientific Data, 3(1):160018.",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   }

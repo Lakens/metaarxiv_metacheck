@@ -2600,6 +2600,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "bfy2x_v1",
+   "base_id": "bfy2x",
+   "version": 1,
+   "title": "A Knowledge Graph Framework for Systematic Collaboration Intelligence in Biomedical Research Portfolios",
+   "authors": [
+    "Baris YAPICI",
+    "Vanessa Lage-Rupprecht",
+    "Martin Hofmann-Apitius"
+   ],
+   "published": "2026-09-21T23:18:34.334502",
+   "url": "https://osf.io/preprints/metaarxiv/bfy2x_v1/",
+   "checked": "2026-12-10T07:44:38+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

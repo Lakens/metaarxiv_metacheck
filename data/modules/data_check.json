@@ -29,6 +29,7 @@
   "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
+  "bfy2x_v1",
   "ctbzg_v1",
   "cz2tr_v1",
   "d5hsu_v1",
@@ -25751,6 +25752,167 @@
      "column": "notes",
      "label": "Whitespace",
      "detail": "5 values with leading/trailing whitespace: \"Elsevier Guide for Authors (sciencedirect.com). Contains: generic AI-images accountability bullet (\"\"Ensuring accuracy and originality of any AI generated images\"\"), primary-research-images AI prohibition in figure/image section, \"\"Generative AI and figur…"
+    }
+   ]
+  },
+  {
+   "id": "bfy2x_v1",
+   "title": "A Knowledge Graph Framework for Systematic Collaboration Intelligence in Biomedical Research Portfolios",
+   "url": "https://osf.io/preprints/metaarxiv/bfy2x_v1/",
+   "published": "2026-09-21T23:18:34.334502",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 91 files: 40 data, 38 code, 7 documentation, 6 materials.\n-  We found 27 tabular data files and extracted 165 columns from 26 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (contributedToProject.csv: the file has no data rows or columns). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: contributedToProject.csv. We ran automated data-quality checks on 165 columns; 23 columns have at least one potential issue (12 columns with inconsistent category casing; 6 columns with no observed values (entirely empty); 4 columns whose name suggests personal information; 3 columns of free text that may contain personal detail).",
+   "findings": [
+    {
+     "file": "Coordinator.csv",
+     "column": "ContactEmail",
+     "label": "Empty column",
+     "detail": "Column is empty: all 395 values are missing."
+    },
+    {
+     "file": "Coordinator.csv",
+     "column": "ContactEmail",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: email). Review before sharing."
+    },
+    {
+     "file": "Coordinator.csv",
+     "column": "Phone",
+     "label": "Empty column",
+     "detail": "Column is empty: all 395 values are missing."
+    },
+    {
+     "file": "Coordinator.csv",
+     "column": "AffiliationName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: European Institute For Health Records/European Institute for Health Records; King's College London/King'S College London; GE HealthCare/GE Healthcare; The Chancellor, Masters and Scholars of the University of Oxford/The Chancellor, Masters And Scholars Of The Univ…"
+    },
+    {
+     "file": "Coordinator.csv",
+     "column": "CoordinatorTitle",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Industry lead/Industry Lead; Scientific coordinator/Scientific Coordinator; Project leader/Project Leader"
+    },
+    {
+     "file": "Coordinator.csv",
+     "column": "GenerationMethod",
+     "label": "Empty column",
+     "detail": "Column is empty: all 395 values are missing."
+    },
+    {
+     "file": "Coordinator.csv",
+     "column": "FullName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: fullname). Review before sharing."
+    },
+    {
+     "file": "Coordinator.csv",
+     "column": "ORCID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 395 values are missing."
+    },
+    {
+     "file": "OrganisationUnit.csv",
+     "column": "LegalName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: MEDICINES AND HEALTHCARE PRODUCTS REGULATORY AGENCY/Medicines and Healthcare products Regulatory Agency"
+    },
+    {
+     "file": "OrganisationUnit.csv",
+     "column": "Address",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: KIINAMYLLYNKATU 4-8, Turku 20520, FI/Kiinamyllynkatu 4-8, Turku 20520, FI; RAMSGATE ROAD, Sandwich CT13 9NJ, UK/Ramsgate Road, Sandwich CT13 9NJ, UK; 82 AVENUE RASPAIL, Gentilly 94250, FR/82 Avenue Raspail, Gentilly 94250, FR; JAARBEURSPLEIN 6, Utrecht 3521 AL, NL…"
+    },
+    {
+     "file": "OrganisationUnit.csv",
+     "column": "Address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "OrganisationUnit.csv",
+     "column": "ShortName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PFIZER/Pfizer; EISAI/Eisai"
+    },
+    {
+     "file": "Person.csv",
+     "column": "FullName",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: fullname). Review before sharing."
+    },
+    {
+     "file": "Person.csv",
+     "column": "GivenName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Michiel Van/Michiel van; Van de/van de; Carlo/CARLO; van/Van; de/De; the/The; Sandra De/Sandra de; Koen van/Koen Van; JiaYi/Jiayi; Tom WJ/Tom Wj; van der/Van Der; del/Del; Laura/LAURA/laura; Johannes van/Johannes Van; Van DAmme/Van Damme; Duvall/DuVall; Jonathan d…"
+    },
+    {
+     "file": "Person.csv",
+     "column": "FamilyName",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: B/b; V/v; FitzGerald/Fitzgerald; AL/al; Martin/MARTIN; Federici/FEDERICI; Macleod/MacLeod; Mi/MI; Ng/NG; Se/SE; Pa/PA; Becker/BECKER; MA/Ma; AlHummiany/Alhummiany; BE/Be; Lv/LV; consortia/Consortia; ST/St; Sha/SHA; Jr/JR; Hu/HU; Sp/SP; CA/Ca; L/l; SA/Sa; Tam/TAM; …"
+    },
+    {
+     "file": "Project.csv",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 277 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Project.csv",
+     "column": "Teaser",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 277 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Project.csv",
+     "column": "Objective",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1977 characters, 100% distinct, 57% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "ResearchAsset.csv",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Data Management Plan/Data management plan; Dissemination and communication plan/Dissemination and Communication plan/Dissemination and Communication Plan; Project website/Project Website; Report on kick-off meeting/Report on Kick-Off meeting; Initial Data Manageme…"
+    },
+    {
+     "file": "ResearchAsset.csv",
+     "column": "Description",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Project website/Project Website; Report on kick-off meeting/Report on Kick-Off meeting; Final version of Data management plan/Final version of Data Management Plan; External project website/External Project Website"
+    },
+    {
+     "file": "ResearchAsset.csv",
+     "column": "AccessURL",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://doi.org/10.1016/s2213-8587(18)30051-2/https://doi.org/10.1016/S2213-8587(18)30051-2; https://doi.org/10.3233/SHTI240649/https://doi.org/10.3233/shti240649"
+    },
+    {
+     "file": "ResearchAsset.csv",
+     "column": "PersistentIdentifier",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1016/s2213-8587(18)30051-2/10.1016/S2213-8587(18)30051-2; 10.3233/SHTI240649/10.3233/shti240649"
+    },
+    {
+     "file": "affiliatedWith.csv",
+     "column": "roleTitle",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Industry lead/Industry Lead; Scientific coordinator/Scientific Coordinator; Project leader/Project Leader"
+    },
+    {
+     "file": "affiliatedWith.csv",
+     "column": "startDate",
+     "label": "Export machinery / paradata column (not a measured variable).",
+     "detail": "Column is empty: all 447 values are missing."
+    },
+    {
+     "file": "affiliatedWith.csv",
+     "column": "endDate",
+     "label": "Export machinery / paradata column (not a measured variable).",
+     "detail": "Column is empty: all 447 values are missing."
     }
    ]
   }
