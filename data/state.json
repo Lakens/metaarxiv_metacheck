@@ -7,17 +7,22 @@
    "id": "26zag_v2",
    "published": "2026-10-01T17:28:09.801937",
    "source": "older"
+  },
+  {
+   "id": "d7sqr_v3",
+   "published": null,
+   "source": "redo"
   }
  ],
- "tries": {},
+ "tries": {
+  "d7sqr_v3": 1
+ },
  "skipped": {
   "aryhx_v1": "withdrawn",
   "4qk3v_v1": "file type .doc",
   "4qmua_v3": "not the newest version"
  },
- "failed": {
-  "d7sqr_v3": "The job took longer than 70 minutes and was stopped. Its last step was: Data Check (step 15 of 16): anes_1980.dta 3101/3624."
- },
+ "failed": {},
  "rerun_failed": {},
  "again": {
   "ruw7p_v4": {
@@ -28,5 +33,6 @@
  },
  "again_search": 2,
  "older_sent_at": "2026-12-09T23:04:05+00:00",
- "not_stored": {}
+ "not_stored": {},
+ "restarts": {}
 }
