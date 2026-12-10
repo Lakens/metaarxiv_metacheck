@@ -1,6 +1,111 @@
 {
  "since": "2026-12-10T08:36:00+00:00",
- "reports": {},
+ "reports": {
+  "j9dv7_v1": {
+   "mastodon": {
+    "id": "117764619922379184",
+    "url": "https://mastodon.social/@metacheck/117764619922379184",
+    "at": "2026-12-10T23:31:34+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4dzxftvrx2f",
+    "cid": "bafyreie4p2mnumzrtdeasz4mamvqyf355glu2x7nr24q7np26y2jzzckye",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4dzxftvrx2f",
+    "at": "2026-12-10T23:31:49+00:00"
+   }
+  },
+  "rk2up_v1": {
+   "mastodon": {
+    "id": "117764620047559413",
+    "url": "https://mastodon.social/@metacheck/117764620047559413",
+    "at": "2026-12-10T23:31:36+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4dzxhzt5s2z",
+    "cid": "bafyreifqgqpz2txugrstg4vo3epmazxqv2orvy5agp25pjt24623qf34u4",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4dzxhzt5s2z",
+    "at": "2026-12-10T23:31:51+00:00"
+   }
+  },
+  "jw9na_v1": {
+   "mastodon": {
+    "id": "117764620145434086",
+    "url": "https://mastodon.social/@metacheck/117764620145434086",
+    "at": "2026-12-10T23:31:37+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4dzxk4urx2t",
+    "cid": "bafyreibcguavecc7yasit2i42flxvf2sdi3gg27ttdfr3lubtaw6cojowa",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4dzxk4urx2t",
+    "at": "2026-12-10T23:31:53+00:00"
+   }
+  },
+  "gdx9b_v1": {
+   "mastodon": {
+    "id": "117764620250411900",
+    "url": "https://mastodon.social/@metacheck/117764620250411900",
+    "at": "2026-12-10T23:31:39+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4dzxmewdz26",
+    "cid": "bafyreicqbcw4lnjgcb2kwovcnmashc7dgh4mzbflifuglsefb7nqakexky",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4dzxmewdz26",
+    "at": "2026-12-10T23:31:56+00:00"
+   }
+  },
+  "np297_v1": {
+   "mastodon": {
+    "id": "117764620348539705",
+    "url": "https://mastodon.social/@metacheck/117764620348539705",
+    "at": "2026-12-10T23:31:41+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4dzxoittc27",
+    "cid": "bafyreiglhzcmf3ha3odtz6sq7mikuao4qj7gvmc6s2bydrd5p54gszflsy",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4dzxoittc27",
+    "at": "2026-12-10T23:31:58+00:00"
+   }
+  },
+  "jhxqv_v1": {
+   "mastodon": {
+    "id": "117764620444625370",
+    "url": "https://mastodon.social/@metacheck/117764620444625370",
+    "at": "2026-12-10T23:31:42+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4dzxqjetq2u",
+    "cid": "bafyreih345g4lv4pd4hmtpaagldffj6vxbllvmg5cu7bete5ymzsss7yqy",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4dzxqjetq2u",
+    "at": "2026-12-10T23:32:00+00:00"
+   }
+  },
+  "djrtv_v1": {
+   "mastodon": {
+    "id": "117764620547587842",
+    "url": "https://mastodon.social/@metacheck/117764620547587842",
+    "at": "2026-12-10T23:31:44+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4dzxsonok2f",
+    "cid": "bafyreigv3aems7iliq56vilexsh7rcbwjlaqnvyyouezawfk72tekkrjtm",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4dzxsonok2f",
+    "at": "2026-12-10T23:32:02+00:00"
+   }
+  },
+  "b78x2_v1": {
+   "mastodon": {
+    "id": "117764620671024275",
+    "url": "https://mastodon.social/@metacheck/117764620671024275",
+    "at": "2026-12-10T23:31:46+00:00"
+   },
+   "bluesky": {
+    "uri": "at://did:plc:kaceldkgkcbbr25kojorytrs/app.bsky.feed.post/3n4dzxuxrje27",
+    "cid": "bafyreidblp42lcd6qi56gu2kxl4ido4ct7ow3sgkoboh2nqaeh5xefbfqa",
+    "url": "https://bsky.app/profile/metacheck.bsky.social/post/3n4dzxuxrje27",
+    "at": "2026-12-10T23:32:05+00:00"
+   }
+  }
+ },
  "mastodon_problem": null,
  "bluesky_problem": null
 }
