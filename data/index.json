@@ -1,6 +1,37 @@
 {
  "papers": [
   {
+   "id": "jw9na_v1",
+   "base_id": "jw9na",
+   "version": 1,
+   "title": "Right Answer, Wrong Reasons: Grading Outcomes and Reasoning in Clinical AI Training and Evaluation",
+   "authors": [
+    "Julian Bruce"
+   ],
+   "published": "2026-12-10T23:01:31.055104",
+   "url": "https://osf.io/preprints/metaarxiv/jw9na_v1/",
+   "checked": "2026-12-10T23:06:06+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "ctbzg_v2",
    "base_id": "ctbzg",
    "version": 2,
