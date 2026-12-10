@@ -2700,6 +2700,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "ehcvm_v2",
+   "base_id": "ehcvm",
+   "version": 2,
+   "title": "Open Here, There and Everywhere? A Comparative Review of Open Access Definitions and Typologies in Monitoring Instruments",
+   "authors": [
+    "Louis Bachaud",
+    "Didier Torny"
+   ],
+   "published": "2026-09-16T18:16:19.897272",
+   "url": "https://osf.io/preprints/metaarxiv/ehcvm_v2/",
+   "checked": "2026-12-10T11:25:54+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "na",
+    "data_check": "red",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

@@ -38,6 +38,7 @@
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
+  "ehcvm_v2",
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -398,6 +399,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 128 variable definitions from codebook/README files.\n-  8216 of 11578 data columns (71%) are documented in a codebook; 3362 are not.\n-  1066 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "findings": []
+  },
+  {
+   "id": "ehcvm_v2",
+   "title": "Open Here, There and Everywhere? A Comparative Review of Open Access Definitions and Typologies in Monitoring Instruments",
+   "url": "https://osf.io/preprints/metaarxiv/ehcvm_v2/",
+   "published": "2026-09-16T18:16:19.897272",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 52 extracted data columns.",
    "findings": []
   }
  ]

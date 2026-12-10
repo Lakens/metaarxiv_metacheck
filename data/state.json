@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-08T19:33:56.868644",
  "backfill_day": "2026-09-15",
- "backfill_sent": 74,
+ "backfill_sent": 75,
  "queue": [
-  {
-   "id": "ehcvm_v2",
-   "published": "2026-09-16T18:16:19.897272",
-   "source": "older"
-  },
   {
    "id": "smxe5_v3",
    "published": "2026-09-16T18:16:02.264341",
@@ -57,7 +52,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-10T10:17:47+00:00",
+ "older_sent_at": "2026-12-10T11:25:50+00:00",
  "not_stored": {},
  "restarts": {}
 }

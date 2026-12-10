@@ -38,6 +38,7 @@
   "deg87_v1",
   "dntmq_v1",
   "dv69t_v1",
+  "ehcvm_v2",
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
@@ -40674,6 +40675,161 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
+  },
+  {
+   "id": "ehcvm_v2",
+   "title": "Open Here, There and Everywhere? A Comparative Review of Open Access Definitions and Typologies in Monitoring Instruments",
+   "url": "https://osf.io/preprints/metaarxiv/ehcvm_v2/",
+   "published": "2026-09-16T18:16:19.897272",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 4 files: 1 data, 1 documentation, 2 materials.\n-  We found 1 tabular data file and extracted 52 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 52 columns; 19 columns have at least one potential issue (11 columns with numeric values stored as text; 6 columns whose name contains file-illegal characters or is excessively long; 3 columns with leading/trailing whitespace; 2 columns of free text that may contain personal detail). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
+     "column": "OA definitions",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 887 characters, 93% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
+     "column": "OpenAlex/Unpaywall",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
+     "column": "Place_of_OA",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
+     "column": "License",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
+     "column": "Publication_Version",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
+     "column": "Embargo_Period",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
+     "column": "Conditions_of_OA",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "OA definitions",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 887 characters, 93% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "OpenAlex/Unpaywall",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Place_of_OA",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "License",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Publication_Version",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Embargo_Period",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Conditions_of_OA",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Lead Organisation(s) Name",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"The University of Vienna headed its foundational development (via the AT2OA and AT2OA² projects), while technical and strategic coordination was spearheaded by the Institute of Science and Technology Austria (ISTA) and BOKU University. Its long-term operat…"
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Year Monitoring Initiative Started  / ended",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 3 values cannot be parsed: \"2020–2021\", \"Not Found\", \"N/A (not in original dataset)\""
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Year Monitoring Initiative Started  / ended",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Open Science Focus / Pillars Monitored",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Data types/sources used for Monitoring",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"This dashboard is based on analysis of data from Scopus, Elsevier, ESAC initiative and the Directory of Open Access Books (DOAB) and will be updated annually. The data supplied by Scopus are from a combination of both proprietary data and data from openly …"
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Data types/sources used for Monitoring",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Monitoring Mechanism / Approach",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"The Monitor contains digital objects, of which at least one author is studying or working in Slovenia. The progress of open science in Slovenia is measured with indicators of the openness of scientific publications, research data, software, doctoral disser…"
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
+     "column": "Monitoring Mechanism / Approach",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx",
+     "column": null,
+     "label": "Dataset Final",
+     "detail": "47 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Supplementary_Materials_3.xlsx",
+     "column": null,
+     "label": "Enriched Dataset Final",
+     "detail": "101 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
   }
  ]
 }
