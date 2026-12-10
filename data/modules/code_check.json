@@ -32,6 +32,7 @@
   "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
+  "b78x2_v1",
   "bfy2x_v1",
   "ctbzg_v1",
   "ctbzg_v2",
@@ -117,6 +118,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 16 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  4 code files (make_jabbr.py, sanity.py, make_jabbr.py, sanity.py) had no comments.\n-  Libraries/imports were loaded in multiple places in orcid.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "b78x2_v1",
+   "title": "AI-Accelerated Meta-Analysis for Nutrition Research: A Cochrane-Aligned Open-Source R and Multi-Model (\"2 + 1\") Workflow with Explicit Human Gates",
+   "url": "https://osf.io/preprints/metaarxiv/b78x2_v1/",
+   "published": "2026-12-10T22:46:37.232934",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 16 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (testthat.R) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (renv.lock).",
    "findings": []
   },
   {

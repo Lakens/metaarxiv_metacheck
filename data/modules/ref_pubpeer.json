@@ -32,6 +32,7 @@
   "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
+  "b78x2_v1",
   "bfy2x_v1",
   "ctbzg_v1",
   "ctbzg_v2",
@@ -149,6 +150,22 @@
      "reference": "Fang FC, Steen RG, Casadevall A. Misconduct accounts for the majority of retracted scientific publications. Proc Natl Acad Sci U S A. 2012;109(42):17028-33. doi:10.1073/pnas.1212247109",
      "link": "https://pubpeer.com/publications/3AD23BB7F25F1C1F4C632EE71A1D5E",
      "note": "1 comment on PubPeer (by Antithamnion erucacladellum)"
+    }
+   ]
+  },
+  {
+   "id": "b78x2_v1",
+   "title": "AI-Accelerated Meta-Analysis for Nutrition Research: A Cochrane-Aligned Open-Source R and Multi-Model (\"2 + 1\") Workflow with Explicit Human Gates",
+   "url": "https://osf.io/preprints/metaarxiv/b78x2_v1/",
+   "published": "2026-12-10T22:46:37.232934",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Holst D, Moenck K, Koch J, Schmedemann O, Schüppstuhl T. Transparent reporting of AI in systematic literature reviews: Development of the PRISMA-trAIce checklist. JMIR AI. 2025;4:e80247. doi:10.2196/80247",
+     "link": "https://pubpeer.com/publications/3D96E0CF1DB100E486626D14B69179",
+     "note": "1 comment on PubPeer (by Orestias gloriae)"
     }
    ]
   },

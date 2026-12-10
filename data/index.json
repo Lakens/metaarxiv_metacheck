@@ -191,6 +191,38 @@
    }
   },
   {
+   "id": "b78x2_v1",
+   "base_id": "b78x2",
+   "version": 1,
+   "title": "AI-Accelerated Meta-Analysis for Nutrition Research: A Cochrane-Aligned Open-Source R and Multi-Model (\"2 + 1\") Workflow with Explicit Human Gates",
+   "authors": [
+    "Tauseef Ahmad Khan",
+    "Sabrina Ayoub-Charette"
+   ],
+   "published": "2026-12-10T22:46:37.232934",
+   "url": "https://osf.io/preprints/metaarxiv/b78x2_v1/",
+   "checked": "2026-12-10T23:21:54+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "green",
+    "codebook_check": "yellow",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "green",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "ctbzg_v2",
    "base_id": "ctbzg",
    "version": 2,

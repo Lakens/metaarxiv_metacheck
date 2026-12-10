@@ -32,6 +32,7 @@
   "9tnr8_v3",
   "9wgpy_v2",
   "aynh6_v2",
+  "b78x2_v1",
   "bfy2x_v1",
   "ctbzg_v1",
   "ctbzg_v2",
@@ -305,6 +306,113 @@
      "column": "file",
      "label": "Case issues",
      "detail": "Categories differing only by case: DataSheet1.XLSX/DataSheet1.xlsx/Datasheet1.xlsx; DataSheet3.XLSX/DataSheet3.xlsx/datasheet3.xlsx/Datasheet3.xlsx; Table1.XLSX/Table1.xlsx/table1.xlsx; Table2.XLSX/Table2.xlsx/table2.xlsx; Table3.XLSX/Table3.xlsx/table3.xlsx; Table4.XLSX/Table4.xlsx/table4.xlsx; Ta…"
+    }
+   ]
+  },
+  {
+   "id": "b78x2_v1",
+   "title": "AI-Accelerated Meta-Analysis for Nutrition Research: A Cochrane-Aligned Open-Source R and Multi-Model (\"2 + 1\") Workflow with Explicit Human Gates",
+   "url": "https://osf.io/preprints/metaarxiv/b78x2_v1/",
+   "published": "2026-12-10T22:46:37.232934",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 66 files: 23 data, 18 code, 20 documentation, 2 materials, 1 output, 2 unknown.\n-  We found 22 tabular data files and extracted 176 columns from 15 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata).\n-  7 files read as a table but are not a usable rectangular dataset (implied_sd_flags.csv: the file has no data rows or columns; sof_table.csv: 100% of columns are free text, not variables; extraction_form.csv: the file has no data rows or columns; templates/grade_ratings.csv: the file has no data rows or columns; templates/rob2_ratings.csv: the file has no data rows or columns; templates/screening_decisions.csv: the file has no data rows or columns; templates/search_registers.csv: the file has no data rows or columns). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: implied_sd_flags.csv, sof_table.csv, extraction_form.csv, templates/grade_ratings.csv, templates/rob2_ratings.csv, templates/screening_decisions.csv, templates/search_registers.csv. We ran automated data-quality checks on 176 columns; 16 columns have at least one potential issue (16 columns with no observed values (entirely empty)).",
+   "findings": [
+    {
+     "file": "extraction_trials.csv",
+     "column": "sd_diff_crossover",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "example/input/search_registers.csv",
+     "column": "doi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "all_records_raw.csv",
+     "column": "abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 26 values are missing."
+    },
+    {
+     "file": "exact_duplicates_removed.csv",
+     "column": "abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 4 values are missing."
+    },
+    {
+     "file": "possible_duplicates_to_check.csv",
+     "column": "human_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1 value is missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "model_1_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "model_2_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "arbiter_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "human_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "study_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "title_abstract_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "full_text_retrieved",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "full_text_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "in_meta_analysis",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
+    },
+    {
+     "file": "records_for_screening.csv",
+     "column": "exclusion_reason",
+     "label": "Empty column",
+     "detail": "Column is empty: all 22 values are missing."
     }
    ]
   },

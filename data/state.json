@@ -4,11 +4,6 @@
  "backfill_sent": 84,
  "queue": [
   {
-   "id": "b78x2_v1",
-   "published": "2026-12-10T22:46:37.232934",
-   "source": "new"
-  },
-  {
    "id": "j64ct_v1",
    "published": "2026-09-08T20:00:40.591852",
    "source": "older"
