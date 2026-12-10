@@ -72,6 +72,7 @@
   "xr6ds_v1",
   "yqxmf_v1",
   "z5v2s_v5",
+  "z9kjf_v4",
   "zctw7_v1",
   "zfw8n_v1",
   "zjkd2_v3",
@@ -406,6 +407,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 38 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  8 code files (__init__.py, dmp_schema.py, ids.py, pdf.py, scorers_metapath.py, scorers_tfidf.py, scoring_contracts.py, utils.py) had no comments.\n-  Libraries/imports were loaded in multiple places in generate_paper_figures.py, run_embedding_benchmark.py, run_gepris_comparison.py, run_pseudo_benchmark.py, run_scoring_analysis.py, pdf.py, embedding_similarity.py, scorers_tfidf.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "z9kjf_v4",
+   "title": "Matching data references and institutional output to map the reuse of biomedical research data",
+   "url": "https://osf.io/preprints/metaarxiv/z9kjf_v4/",
+   "published": "2026-09-21T22:39:36.833395",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 106 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files were not checked; the report names them and says why.\n-  7 code files (create_compact_results_table.R, test_combined.R, create_compact_results_table.R, test_combined.R, testthat.R, test_higher_level_functions.R, test_tokenization.R) had no comments.\n-  setwd() calls were found.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  A pinned R/package environment was found (renv.lock, sessionInfo).",
    "findings": []
   }
  ]

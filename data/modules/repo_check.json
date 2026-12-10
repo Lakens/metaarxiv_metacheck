@@ -72,6 +72,7 @@
   "xr6ds_v1",
   "yqxmf_v1",
   "z5v2s_v5",
+  "z9kjf_v4",
   "zctw7_v1",
   "zfw8n_v1",
   "zjkd2_v3",
@@ -376,6 +377,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 48 files in 2 repositories.\n-  The paper links to 4 file-sharing services (Google Drive), which are not repositories; share data and code in a stable repository such as Zenodo.\n-  We found 0 README files and 2 repositories without READMEs.\n-  We found 38 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "z9kjf_v4",
+   "title": "Matching data references and institutional output to map the reuse of biomedical research data",
+   "url": "https://osf.io/preprints/metaarxiv/z9kjf_v4/",
+   "published": "2026-09-21T22:39:36.833395",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1372 files in 4 repositories. The paper cites https://doi.org/10.5281/zenodo.19184004, https://doi.org/10.5281/zenodo.15555546 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  The paper links to or names a repository registered at re3data.org (RCSB Protein Data Bank), which we list but cannot read.\n-  We found 65 README files and 1 repository without READMEs.\n-  We could not classify 2 files.\n-  We found 90 file naming problems to fix.",
    "findings": []
   }
  ]

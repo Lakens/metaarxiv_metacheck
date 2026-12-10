@@ -72,6 +72,7 @@
   "xr6ds_v1",
   "yqxmf_v1",
   "z5v2s_v5",
+  "z9kjf_v4",
   "zctw7_v1",
   "zfw8n_v1",
   "zjkd2_v3",
@@ -3118,6 +3119,338 @@
     }
    ],
    "scripts": 38
+  },
+  {
+   "id": "z9kjf_v4",
+   "title": "Matching data references and institutional output to map the reuse of biomedical research data",
+   "url": "https://osf.io/preprints/metaarxiv/z9kjf_v4/",
+   "published": "2026-09-21T22:39:36.833395",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "_glossary.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "index.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "dcc_charite_analysis_old.qmd",
+     "outcome": "not_read",
+     "reason": "other",
+     "message": "metacheck could not read the file: <text>:1:45: unexpected symbol 1: alist( 'sample check of datasets that weren't ^.",
+     "missing_files": null
+    },
+    {
+     "file": "dcc_charite_analysis.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "dcc_corpus_11_osf_doi.rdata, charite_dois_and_ids_9_w_sec_id.rdata"
+    },
+    {
+     "file": "charite_loading_and_preprocessing.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "data_articles_datasets_ids_listed_in_numbat_as_well_commented_ai_2025_05_14.csv"
+    },
+    {
+     "file": "data_articles_preprocessing.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "dcc_loading_and_preprocessing.qmd",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in value[[3L]](cond) : No directory selected or selection was cancelled!",
+     "missing_files": null
+    },
+    {
+     "file": "dcc_load_prep.qmd",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in value[[3L]](cond) : No directory selected or selection was cancelled!",
+     "missing_files": null
+    },
+    {
+     "file": "ds_added_and_datastet_load_prep_match_clean.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "dcc_corpus_11_std_lbl.rdata"
+    },
+    {
+     "file": "ds_primary_load_prep_match_clean.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "dcc_corpus_11_std_lbl.rdata"
+    },
+    {
+     "file": "joined_bind_add_metadata_verify.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "plots.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "plots_prep.qmd",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "Openalex_authors_and_years_extraction.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "Openalex_authors_and_years_extraction_datastet_and_added.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "Openalex_aff_and_position_extraction.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "added_ids_check.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "dcc_corpus_10_id_std.rdata"
+    },
+    {
+     "file": "cleaning_all_numbat_ds_records.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "dcc_charite_joined_4_rm_au_ov.rdata"
+    },
+    {
+     "file": "create_compact_results_table.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "data_articles_load_prep_internal.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "datasets_metadata_creation.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "charite_dois_and_ids_8_for_matching.rdata"
+    },
+    {
+     "file": "datastet_id_extraction.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "dois_and_ids_all_sources_no_sources_for_reuse_check.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "scripts/archive/extract_ids_from_datastet_AC.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "find_unused_files.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "get_files_and_their_mentions.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `dplyr::select()`: ! Can't select columns that don't exist. ✖ Column `file_path` doesn't exist.",
+     "missing_files": null
+    },
+    {
+     "file": "get_repo_folders_structure.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "helper.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "inspection_to_add_added_duplications_after_the_fact.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "is_doi_in_dcc_check.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'DCC_corpus_orig' not found",
+     "missing_files": null
+    },
+    {
+     "file": "look_for_string_in_all_scripts.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "sanity_check.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "charite_dois_and_ids_8_wide.rdata, dcc_charite_joined_4_rm_au_ov.rdata"
+    },
+    {
+     "file": "sanity_check_osf.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "sources_organization.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "src-ds-ws-fix-helper.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "test_combined.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in eval(e, envir = env) : object 'datastet_results_3_cleaned' not found",
+     "missing_files": null
+    },
+    {
+     "file": "test_std_datastet.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in distinct(mutate(select(all_results_extracted_ids, doi, year, : could not find function \"distinct\"",
+     "missing_files": null
+    },
+    {
+     "file": "verifying_counts_for_plots_prep.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "check_na_null_blank.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "datasets_metadata_updates.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "dcc_detected_ids_all_sources_3_rm_dcc_is_ch.rdata"
+    },
+    {
+     "file": "scripts/extract_ids_from_datastet_AC.R",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error in save_cr(datastet_results, file = file.path(here(\"data\", \"raw\", : could not find function \"save_cr\"",
+     "missing_files": null
+    },
+    {
+     "file": "get_secondary_id.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "manual_validation.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "charite_dois_and_ids_3_auto_cleaned.rdata, charite_dois_and_ids_4_m_val_done.rdata"
+    },
+    {
+     "file": "sample_200_non_matched.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "statistical_analysis.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": null
+    },
+    {
+     "file": "vars_for_paper.R",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "Error in library(\"networkD3\") : there is no package called ‘networkD3’",
+     "missing_files": "dcc_corpus_11_std_lbl.rdata"
+    }
+   ],
+   "scripts": 60
   }
  ]
 }

@@ -72,6 +72,7 @@
   "xr6ds_v1",
   "yqxmf_v1",
   "z5v2s_v5",
+  "z9kjf_v4",
   "zctw7_v1",
   "zfw8n_v1",
   "zjkd2_v3",
@@ -386,6 +387,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 165 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "z9kjf_v4",
+   "title": "Matching data references and institutional output to map the reuse of biomedical research data",
+   "url": "https://osf.io/preprints/metaarxiv/z9kjf_v4/",
+   "published": "2026-09-21T22:39:36.833395",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 128 variable definitions from codebook/README files.\n-  8216 of 11578 data columns (71%) are documented in a codebook; 3362 are not.\n-  1066 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   }
  ]
