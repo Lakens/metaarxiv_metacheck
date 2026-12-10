@@ -46,6 +46,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "fqezp_v2",
+  "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
   "gvfk5_v5",
@@ -94,6 +95,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gdx9b_v1",
+   "title": "When published data stop at a spreadsheet limit: A cross-sectional audit of supplementary data in one million PubMed Central articles",
+   "url": "https://osf.io/preprints/metaarxiv/gdx9b_v1/",
+   "published": "2026-12-10T23:05:56.263957",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 47 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  25 code files (oai_fallback.py, fetch_annotations.py, fetch.py, summarize.py, versions.py, replacements.py, cohort.py, summarize.py, digitize_panel.py, analyze.py, case_bibliography.py, check_citations.py, check_extents.py, check_followup.py, check_legacy_window.py, check_text_window.py, common.py, fetch_evidence.py, freeze_sample.py, gene_date_screen.py, sheet_screen.py, search_literature.py, trace_articles.py, verify.py, data.py) had no comments.\n-  Libraries/imports were loaded in multiple places in cohort.py, summarize.py, check_top_cases.py, check_citations.py, check_followup.py, freeze_sample.py, measure.py, gene_date_screen.py, sheet_screen.py.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
   {
    "id": "rk2up_v1",
    "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",

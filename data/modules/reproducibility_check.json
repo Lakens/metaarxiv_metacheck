@@ -46,6 +46,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "fqezp_v2",
+  "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
   "gvfk5_v5",
@@ -94,6 +95,275 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gdx9b_v1",
+   "title": "When published data stop at a spreadsheet limit: A cross-sectional audit of supplementary data in one million PubMed Central articles",
+   "url": "https://osf.io/preprints/metaarxiv/gdx9b_v1/",
+   "published": "2026-12-10T23:05:56.263957",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "census.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "census.py: error: the following arguments are required: cache, output, --versions",
+     "missing_files": "contexts.jsonl"
+    },
+    {
+     "file": "oai_fallback.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "replay_oral_followup.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replay_oral_followup.py: error: the following arguments are required: pnas_s2, isme_s3, utter_s3",
+     "missing_files": null
+    },
+    {
+     "file": "annotation_replay.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "annotation_replay.py: error: the following arguments are required: s5, s6, expression, s7, s8, tcga_s3, tcga_s4, SQLITE",
+     "missing_files": null
+    },
+    {
+     "file": "fetch_annotations.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "fetch_annotations.py: error: the following arguments are required: destination",
+     "missing_files": null
+    },
+    {
+     "file": "replay_pathways.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replay_pathways.py: error: the following arguments are required: s5, s6, expression, s7, s8, annotation",
+     "missing_files": null
+    },
+    {
+     "file": "analysis/citation-trace/plasma/replay.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": null
+    },
+    {
+     "file": "fetch.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "fetch.py: error: the following arguments are required: directory",
+     "missing_files": null
+    },
+    {
+     "file": "analysis/citation-trace/spatial/replay.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replay.py: error: the following arguments are required: directory",
+     "missing_files": "sheet1.xml, spark-data.rds, spark-cell.rds, spark-z-out.rds, spark-z-perm.rds, spark-result.rds, deep-coord.csv, deep-adj.csv, geo-d1.tsv.gz"
+    },
+    {
+     "file": "analysis/citation-trace/summarize.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "summarize.py: error: the following arguments are required: directory",
+     "missing_files": null
+    },
+    {
+     "file": "versions.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "versions.py: error: the following arguments are required: edges, inventory, output",
+     "missing_files": null
+    },
+    {
+     "file": "replacements.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replacements.py: error: the following arguments are required: cache",
+     "missing_files": null
+    },
+    {
+     "file": "screen.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "screen.py: error: the following arguments are required: cache, output",
+     "missing_files": null
+    },
+    {
+     "file": "search.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "search.py: error: the following arguments are required: cache, output",
+     "missing_files": null
+    },
+    {
+     "file": "replay_exhibits.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replay_exhibits.py: error: the following arguments are required: cache",
+     "missing_files": "12933_2026_3101_moesm9_esm.csv, prjeb28572-metadata.tsv"
+    },
+    {
+     "file": "replay_ovarian.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replay_ovarian.py: error: the following arguments are required: s5, s6, release",
+     "missing_files": null
+    },
+    {
+     "file": "replay_reef.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replay_reef.py: error: the following arguments are required: plot, sheet",
+     "missing_files": "sheet4.xml"
+    },
+    {
+     "file": "replay_skin.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replay_skin.py: error: the following arguments are required: paper, appendix",
+     "missing_files": null
+    },
+    {
+     "file": "replay_reader_extents.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replay_reader_extents.py: error: the following arguments are required: files",
+     "missing_files": null
+    },
+    {
+     "file": "cohort.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "cohort.py: error: the following arguments are required: cache",
+     "missing_files": null
+    },
+    {
+     "file": "analysis/result-impact/replay.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "replay.py: error: the following arguments are required: cache",
+     "missing_files": "pone.0138993.s002.fas"
+    },
+    {
+     "file": "check_oral_deposit.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "check_oral_deposit.py: error: the following arguments are required: workbook, deposit",
+     "missing_files": null
+    },
+    {
+     "file": "check_top_cases.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "check_top_cases.py: error: the following arguments are required: case, directories",
+     "missing_files": null
+    },
+    {
+     "file": "digitize_panel.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "digitize_panel.py: error: the following arguments are required: image, plasma_result",
+     "missing_files": null
+    },
+    {
+     "file": "case_bibliography.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "case_bibliography.py: error: the following arguments are required: xml, output",
+     "missing_files": null
+    },
+    {
+     "file": "check_legacy_window.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "check_legacy_window.py: error: the following arguments are required: cache",
+     "missing_files": null
+    },
+    {
+     "file": "check_text_window.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "check_text_window.py: error: the following arguments are required: cache",
+     "missing_files": null
+    },
+    {
+     "file": "fetch_evidence.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "fetch_evidence.py: error: the following arguments are required: cache, --index, --as-of",
+     "missing_files": null
+    },
+    {
+     "file": "freeze_sample.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "freeze_sample.py: error: the following arguments are required: cache",
+     "missing_files": null
+    },
+    {
+     "file": "measure.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "measure.py: error: the following arguments are required: cache",
+     "missing_files": null
+    },
+    {
+     "file": "gene_date_analysis.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "gene_date_screen.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "gene_date_screen.py: error: the following arguments are required: work, symbols, out",
+     "missing_files": "hgnc_complete_set.txt, mrk_list2.rpt"
+    },
+    {
+     "file": "sheet_limit_analysis.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "sheet_screen.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "sheet_screen.py: error: the following arguments are required: inventory, work",
+     "missing_files": null
+    },
+    {
+     "file": "sheet_screen_merge.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "sheet_screen_merge.py: error: the following arguments are required: inventory, out, --part",
+     "missing_files": null
+    },
+    {
+     "file": "search_literature.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "search_literature.py: error: the following arguments are required: cache",
+     "missing_files": null
+    },
+    {
+     "file": "trace_articles.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "trace_articles.py: error: the following arguments are required: cache",
+     "missing_files": null
+    }
+   ],
+   "scripts": 47
+  },
   {
    "id": "rk2up_v1",
    "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",

@@ -46,6 +46,7 @@
   "et5fw_v3",
   "fb2h6_v1",
   "fqezp_v2",
+  "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
   "gvfk5_v5",
@@ -94,6 +95,215 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gdx9b_v1",
+   "title": "When published data stop at a spreadsheet limit: A cross-sectional audit of supplementary data in one million PubMed Central articles",
+   "url": "https://osf.io/preprints/metaarxiv/gdx9b_v1/",
+   "published": "2026-12-10T23:05:56.263957",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 338 files: 125 data, 59 code, 139 documentation, 14 materials, 1 unknown.\n-  We found 96 tabular data files and extracted 569 columns from 70 of them.\n-  We grouped the files into 1 study group (ex1), plus 12 collection-level files (README/ro-crate metadata).\n-  26 files read as a table but are not a usable rectangular dataset (analysis/citation-trace/oral/sources.tsv: 83% of columns are free text, not variables; analysis/citation-trace/ovarian/sources.tsv: 75% of columns are free text, not variables; analysis/citation-trace/plasma/evidence.tsv: 100% of columns are free text, not variables; analysis/citation-trace/plasma/sources.tsv: 75% of columns are free text, not variables; analysis/citation-trace/spatial/evidence.tsv: 100% of columns are free text, not variables; adjudications.tsv: 100% of columns are free text, not variables; search-pages.tsv: 100% of columns are free text, not variables; stage-exhibits.tsv: 88% of columns are free text, not variables; code-paths.tsv: 100% of columns are free text, not variables; replay-sources.tsv: 75% of columns are free text, not variables; case-bibliography.tsv: 75% of columns are free text, not variables; literature-search.tsv: 80% of columns are free text, not variables; author-manuscript-years.tsv: 75% of columns are free text, not variables; modern-limit-agreement.txt: 100% of columns are free text, not variables; modern-limit-summary.txt: the file has no data rows or columns; row16k-second-reader-agreement.txt: the file has no data rows or columns; row16k-xlsx-agreement.txt: the file has no data rows or columns; row16k-xlsx-step1.txt: 100% of columns are free text, not variables; sheet-limit-development-generic-agreement.txt: 100% of columns are free text, not variables; sheet-limit-second-reader-agreement.txt: 100% of columns are free text, not variables; spreadsheet-limit-totals.txt: 100% of columns are free text, not variables; xlsx-column-second-reader-agreement.txt: 100% of columns are free text, not variables; stage-review.tsv: 75% of columns are free text, not variables; worksheets.tsv: 75% of columns are free text, not variables; independent-packets.tsv: 100% of columns are free text, not variables; independent-read.tsv: 80% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: analysis/citation-trace/oral/sources.tsv, analysis/citation-trace/ovarian/sources.tsv, analysis/citation-trace/plasma/evidence.tsv, analysis/citation-trace/plasma/sources.tsv, analysis/citation-trace/spatial/evidence.tsv, adjudications.tsv, search-pages.tsv, stage-exhibits.tsv, code-paths.tsv, replay-sources.tsv, case-bibliography.tsv, literature-search.tsv, author-manuscript-years.tsv, modern-limit-agreement.txt, modern-limit-summary.txt, row16k-second-reader-agreement.txt, row16k-xlsx-agreement.txt, row16k-xlsx-step1.txt, sheet-limit-development-generic-agreement.txt, sheet-limit-second-reader-agreement.txt, spreadsheet-limit-totals.txt, xlsx-column-second-reader-agreement.txt, stage-review.tsv, worksheets.tsv, independent-packets.tsv, independent-read.tsv. We ran automated data-quality checks on 569 columns; 33 columns have at least one potential issue (22 columns with inconsistent category casing; 4 columns with no observed values (entirely empty); 3 columns with numeric values stored as text; 2 columns whose name contains file-illegal characters or is excessively long; 1 column of free text that may contain personal detail; 1 column whose values look like personal information).",
+   "findings": [
+    {
+     "file": "citing-studies.tsv",
+     "column": "indexed_title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Comparative Analysis of Gene Expression Analysis Methods for RNA In Situ Hybridization Images/Comparative Analysis of Gene Expression Analysis Methods for RNA in Situ Hybridization Images"
+    },
+    {
+     "file": "screen.tsv",
+     "column": "screened_passage_numbers",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 17 values cannot be parsed: \"2,3,5,7,8\", \"1,2,3,5,7,10\", \"6,70,174,181\", \"2,4,5\", \"7,11,14\", \"11,14,24\", \"3,5,7\", \"10,13,18,20\", \"1,8,21\", \"2,4,20\""
+    },
+    {
+     "file": "cohort.tsv",
+     "column": "matched_sheets",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: sheet1/Sheet1"
+    },
+    {
+     "file": "article-counts.tsv",
+     "column": "reported_counts",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 4 values cannot be parsed: \"397 and 408\", \"1047 (1045 in file)\", \"113 and 1103\", \"533 (364 selected)\""
+    },
+    {
+     "file": "judgments.tsv",
+     "column": "file",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Table3.xls/Table3.XLS"
+    },
+    {
+     "file": "judgments.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Supplementary Figure 5/Supplementary figure 5; A/a"
+    },
+    {
+     "file": "article-traces.tsv",
+     "column": "citing_section_anchors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Sec3/sec3; S3/s3"
+    },
+    {
+     "file": "article-traces.tsv",
+     "column": "availability_anchors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: S5/s5; s17/S17; s6/S6"
+    },
+    {
+     "file": "files.tsv",
+     "column": "file",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Table3.XLS/Table3.xls"
+    },
+    {
+     "file": "legacy-window.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Supplementary figure 11/Supplementary Figure 11; Supplementary figure 5/Supplementary Figure 5; Supplementary figure 1/Supplementary Figure 1; Supplementary figure 2/Supplementary Figure 2; Figure 4C/Figure 4c"
+    },
+    {
+     "file": "remeasurements.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Sheet1/sheet1"
+    },
+    {
+     "file": "column-limit-agreement.txt",
+     "column": "first reader (rows) by second reader (columns): probable silent loss",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"); a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "column-limit-summary.txt",
+     "column": "all kinds (a)-(i): 20 articles -> archive 188 (95% 115 to 290); positions [1",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \">\"); a length of 76 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "column-limit-xlsx-remeasured.tsv",
+     "column": "file",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Table_1.xlsx/Table_1.XLSX"
+    },
+    {
+     "file": "column-limit-xlsx-remeasured.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Readme/README"
+    },
+    {
+     "file": "gene-date-by-year.tsv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"no year\""
+    },
+    {
+     "file": "modern-limit-measured.tsv",
+     "column": "file",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Table_1.XLSX/Table_1.xlsx; Table_3.xlsx/Table_3.XLSX; Table1.xlsx/Table1.XLSX; Table_2.xlsx/Table_2.XLSX; Table_8.XLSX/Table_8.xlsx; Table_9.XLSX/Table_9.xlsx; Data_Sheet_1.XLSX/Data_Sheet_1.xlsx; Data_Sheet_2.xlsx/Data_Sheet_2.XLSX; Table_6.XLSX/Table_6.xlsx; Tab…"
+    },
+    {
+     "file": "modern-limit-measured.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Supplementary Table 3/Supplementary table 3; Data/data; Sheet1/sheet1; Figure 1b/Figure 1B; Supplementary table 5/Supplementary Table 5; sheet 1/Sheet 1"
+    },
+    {
+     "file": "row16k-worksheets.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: sheet1/Sheet1"
+    },
+    {
+     "file": "row16k-xlsx-measured.tsv",
+     "column": "file",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Table_1.XLSX/Table_1.xlsx; Table1.XLSX/Table1.xlsx; Table_3.XLSX/Table_3.xlsx; Table_4.XLSX/Table_4.xlsx; Table3.xlsx/Table3.XLSX"
+    },
+    {
+     "file": "row16k-xlsx-measured.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Legend/legend; README/readme; table 1/Table 1; Sheet1/sheet1; Info/info"
+    },
+    {
+     "file": "row16k-xlsx-measured.tsv",
+     "column": "application",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (6 values, 1%). Review before sharing."
+    },
+    {
+     "file": "sheet-limit-held-classification.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Supplementary Figure 5/Supplementary figure 5"
+    },
+    {
+     "file": "sheet-limit-held-true-rows.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Figure 4c/Figure 4C; Supplementary figure 11/Supplementary Figure 11; Supplementary figure 5/Supplementary Figure 5; Supplementary figure 1/Supplementary Figure 1; Supplementary figure 2/Supplementary Figure 2"
+    },
+    {
+     "file": "sheet-limit-hits.tsv",
+     "column": "file",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Table_6.XLSX/Table_6.xlsx; Table_1.XLSX/Table_1.xlsx; Table_3.XLSX/Table_3.xlsx; Table2.XLSX/Table2.xlsx; Table3.XLSX/Table3.xlsx; Table_2.XLSX/Table_2.xlsx; Table3.XLS/Table3.xls; Data_Sheet_2.xlsx/Data_Sheet_2.XLSX; Data_Sheet_1.xlsx/Data_Sheet_1.XLSX; Table1.xl…"
+    },
+    {
+     "file": "sheet-limit-hits.tsv",
+     "column": "sheet",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: UC&Episcleritis/UC&episcleritis; Table S4/table s4; Supplementary figure 5/Supplementary Figure 5; Data/data; Table S1/table S1; Table S2/table S2; Readme/README; Figure 3B/Figure 3b; A/a; Figure 3f/Figure 3F; Figure 5/FIGURE 5; Legend/legend; Table of Contents/Ta…"
+    },
+    {
+     "file": "xlsx-column-second-reader.tsv",
+     "column": "evidence",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 624 characters, 100% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "human-worksheet.tsv",
+     "column": "decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 248 values are missing."
+    },
+    {
+     "file": "human-worksheet.tsv",
+     "column": "record_unit",
+     "label": "Empty column",
+     "detail": "Column is empty: all 248 values are missing."
+    },
+    {
+     "file": "human-worksheet.tsv",
+     "column": "evidence",
+     "label": "Empty column",
+     "detail": "Column is empty: all 248 values are missing."
+    },
+    {
+     "file": "human-worksheet.tsv",
+     "column": "alternative",
+     "label": "Empty column",
+     "detail": "Column is empty: all 248 values are missing."
+    },
+    {
+     "file": "citation-edges.tsv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Surveying the Sweetpotato Rhizosphere, Endophyte, and Surrounding Soil Microbiomes at Two North Carolina Farms Reveals Underpinnings of Sweetpotato Microbiome Community Assembly/Surveying the sweetpotato rhizosphere, endophyte, and surrounding soil microbiomes at …"
+    },
+    {
+     "file": "gene-date-files.tsv",
+     "column": "file",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: DataSheet1.XLSX/DataSheet1.xlsx/Datasheet1.xlsx; DataSheet3.XLSX/DataSheet3.xlsx/datasheet3.xlsx/Datasheet3.xlsx; Table1.XLSX/Table1.xlsx/table1.xlsx; Table2.XLSX/Table2.xlsx/table2.xlsx; Table3.XLSX/Table3.xlsx/table3.xlsx; Table4.XLSX/Table4.xlsx/table4.xlsx; Ta…"
+    }
+   ]
+  },
   {
    "id": "rk2up_v1",
    "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",
