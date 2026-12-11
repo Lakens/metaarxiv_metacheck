@@ -32,6 +32,7 @@
   "9ntxg_v4",
   "9tnr8_v3",
   "9wgpy_v2",
+  "asrhy_v1",
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
@@ -57008,6 +57009,89 @@
    "light": "yellow",
    "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/nf-osi/2026-portal-metrics/tree/main (could not be listed: invalid or inaccessible GitHub repository).",
    "findings": []
+  },
+  {
+   "id": "asrhy_v1",
+   "title": "Time for Journals to Claim a Sustainable Future in Scientific Publishing",
+   "url": "https://osf.io/preprints/metaarxiv/asrhy_v1/",
+   "published": "2026-08-28T20:17:57.281680",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 2 files: 1 data, 1 documentation.\n-  We found 1 tabular data file and extracted 20 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 20 columns; 9 columns have at least one potential issue (9 columns with inconsistent category casing; 3 columns whose values look like personal information).",
+   "findings": [
+    {
+     "file": "retraction_watch.csv",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Green building design based on 5G network and Internet of Things system/Green Building Design Based on 5G Network and Internet of Things System; Sachregister/SACHREGISTER; Vorwort/VORWORT; INHALTSVERZEICHNIS/Inhaltsverzeichnis; Register/REGISTER; EINLEITUNG/Einlei…"
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "Institution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Universidad Abierta Interamericana Buenos Aires, Argentina;/Universidad Abierta Interamericana Buenos Aires, ARGENTINA;; Unknown/unknown; Medicinal Chemistry and Pharmacology Institute, Inner Mongolia University for The Nationalities, Tongliao, Inner Mongolia, P.R…"
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "Institution",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (56 values, 0%). Review before sharing."
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "Journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: NeuroToxicology/Neurotoxicology; The Journal of Urology/The journal of Urology; 2011 International Conference on Electric Information and Control Engineering/2011 international Conference on Electric Information and Control Engineering/2011 International Conferenc…"
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "Publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Springer/springer"
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "Author",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Tian-Hao Li;Xu-Da Ma;Zi-Ming Li;Nan-Ze Yu;Jin-Yan Song;Zi-Tao Ma;Han-Ting Ying;Beibei Zhou;Jiu-Zuo Huang;Liang Wu;Xiao Long/Tian-Hao Li;Xu-Da Ma;Zi-Ming Li;Nan-Ze Yu;Jin-Yan Song;Zi-Tao Ma;Han-ting Ying;Beibei Zhou;Jiu-Zuo Huang;Liang Wu;Xiao Long; unknown/Unknown…"
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "URLS",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://retractionwatch.com/?s=%22tariq+shah%22/https://retractionwatch.com/?s=%22Tariq+Shah%22; https://retractionwatch.com/?s=sam+Yoon/https://retractionwatch.com/?s=Sam+Yoon; https://retractionwatch.com/?s=jose+luis+Calvo-Guirado/https://retractionwatch.com/?s=…"
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "RetractionDOI",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: unavailable/Unavailable; 10.3233/JIFS-219433/10.3233/jifs-219433"
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "RetractionDOI",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "OriginalPaperDOI",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1007/s12035-014-8898-z/10.1007/S12035-014-8898-Z; unavailable/Unavailable; 10.1212/wnl.57.3.445/10.1212/WNL.57.3.445"
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "Notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ganeswar Nath aka G Nath;/GAneswar Nath aka G Nath;; see also: https://pubpeer.com/publications/E451AC1A3A96B027EB77D65C743A3E; Separate retraction issued for correction on 2/4/2025, PMID:39904683, DOI: 10.1016/j.intimp.2025.114169;/See also: https://pubpeer.com/p…"
+    },
+    {
+     "file": "retraction_watch.csv",
+     "column": "Notes",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (11 values, 0%). Review before sharing."
+    }
+   ]
   }
  ]
 }

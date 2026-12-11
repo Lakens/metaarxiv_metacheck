@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-10T23:13:39.981078",
  "backfill_day": "2026-08-27",
- "backfill_sent": 93,
+ "backfill_sent": 94,
  "queue": [
-  {
-   "id": "asrhy_v1",
-   "published": "2026-08-28T20:17:57.281680",
-   "source": "older"
-  },
   {
    "id": "gs4ft_v1",
    "published": "2026-08-28T20:16:49.837885",
@@ -52,7 +47,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-11T09:22:06+00:00",
+ "older_sent_at": "2026-12-11T10:23:59+00:00",
  "not_stored": {},
  "restarts": {},
  "source_down": {}

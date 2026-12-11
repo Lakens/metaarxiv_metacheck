@@ -32,6 +32,7 @@
   "9ntxg_v4",
   "9tnr8_v3",
   "9wgpy_v2",
+  "asrhy_v1",
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
@@ -1471,6 +1472,27 @@
      "reference": "Haddaway, N.R., Macura, B., Whaley, P., Pullin, A.S., 2018a. ROSES RepOrting standards for Systematic Evidence Syntheses: pro forma, flow-diagram and descriptive summary of the plan and conduct of environmental systematic reviews and systematic maps. Environmental Evidence 7, 7. https://doi.org/10.1186/s13750-018-0121-7",
      "link": "https://pubpeer.com/publications/3C0A753937515D4ACAEDB31CAE22C2",
      "note": "1 comment on PubPeer (by Kenyentulus ciliciocalyci)"
+    }
+   ]
+  },
+  {
+   "id": "asrhy_v1",
+   "title": "Time for Journals to Claim a Sustainable Future in Scientific Publishing",
+   "url": "https://osf.io/preprints/metaarxiv/asrhy_v1/",
+   "published": "2026-08-28T20:17:57.281680",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Van Noorden, R. More than 10,000 research papers were retracted in 2023 -a new record. Nature 624, 479-481 (2023).",
+     "link": "https://pubpeer.com/publications/2FA29232CCC33A766C7940A4059B05",
+     "note": "1 comment on PubPeer (by Guillaume Cabanac)"
+    },
+    {
+     "reference": "Abalkina, A. et al. 'Stamp out paper mills' -science sleuths on how to fight fake research. Nature 637, 1047-1050 (2025).",
+     "link": "https://pubpeer.com/publications/16EE9D6731346DCEB8F9D0B7DF3CC4",
+     "note": "7 comments on PubPeer (by Apiochaeta excepta, Calacarus carinatus, Trichosanthes subvelutina, Nebria chinensis, Anna Abalkina, Estelle Jaligot, Annie Whamond)"
     }
    ]
   }

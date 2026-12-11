@@ -32,6 +32,7 @@
   "9ntxg_v4",
   "9tnr8_v3",
   "9wgpy_v2",
+  "asrhy_v1",
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
@@ -537,6 +538,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 922 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "asrhy_v1",
+   "title": "Time for Journals to Claim a Sustainable Future in Scientific Publishing",
+   "url": "https://osf.io/preprints/metaarxiv/asrhy_v1/",
+   "published": "2026-08-28T20:17:57.281680",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 20 extracted data columns.",
    "findings": []
   }
  ]
