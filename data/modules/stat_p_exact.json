@@ -56,6 +56,7 @@
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gs4ft_v1",
   "gvfk5_v5",
   "hkudx_v1",
   "ht2x6_v1",
@@ -651,6 +652,32 @@
      "sentence": "The difference in disease status was statistically significant by the Log-rank test (p < 0.05).",
      "mark": "p < 0.05",
      "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "gs4ft_v1",
+   "title": "Including the Tool Statcheck in Peer Review to Increase Analytical Reproducibility: A Randomized Experiment in Two Psychology Journals - STAGE 1 REPORT",
+   "url": "https://osf.io/preprints/metaarxiv/gs4ft_v1/",
+   "published": "2026-08-28T20:16:49.837885",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value and 2 *p* values reported as exactly zero out of 6 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "However, as the large majority of inconsistent pvalues is not related to statistical significance, we suspect that many reporting inconsistencies stem from typos, copy-paste mistakes, or statistical misunderstandings (e.g., reporting a p-value of exactly .45 as p < .45 instead of p = .45).",
+     "mark": "p < .45",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Finally, statcheck counts p = .000 and p < .000 as inconsistent.",
+     "mark": "p = .000",
+     "note": "reported as zero"
+    },
+    {
+     "sentence": "Finally, statcheck counts p = .000 and p < .000 as inconsistent.",
+     "mark": "p < .000",
+     "note": "reported as zero"
     }
    ]
   }

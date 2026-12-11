@@ -56,6 +56,7 @@
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gs4ft_v1",
   "gvfk5_v5",
   "hkudx_v1",
   "ht2x6_v1",
@@ -269,6 +270,37 @@
     {
      "sentence": "Neoadjuvant therapy versus upfront surgery for resectable pancreatic cancer: Updated systematic review, individual-patient-data meta-analysis and trial sequential analysis of randomized controlled trials. Tan HL(1), Zhao Y(2), Chua DW(3), Ng KYY(4), Lee SY(4), Lee JJX(4), Tai DW( 4 BACKGROUND: The oncologic benefit of neoadjuvant therapy in resectable pancreatic ductal adenocarcinoma remains uncertain. We conducted an updated systematic review and meta-analysis to evaluate the efficacy of neoadjuvant therapy versus upfront surgery in patients with resectable pancreatic cancer. METHODS: Search…",
      "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "gs4ft_v1",
+   "title": "Including the Tool Statcheck in Peer Review to Increase Analytical Reproducibility: A Randomized Experiment in Two Psychology Journals - STAGE 1 REPORT",
+   "url": "https://osf.io/preprints/metaarxiv/gs4ft_v1/",
+   "published": "2026-08-28T20:16:49.837885",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 5 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "We performed a simulation-based power analysis to calculate our minimum required sample size to reliably detect an effect of implementing statcheck (RQ1). We used the data of a recent quasi-experimental study by Nuijten and Wicherts (2024) to simulate realistic distributions of consistent and inconsistent NHST results in articles. In their study, they found that the observed average percentage of inconsistencies per article more than halved in statcheck journals compared to a decrease of 15% in non-statcheck journals. To translate this to an effect size that matches our design, we performed a…",
+     "note": "Not found: the alpha level, the effect size, the effect size metric."
+    },
+    {
+     "sentence": "For all frequentist hypothesis tests, we will retain an alpha of .05, because we believe a 0.05 probability of making a Type-I error is acceptable in this study. Furthermore, a significance level of α = 0.05 in combination with our expected sample size enables us to detect an odds ratio of approximately 0.37 with 85% power (see the details on the power analysis at https://osf.io/qn7e8?view_only=dd4d8db8a1f240a393cf6f15211351ea), which is in line with previously observed effects that we consider practically relevant. For Bayesian hypothesis tests, we consider a BF>6 or BF<1/6 as evidence in fa…",
+     "note": "Not found: the sample size, the software."
+    },
+    {
+     "sentence": "Question Hypothesis Sampling plan Analysis Plan Rationale for deciding the sensitivity of the test for confirming or disconfirming the hypothesis Interpretation given different outcomes Theory that could be shown wrong by the outcomes RQ1: Does including the tool statcheck in the peer review process decrease statcheck-type inconsistencies in published papers? P-values from published papers that had a statcheck report included with the peer reviews will be more likely to match their accompanying test statistic and degrees of freedom than pvalues from papers that did not have a All empirical ma…",
+     "note": "Not found: the sample size, the alpha level, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "Question Hypothesis Sampling plan Analysis Plan Rationale for deciding the sensitivity of the test for confirming or disconfirming the hypothesis Interpretation given different outcomes Theory that could be shown wrong by the outcomes RQ1: Does including the tool statcheck in the peer review process decrease statcheck-type inconsistencies in published papers? P-values from published papers that had a statcheck report included with the peer reviews will be more likely to match their accompanying test statistic and degrees of freedom than pvalues from papers that did not have a All empirical ma…",
+     "note": "Not found: the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "In exploratory follow-up analyses, we will also run both the proposed frequentist and Bayesian analyses to see if there is any difference between conditions in decision inconsistencies (i.e., the computed p-value and reported p-value fall on different sides of .05). However, we expect the general prevalence of decision inconsistencies to be low (around 1-2% of reported statistics), which will substantially lower our power and limit the validity of the conclusions we can draw (we estimate a power of 11% with 1000 articles; see https://osf.io/qn7e8?view_only=dd4d8db8a1f240a393cf6f15211351ea).",
+     "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
     }
    ]
   }

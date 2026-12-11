@@ -56,6 +56,7 @@
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gs4ft_v1",
   "gvfk5_v5",
   "hkudx_v1",
   "ht2x6_v1",
@@ -343,6 +344,22 @@
     {
      "sentence": "In Reis et al. (2019) [6], visual inspection of the funnel plot also suggested asymmetry, and this was supported by an Egger test with t = -5.92, df = 69, and p < 0.001.",
      "mark": "t = -5.92",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "gs4ft_v1",
+   "title": "Including the Tool Statcheck in Peer Review to Increase Analytical Reproducibility: A Randomized Experiment in Two Psychology Journals - STAGE 1 REPORT",
+   "url": "https://osf.io/preprints/metaarxiv/gs4ft_v1/",
+   "published": "2026-08-28T20:16:49.837885",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 t-test and/or F-test where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Consider, for instance, the result, t(48) = 1.43, p = .158.",
+     "mark": "t(48) = 1.43",
      "note": "No effect size reported with this test."
     }
    ]

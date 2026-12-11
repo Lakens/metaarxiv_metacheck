@@ -56,6 +56,7 @@
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gs4ft_v1",
   "gvfk5_v5",
   "hkudx_v1",
   "ht2x6_v1",
@@ -548,6 +549,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 20 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "gs4ft_v1",
+   "title": "Including the Tool Statcheck in Peer Review to Increase Analytical Reproducibility: A Randomized Experiment in Two Psychology Journals - STAGE 1 REPORT",
+   "url": "https://osf.io/preprints/metaarxiv/gs4ft_v1/",
+   "published": "2026-08-28T20:16:49.837885",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 28 variable definitions from codebook/README files.\n-  24 of 27 data columns (89%) are documented in a codebook; 3 are not.",
    "findings": []
   }
  ]

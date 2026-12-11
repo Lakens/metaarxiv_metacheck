@@ -56,6 +56,7 @@
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gs4ft_v1",
   "gvfk5_v5",
   "hkudx_v1",
   "ht2x6_v1",
@@ -57090,6 +57091,53 @@
      "column": "Notes",
      "label": "Personal info (values)",
      "detail": "Values look like personal information: email (11 values, 0%). Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "gs4ft_v1",
+   "title": "Including the Tool Statcheck in Peer Review to Increase Analytical Reproducibility: A Randomized Experiment in Two Psychology Journals - STAGE 1 REPORT",
+   "url": "https://osf.io/preprints/metaarxiv/gs4ft_v1/",
+   "published": "2026-08-28T20:16:49.837885",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 147 files: 1 data, 63 code, 36 documentation, 40 materials, 4 output, 3 unknown.\n-  We found 1 tabular data file and extracted 27 columns from 1 of them.\n-  We grouped the files into 6 study groups (ex1, ex2, ex3, ex4, ex5, ex6), plus 5 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 27 columns; 2 columns have at least one potential issue (1 column whose name suggests personal information; 1 column with leading/trailing whitespace). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "manually_extracted_stats.csv",
+     "column": "coder_initials",
+     "label": "initials of the coder who extracted the result from text (ME: Manon Entink; MN: Michele Nuijten; MS: Martijn Schoenmaker)",
+     "detail": "Column name suggests personal information (matched: initials). Review before sharing."
+    },
+    {
+     "file": "manually_extracted_stats.csv",
+     "column": "raw_result",
+     "label": "the raw tekst snippet containing the nhst result",
+     "detail": "2 values with leading/trailing whitespace: \"B =\u0001 0.15, t(187.65) \u0001= 2.54, p = .012 \", \"BF(2, Behav Res (2016) 48:1205-1226 70) = 4.48, MSE = 6.61, p <.02^) \""
+    },
+    {
+     "file": "codebook_manually_extracted_stats.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "1 merged range (A2:C6) breaks the rectangular grid."
+    },
+    {
+     "file": "codebook_manually_extracted_stats.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "9 fully empty rows inside the data range."
+    },
+    {
+     "file": "codebook_manually_extracted_stats.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "manually_extracted_stats_testpapers.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "5 columns are empty or have a blank header."
     }
    ]
   }

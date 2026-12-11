@@ -56,6 +56,7 @@
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gs4ft_v1",
   "gvfk5_v5",
   "hkudx_v1",
   "ht2x6_v1",
@@ -1493,6 +1494,27 @@
      "reference": "Abalkina, A. et al. 'Stamp out paper mills' -science sleuths on how to fight fake research. Nature 637, 1047-1050 (2025).",
      "link": "https://pubpeer.com/publications/16EE9D6731346DCEB8F9D0B7DF3CC4",
      "note": "7 comments on PubPeer (by Apiochaeta excepta, Calacarus carinatus, Trichosanthes subvelutina, Nebria chinensis, Anna Abalkina, Estelle Jaligot, Annie Whamond)"
+    }
+   ]
+  },
+  {
+   "id": "gs4ft_v1",
+   "title": "Including the Tool Statcheck in Peer Review to Increase Analytical Reproducibility: A Randomized Experiment in Two Psychology Journals - STAGE 1 REPORT",
+   "url": "https://osf.io/preprints/metaarxiv/gs4ft_v1/",
+   "published": "2026-08-28T20:16:49.837885",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Bakker, M., & Wicherts, J. M. (2011). The (mis)reporting of statistical results in psychology journals. Behavior Research Methods, 43(3), 666-678. https://doi.org/10.3758/s13428-011-0089-5",
+     "link": "https://pubpeer.com/publications/63CD16D80B6B97C6966645D6AE8D3B",
+     "note": "2 comments on PubPeer (by Peer 4, Jelte M Wicherts)"
+    },
+    {
+     "reference": "Nuijten, M. B., Hartgerink, C. H. J., van Assen, M. A. L. M., Epskamp, S., & Wicherts, J. M. (2016). The prevalence of statistical reporting errors in psychology (1985-2013). Behavior Research Methods, 48(4), 1205-1226. https://doi.org/10.3758/s13428-015-0664-2",
+     "link": "https://pubpeer.com/publications/2B9320F0BCF7929F575AA29450599F",
+     "note": "31 comments on PubPeer (by Peer 1, Thomas Schmidt, Michèle B. Nuijten, Chris H. J. Hartgerink, Nicholas J. L. Brown, Unregistered Submission, Peer 7, Peer 8, Peer 9, Peer 10)"
     }
    ]
   }

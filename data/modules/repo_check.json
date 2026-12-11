@@ -56,6 +56,7 @@
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
+  "gs4ft_v1",
   "gvfk5_v5",
   "hkudx_v1",
   "ht2x6_v1",
@@ -538,6 +539,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://github.com/nf-osi/2026-portal-metrics/tree/main (invalid or inaccessible GitHub repository).\n-  We found 0 files in 1 repository.\n-  The paper links to or names a repository registered at re3data.org (Synapse), which we list but cannot read.\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "gs4ft_v1",
+   "title": "Including the Tool Statcheck in Peer Review to Increase Analytical Reproducibility: A Randomized Experiment in Two Psychology Journals - STAGE 1 REPORT",
+   "url": "https://osf.io/preprints/metaarxiv/gs4ft_v1/",
+   "published": "2026-08-28T20:16:49.837885",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  The OSF project https://osf.io/746v3 is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 147 files in 6 repositories.\n-  We found 5 README files and 3 repositories without READMEs.\n-  We could not classify 3 files.\n-  We found 4 file naming problems to fix.",
    "findings": []
   }
  ]
