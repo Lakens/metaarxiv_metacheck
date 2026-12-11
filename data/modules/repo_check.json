@@ -93,6 +93,7 @@
   "vdzwg_v1",
   "vgyed_v2",
   "vh2jz_v1",
+  "vqh39_v3",
   "wfbd9_v2",
   "whm6a_v1",
   "x64tn_v2",
@@ -525,6 +526,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 128 files in 2 repositories.\n-  We found 1 README file and 1 repository without READMEs.\n-  We could not classify 2 files.\n-  We left out 2 files that do not belong in a repository: open-document lock files (1), temporary files (1). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "vqh39_v3",
+   "title": "The NF Data Portal: A Community-Driven Resource to Accelerate Neurofibromatosis and Schwannomatosis Research and Drug Development",
+   "url": "https://osf.io/preprints/metaarxiv/vqh39_v3/",
+   "published": "2026-08-31T18:29:01.242270",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://github.com/nf-osi/2026-portal-metrics/tree/main (invalid or inaccessible GitHub repository).\n-  We found 0 files in 1 repository.\n-  The paper links to or names a repository registered at re3data.org (Synapse), which we list but cannot read.\n-  We found 0 README files and 0 repositories without READMEs.",
    "findings": []
   }
  ]
