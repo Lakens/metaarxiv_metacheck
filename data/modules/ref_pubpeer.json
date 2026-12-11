@@ -47,6 +47,7 @@
   "deg87_v1",
   "djrtv_v1",
   "dntmq_v1",
+  "duymx_v1",
   "dv69t_v1",
   "ehcvm_v2",
   "esw4c_v1",
@@ -1546,6 +1547,32 @@
      "reference": "Smaldino, P. E., & McElreath, R. (2016). The natural selection of bad science. Royal Society Open Science, 3(9), 160384. https://doi.org/10.1098/rsos.160384",
      "link": "https://pubpeer.com/publications/75CF8A1B2CE4E6B4BE2C97436CFD44",
      "note": "8 comments on PubPeer (by Spilogona novemmaculata, Digitivalva pappella, Anolis jacare, Lydia M. Maniatis, Jose D. Perezgonzalez, Celmisia mackaui, Exobasidium ferrugineae)"
+    }
+   ]
+  },
+  {
+   "id": "duymx_v1",
+   "title": "The scientific paper needs an uncertainty layer",
+   "url": "https://osf.io/preprints/metaarxiv/duymx_v1/",
+   "published": "2026-08-20T21:48:28.992483",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Lu, C. et al. Towards end-to-end automation of AI research. Nature 651, 914-919 (2026).",
+     "link": "https://pubpeer.com/publications/9A99D1F0CD7B0CED1A426283E94054",
+     "note": "2 comments on PubPeer (by Gobiobotia meridionalis, Dasispermum capense)"
+    },
+    {
+     "reference": "Wilkinson, M. D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci. Data 3, 160018 (2016).",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    },
+    {
+     "reference": "Qi, L. S. et al. Repurposing CRISPR as an RNA-guided platform for sequence-specific control of gene expression. Cell 152, 1173-1183 (2013).",
+     "link": "https://pubpeer.com/publications/F1913FFA767DF7DD3631F91CF41D97",
+     "note": "1 comment on PubPeer (by Sandeep Chakraborty)"
     }
    ]
   }

@@ -3951,6 +3951,40 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "duymx_v1",
+   "base_id": "duymx",
+   "version": 1,
+   "title": "The scientific paper needs an uncertainty layer",
+   "authors": [
+    "Kaeli Rizzo",
+    "Caroline M. Weisman",
+    "Richard Sever",
+    "Peter Koo"
+   ],
+   "published": "2026-08-20T21:48:28.992483",
+   "url": "https://osf.io/preprints/metaarxiv/duymx_v1/",
+   "checked": "2026-12-11T16:37:19+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
