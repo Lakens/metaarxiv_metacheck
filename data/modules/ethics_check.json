@@ -91,6 +91,7 @@
   "t3nmr_v1",
   "t8cm5_v1",
   "tj9n5_v1",
+  "tvxc5_v1",
   "u2pb9_v1",
   "uwqxa_v1",
   "vdzwg_v1",
@@ -369,6 +370,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
+  {
+   "id": "tvxc5_v1",
+   "title": "AI-assisted writing is now widespread in the epidemiologic literature, disclosure policies are not keeping pace",
+   "url": "https://osf.io/preprints/metaarxiv/tvxc5_v1/",
+   "published": "2026-08-28T20:07:48.308275",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
    "findings": []
   }
  ]
