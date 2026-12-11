@@ -14,6 +14,7 @@
   "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
+  "5sz8u_v1",
   "5wrsm_v2",
   "63qwr_v1",
   "6ja2r_v1",
@@ -1573,6 +1574,37 @@
      "reference": "Qi, L. S. et al. Repurposing CRISPR as an RNA-guided platform for sequence-specific control of gene expression. Cell 152, 1173-1183 (2013).",
      "link": "https://pubpeer.com/publications/F1913FFA767DF7DD3631F91CF41D97",
      "note": "1 comment on PubPeer (by Sandeep Chakraborty)"
+    }
+   ]
+  },
+  {
+   "id": "5sz8u_v1",
+   "title": "Model shopping: how answer selection across AI models inflates scientific error rates",
+   "url": "https://osf.io/preprints/metaarxiv/5sz8u_v1/",
+   "published": "2026-08-20T21:47:56.004769",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 4 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Simonsohn, U., Nelson, L. D. & Simmons, J. P. P-curve: a key to the file drawer. J. Exp. Psychol.: General 143, 534-547 (2014).",
+     "link": "https://pubpeer.com/publications/4427E2808429F75F2C41A7F00E9005",
+     "note": "1 comment on PubPeer (by Ulrich Schimmack)"
+    },
+    {
+     "reference": "Simonsohn, U., Simmons, J. P. & Nelson, L. D. Specification curve analysis. Nature Human Behaviour 4, 1208-1214 (2020).",
+     "link": "https://pubpeer.com/publications/AE9D07D2DB42CDDECCF0A66A0A882B",
+     "note": "1 comment on PubPeer (by Anemia elaphoglossoides)"
+    },
+    {
+     "reference": "Munafò, M. R. et al. A manifesto for reproducible science. Nature Human Behaviour 1, 0021 (2017).",
+     "link": "https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320",
+     "note": "3 comments on PubPeer (by Saara asmussi, Peer 1)"
+    },
+    {
+     "reference": "Ioannidis, J. P. A. Why most published research findings are false. PLoS Medicine 2, e124 (2005).",
+     "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
+     "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
     }
    ]
   }

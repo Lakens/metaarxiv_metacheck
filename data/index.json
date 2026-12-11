@@ -3985,6 +3985,37 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "5sz8u_v1",
+   "base_id": "5sz8u",
+   "version": 1,
+   "title": "Model shopping: how answer selection across AI models inflates scientific error rates",
+   "authors": [
+    "Viacheslav Poshatskii"
+   ],
+   "published": "2026-08-20T21:47:56.004769",
+   "url": "https://osf.io/preprints/metaarxiv/5sz8u_v1/",
+   "checked": "2026-12-11T17:38:10+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

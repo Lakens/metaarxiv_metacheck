@@ -14,6 +14,7 @@
   "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
+  "5sz8u_v1",
   "5wrsm_v2",
   "63qwr_v1",
   "6ja2r_v1",
@@ -365,6 +366,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "5sz8u_v1",
+   "title": "Model shopping: how answer selection across AI models inflates scientific error rates",
+   "url": "https://osf.io/preprints/metaarxiv/5sz8u_v1/",
+   "published": "2026-08-20T21:47:56.004769",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
