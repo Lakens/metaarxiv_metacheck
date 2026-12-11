@@ -79,6 +79,7 @@
   "rk2up_v1",
   "ruw7p_v4",
   "s6tj8_v1",
+  "s7xvj_v1",
   "s9fy5_v2",
   "smxe5_v3",
   "syfkn_v1",
@@ -1430,6 +1431,27 @@
      "reference": "Mayo-Wilson E, Fusco N, Li T, Hong H, Canner JK, Dickersin K. Multiple outcomes and analyses in clinical trials create challenges for interpretation and research synthesis. J Clin Epidemiol. Jun 2017;86:39-50. doi:10.1016/j.jclinepi.2017.05.007",
      "link": "https://pubpeer.com/publications/4985521B7D48F5007A87B8DE32B0F0",
      "note": "2 comments on PubPeer (by Achillea wilhelmsii, Evan Mayo-Wilson)"
+    }
+   ]
+  },
+  {
+   "id": "s7xvj_v1",
+   "title": "Prediction, Persistence, and Theory Evaluation in the Psychological Sciences (And Beyond)",
+   "url": "https://osf.io/preprints/metaarxiv/s7xvj_v1/",
+   "published": "2026-09-08T17:24:02.133807",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Oberauer, K., & Lewandowsky, S. (2019). Addressing the theory crisis in psychology. Psychonomic Bulletin & Review, 26(5), 1596-1618. https://doi.org/10.3758/s13423-019-01645-2",
+     "link": "https://pubpeer.com/publications/48025989A8FA26342D91D254C74240",
+     "note": "7 comments on PubPeer (by Lydia M. Maniatis, Monophyllaea horsfieldii, Klaus Oberauer)"
+    },
+    {
+     "reference": "Salganik, M. J., Lundberg, I., Kindel, A. T., Ahearn, C. E., Al-Ghoneim, K., Almaatouq, A., Altschul, D .M., Brand, J. E., Carnegie, N. B., Compton, R. J., Datta, D., Davidson, T., Filippova, A., Gilroy, C., Goode, B. J., Jahani, E., Kashyap, R., Kirchner, A., McKay, S., Morgan, A. C., … McLanahan, S. (2020). Measuring the predictability of life outcomes with a scientific mass collaboration. Proceedings of the National Academy of Sciences, 117(15), 8398-8403. https://doi.org/10.1073/pnas.1915006117",
+     "link": "https://pubpeer.com/publications/1D95172E858E991FF0C4DF4AB5CFBD",
+     "note": "1 comment on PubPeer (by Ivan Smirnov)"
     }
    ]
   }
