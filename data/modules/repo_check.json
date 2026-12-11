@@ -58,6 +58,7 @@
   "fjnd5_v1",
   "fqezp_v2",
   "fztqn_v1",
+  "g95t8_v1",
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
@@ -567,6 +568,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  The OSF project https://osf.io/746v3 is private. Metacheck examined the files through the view_only link. As the preprint is public, and the OSF Files are accessible to anyone, consider making the OSF project public.\n-  We found 147 files in 6 repositories.\n-  We found 5 README files and 3 repositories without READMEs.\n-  We could not classify 3 files.\n-  We found 4 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "g95t8_v1",
+   "title": "‘Trying to apply a care-based approach’: Mixed methods and ethnographic researchers’ perspectives on sharing qualitative research data in the social sciences",
+   "url": "https://osf.io/preprints/metaarxiv/g95t8_v1/",
+   "published": "2026-08-20T21:38:10.196431",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 27 files in 1 repository.\n-  The paper links to or names repositories registered at re3data.org (UK Data Service, Qualitative Data Repository, Finnish Social Science Data Archive, Qualiservice), which we list but cannot read.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 32 file naming problems to fix.",
    "findings": []
   }
  ]

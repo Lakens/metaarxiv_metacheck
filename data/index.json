@@ -4048,6 +4048,40 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "g95t8_v1",
+   "base_id": "g95t8",
+   "version": 1,
+   "title": "‘Trying to apply a care-based approach’: Mixed methods and ethnographic researchers’ perspectives on sharing qualitative research data in the social sciences",
+   "authors": [
+    "Jenni Adams",
+    "Stephen Pinfield",
+    "Miranda Barnes",
+    "Samuel Moore"
+   ],
+   "published": "2026-08-20T21:38:10.196431",
+   "url": "https://osf.io/preprints/metaarxiv/g95t8_v1/",
+   "checked": "2026-12-11T19:52:25+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "red",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

@@ -58,6 +58,7 @@
   "fjnd5_v1",
   "fqezp_v2",
   "fztqn_v1",
+  "g95t8_v1",
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
@@ -1647,6 +1648,22 @@
      "reference": "Cheng, X. et al. \"Open peer review correlates with altmetrics but not with citations: Evidence from Nature Communications and PLoS One\". Journal of Informetrics 18.3 (2024), 101540. doi: https://doi.org/10.1016/j.joi.2024.101540.",
      "link": "https://pubpeer.com/publications/27C671AB19F89DA6D6AEEE552BC097",
      "note": "1 comment on PubPeer (by Adrian Barnett)"
+    }
+   ]
+  },
+  {
+   "id": "g95t8_v1",
+   "title": "‘Trying to apply a care-based approach’: Mixed methods and ethnographic researchers’ perspectives on sharing qualitative research data in the social sciences",
+   "url": "https://osf.io/preprints/metaarxiv/g95t8_v1/",
+   "published": "2026-08-20T21:38:10.196431",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "(2024). https://doi.org/10.3389/fsoc.2024.1308029",
+     "link": "https://pubpeer.com/publications/2772EBE0EFC99DD95C315D1CAF04ED",
+     "note": "1 comment on PubPeer (by Antoine Blanchard)"
     }
    ]
   }

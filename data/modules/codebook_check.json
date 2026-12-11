@@ -58,6 +58,7 @@
   "fjnd5_v1",
   "fqezp_v2",
   "fztqn_v1",
+  "g95t8_v1",
   "gdx9b_v1",
   "gfe8s_v1",
   "gqdcb_v1",
@@ -577,6 +578,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 655 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "g95t8_v1",
+   "title": "‘Trying to apply a care-based approach’: Mixed methods and ethnographic researchers’ perspectives on sharing qualitative research data in the social sciences",
+   "url": "https://osf.io/preprints/metaarxiv/g95t8_v1/",
+   "published": "2026-08-20T21:38:10.196431",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 10 extracted data columns.",
    "findings": []
   }
  ]
