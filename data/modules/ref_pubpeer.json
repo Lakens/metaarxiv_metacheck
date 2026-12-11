@@ -3,6 +3,7 @@
  "module": "ref_pubpeer",
  "looked_at": [
   "26zag_v2",
+  "2b7z5_v2",
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
@@ -1605,6 +1606,47 @@
      "reference": "Ioannidis, J. P. A. Why most published research findings are false. PLoS Medicine 2, e124 (2005).",
      "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
      "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
+    }
+   ]
+  },
+  {
+   "id": "2b7z5_v2",
+   "title": "Who chooses open peer review and is it an indicator of article quality? An observational study of PLOS journals.",
+   "url": "https://osf.io/preprints/metaarxiv/2b7z5_v2/",
+   "published": "2026-08-20T21:38:29.124346",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 6 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Munafò, M. R. et al. \"A manifesto for reproducible science\". Nature Human Behaviour 1.1 (Jan. 2017). doi: 10.1038/s41562-016-0021.",
+     "link": "https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320",
+     "note": "3 comments on PubPeer (by Saara asmussi, Peer 1)"
+    },
+    {
+     "reference": "Besançon, L. et al. \"Open science saves lives: lessons from the COVID-19 pandemic\". BMC Medical Research Methodology 21.1 (June 2021). doi: 10.1186/s12874-021-01304-y.",
+     "link": "https://pubpeer.com/publications/EC607C784A1C98FF7C06B7666F8D52",
+     "note": "45 comments on PubPeer (by Bothrochilus boa, Lonni Besançon, Moderator, Elisabeth M Bik, Encoelia furfuracea, Alexander Magazinov, Puccinia arachidis, Collodictyon triciliatum, Thomas Kesteman, Helgardia anguioides, Sitticus ammophilus, Kumanoa mahlacensis, Cousinia thomsonii)"
+    },
+    {
+     "reference": "Smaldino, P. E. and McElreath, R. \"The natural selection of bad science\". Royal Society Open Science 3.9 (Sept. 2016), 160384. doi: 10.1098/rsos.160384.",
+     "link": "https://pubpeer.com/publications/75CF8A1B2CE4E6B4BE2C97436CFD44",
+     "note": "8 comments on PubPeer (by Spilogona novemmaculata, Digitivalva pappella, Anolis jacare, Lydia M. Maniatis, Jose D. Perezgonzalez, Celmisia mackaui, Exobasidium ferrugineae)"
+    },
+    {
+     "reference": "Richardson, R. A. K. et al. \"The entities enabling scientific fraud at scale are large, resilient, and growing rapidly\". Proceedings of the National Academy of Sciences 122.32 (Aug. 2025). doi: 10.1073/pnas.2420092122.",
+     "link": "https://pubpeer.com/publications/B7C27CAE45979E9FF512E216C2D8DB",
+     "note": "3 comments on PubPeer (by Reese Richardson, Herzogiella striatella, Cyclolabus nigricollis)"
+    },
+    {
+     "reference": "Yin, H. et al. \"Tracking claim changes from preprint to publication across 72,644 biomedical studies using large language models\" (July 2026). doi: 10.64898/2026.06.30.735556.",
+     "link": "https://pubpeer.com/publications/92FD00E6B807D60977FF6CEB0A8933",
+     "note": "1 comment on PubPeer (by Bern Journal Club)"
+    },
+    {
+     "reference": "Cheng, X. et al. \"Open peer review correlates with altmetrics but not with citations: Evidence from Nature Communications and PLoS One\". Journal of Informetrics 18.3 (2024), 101540. doi: https://doi.org/10.1016/j.joi.2024.101540.",
+     "link": "https://pubpeer.com/publications/27C671AB19F89DA6D6AEEE552BC097",
+     "note": "1 comment on PubPeer (by Adrian Barnett)"
     }
    ]
   }

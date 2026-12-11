@@ -3,6 +3,7 @@
  "module": "ref_replication",
  "looked_at": [
   "26zag_v2",
+  "2b7z5_v2",
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
@@ -283,6 +284,22 @@
    "findings": [
     {
      "reference": "Smaldino, P. E., & McElreath, R. (2016). The natural selection of bad science. Royal Society Open Science, 3(9), 160384. https://doi.org/10.1098/rsos.160384",
+     "link": "https://doi.org/10.1098/rsos.221306",
+     "note": "Replication, outcome: successful. Kohrt, F., Smaldino, P. E., McElreath, R., & Schönbrodt, F. (2023). Replication of the natural selection of bad science. Royal Society Open Science, 10(2)."
+    }
+   ]
+  },
+  {
+   "id": "2b7z5_v2",
+   "title": "Who chooses open peer review and is it an indicator of article quality? An observational study of PLOS journals.",
+   "url": "https://osf.io/preprints/metaarxiv/2b7z5_v2/",
+   "published": "2026-08-20T21:38:29.124346",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Smaldino, P. E. and McElreath, R. \"The natural selection of bad science\". Royal Society Open Science 3.9 (Sept. 2016), 160384. doi: 10.1098/rsos.160384.",
      "link": "https://doi.org/10.1098/rsos.221306",
      "note": "Replication, outcome: successful. Kohrt, F., Smaldino, P. E., McElreath, R., & Schönbrodt, F. (2023). Replication of the natural selection of bad science. Royal Society Open Science, 10(2)."
     }

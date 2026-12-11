@@ -3,6 +3,7 @@
  "module": "codebook_check",
  "looked_at": [
   "26zag_v2",
+  "2b7z5_v2",
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
@@ -566,6 +567,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 28 variable definitions from codebook/README files.\n-  24 of 27 data columns (89%) are documented in a codebook; 3 are not.",
+   "findings": []
+  },
+  {
+   "id": "2b7z5_v2",
+   "title": "Who chooses open peer review and is it an indicator of article quality? An observational study of PLOS journals.",
+   "url": "https://osf.io/preprints/metaarxiv/2b7z5_v2/",
+   "published": "2026-08-20T21:38:29.124346",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 655 extracted data columns.",
    "findings": []
   }
  ]

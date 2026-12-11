@@ -3,6 +3,7 @@
  "module": "data_check",
  "looked_at": [
   "26zag_v2",
+  "2b7z5_v2",
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
@@ -57145,6 +57146,101 @@
      "column": null,
      "label": "Sheet1",
      "detail": "5 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "2b7z5_v2",
+   "title": "Who chooses open peer review and is it an indicator of article quality? An observational study of PLOS journals.",
+   "url": "https://osf.io/preprints/metaarxiv/2b7z5_v2/",
+   "published": "2026-08-20T21:38:29.124346",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 412 files: 185 data, 69 code, 113 documentation, 32 materials, 12 output, 1 unknown.\n-  We found 184 tabular data files and extracted 655 columns from 182 of them.\n-  We grouped the files into 1 study group (ex1), plus 3 collection-level files (README/ro-crate metadata).\n-  1 R workspace file (`.RData`/`.rda`) contains no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: 99_heavy_retractions.RData.\n-  1 file read as a table but is not a usable rectangular dataset (Sentiment_Analysis_nov23.xlsx: 73% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Sentiment_Analysis_nov23.xlsx. We ran automated data-quality checks on 655 columns; 7 columns have at least one potential issue (5 columns with leading/trailing whitespace; 4 columns with inconsistent category casing; 2 columns whose values look like personal information; 1 column of free text that may contain personal detail). 1 of 2 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "0_unprocessed.RData",
+     "column": "aff",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Virology group, Vice-chancellor of research, Universidad El Bosque, Bogotá, Colombia/Virology Group, Vice-chancellor of Research, Universidad El Bosque, Bogotá, Colombia; Intensive care Unit, Deyang People’s Hospital, Deyang, China; Oncology Department, Deyang Peo…"
+    },
+    {
+     "file": "0_unprocessed.RData",
+     "column": "aff",
+     "label": "Whitespace",
+     "detail": "12 values with leading/trailing whitespace: \" Department of Health Policy & Management, Johns Hopkins Bloomberg School of Public Health, Baltimore, Maryland, United States of America,; Independent Researcher, Baltimore, Maryland, United States of America; International Institute of Islamic Thought …"
+    },
+    {
+     "file": "0_unprocessed.RData",
+     "column": "domain",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: McMaster.Ca/mcmaster.ca; Rush.edu/rush.edu; glasgow.ac.uk/Glasgow.ac.uk; bristol.ac.uk/Bristol.ac.uk; brown.edu/Brown.edu; kumc.edu/KUMC.edu; ugent.be/UGent.be/Ugent.be/UGent.Be; uottawa.ca/uOttawa.ca; 163.com/163.COM; duke.edu/Duke.edu; fau.edu/FAU.edu; radboudum…"
+    },
+    {
+     "file": "0_unprocessed.RData",
+     "column": "domain",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \" njau.edu.cn; njau.edu.cn\", \" hrbmu.edu.cn\", \" hrbeu.edu.cn\", \" unesp.br\", \" hfnu.edu.cn\", \"gmail.com; \""
+    },
+    {
+     "file": "2_reviews.RData",
+     "column": "review",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Recommendation/RECOMMENDATION; Introduction/INTRODUCTION; Results/RESULTS; Discussion/DISCUSSION; General comments:/General Comments:; Dear Dr. polzer,/Dear Dr. Polzer,; INTRODUCTION:/Introduction:; DISCUSSION:/Discussion:; METHODS/Methods; Specific comments:/Spec…"
+    },
+    {
+     "file": "2_reviews.RData",
+     "column": "review",
+     "label": "Whitespace",
+     "detail": "239 values with leading/trailing whitespace: \" 29 Nov 2021\", \"2. Has the statistical analysis been performed appropriately and rigorously? \", \" 19 Mar 2021\", \" 22 Jun 2021\", \"3. Has the statistical analysis been performed appropriately and rigorously? \", \" 22 Mar 2024\", \" 26 Aug 2024\", \" 12 Nov 202…"
+    },
+    {
+     "file": "2_reviews.RData",
+     "column": "review",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (136 values, 1%). Review before sharing."
+    },
+    {
+     "file": "annulled_2026_08_08.csv",
+     "column": "Decision",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" - retracted\""
+    },
+    {
+     "file": "concerning_2026_08_08.csv",
+     "column": "Decision",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" - expression of concern\""
+    },
+    {
+     "file": "funderNames.csv",
+     "column": "primary_name_display",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Brain Foundation/BRAIN Foundation; Inönü Üniversitesi/İnönü Üniversitesi; New Energy Foundation/NEW ENERGY FOUNDATION; Office of the Provost/Office of The Provost"
+    },
+    {
+     "file": "all_100_randomly_selected_reviews.txt",
+     "column": "Review",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (86 values, 86%). Review before sharing."
+    },
+    {
+     "file": "all_100_randomly_selected_reviews.txt",
+     "column": "Review",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 13652 characters, 100% distinct, 100% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Sentiment_Analysis_nov23.xlsx",
+     "column": null,
+     "label": "Not a rectangular dataset",
+     "detail": "This file reads as a table but is not a usable dataset (73% of columns are free text, not variables). Store the data as a plain rectangular table (one header row, one column per variable) with a codebook."
+    },
+    {
+     "file": "Sentiment_Analysis_nov23.xlsx",
+     "column": null,
+     "label": "code",
+     "detail": "94 fully empty rows inside the data range."
     }
    ]
   }
