@@ -15,6 +15,7 @@
   "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
+  "5rb94_v2",
   "5sz8u_v1",
   "5wrsm_v2",
   "63qwr_v1",
@@ -1702,6 +1703,22 @@
      "reference": "B. A. Nosek, C. R. Ebersole, A. C. DeHaven, D. T. Mellor. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114",
      "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
      "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    }
+   ]
+  },
+  {
+   "id": "5rb94_v2",
+   "title": "Exploring team composition using administrative data: evidence from a large UK university",
+   "url": "https://osf.io/preprints/metaarxiv/5rb94_v2/",
+   "published": "2026-08-20T21:15:03.765654",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Wu, L., Wang, D., & Evans, J. A. (2019). Large teams develop and small teams disrupt science and technology. Nature, 566(7744), 378-382. https://doi.org/10.1038/s41586- 019-0941-9",
+     "link": "https://pubpeer.com/publications/B73B0547861C5249A919F7EC826BAE",
+     "note": "1 comment on PubPeer (by Jeremy Leipzig)"
     }
    ]
   }

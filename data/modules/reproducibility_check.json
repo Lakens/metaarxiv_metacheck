@@ -15,6 +15,7 @@
   "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
+  "5rb94_v2",
   "5sz8u_v1",
   "5wrsm_v2",
   "63qwr_v1",
@@ -4604,6 +4605,23 @@
     }
    ],
    "scripts": 24
+  },
+  {
+   "id": "5rb94_v2",
+   "title": "Exploring team composition using administrative data: evidence from a large UK university",
+   "url": "https://osf.io/preprints/metaarxiv/5rb94_v2/",
+   "published": "2026-08-20T21:15:03.765654",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "aggregate_team_size_v2.qmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '../Output/sns_by_crsid.csv' does not exist in current working directory: '/sandbox/Scripts'.",
+     "missing_files": "sns_by_crsid.csv, crsid_discipline_table.csv, missing_pi_discipline_table.csv"
+    }
+   ],
+   "scripts": 1
   }
  ]
 }

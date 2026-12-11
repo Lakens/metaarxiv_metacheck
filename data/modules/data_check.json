@@ -15,6 +15,7 @@
   "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
+  "5rb94_v2",
   "5sz8u_v1",
   "5wrsm_v2",
   "63qwr_v1",
@@ -57373,6 +57374,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/dgjsf (could not be listed: closed registration source).\n-  We classified 29 files: 2 data, 25 code, 1 documentation, 1 materials.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We found no readable tabular data files to validate.",
+   "findings": []
+  },
+  {
+   "id": "5rb94_v2",
+   "title": "Exploring team composition using administrative data: evidence from a large UK university",
+   "url": "https://osf.io/preprints/metaarxiv/5rb94_v2/",
+   "published": "2026-08-20T21:15:03.765654",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.17605/OSF.IO/WEX5Zhttps:/doi.org/10 (could not be listed: not a valid OSF link).\n-  We classified 2 files: 1 code, 1 documentation.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 1 study group (ex1). We found no readable tabular data files to validate.",
    "findings": []
   }
  ]

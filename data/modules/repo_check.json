@@ -15,6 +15,7 @@
   "5fjuh_v1",
   "5nf6m_v1",
   "5qbxe_v1",
+  "5rb94_v2",
   "5sz8u_v1",
   "5wrsm_v2",
   "63qwr_v1",
@@ -600,6 +601,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: https://osf.io/dgjsf (closed registration source).\n-  We found 29 files in 2 repositories.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 1 registration-linked OSF project that is closed with no files reachable anywhere.",
+   "findings": []
+  },
+  {
+   "id": "5rb94_v2",
+   "title": "Exploring team composition using administrative data: evidence from a large UK university",
+   "url": "https://osf.io/preprints/metaarxiv/5rb94_v2/",
+   "published": "2026-08-20T21:15:03.765654",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://doi.org/10.17605/OSF.IO/WEX5Zhttps:/doi.org/10 (not a valid OSF link).\n-  We found 2 files in 2 repositories.\n-  We found 0 README files and 1 repository without READMEs.",
    "findings": []
   }
  ]
