@@ -84,6 +84,7 @@
   "ps6vq_v1",
   "q59x4_v1",
   "qf9ze_v1",
+  "qg5x6_v5",
   "re49n_v1",
   "rk2up_v1",
   "ruw7p_v4",
@@ -303,6 +304,22 @@
      "reference": "Smaldino, P. E. and McElreath, R. \"The natural selection of bad science\". Royal Society Open Science 3.9 (Sept. 2016), 160384. doi: 10.1098/rsos.160384.",
      "link": "https://doi.org/10.1098/rsos.221306",
      "note": "Replication, outcome: successful. Kohrt, F., Smaldino, P. E., McElreath, R., & Schönbrodt, F. (2023). Replication of the natural selection of bad science. Royal Society Open Science, 10(2)."
+    }
+   ]
+  },
+  {
+   "id": "qg5x6_v5",
+   "title": "Estimation and inference for step-function selection models in meta-analysis with dependent effects",
+   "url": "https://osf.io/preprints/metaarxiv/qg5x6_v5/",
+   "published": "2026-08-20T21:27:27.662786",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Pigott TD, Valentine JC, Polanin JR, Williams RT, Canada DD. Outcome-reporting bias in education research. Educational Researcher. 2013;42(8):424-432.",
+     "link": "https://doi.org/10.1177/07419325241240067",
+     "note": "Replication, outcome: mixed. Talbott, E., Maggin, D. M., Chua, M., Ashley, L., Chen, X., Chin, P. A., & Curry, M. K. (2024). Outcome-Reporting Bias in Special Education Intervention Research Using Experimental and Quasi-Experimental Group Designs: A Conceptual Replication. Remedial and Special Education."
     }
    ]
   }

@@ -4082,6 +4082,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "qg5x6_v5",
+   "base_id": "qg5x6",
+   "version": 5,
+   "title": "Estimation and inference for step-function selection models in meta-analysis with dependent effects",
+   "authors": [
+    "James E Pustejovsky",
+    "Martyna Citkowicz",
+    "Megha Joshi"
+   ],
+   "published": "2026-08-20T21:27:27.662786",
+   "url": "https://osf.io/preprints/metaarxiv/qg5x6_v5/",
+   "checked": "2026-12-11T21:02:45+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

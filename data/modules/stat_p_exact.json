@@ -84,6 +84,7 @@
   "ps6vq_v1",
   "q59x4_v1",
   "qf9ze_v1",
+  "qg5x6_v5",
   "re49n_v1",
   "rk2up_v1",
   "ruw7p_v4",
@@ -687,6 +688,22 @@
      "sentence": "Finally, statcheck counts p = .000 and p < .000 as inconsistent.",
      "mark": "p < .000",
      "note": "reported as zero"
+    }
+   ]
+  },
+  {
+   "id": "qg5x6_v5",
+   "title": "Estimation and inference for step-function selection models in meta-analysis with dependent effects",
+   "url": "https://osf.io/preprints/metaarxiv/qg5x6_v5/",
+   "published": "2026-08-20T21:27:27.662786",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 3 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "With this choice of threshold, positive effects that are statistically significant at the two-sided level of p < .05 have a different probability of selection than effects that are not statistically significant or not in the anticipated direction.",
+     "mark": "p < .05",
+     "note": "imprecise"
     }
    ]
   }

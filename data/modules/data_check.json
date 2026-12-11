@@ -84,6 +84,7 @@
   "ps6vq_v1",
   "q59x4_v1",
   "qf9ze_v1",
+  "qg5x6_v5",
   "re49n_v1",
   "rk2up_v1",
   "ruw7p_v4",
@@ -57283,6 +57284,83 @@
      "column": null,
      "label": "Sheet1",
      "detail": "20 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "qg5x6_v5",
+   "title": "Estimation and inference for step-function selection models in meta-analysis with dependent effects",
+   "url": "https://osf.io/preprints/metaarxiv/qg5x6_v5/",
+   "published": "2026-08-20T21:27:27.662786",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 33 files: 16 data, 14 code, 2 documentation, 1 output.\n-  We found 16 tabular data files and extracted 279 columns from 16 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 279 columns; 11 columns have at least one potential issue (8 columns with numeric values stored as text; 3 columns with inconsistent category casing).",
+   "findings": [
+    {
+     "file": "sim-step-function-bootstrap-performance-results.rds",
+     "column": "comparison_methods",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: None/none"
+    },
+    {
+     "file": "sim-step-function-timings.rds",
+     "column": "comparison_methods",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: None/none"
+    },
+    {
+     "file": "simulation_parameters.rds",
+     "column": "comparison_methods",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: None/none"
+    },
+    {
+     "file": "Carter-et-al-data.rds",
+     "column": "exp",
+     "label": "Numeric as text",
+     "detail": "Column is 85% numeric but 16 values cannot be parsed: \"0a\", \"p1\", \"1b\", \"1.1a\", \"1.1b\", \"1.2a\", \"1.2b\", \"1.3a\", \"1.3b\", \"1.4a\""
+    },
+    {
+     "file": "Carter-et-al-data.rds",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"2000a\", \"2008b\", \"2007c\""
+    },
+    {
+     "file": "FC.Rdata",
+     "column": "Exp",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"0a\""
+    },
+    {
+     "file": "FC.Rdata",
+     "column": "Year",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"2000a\""
+    },
+    {
+     "file": "IA.Rdata",
+     "column": "Exp",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"p1\""
+    },
+    {
+     "file": "IP.Rdata",
+     "column": "Exp",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"1b\""
+    },
+    {
+     "file": "IP.Rdata",
+     "column": "Year",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"2000a\""
+    },
+    {
+     "file": "S.Rdata",
+     "column": "Year",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 2 values cannot be parsed: \"2008b\", \"2007c\""
     }
    ]
   }

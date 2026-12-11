@@ -84,6 +84,7 @@
   "ps6vq_v1",
   "q59x4_v1",
   "qf9ze_v1",
+  "qg5x6_v5",
   "re49n_v1",
   "rk2up_v1",
   "ruw7p_v4",
@@ -578,6 +579,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 27 files in 1 repository.\n-  The paper links to or names repositories registered at re3data.org (UK Data Service, Qualitative Data Repository, Finnish Social Science Data Archive, Qualiservice), which we list but cannot read.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 32 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "qg5x6_v5",
+   "title": "Estimation and inference for step-function selection models in meta-analysis with dependent effects",
+   "url": "https://osf.io/preprints/metaarxiv/qg5x6_v5/",
+   "published": "2026-08-20T21:27:27.662786",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 33 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 2 files with a naming suggestion.",
    "findings": []
   }
  ]
