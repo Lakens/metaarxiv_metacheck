@@ -34,6 +34,7 @@
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
+  "cdqtu_v1",
   "ctbzg_v1",
   "ctbzg_v2",
   "cyu3m_v1",
@@ -539,6 +540,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 18 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (journal dashboard UI.R) had no comments.\n-  Libraries/imports were loaded in multiple places in analysis codebase.R, analysis codebase.R, analysis codebase.R, analysis codebase.R, analysis codebase.R, simulation codebase.R, analysis codebase.R, analysis codebase.R, analysis codebase.R, simulation codebase.R, analysis codebase.R, simulation codebase.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "cdqtu_v1",
+   "title": "Replicating a preclinical systematic review and meta-analysis: a case study of the antidepressant-like effects of minocycline in rodents",
+   "url": "https://osf.io/preprints/metaarxiv/cdqtu_v1/",
+   "published": "2026-09-08T19:01:04.557904",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 5 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  4 code files (meta_analyses_main_report.Rmd, risk_of_bias_report.Rmd, meta_analyses_main_report.Rmd, risk_of_bias_report.Rmd) had no comments.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

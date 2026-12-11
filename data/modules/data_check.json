@@ -34,6 +34,7 @@
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
+  "cdqtu_v1",
   "ctbzg_v1",
   "ctbzg_v2",
   "cyu3m_v1",
@@ -54693,6 +54694,689 @@
      "column": "Have you ever submitted a stage 1 Registered Report manuscript for publication at a journal before?",
      "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\"?\"); a length of 99 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    }
+   ]
+  },
+  {
+   "id": "cdqtu_v1",
+   "title": "Replicating a preclinical systematic review and meta-analysis: a case study of the antidepressant-like effects of minocycline in rodents",
+   "url": "https://osf.io/preprints/metaarxiv/cdqtu_v1/",
+   "published": "2026-09-08T19:01:04.557904",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 134 files: 64 data, 6 code, 18 documentation, 36 materials, 10 output.\n-  We found 61 tabular data files and extracted 716 columns from 61 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 3 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 716 columns; 102 columns have at least one potential issue (36 columns whose name contains file-illegal characters or is excessively long; 28 columns with no observed values (entirely empty); 24 columns of free text that may contain personal detail; 14 columns with inconsistent category casing; 6 columns with leading/trailing whitespace; 2 columns with numeric values stored as text). 1 of 16 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "41598_2018_36507_MOESM2_ESM.csv",
+     "column": "author",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Nagpal, K. \""
+    },
+    {
+     "file": "41598_2018_36507_MOESM2_ESM.csv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 4 values cannot be parsed: \"2008a\", \"2008b\", \"2016a\", \"2016b\""
+    },
+    {
+     "file": "Group_A_Ana_Dani - articles.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 110 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_A_Ana_Dani - articles.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: EXPERIMENTAL NEUROLOGY/Experimental neurology; PloS one/PLOS ONE; Journal of neuroscience research/JOURNAL OF NEUROSCIENCE RESEARCH; ANTIMICROBIAL AGENTS AND CHEMOTHERAPY/Antimicrobial agents and chemotherapy; Neurology/NEUROLOGY; JOURNAL OF NEUROINFLAMMATION/Jour…"
+    },
+    {
+     "file": "Group_A_Ana_Dani - articles.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 69 characters, 99% distinct, 16% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_A_Ana_Dani - articles.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 325 values are missing."
+    },
+    {
+     "file": "Group_A_Ana_Dani - articles.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1609 characters, 100% distinct, 68% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_A_Ana_Dani - articles.csv",
+     "column": "doi",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 82 characters, 100% distinct, 82% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus - articles.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 111 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus - articles.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: EXPERIMENTAL NEUROLOGY/Experimental neurology; Neuroscience/NEUROSCIENCE; Neuroscience letters/NEUROSCIENCE LETTERS; Immunopharmacology and immunotoxicology/IMMUNOPHARMACOLOGY AND IMMUNOTOXICOLOGY; International clinical psychopharmacology/INTERNATIONAL CLINICAL P…"
+    },
+    {
+     "file": "Group_B_Bruno_Matheus - articles.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 69 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus - articles.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 324 values are missing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus - articles.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1644 characters, 100% distinct, 57% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus - articles.csv",
+     "column": "doi",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 82 characters, 100% distinct, 81% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus - articles.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 116 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus - articles.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Behavioural brain research/BEHAVIOURAL BRAIN RESEARCH; Antimicrobial agents and chemotherapy/ANTIMICROBIAL AGENTS AND CHEMOTHERAPY; BRAIN RESEARCH BULLETIN/Brain research bulletin; ONCOTARGET/Oncotarget; Gastroenterology/GASTROENTEROLOGY; MOLECULAR PAIN/Molecular …"
+    },
+    {
+     "file": "Group_C_Angelo_Matheus - articles.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 73 characters, 99% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus - articles.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 324 values are missing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus - articles.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1644 characters, 100% distinct, 64% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus - articles.csv",
+     "column": "doi",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 82 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_A_Ana_Dani.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 110 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_A_Ana_Dani.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: EXPERIMENTAL NEUROLOGY/Experimental neurology; PloS one/PLOS ONE; Journal of neuroscience research/JOURNAL OF NEUROSCIENCE RESEARCH; ANTIMICROBIAL AGENTS AND CHEMOTHERAPY/Antimicrobial agents and chemotherapy; Neurology/NEUROLOGY; JOURNAL OF NEUROINFLAMMATION/Jour…"
+    },
+    {
+     "file": "Group_A_Ana_Dani.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 69 characters, 99% distinct, 16% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_A_Ana_Dani.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 325 values are missing."
+    },
+    {
+     "file": "Group_A_Ana_Dani.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1609 characters, 100% distinct, 68% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_A_Ana_Dani.csv",
+     "column": "doi",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 82 characters, 100% distinct, 82% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 111 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: EXPERIMENTAL NEUROLOGY/Experimental neurology; Neuroscience/NEUROSCIENCE; Neuroscience letters/NEUROSCIENCE LETTERS; Immunopharmacology and immunotoxicology/IMMUNOPHARMACOLOGY AND IMMUNOTOXICOLOGY; International clinical psychopharmacology/INTERNATIONAL CLINICAL P…"
+    },
+    {
+     "file": "Group_B_Bruno_Matheus.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 69 characters, 100% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 324 values are missing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1644 characters, 100% distinct, 57% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_B_Bruno_Matheus.csv",
+     "column": "doi",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 82 characters, 100% distinct, 81% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus.csv",
+     "column": "title",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 116 characters, 100% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Behavioural brain research/BEHAVIOURAL BRAIN RESEARCH; Antimicrobial agents and chemotherapy/ANTIMICROBIAL AGENTS AND CHEMOTHERAPY; BRAIN RESEARCH BULLETIN/Brain research bulletin; ONCOTARGET/Oncotarget; Gastroenterology/GASTROENTEROLOGY; MOLECULAR PAIN/Molecular …"
+    },
+    {
+     "file": "Group_C_Angelo_Matheus.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 73 characters, 99% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 324 values are missing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1644 characters, 100% distinct, 64% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Group_C_Angelo_Matheus.csv",
+     "column": "doi",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 82 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "First Author",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Zheng/ZHENG"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "1) Sequence generation: Was the allocation sequence adequately generated and applied?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 85 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "2) Baseline characteristics: Were the groups similar at baseline or were they adjusted for confounders in the analysis?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 119 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "3) Allocation concealment: Was the allocation to the different groups adequately concealed during?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 98 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "4) Random housing: Were the animals randomly housed during the experiment?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 74 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "5) Blinding: Were the caregivers and/or investigators blinded from knowing which intervention each animal received during the experiment?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\", \"?\"); a length of 137 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and under…"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "6 - Random outcome assessment: Were animals selected at random for outcome assessment?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 86 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "Reason - Random outcome assessment",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No info./NO info."
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "7 - Blinding: Was the outcome assessor blinded?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "8 - Incomplete outcome data: Were incomplete outcome data adequately addressed?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 79 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "9 - Selective outcome reporting: Are reports of the study free of selective outcome reporting?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 94 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "Reason - Selective outcome reporting",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: OK./Ok./ok.; Ok/ok/OK"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "10 - Other: Was the study apparently free of other problems that could result in high risk of bias?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 99 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "Reason - Other - pseudoreplication",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Ok/OK/ok"
+    },
+    {
+     "file": "Raw data risk of bias.xlsx",
+     "column": "Reason - Other - pseudoreplication",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"(Different rats were used for different procedures so that no animal experienced more than one session) \""
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "First Author",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Zheng/ZHENG"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Species:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Specify the animal model",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Malathion/malathion"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "What is the name of the behavioral test measuring depressive-like behavior as reported by the authors in the manuscript?",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Forced swim test/Forced Swim Test; Sucrose preference test/Sucrose Preference Test; forced swimming test/Forced Swimming test/Forced swimming test; Open Field Test/Open field test"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "What is the name of the behavioral test measuring depressive-like behavior as reported by the authors in the manuscript?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Can all required quantitative data be extracted from the outcome (sample size, mean, SD or SE)?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 95 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "What is the nature of the measure of depressive-like behavior?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Mark the origin of the data extracted (prioritize exact values, but extract every relevant data from the same source)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 117 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Name (as reported in the figure)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Vehicle/vehicle; OB vehicle/OB Vehicle; Sham Vehicle/sham vehicle; SAL/Sal; Sham/sham; SNI/Sni; VAL/Val; sal BL/Sal BL; Saline/saline; VEH/veh; Saline + Saline/saline + saline; Control water/Control Water; Control/control"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is sample size reported as exact values or as a range (e.g., 7-10)?...16",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Do the error bars report Standard Deviation (SD) or Standard Error (SE)?...21",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 77 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Does the error value indicated in the following field refer to the final number (as obtained from text or table) or to the value obtained from WebPlotDigitizer?...22",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 165 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Dose of minocycline...24",
+     "label": "Whitespace",
+     "detail": "18 values with leading/trailing whitespace: \"Amount: 20, Unit: mg/kg \", \"Amount: 90, Unit: mg/kg \", \"Amount: 20, Unit: other \", \"Amount: 160, Unit: other \", \"Amount: 80, Unit: mg/kg \", \"Amount: 1, Unit: mg/mL \", \"Amount: 10, Unit: mg/kg \", \"Amount: 30, Unit: mg/kg \", \"Amount: 50, Unit: mg/kg \", \"Am…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Do the error bars report Standard Deviation (SD) or Standard Error (SE)?...30",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 77 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Does the error value indicated in the following field refer to the final number (as obtained from text or table) or to the value obtained from WebPlotDigitizer?...31",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 165 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is there any other minocycline group in this figure?...33",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Dose of minocycline...34",
+     "label": "Whitespace",
+     "detail": "8 values with leading/trailing whitespace: \"Amount: 40, Unit: mg/kg \", \"Amount: 160, Unit: other \", \"Amount: 20, Unit: other \", \"Amount: 50, Unit: mg/kg \", \"Amount: 20, Unit: mg/kg \", \"Amount: 80, Unit: mg/kg \", \"Amount: 1.0, Unit: other \", \"Amount: 60, Unit: mg/kg \""
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Do the error bars report Standard Deviation (SD) or Standard Error (SE)?...40",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 77 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Does the error value indicated in the following field refer to the final number (as obtained from text or table) or to the value obtained from WebPlotDigitizer?...41",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 165 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is there any other minocycline group in this figure?...43",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Dose of minocycline...44",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Amount: 40, Unit: mg/kg \", \"Amount: 160, Unit: mg/kg \", \"Amount: 1.5, Unit: other \", \"Amount: 80, Unit: mg/kg \""
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Lower limit...47",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Upper limit...48",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Do the error bars report Standard Deviation (SD) or Standard Error (SE)?...50",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 77 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Does the error value indicated in the following field refer to the final number (as obtained from text or table) or to the value obtained from WebPlotDigitizer?...51",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 165 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is there any other minocycline group in this figure?...53",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Dose of minocycline...54",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Specify dose unit...55",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Sample size...56",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Lower limit...57",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Upper limit...58",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Mean...59",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Do the error bars report Standard Deviation (SD) or Standard Error (SE)?...60",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Do the error bars report Standard Deviation (SD) or Standard Error (SE)?...60",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 77 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Does the error value indicated in the following field refer to the final number (as obtained from text or table) or to the value obtained from WebPlotDigitizer?...61",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Does the error value indicated in the following field refer to the final number (as obtained from text or table) or to the value obtained from WebPlotDigitizer?...61",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 165 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Error...62",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is there any other minocycline group in this figure?...63",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is there any other minocycline group in this figure?...63",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Dose of minocycline...64",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Specify dose unit...65",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Sample size...66",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Lower limit...67",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Upper limit...68",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Mean...69",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Do the error bars report Standard Deviation (SD) or Standard Error (SE)?...70",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Do the error bars report Standard Deviation (SD) or Standard Error (SE)?...70",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 77 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Does the error value indicated in the following field refer to the final number (as obtained from text or table) or to the value obtained from WebPlotDigitizer?...71",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Does the error value indicated in the following field refer to the final number (as obtained from text or table) or to the value obtained from WebPlotDigitizer?...71",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 165 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Error...72",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is sample size reported as exact values or as a range (e.g., 7-10)?...73",
+     "label": "Empty column",
+     "detail": "Column is empty: all 220 values are missing."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is sample size reported as exact values or as a range (e.g., 7-10)?...73",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is sample size reported as exact values or as a range (e.g., 7-10)?...74",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is sample size reported as exact values or as a range (e.g., 7-10)?...75",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": "Is sample size reported as exact values or as a range (e.g., 7-10)?...76",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "matheusglls/minocycline-v1.0.zip/matheusglls-minocycline-4626e25/41598_2018_36507_MOESM2_ESM.csv",
+     "column": "author",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Nagpal, K. \""
+    },
+    {
+     "file": "matheusglls/minocycline-v1.0.zip/matheusglls-minocycline-4626e25/41598_2018_36507_MOESM2_ESM.csv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 4 values cannot be parsed: \"2008a\", \"2008b\", \"2016a\", \"2016b\""
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "77 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Raw qualitative and quantitative data.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "23 columns are empty or have a blank header."
     }
    ]
   }

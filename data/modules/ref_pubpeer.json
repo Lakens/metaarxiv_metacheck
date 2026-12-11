@@ -34,6 +34,7 @@
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
+  "cdqtu_v1",
   "ctbzg_v1",
   "ctbzg_v2",
   "cyu3m_v1",
@@ -1394,6 +1395,22 @@
      "reference": "M. D. Wilkinson, M. Dumontier, I. J. Aalbersberg, G. Appleton, M. Axton, A. Baak, ..., B. Mons. (2016). The FAIR guiding principles for scientific data management and stewardship. Scientific Data, 3, 160018. https://doi.org/10.1038/sdata.2016.18",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "cdqtu_v1",
+   "title": "Replicating a preclinical systematic review and meta-analysis: a case study of the antidepressant-like effects of minocycline in rodents",
+   "url": "https://osf.io/preprints/metaarxiv/cdqtu_v1/",
+   "published": "2026-09-08T19:01:04.557904",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Munafò MR, Nosek BA, Bishop DVM, Button KS, Chambers CD, Percie du Sert N, et al. A manifesto for reproducible science. Nat Hum Behav. 2017;1:0021. https://doi.org/10.1038/s41562-016-0021.",
+     "link": "https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320",
+     "note": "3 comments on PubPeer (by Saara asmussi, Peer 1)"
     }
    ]
   }

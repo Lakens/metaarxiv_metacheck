@@ -34,6 +34,7 @@
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
+  "cdqtu_v1",
   "ctbzg_v1",
   "ctbzg_v2",
   "cyu3m_v1",
@@ -308,6 +309,32 @@
     {
      "sentence": "In fact, outside of discipline reviewers awarded slightly higher scores (F(1, 1385) = 6.48, p = .011), suggesting homogeneity of the applicant pool is not a prerequisite for DPR, at least in interdisciplinary schemes.",
      "mark": "F(1, 1385) = 6.48",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "cdqtu_v1",
+   "title": "Replicating a preclinical systematic review and meta-analysis: a case study of the antidepressant-like effects of minocycline in rodents",
+   "url": "https://osf.io/preprints/metaarxiv/cdqtu_v1/",
+   "published": "2026-09-08T19:01:04.557904",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 3 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "In the corresponding Egger regressions, the intercept was significantly different from zero both when precision was defined by standard error (intercept = -5.130, SE = 0.554; t = -9.26; df = 106; p < 0.001) and by 1/√n (intercept = -9.143, SE = 3.826; t = -2.39; df = 106; p = 0.019), whereas the slope was significant only in the model based on standard error (1.733, SE = 0.293; p < 0.001) and not in the model based on 1/√n (0.803, SE = 0.897; p = 0.372).",
+     "mark": "t = -9.26",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In the corresponding Egger regressions, the intercept was significantly different from zero both when precision was defined by standard error (intercept = -5.130, SE = 0.554; t = -9.26; df = 106; p < 0.001) and by 1/√n (intercept = -9.143, SE = 3.826; t = -2.39; df = 106; p = 0.019), whereas the slope was significant only in the model based on standard error (1.733, SE = 0.293; p < 0.001) and not in the model based on 1/√n (0.803, SE = 0.897; p = 0.372).",
+     "mark": "t = -2.39",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "In Reis et al. (2019) [6], visual inspection of the funnel plot also suggested asymmetry, and this was supported by an Egger test with t = -5.92, df = 69, and p < 0.001.",
+     "mark": "t = -5.92",
      "note": "No effect size reported with this test."
     }
    ]

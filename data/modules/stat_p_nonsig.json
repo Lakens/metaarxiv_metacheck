@@ -34,6 +34,7 @@
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
+  "cdqtu_v1",
   "ctbzg_v1",
   "ctbzg_v2",
   "cyu3m_v1",
@@ -319,6 +320,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 5 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "cdqtu_v1",
+   "title": "Replicating a preclinical systematic review and meta-analysis: a case study of the antidepressant-like effects of minocycline in rodents",
+   "url": "https://osf.io/preprints/metaarxiv/cdqtu_v1/",
+   "published": "2026-09-08T19:01:04.557904",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 1 non-significant p value that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]
