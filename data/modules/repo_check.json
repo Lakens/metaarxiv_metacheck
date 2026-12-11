@@ -97,6 +97,7 @@
   "u2pb9_v1",
   "uwqxa_v1",
   "vdzwg_v1",
+  "vfw57_v1",
   "vgyed_v2",
   "vh2jz_v1",
   "vqh39_v3",
@@ -115,6 +116,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "vfw57_v1",
+   "title": "When can meta-analysis reliably estimate synergies and trade-offs between outcomes?",
+   "url": "https://osf.io/preprints/metaarxiv/vfw57_v1/",
+   "published": "2026-12-11T16:25:58.252713",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 1 empty repository.\n-  We found 0 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.",
+   "findings": []
+  },
   {
    "id": "np297_v1",
    "title": "FAIR Compliance: A Checklist for Research Publication Data Deposits",

@@ -1,0 +1,1818 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: When can meta-analysis reliably estimate
+synergies and trade-offs between outcomes?</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: When can meta-analysis reliably estimate synergies and trade-offs between outcomes?">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/metaarxiv_metacheck/vfw57_v1/">
+<meta property="og:image" content="https://lakens.github.io/metaarxiv_metacheck/vfw57_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: When can meta-analysis reliably estimate synergies and trade-offs between outcomes?">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+When can meta-analysis reliably estimate synergies and trade-offs
+between outcomes?
+</p>
+<p class="meta">
+2026-12-11 · Metacheck 0.5.2.32
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>15</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found 1 empty repository.</li>
+<li>We found 0 files in 1 repository.</li>
+<li>We found 0 README files and 1 repository without READMEs.</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Double-check permissions on repositories with no detectable
+files.</p>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="10.5281/zenodo.24503030" target="_blank">10.5281/zenodo.24503030</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>the deposit names this paper (its DOI, its title, or a link to it)</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="10.5281/zenodo.24503030" target="_blank">10.5281/zenodo.24503030</a></td><td>zenodo</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr></tbody></table></div>
+<h4 id="readme-files">README Files</h4>
+<p>README files are a way to document the contents and structure of a
+folder, helping users locate the information they need. You can use a
+README to document changes to a repository, and explain how files are
+named. Please consider adding a README to each repository or including
+‘README’ in the name of your overview document.</p>
+</div>
+</details>
+</div>
+<h2 id="na">Not applicable <span class="n">(15)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Exact P-Values</p>
+</div>
+<div class="d">
+<p>We detected no <em>p</em> values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Non-Significant P Value Check</p>
+</div>
+<div class="d">
+<p>We detected no nonsignificant p values.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-14">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a review or meta-analysis named in the title or
+abstract; simulations), so we do not expect an ethics statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Multivariate random-effects meta-analysis enables inference on the
+joint distribution of multiple outcomes, but the number of studies alone
+does not indicate whether betweenstudy correlations can be estimated
+with precision.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-14">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 12 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 12 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 12 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>If you want to extend the package to be able to download information
+from other preregistration sites, reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in tables (as
+opposed to a table’s footnote text, which the module does see and tries
+to exclude — see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module only checks p-values reported in the running text of the
+manuscript. It cannot (yet) process p-values reported only in
+tables.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Multivariate random-effects meta-analysis enables inference on the joint distribution of multiple outcomes, but the number of studies alone does not indicate whether betweenstudy correlations can be estimated with precision. We derive an effective sample size (the number of independent studies&#x27; worth of information the data carry about a correlation) from the number of studies reporting both outcomes and the between-study heterogeneity relative to sampling uncertainty for each outcome. Across 160 simulation configurations, each with 200 datasets, it predicted the precision of between-study correlation estimates closely, with a median relative deviation of 9%, including under heterogeneous sampling variances and incomplete outcome overlap. Across ten empirical agricultural evidence bases, it separated correlations supported by informative data from those resting on the prior. The number of studies reporting a pair of outcomes can therefore overstate the information available to estimate their correlation, so imprecise correlations may pass unnoticed and lead to overconfident conclusions about synergies and trade-offs. We recommend reporting the effective sample size alongside the number of contributing studies, before and after analysis, to separate well-supported correlations from those too uncertain to support reliable conclusions.</p>
+<h3>Introduction</h3>
+<p>Many questions addressed by evidence synthesis are inherently multivariate.</p>
+<p>Interventions, exposures and management practices rarely affect a single outcome in isolation: they may improve several outcomes simultaneously, produce contrasting responses, or shift outcomes in opposite directions. For such questions, estimating the marginal effect on each outcome separately is not sufficient. Two interventions with the same average effect on each outcome can still differ in how often they improve both at once, because that depends on how the effects are correlated across studies (Fig. 1). The inferential target is therefore the joint distribution of true effects across studies, including whether studies with larger effects on one outcome also tend to have larger or smaller effects on another 8, 18 . This issue is particularly relevant in sustainability research, where interventions and management practices are commonly evaluated against multiple objectives, including food production, biodiversity, climate mitigation and resource efficiency [1] [2] [3] . Meta-analyses have synthesised responses in individual outcomes such as crop yield, soil carbon, greenhousegas emissions and biodiversity 4, 5 , with outcomes usually analysed separately (in separate models, or using data from separate control-treatment pairs). Results from such marginal syntheses are sometimes brought together to claim co-benefits across outcomes, even when few or no studies measure both. Yet positive average effects on each outcome do not establish that studies with larger effects on one outcome tend to show larger or smaller effects on another. Existing syntheses therefore say little about whether an intervention improves several outcomes at once, or whether a gain in one comes at the expense of another, which is what identifies synergies and trade-offs and the interventions that can meet several objectives.</p>
+<p>Multivariate meta-analysis provides the appropriate statistical framework for this problem.</p>
+<p>Multivariate random-effects models distinguish within-study sampling covariance from between-study covariance, allowing correlations among true study-level effects to be estimated while accounting for their sampling dependence [6] [7] [8] . Related approaches, including meta-analytic structural equation modelling, extend joint synthesis to more complex patterns of dependence 9 . The question addressed here is therefore not whether multivariate meta-analysis can estimate dependence, but whether a given evidence base contains enough information to estimate between-study correlations with sufficient precision.</p>
+<p>This matters because the number of studies alone is a poor measure of the information available for estimating between-study correlations 19 . The same point is well established in quantitative genetics, where the standard error of a genetic correlation depends on the heritabilities of the two traits and the sample size, not on the number of records alone 19 . A large evidence base may carry little information about dependence when between-study heterogeneity is small relative to sampling uncertainty for either outcome, whereas a smaller set of studies can carry more when heterogeneity is substantial for both 7, 18.</p>
+<p>Outcome overlap imposes a further constraint: a study reporting only one outcome cannot inform the between-study correlation for that pair 18.</p>
+<p>The relevant signal is the proportion of observed variance attributable to between-study heterogeneity for each outcome. Because the correlation is estimated from noisy studylevel effects, observed correlations are attenuated towards zero when sampling uncertainty is large relative to heterogeneity 10 , and adding studies helps little when the between-study signal is weak or outcome overlap is limited. This information requirement is rarely quantified, and it cannot be recovered after fitting: posterior uncertainty and prior sensitivity can be inspected, but convergence diagnostics alone cannot show whether the data contain enough information to estimate the correlation reliably 8, 11.</p>
+<p>Here, we derive an effective sample size (the number of independent studies&#x27; worth of information the data carry about the correlation) that quantifies how much information is available for estimating a pairwise between-study correlation. For each outcome, we define a signal fraction as the proportion of total marginal variance attributable to between-study heterogeneity. In the balanced bivariate case (two outcomes, each reported by every study, with equal signal), the effective sample size is the number of studies multiplied by the product of the two outcome-specific signal fractions ( N e f f = N s 1 s 2 ). It equals the Fisher information for the correlation evaluated at zero. We extend this to heterogeneous sampling variances and incomplete outcome overlap, giving a measure that can be computed from marginal variance components before fitting a multivariate model.</p>
+<p>We evaluate the criterion through analytical derivation, simulation and application to ten agricultural evidence bases. We assess its ability to predict correlation precision, its robustness to uncertainty in within-study covariance and violations of study-level independence, and its implications for joint outcome inference. The effective sample size provides a pre-analysis diagnostic and helps assess the information available for interpreting correlation estimates after model fitting.</p>
+<h3>2. Methods</h3>
+<p>&gt;Methods</p>
+<h3>2.1 Statistical model and target of inference</h3>
+<p>We considered an evidence base comprising N studies and K outcomes. Let O i denote the subset of outcomes reported by study i, and let y i ,O i be the corresponding vector of observed effect estimates. We modelled these estimates using a multivariate randomeffects model: where, for each study i = 1 , … , N , θ i is the vector of latent true effects, μ contains the mean effects, X i holds any study-level moderators with coefficients β, and Σ i represents withinstudy sampling covariance.</p>
+<p>The primary, unadjusted model sets β = 0; the conditional correlation reported for the nitrogen and residue corpus (Section 2.6) is the between-study correlation R in the same model with moderators included. The diagonal matrix D = diag ( τ 1 , … , τ K ) contains the between-study heterogeneity standard deviations, and R is the correlation matrix of the latent true effects.</p>
+<p>Our primary parameter of interest is the pairwise between-study correlation ρ k l , the correlation between the latent true effects for outcomes k and l across studies: whether studies with larger-than-average effects on one outcome tend to have larger or smaller effects on the other. It is distinct from the within-study sampling correlation between the sampling errors of two estimates in the same study, and characterises the distribution of true study-level effects rather than any biological or causal relationship within a field or experiment. After marginalising over the latent effects, the observed effect vectors are multivariate normal with covariance Σ i + Ψ , so estimating between-study dependence requires separating genuine between-study covariance from sampling covariance.</p>
+<h3>2.2 Derivation of the effective information criterion</h3>
+<p>We derived the information available for estimating a pairwise between-study correlation under the assumption that within-study sampling correlations are zero. Consider outcomes k and l, with between-study variances τ k 2 and τ l 2 , and study-specific sampling variances v i k and v i l . We define the study-specific signal fraction for outcome k as the proportion of the marginal variance of the observed effect estimate attributable to between-study heterogeneity rather than sampling error.</p>
+<p>The balanced bivariate derivation below uses a common sampling variance v k per outcome, for which this reduces to</p>
+<p>For heterogeneous evidence bases the study-specific s i k are retained and no common value is assumed.</p>
+<p>Under zero within-study sampling covariance, the marginal correlation between the observed effect estimates for outcomes k and l in study i is</p>
+<p>Conditional on the marginal variance components, the Fisher information contributed by a study reporting both outcomes is</p>
+<p>Information contributions add across independent studies reporting the outcome pair. Let I k l denote this set of studies. The total Fisher information is therefore</p>
+<p>At zero between-study correlation, this expression simplifies to I k l ( 0 )= ∑ i ∈ I k l s i k s i l . We define the effective sample size for the pair of outcomes as this null information:</p>
+<p>In the balanced bivariate case, it reduces to N e f f = N s k s l , or N s 2 when both outcomes have the same signal fraction (Fig. 2). Here 1 / N e f f is the Cramér-Rao lower bound on the variance of an unbiased estimator of ρ k l at the null, so 1 / √ N e f f is the best precision attainable at zero correlation, reached asymptotically by an efficient estimator rather than guaranteed.</p>
+<p>Because the information increases as the correlation moves away from zero, the attainable standard error at a non-zero correlation is smaller. 1 / √ N e f f is therefore a conservative, null-based reference rather than the smallest standard error achievable at every correlation.</p>
+<p>The effective sample size is a local measure, anchored at the null: away from zero the exact Fisher information depends on the full distribution of the products s i k s i l , not only their sum. We therefore distinguish the null-based N e f f , k l , a pre-analysis diagnostic at zero correlation, from the fitted I k l ( ρ k l ) at the estimated correlation.</p>
+<p>The criterion is conditional on the marginal variance components. Before fitting a multivariate model, these components can be estimated by restricted maximum likelihood (REML) in separate univariate random-effects models for each outcome and used to calculate the expected information for each outcome pair. Their estimation uncertainty can subsequently be propagated by recalculating N e f f , k l across posterior draws of the variance components in the joint model.</p>
+<h3>2.3 Outcome overlap and within-study covariance</h3>
+<p>Incomplete outcome reporting imposes a direct constraint on the information available for estimating between-study correlations. For each outcome pair, we recorded the number of studies reporting both outcomes, n k l = | I k l | , and the corresponding overlap proportion,</p>
+<p>Only studies reporting both outcomes contribute directly to the pairwise information criterion. A study reporting one outcome can inform its marginal mean and heterogeneity, but cannot directly inform the correlation between that outcome and an unreported outcome. The effective sample size therefore accounts for both outcome overlap and the signal fractions within jointly reporting studies.</p>
+<p>When within-study sampling covariances were reported, they were incorporated into Σ i ; when they were not, we assessed their influence by sensitivity analysis rather than assuming a value. For a pair of outcomes, the within-study covariance was represented as where ρ W , k l is the assumed within-study sampling correlation.</p>
+<p>This was set to a single common value for all studies and the analyses repeated across the grid ρ W , k l ∈ {-0.8 ,-0.4 , 0 , 0.4 , 0.8 } ; for the three-outcome applications the three pairwise values were imposed jointly and only positive semi-definite combinations retained.</p>
+<p>With a non-zero within-study correlation, the observed correlation contains contributions from both levels:</p>
+<p>Consequently, the between-study and within-study components cannot be separated from the observed cross-covariance without assumptions about the unreported within-study covariance or additional information, such as within-study replication. The confounding within-study term carries the weight √ (1-s , largest exactly when the signal fractions are small, the same low-information regime in which the correlation is already weakly estimated, and negligible when the signal is strong (Supplementary Note S1.5).</p>
+<p>We therefore repeated the analyses across the sensitivity values and checked whether the inference on dependence and joint quantities changed.</p>
+<h3>2.4 Bayesian implementation and joint outcome inference</h3>
+<p>We implemented the multivariate random-effects model in a Bayesian framework. The between-study correlation matrix was given an LKJ prior, R ∼ LKJ ( η ) 22 , with η = 2 by default and sensitivity assessed over η ∈ {0.5 ,1 , 2 , 4 }. Mean effects had weakly informative priors μ k ∼ N ( 0 ,1) on the log-response-ratio scale and heterogeneity standard deviations τ k ∼ Half-Normal ( 0 , 0.5 ) , held constant across the prior-sensitivity analyses. In the metaregression for the nitrogen and residue corpus (Section 2.6), the continuous moderators (nitrogen rate, mean annual temperature and precipitation, soil pH) were centred and scaled, with coefficients β k ∼ N ( 0 , 1) ; the unadjusted model sets β = 0. Because this prior can materially affect bivariate meta-analyses when information is limited 20 , the η sensitivity analysis is reported for every application.</p>
+<p>The likelihood accommodates incomplete outcome overlap by using, for each study, the observed subset of outcomes and the corresponding submatrix of the within-and betweenstudy covariance structures. Unreported sampling variances were imputed at the median of the observed sampling variances for the same outcome. This fixed imputation is a working convenience: it does not establish a missing-at-random mechanism and does not propagate the uncertainty about the missing variances, so studies requiring it were flagged and the estimates were checked for sensitivity to their inclusion. The two corpora analysed in detail in Section 3.5 required no variance imputation.</p>
+<p>Because the sampling variances v i k are fixed inputs, the only quantities that vary across posterior draws are the heterogeneity parameters. For each posterior draw m we therefore recalculated the pairwise effective sample size using the corresponding draw of the heterogeneity standard deviations:</p>
+<p>This propagates the posterior uncertainty in τ k into the effective information criterion rather than treating the heterogeneity estimates as known. We report the resulting uncertainty alongside the posterior estimates of between-study dependence. Prior sensitivity was assessed by comparing posterior distributions across the LKJ settings.</p>
+<p>Strong changes in the posterior correlation across these settings were interpreted as evidence that the data did not adequately constrain the dependence parameter.</p>
+<p>We evaluated the consequences of between-study dependence for joint inference using posterior predictive draws of the true effects in a new study context. Let θnew denote a draw from the population distribution of true effects, conditional on the model parameters. For outcome-specific thresholds δ k and direction indicators g k , where g k = 1 denotes benefit from an increase and g k = -1 benefit from a decrease, the joint probability of improvement is</p>
+<p>We calculated W from the joint posterior predictive distribution, and for comparison from the product of the marginal posterior predictive probabilities, which isolates the dependence structure while keeping the same marginals. The resulting W is a betweenstudy predictive quantity: the probability of joint improvement in a new study context drawn from the modelled population, not a field-or individual-level probability.</p>
+<h3>2.5 Simulation studies</h3>
+<p>We used simulations to evaluate two complementary aspects of the approach: the ability of the Bayesian model to recover between-study correlations and the ability of the effective sample size to predict the precision attainable from a given evidence base. We also examined the robustness of the approach to departures from the assumptions underlying the model and information criterion.</p>
+<h3>Correlation recovery.</h3>
+<p>The first study evaluated recovery of the true between-study correlation under N = 30 , 80 and 150 studies, true correlations from -0.6 to 0.6, and overlap from 20% to 80%, with heterogeneous sampling variances and data generated under the bivariate random-effects model. The Bayesian model was compared with the empirical correlation between paired observed effects (a naive comparator subject to attenuation) and, for joint quantities, with separate univariate syntheses under their independence assumption, assessing bias and precision.</p>
+<h3>Prediction of correlation precision.</h3>
+<p>The second study tested whether the effective sample size predicts the precision of the correlation estimates across 160 heterogeneous configurations, each with 200 datasets (32,000 in total), varying the number of studies, heterogeneity, sampling-variance distributions and true correlations. For each, we computed the signal fractions, the effective sample size with its null-based scale 1 / √ N e f f and the full Fisher benchmark 1 / √ I k l ( ρ k l ), and compared these with the empirical uncertainty of the estimates.</p>
+<p>Robustness and stress tests. We also examined robustness to non-zero within-study sampling correlations and to departures from the data-generating model, including heavytailed effects, outliers and misspecified sampling variances (specifications in the Supplementary Methods).</p>
+<p>Two further stress tests addressed potential problems in real evidence bases: selective outcome reporting and dependence among multiple effect estimates from the same study unit. For selective reporting, both outcomes were generated for every study, but outcome k of study i was reported with probability</p>
+<p>The selection mechanism depended on z i k , the statistic that would have been observed had the outcome been reported, with γ ≥ 0 controlling the strength of result-dependent selection. A study entered the analysis only when both outcomes were reported. Outcome-reporting rates and overlap patterns were calibrated to the ten empirical corpora. Because the intensity of resultdependent reporting cannot be identified from published data alone, we varied the selection strength γ across prespecified scenarios.</p>
+<p>For clustering, several comparisons per unit were generated under a covariance structure with three levels of dependence: between independent units (the between-study covariance Ψ , correlation ρ B ); among comparisons sharing a unit-level true effect (pseudoreplication); and between the two outcomes measured on the same experimental units (the cross-outcome sampling correlation ρ W of Section 2.3, retained when comparisons are aggregated). The explicit within-unit covariance matrix, the five analytical approaches compared (from treating each comparison as an independent study to aggregating to one effect per outcome per unit under fixed-effect, random-effects, covariance-aware GLS and combined random-effects-plus-GLS pooling), the reporting function, and the scenario grids for γ and ρ W are specified in Supplementary Note S2. Sampling errors were independent across comparisons, so same-outcome covariance between comparisons sharing a control group was not simulated, which remains a limitation rather than a tested scenario. The number of comparisons per unit followed the distribution observed across the empirical corpora.</p>
+<h3>2.6 Empirical evidence bases</h3>
+<p>We evaluated the information criterion across ten agricultural evidence bases covering different outcome combinations and study numbers. The number of studies ranged from 8 to 792. For each corpus, we obtained the study-level effect estimates, their sampling variances and the pattern of outcome reporting. Effect sizes were expressed as log response ratios, with corresponding sampling variances. We take the independent unit to be a primary study, or a distinct experiment when a publication reports several. Multiple comparisons within a unit (multiple treatments, shared controls or repeated measures) are not independent, so where a unit contributed several they were combined to one effect per outcome per unit before the signal fractions were computed, making the unit of analysis the independent study rather than the contrast. In the nitrogen and residue corpus every comparison reported both outcomes, so each effect pair was measured on the same treatment-control contrast rather than averaged across different treatments, and the two pooled study-level effects therefore represent the same interventions. The between-study correlation estimated directly from the strictly paired comparisons, without aggregation, was 0.47, close to the pooled study-level value of 0.52, indicating that aggregation to the independent unit did not materially change the estimand. Comparisons were pooled within each study by random-effects (DerSimonian-Laird) synthesis 21 ; the harmonised corpora do not retain the control-group identities needed to model the sampling covariance among contrasts sharing a control group exactly (reviewed by Gleser and Olkin 26, 27 ), so we assessed that dependence in two ways. First, re-pooling the nitrogen and residue corpus by generalised least squares under a compound-symmetric sampling correlation of 0.3, 0.5 and 0.7 among same-outcome contrasts (the dependence a shared control group induces, distinct from the cross-outcome ρ W of Section 2.3) lowered its effective sample size from 587 by at most 7.5% (to 543), leaving it firmly estimable and the correlation precisely estimated (Supplementary Table S3). Second, we quantified the general effect of treating clustered comparisons as independent in the stress-test simulations (Supplementary Note S2). The ten corpora were used to compare the precision predicted from the signal fractions with the posterior uncertainty from the multivariate model.</p>
+<p>Two corpora were examined in greater detail to illustrate contrasting information regimes.</p>
+<p>The first concerned yield and nitrous oxide emissions under nitrogen and residue management, based on the evidence synthesis of Zeng et al. 16 The second concerned yield and soil organic carbon under legume-rice rotations, based on Yao et al. 17 These applications were selected to illustrate, respectively, a highly replicated evidence base and a sparse evidence base with weak between-study signal. For both, we estimated the between-study correlation, assessed its sensitivity to the LKJ prior and within-study covariance assumptions, and calculated the posterior predictive probability of simultaneous improvement. We compared these joint probabilities with those obtained under independence while retaining the marginal posterior predictive distributions. For the nitrogen and residue corpus we also re-estimated the correlation after a bivariate meta-regression on nitrogen rate, temperature, precipitation and soil pH (moderators and priors in Section 2.4), the conditional correlation being R in that model.</p>
+<h3>2.7 Computational implementation and calibration</h3>
+<p>Models were fitted by Hamiltonian Monte Carlo (NUTS) in Stan-based software, including brms 23 , with an equivalent PyMC implementation, using four chains. Convergence required rank-normalised split-R &lt; 1.01 for all monitored parameters 15 , bulk and tail effective sample sizes above 400, and no divergent transitions after adaptation; where needed, we raised the target acceptance probability and used non-centred parameterisations.</p>
+<p>We assessed computational calibration using simulation-based calibration 14 . Data were generated from the specified hierarchical model, the model was refitted to each dataset, and the ranks of the generating parameter values among their corresponding posterior draws were examined. Rank uniformity was assessed using empirical cumulative distribution functions and simultaneous 95% confidence bands. This procedure evaluates whether the implementation recovers calibrated posterior uncertainty under the assumed generative model; it does not establish the adequacy of the model for any empirical evidence base.</p>
+<p>The analysis scripts, simulation code and software implementations, together with the derived result tables, are archived at Zenodo (DOI: 10.5281/zenodo.24503030) under a Creative Commons Attribution 4.0 (CC BY 4.0) licence. The empirical study-level effect sizes are derived from the companion agricultural case-study datasets of Zeng et al. 16 and Yao et al. 17 ; the ERA economic and physical corpora derive from the Evidence for Resilient Agriculture database.</p>
+<h3>3. Results</h3>
+<p>&gt;Results</p>
+<h3>3.1 What the effective sample size measures</h3>
+<p>Across 160 simulated databases, the precision of the estimated between-study correlation was governed by the joint signal of the two outcomes, N e f f , k l = ∑ i ∈ I k l s i k s i l , and not by the number of studies: plotted against the effective sample size, the empirical standard errors fell on a single curve, so databases with the same number of studies but different effective sample sizes differed widely in precision (Fig. 3). A database with many studies but weak signal on either outcome, or little outcome overlap, carried little information about the correlation, whereas a smaller database with strong signal on both carried more, and a study reporting only one of the pair contributed nothing to it.</p>
+<p>The criterion also says how many studies a target precision needs. A standard error of 0.20 at zero correlation takes N e f f ≈ 25 . With complete overlap and equal signal fractions, that is about 100 jointly observed studies when the signal fraction is 0.5, but about 625 when it is 0.2: sixfold more studies for the same precision when the signal is weak. The effective sample size counts information rather than studies, so it need not be a whole number, and a value below one means the data carry less than one study&#x27;s worth of information about the correlation. Because N e f f equals the Fisher information at zero correlation, a small value means the correlation cannot be estimated from the data. It serves as a pre-analysis diagnostic, and the full Fisher information (Section 2.2) gives the precision once a non-zero correlation is fitted.</p>
+<h3>3.2 Predicting correlation precision in simulation</h3>
+<p>In simulation, the Bayesian multivariate model recovered the generating between-study correlations with negligible bias, below 0.02 (the absolute difference between the mean of the estimates and the true correlation, not the larger average per-dataset error). This held across study numbers (N = 30 , 80 and 150), true correlations (from -0.6 to + 0.6) and outcome overlap (20%-80%).</p>
+<p>By contrast, correlations calculated directly from the observed study-level effects were attenuated towards zero when sampling uncertainty was large relative to between-study heterogeneity, following r o b s = s ρ in the balanced bivariate case. Increasing the number of studies improved their precision but did not remove this attenuation, so the gap between observed and generating correlations was greatest when the signal fractions were small.</p>
+<p>Reducing outcome overlap lowered the number of jointly observed studies and so increased posterior uncertainty, as expected, but it did not bias the correlations estimated from the jointly observed outcomes. Weak between-study signal and incomplete overlap limit the information through different components of the effective sample size.</p>
+<p>The effective sample size also predicted how large the standard errors were, not just their order. The median relative deviation between the empirical standard errors and the nullbased benchmark 1 / √ N e f f was 9% across the 160 configurations (interquartile range 4% to 20%; Fig. 3). This deviation exceeds the Monte-Carlo noise floor of the empirical standard error itself, which is about 5% with 200 datasets per configuration, so it reflects genuine approximation error rather than simulation noise. The relationship held under heterogeneous sampling variances and incomplete outcome overlap, so it was not restricted to balanced evidence bases.</p>
+<p>The effective sample size and the Fisher information at the fitted correlation are one quantity read at two points. The pre-analysis screen 1 / √ N e f f is the Fisher information at zero correlation, computed from the marginal variance components before the joint model is fitted. The fitted precision 1 / √ I ( ρ ) is the same information at the estimated correlation.</p>
+<p>Information grows as the correlation moves away from zero, so 1 / √ I ( ρ ) is the smaller of the two, and they match exactly at zero. Across the simulation grid, 1 / √ I ( ρ ) stayed within about 30% of the standard error from the fitted model, which also carries the uncertainty of estimating the variance components. The two diverged by more only under strong dependence and weak signal, where the estimate approaches the boundary of the parameter space.</p>
+<h3>3.3 Prediction of correlation precision across ten agricultural evidence bases</h3>
+<p>We then applied the criterion to the ten agricultural evidence bases, where the true correlation is unknown, to test whether it predicts the posterior precision actually obtained. Across the ten, from 8 to 792 studies, the precision predicted from the effective sample size tracked the posterior precision actually obtained over an order of magnitude (Fig. 4).</p>
+<p>Where N e f f was large, the posterior standard deviation of the correlation followed the Fisher-information prediction 1 / √ I k l ( ρk l ) closely.</p>
+<p>Where N e f f was near zero, the posterior instead reverted to the prior, so the diagnostic correctly flagged the corpora in which the correlation could not be estimated. The effective sample size was therefore informative across the whole range, not only when the data were rich: it predicts the precision when the correlation is estimable and identifies when it is not. The effective sample size gives the attainable precision directly, as 1 / √ N e f f , so a user can place a corpus without a threshold. The prior-dominated regime begins where this precision meets the marginal standard deviation σ p r i o r of the correlation prior, that is at N e f f ≈ 1 / σ p r i o r 2 (about 5 for the LKJ(2) prior used here, and computable for any other prior; Section 4.5). The N e f f ≈ 5 transition seen here is therefore prior-determined rather than universal, not something the user has to guess. Two of the ten are examined in detail for joint inference (Section 3.5).</p>
+<p>The two detailed applications illustrate the extremes of this pattern. In the nitrogen and residue management corpus, N e f f = 587 and the posterior standard deviation of the correlation was 0.028. This matches the fitted Fisher standard error 1 / √ I ( ρ )= 0.027 rather than the null-based 1 / √ N e f f ≈ 0.041, because the information grows as the correlation moves away from zero (Section 3.2). Figure 4 accordingly plots posterior standard deviations against 1 / √ I ( ρ ). Conversely, the legume-rice corpus had N e f f ≈ 0.003 , placing it firmly in the prior-dominated regime. The ten corpora therefore show both the predicted precision when the data are informative and the loss of precision when the effective information is too small.</p>
+<h3>3.4 Robustness of the information classification to covariance and prior choices</h3>
+<p>The two-regime classification survived every modelling choice it depends on, the assumed within-study covariance and the priors. The largest threat, ignoring a non-zero withinstudy sampling correlation, biased the estimated between-study correlation upward by up to about 0.46 in the simulations (Supplementary Note S2). This bias scales as (1s ) / s with the signal fraction, so it is large only when the between-study signal is weak and vanishes where the effective sample size declares a corpus estimable (Supplementary Fig. S4). The within-study covariance is therefore an identifiability constraint that bites only in the lowsignal regime that N e f f already flags.</p>
+<p>In the empirical applications, however, the main qualitative conclusions were unchanged across the prespecified range of within-study correlation assumptions. The highinformation nitrogen and residue corpus continued to support a positive between-study association, whereas the legume-rice corpus remained uninformative about dependence.</p>
+<p>The simulation and the applications are consistent: which effect dominates depends on the information regime, through the weight √ (1 -s 1 )(1 -s 2 ) the within-study term carries. The sensitivity analysis therefore did not change the classification of these two evidence bases, though it confirms that within-study covariance assumptions must be stated explicitly when interpreting correlations (Supplementary Fig. S4).</p>
+<p>The classification was robust to the correlation prior. In the nitrogen and residue corpus the posterior correlation stayed far more concentrated than its prior across the tested LKJ specifications. In the legume-rice corpus it stayed close to the prior (Supplementary Fig. S5).</p>
+<p>It was also robust to the heterogeneity prior, which the LKJ analysis does not cover but which N e f f depends on through τ k 2 .</p>
+<p>Under half-normal priors with scales from 0.25 to 2.0 on the log-response-ratio scale, the effective sample size changed by less than 0.1% in the nitrogen and residue corpus and stayed near zero in the legume-rice corpus under every scale, including the most diffuse (Supplementary Table S4; Supplementary Fig. S6). Neither classification depended on the choice of heterogeneity prior.</p>
+<h3>3.5 Consequences for joint outcome inference</h3>
+<p>An imprecise correlation propagates directly to the joint inference it feeds. Across the simulation grid, the error in the estimated win-win probability (both outcomes improving) fell steadily as N e f f increased, from about 0.08 when information was very limited to below 0.005 at the effective sample sizes of the most informative corpora (Fig. 5A). The number of studies did not capture this: configurations with the same N e f f but very different study counts carried the same error (Fig. 5B). This error matters relative to the effect it estimates. In the nitrogen and residue corpus the dependence shifts the win-win probability by about 0.07, so below about N e f f = 5 the estimation error exceeds the effect itself and the joint inference is not supported, while above it the joint probabilities can be interpreted.</p>
+<p>The two empirical cases show when marginal syntheses can be extended to joint inference, and when they cannot.</p>
+<h3>High-information evidence: yield and nitrous oxide emissions.</h3>
+<p>In the nitrogen and residue management corpus ( N e f f = 587 ; Section 3.3), the between-study correlation was precisely estimated and excluded zero, ρ = 0.57 [ 0.51 , 0.62 ]: studies with larger yield responses also tended to report larger N 2 O responses, an antagonistic pattern between productivity and emission-reduction objectives. With N e f f = 587 , far above the level where estimation noise would swamp the correction (Fig. 5A), this dependence is estimated precisely enough to act on. Accounting for it reduced the estimated probability of simultaneous yield improvement and N 2 O reduction from 0.26 under independence to 0.19 under the joint model. This joint probability is itself sensitive to how much benefit is required: raising the minimum improvement on each outcome to 15% lowers the win-win probability from 0.19 to 0.06 and raises the probability of no improvement from 0.07 to 0.25, redistributing contexts away from win-win (Fig. 6). Both calculations used the same marginal posterior distributions, so the difference arose from the estimated dependence structure rather than from changes in the marginal effects.</p>
+<p>The positive association persisted after adjustment for nitrogen input, climate and soil pH, with a conditional correlation of 0.50 ). Each subgroup effective sample size is far above the prior-dominated regime, so these are supported estimates rather than thin ones (credible intervals in Supplementary Table S2). The association was therefore not explained solely by the measured covariates or by differences in the composition of management practices. It nevertheless remains a between-study association and does not establish a field-level causal trade-off.</p>
+<h3>Low-information evidence: yield and soil organic carbon.</h3>
+<p>The legume-rice corpus (</p>
+<p>N e f f ≈ 0.003 ; Section 3.3) gave positive marginal effects on both outcomes (about 12% in yield and 10% in SOC) but an uninformative correlation, ρ = 0.05[ -0.78 , 0.84 ]. The credible interval spans almost the whole range, so the data do not distinguish positive dependence, negative dependence or independence, and the estimate near zero is not evidence of independence.</p>
+<p>The estimated probability that both outcomes improve was nonetheless 0.79, because both marginal effects are positive. This win-win probability is precise, but it comes almost entirely from the marginals, not from the dependence: it is the same under the joint model and under an independence assumption, because the uninformative posterior for the correlation stays close to the prior. A confident-looking joint number can therefore be reported while the question the dependence answers, whether the two benefits co-occur more or less often than under independence, remains unresolved.</p>
+<p>The wide credible interval on the correlation shows this in the fitted model. The effective sample size shows the same thing without fitting the model, and without estimating the correlation at all. An analysis that assumes independence never estimates a correlation, so no such interval appears, but N e f f ≈ 0.003 still shows that the joint claim is unsupported. It also indicates what is missing, here almost no paired between-study signal, and so whether more or better-paired studies would help. The dependence is identifiable but unconstrained, an identified non-result (Section 4.3).</p>
+<h3>Implications for joint outcome probabilities.</h3>
+<p>In a further illustration we held the marginal distributions fixed and varied only the dependence structure. Across the trade-off and synergy structures considered, the probability of simultaneous improvement ranged from 0.41 to 0.51 (Supplementary Fig. S3). Identical marginal effects can thus support different joint conclusions. Whether the dependence can be estimated from the evidence is a separate question from whether the marginal effects are precise.</p>
+<h3>3.6 Robustness to selective outcome reporting and clustered effect estimates</h3>
+<p>The effective sample size relies on two assumptions that may not hold in real evidence bases: that outcome reporting is not driven by the results, and that each study contributes only one independent effect per outcome. Stress-test simulations calibrated to the ten empirical corpora, reproducing their distributions of study numbers, signal fractions, sampling variances and comparisons per study (Supplementary Note S2), probed departures from both assumptions separately and in combination (Table 1).</p>
+<p>Table 1 | Empirically calibrated stress-test simulations (160 independent replicates per row, G = 150 independent units, true between-study correlation 0.5; coverage is of the 95% posterior credible interval for the true correlation, with Monte-Carlo standard error 0.01-0.035). The random-effects + GLS analysis handles all three dependence levels simultaneously: aggregation to the independent unit, between-comparison heterogeneity (random-effects pooling), and the within-comparison cross-outcome sampling covariance (supplied to the estimator). The reference and the clustering scenarios are distinct simulation configurations: the number of independent units and the true correlation are held fixed, while the sampling-variance distributions and the resulting signal fractions differ, so their independent-unit effective sample sizes differ (16 and 89). Two standarderror benchmarks are reported: S E0 = 1 / √ N e f f , the null benchmark defined under zero within-unit sampling correlation, and the model-based Fisher standard error, computed from the fitted information under the covariance model each analysis actually assumes (for the covariance-aware rows this is 1 / √ I ( ρB | ρ W ); for all other rows the estimator assumes ρ W = 0 , so for the naive rows this is the model&#x27;s own standard error and does not reflect the true information in the generating data). Selective reporting keeps studies reporting both outcomes with a probability that increases with the magnitude of the observed statistic; clustering generates several correlated comparisons per unit and is analysed naively, after aggregation to one effect per outcome per unit (fixed-or random-effects pooling, withinunit covariance ignored), after aggregation that additionally supplies the within-unit sampling covariance to the estimator, or after an aggregation that combines random-effects pooling with the supplied covariance (handling all three dependence levels).</p>
+<p>Full specifications are in Supplementary Note S2.</p>
+<p>Conditi on Analysi s Bias ρ RMSE Emp. SD Comput ed N e f f S E0 = 1 / √ N e f f Modelbased Fisher SE Covera ge Referen ce indepe ndent units 0.00 0.24 0.24 16 0.25 0.24 0.98 Selectiv e reporti ng (strong ) bothreporte d studies 0.02 0.25 0.25 15 0.26 0.24 0.95 Clusteri ng naive (rows as studies 0.45 0.45 0.05 179 0.08 0.04 0.17 ) Clusteri ng aggrega ted, fixedeffect 0.07 0.10 0.07 102 0.10 0.07 0.86 Clusteri ng aggrega ted, random -effects 0.10 0.13 0.08 89 0.11 0.07 0.73 Clusteri ng aggrega ted, fixedeffect GLS ( ρ W supplie d) -0.03 0.08 0.08 102 0.10 0.07 0.89 Clusteri ng aggrega ted, random -effects + GLS (both) 0.01 0.08 0.08 89 0.11 0.07 0.93 Selectiv e + clusteri ng naive 0.44 0.44 0.05 171 0.08 0.04 0.17 Selectiv e + clusteri aggrega ted, random 0.05 0.10 0.08 76 0.12 0.07 0.84 ng -effects + GLS (both)</p>
+<p>The reference condition, with one independent effect pair per study and complete reporting, confirmed that the effective sample size predicted the attainable precision: the empirical standard deviation of the estimated correlation was 0.24, close to the predicted value of 0.25, and interval coverage was nominal (0.98).</p>
+<p>Under the selective-reporting mechanism tested, in which the probability of reporting an outcome increased with the magnitude of its observed statistic regardless of effect sign (Supplementary Note S2), correlation bias remained small (at most 0.04) and coverage was 0.95, even under strong selection. The effective sample size therefore continued to describe the information in the reported sample. This should not be interpreted as general robustness to selective reporting: the criterion does not detect whether studies or outcomes are missing, and other selection mechanisms, particularly those favouring a specific effect direction, could distort the estimated correlation.</p>
+<p>Clustering had more substantial consequences. Treating several correlated comparisons from the same unit as independent studies inflated the computed effective sample size (179, versus 89 after aggregating to the independent unit), biased the estimated correlation upward (0.45) and reduced coverage to 0.17. The small empirical standard deviation (0.05) alongside this large bias shows an estimate that is precise around the wrong value, which the RMSE (0.45) makes explicit. Aggregating comparisons to the independent unit improved calibration but did not fully restore it. Near-nominal coverage was recovered only when aggregation was combined with random-effects pooling and explicit modelling of the within-unit cross-outcome sampling covariance: bias fell to 0.01 and coverage reached 0.93 (nominal 0.95; Monte-Carlo standard error approximately 0.02). Under combined selective reporting and clustering, coverage was 0.84, compared with 0.17 when comparisons were treated as independent.</p>
+<p>The covariance-aware results also clarify the interpretation of the effective sample size.</p>
+<p>When the within-study sampling correlation ρ W is non-zero, N e f f , defined under ρ W = 0 , no longer captures the full Fisher information: the information at ρ B = 0 becomes , which exceeds x i .</p>
+<p>In the covariance-aware simulations the empirical standard deviation (0.08) was close to the full-information standard error (0.07), rather than the zero-covariance benchmark 1 / √ N e f f (0.10; Table 1).</p>
+<p>Thus N e f f remains a useful diagnostic under its stated assumptions, while the full Fisher information provides the relevant precision benchmark when a non-zero within-study covariance is modelled.</p>
+<p>Together, these results show that the criterion requires correctly identified independent study units and does not account for selective reporting. When multiple comparisons come from the same unit, aggregation alone is insufficient: between-comparison heterogeneity and within-unit sampling covariance must also be addressed.</p>
+<h3>4. Discussion</h3>
+<p>&gt;Discussion</p>
+<h3>4.1 Joint inference requires information beyond that needed for overall effects</h3>
+<p>A meta-analytic database can have enough studies to estimate the overall (marginal) effect of each outcome precisely, yet too few studies reporting both outcomes, or too little between-study heterogeneity relative to sampling error, to estimate how the outcomes covary. Estimating co-variance from a database that carries too little information for it can substantially change the inferred frequency of synergies and trade-offs and the conclusions drawn from them.</p>
+<p>Earlier work established that between-study correlations are hard to estimate when studies are few or when within-study variability dominates 7, 8, 18 , but offered no simple preanalysis measure of the information available for a given outcome pair. The effective sample size is that measure. Computed before the joint model is fitted, it combines two features usually treated apart, outcome overlap and the signal fraction of each outcome, into one quantity directly tied to the information about the correlation. No existing diagnostic does this on its own: the number of jointly reporting studies ignores the signal fractions, while the between-study variances and posterior intervals each capture only part of what sets a correlation&#x27;s precision. This information is also separate from what the database holds about the mean effects 8, 18.</p>
+<p>Without this check, a joint claim can look firm when it is not. In the nitrogen and residue corpus the dependence was well estimated ( N e f f = 587 ) and lowered the chance of a simultaneous yield gain and N 2 O reduction from 0.26 to 0.19. In the legume-rice corpus both marginal effects were positive, but the data held almost no information about their dependence ( N e f f ≈ 0.003 ), so a reported win-win there would rest on the prior rather than the data. Such claims are sometimes drawn from syntheses in which few or no studies measure both outcomes, where the effective sample size is near zero and flags them as unsupported before any model is fitted.</p>
+<h3>4.2 Effective information explains why study number alone is insufficient</h3>
+<p>Study number is a poor guide to the information available about dependence. Among the ten corpora, databases with similar study counts differed by orders of magnitude in effective sample size, and large differences in study number did not translate into proportional differences in correlation precision (Figs. 4 and 5B). The effective sample size puts these on a common scale and separates evidence bases that can estimate dependence precisely from those in which the posterior stays close to the prior.</p>
+<p>The measure is a single number to report and read alongside the results. Before fitting, it is a diagnostic of the information available for estimating a correlation. After fitting, it is read alongside posterior uncertainty and prior sensitivity, which show whether the data have meaningfully updated the prior. For planning, it gives a basis for judging how additional jointly reporting studies, or more precise measurements within studies, would raise the information available for a correlation.</p>
+<p>The information rises when more studies report both outcomes and when each carries strong between-study signal. When each paired study carries little signal, many more are needed for the same precision. Improving within-study replication or measurement precision raises each study&#x27;s contribution by shrinking the sampling share of its variance.</p>
+<p>The useful question is therefore not how many studies exist, but how much each jointly observed study adds to the dependence parameter.</p>
+<p>The criterion is the Fisher information at zero correlation given the marginal variances. It therefore guides but does not replace the uncertainty from the fitted model, and it fixes the precision attainable at the null rather than guaranteeing a target precision at a non-zero correlation (Section 4.5).</p>
+<h3>4.3 Weak information is not evidence of independence</h3>
+<p>A posterior correlation close to zero does not necessarily mean the outcomes are independent. This is the familiar point that absence of evidence is not evidence of absence 30 , applied to the dependence parameter rather than to a mean effect. When effective information is very low, the posterior may remain broad and close to its prior, and its central estimate can then lie near zero without the data supporting a negligible correlation. In this situation, a posterior mean close to zero and a well-behaved sampling algorithm do not establish that the data support independence.</p>
+<p>In the legume-rice corpus the estimated correlation was near zero, yet its credible interval spanned strong positive and negative associations and the posterior stayed nearly identical to the prior. The agreement between the joint and independence-based probabilities of simultaneous improvement was therefore not evidence that independence was supported by the observations. It reflected the absence of sufficient information to update the assumed dependence structure.</p>
+<p>Assuming independence does not avoid this problem but hides it. Fixing the correlation at zero makes the joint probability look precise even when the data cannot support it, whereas the joint model widens its interval when information is scarce. Its apparent precision is an artefact of ignoring what is unknown.</p>
+<p>We describe this situation as an identified non-result: the correlation is formally defined under the model, but the available data provide too little information for its estimation to be informative. This differs from structural non-identifiability, which occurs at the boundary where the relevant between-study variance is exactly zero. It also differs from evidence for a negligible correlation, which requires the posterior to concentrate sufficiently around zero. Making this distinction explicit prevents a common interpretive error in multivariate synthesis: treating the absence of evidence for dependence as evidence for its absence.</p>
+<p>Bayesian regularisation gives a well-defined posterior for the correlation matrix even when information is limited 20 , but it cannot substitute for empirical information. Convergence diagnostics show only that the algorithm explored the posterior, not that the data updated the prior, so prior sensitivity should be examined alongside posterior uncertainty when the effective sample size is small.</p>
+<h3>4.4 Within-study covariance and the design of primary studies</h3>
+<p>Incomplete reporting of within-study sampling covariance matters because the observed covariance between two effect estimates mixes two sources: the association between their true study-level effects, and the correlation between their sampling errors. When the within-study covariance is unreported, these cannot generally be separated without extra assumptions or information. This is a long-standing difficulty. Proposed remedies include individual participant data 31 , external information or approximations 28 , and sensitivity analysis 7 . Our criterion does not solve it, but it shows where the problem matters most, in the low-signal regime.</p>
+<p>The confounding is worst in low-signal evidence bases. When between-study heterogeneity is only a small share of the observed variability, the within-study component can be a large share of the observed covariance, so sensitivity to plausible within-study correlations is essential for judging whether the estimated between-study association is robust 13 . In highsignal settings its relative contribution is smaller, though it should not be assumed negligible without assessment.</p>
+<p>Primary studies can make joint inference easier by what they report. When outcomes are meant to support joint inference, reporting the joint data, or enough design information to estimate the sampling covariance between the outcome-specific effect estimates, matters as much as the effect estimates themselves 28, 31 . This is what lets sampling dependence be separated from between-study co-variation. Within-study replication then improves the precision of those estimates, so adding studies without improving paired reporting is often less efficient than improving what each study contributes.</p>
+<p>These are distinct dimensions of multivariate evidence quality. Outcome overlap determines which studies directly inform a pairwise correlation, sampling precision determines how much each study contributes, and covariance reporting determines whether within-study and between-study associations can be told apart. The effective sample size combines the first two, under assumptions about the third.</p>
+<h3>4.5 Scope and limitations of the effective information criterion</h3>
+<p>Several limitations define the criterion&#x27;s scope.</p>
+<p>First, the derivation assumes a multivariate normal random-effects model and, in its basic form, zero within-study sampling correlation, so the effective sample size is conditional on the assumed within-study covariance. Where these covariances are unknown, sensitivity analyses are needed.</p>
+<p>Second, it depends on the marginal between-study and sampling variances, estimated beforehand from univariate syntheses. Recalculating it across posterior draws of these components propagates their uncertainty but does not remove its dependence on how they were estimated, which matters most when heterogeneity is small. Third, it quantifies information under the observed pattern of reporting, so it does not detect selective outcome reporting 29 . When a measured outcome is withheld, possibly because of its value, the estimator can target a population the reported sample no longer represents. In our simulations, selection on effect magnitude left bias and coverage near nominal, but this is not general robustness: selection on effect direction or statistical significance may distort the correlation differently.</p>
+<p>Fourth, the criterion counts information per independent study, so dependent comparisons from the same study must be aggregated to the study unit before it is computed.</p>
+<p>Aggregation is not a full fix. It leaves a residual within-unit sampling covariance that needs covariance-aware pooling, robust variance estimation 8, 24, 25 , or sensitivity analysis. Ignoring this inflated the effective sample size and collapsed coverage in our simulations (Section 3.6).</p>
+<p>Fifth, the criterion is pairwise and assumes a common correlation. A single correlation can conceal variation across contexts, and conditional or subgroup correlations rely on fewer jointly observed studies, though their effective sample sizes also depend on the signal fractions within each subgroup (Section 3.5). More flexible models require still more information 32 . For more than two outcomes, adequate information for individual pairs does not guarantee that the full, positive-definite correlation matrix can be estimated precisely, and our applications involved at most three outcomes.</p>
+<p>Finally, the effective sample size should not be read against a universal threshold. The information a useful estimate needs depends on the desired precision, the correlation, the model and prior, and the number of outcomes. The N e f f ≈ 5 transition seen here marks the onset of prior-dominated uncertainty in these analyses, not a general boundary. The criterion is best read as a continuous measure of information, alongside prior sensitivity and posterior uncertainty.</p>
+<h3>4.6 Implications for evidence synthesis</h3>
+<p>The results suggest a practical sequence for joint syntheses. Estimate the marginal variance components for each outcome, then assess pairwise overlap and the corresponding effective sample sizes, which show how much information each between-study correlation carries before the multivariate model is fitted. Where within-study covariance is unreported, examine plausible values by sensitivity analysis. Then assess the fitted model through posterior uncertainty and prior sensitivity, with attention to whether the posterior is substantially informed by the data. For each outcome pair, we recommend reporting, together: the number of jointly reporting studies, the effective sample size, the withinstudy covariance assumptions and their sensitivity, the sensitivity to the correlation prior, and the posterior estimate with its uncertainty. Side by side, these let a reader see whether a correlation, and any joint claim built on it, rests on the evidence or on the prior. This approach does not require every evidence base to support precise multivariate inference. It instead makes the limits of joint inference explicit. When effective information is high, the estimated dependence can feed joint quantities such as the probability of simultaneous improvement. When it is moderate, the analysis still proceeds, but the result should be reported with its sensitivity to the prior and to the covariance assumptions.</p>
+<p>When it is very low, a point estimate of the correlation should not be presented as an empirical conclusion, and the dependence should be reported as unresolved. We attach no universal threshold to these bands, since the information a correlation needs depends on the prior and the target precision; the effective sample size and the prior-to-posterior comparison place a corpus on this continuum.</p>
+<p>More broadly, the distinction between marginal and joint information applies beyond agricultural evidence synthesis. Whenever multiple outcomes are synthesised to assess cooccurrence, synergies or trade-offs, estimating their dependence is a separate inferential task. The specific effective information criterion derived here applies to the model and assumptions considered, but the underlying principle, that joint inference needs its own information, is relevant to a wider range of multivariate syntheses. The figure holds marginal probabilities constant to isolate the contribution of dependence. Fig 3 | Effective sample size predicts the precision of between-study correlation estimates in simulation. Empirical standard error of the estimated between-study correlation across 160 simulation configurations, each based on 200 independently generated datasets, plotted against the effective sample size N e f f = ∑ i s i 1 s i 2 . Configurations varied the number of studies, the two between-study heterogeneity variances, the true between-study correlation, and the distribution of sampling variances, including heteroscedasticity and heavy tails. The solid curve shows the null-based information benchmark S E0 = 1 / √ N e f f , which is exact at zero correlation under the assumptions of the derivation and serves as an approximation across the simulated correlation values. Colour indicates the number of studies, illustrating that datasets with the same study count can have markedly different precision, whereas their effective sample sizes provide a more direct measure of the information available. The median relative departure between empirical standard errors and the null-based benchmark was 9% (interquartile range 4% to 20%). S1. The two-level model architecture is shown as Supplementary Fig. S1 (directed acyclic graph of the within-study sampling level, the distribution of latent true effects across studies, and the LKJ prior on the between-study correlation matrix).</p>
+<h3>Figure legends</h3>
+<p>Acknowledgements. We thank Shinichi Nakagawa for his careful reading of an earlier version of this manuscript and for valuable comments that improved the work.</p>
+<p>Funding statement. This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.</p>
+<h3>Data and code availability</h3>
+<p>The analysis code and the derived result tables are archived at Zenodo (DOI: 10.5281/zenodo.24503030) under a Creative Commons Attribution 4.0 (CC BY 4.0) licence. The archive includes the PyMC/NUTS and brms/Stan model implementations, the independent exact-likelihood verification core, the simulation and sensitivity-analysis scripts (including the empirically calibrated selective-reporting and clustering stress tests), the simulation-based calibration procedures, and the scripts generating all main-text and supplementary figures. A README maps each script to its function and gives the commands reproducing each table and figure, and a requirements file lists the software and package versions. The full proof of the information result is Supplementary Note S1.</p>
+<p>The empirical study-level effect sizes were derived from the companion agricultural evidence bases reported by Zeng et al. 16 and Yao et al. 17 and from the Evidence for Resilient Agriculture database; the primary data are available from those sources.</p>
+<p>Competing interests. The authors declare none.</p>
+<p>Author contributions. Conceptualization: DB; Methodology: DB; Software: DB; Formal analysis: DB; Investigation: DB; Data curation: SJ; Writing -original draft: DB; Writingreview &amp; editing: DB and SJ; Visualization: DB. Both authors approved the final manuscript.</p>
+<h3>Declarations</h3>
+<p>Use of AI tools. In line with Cambridge University Press policy on generative AI, the authors disclose that a large language model (Anthropic Claude, Opus 4 family, 2026) assisted with language editing of the text and with writing, documenting and running the analysis and figure code (the Fisher-information derivation and its numerical verification, the tencorpus precision validation, the stress-test and misspecification simulations, and figure generation). The tool is not an author and was not used to generate or fabricate data. All derivations, model specifications and numerical results were checked by the authors, are fully reproducible from the archived scripts, and remain the authors&#x27; responsibility.</p>
+<h3>References</h3>
+<p>Foley JA, Ramankutty N, Brauman KA, et al. Solutions for a cultivated planet. Nature. 2011;478:337-342.</p>
+<p>Rockström J, Williams J, Daily G, et al. Sustainable intensification of agriculture for human prosperity and global sustainability. Ambio. 2017;46:4-17.</p>
+<p>Garibaldi LA, Pérez-Méndez N, Garratt MPD, et al. Working landscapes need at least 20% native habitat. Conserv Lett. 2019;12:e12611.</p>
+<p>Gurevitch J, Koricheva J, Nakagawa S, Stewart G. Meta-analysis and the science of research synthesis. Nature. 2018;555:175-182.</p>
+<p>Beillouin D, Ben-Ari T, Makowski D, et al. Impact of extreme agro-climatic events on global crop production. Nature. 2019;571:57-60.</p>
+<p>Berkey CS, Hoaglin DC, Antczak-Bouckoms A, Mosteller F, Colditz GA. Meta-analysis of multiple outcomes by regression with random effects. Stat Med. 1998;17:2537-2550.</p>
+<p>Riley RD. Multivariate meta-analysis: the effect of ignoring within-study correlation. J R Stat Soc Ser A. 2009;172:789-811.</p>
+<p>Jackson D, Riley R, White IR. Multivariate meta-analysis: potential and promise. Stat Med. 2011;30:2481-2498.</p>
+<p>Cheung MWL. metaSEM: an R package for meta-analysis using structural equation modeling. Front Psychol. 2015;5:1521.</p>
+<p>Spearman C. The proof and measurement of association between two things. Am J Psychol. 1904;15:72-101.</p>
+<p>Riley RD, Jackson D, Salanti G, et al. Multivariate and network meta-analysis of multiple outcomes and multiple treatments: rationale, concepts, and examples. BMJ. 2017;358:j3932.</p>
+<p>Higgins JPT, Thompson SG. Quantifying heterogeneity in a meta-analysis. Stat Med. 2002;21:1539-1558.</p>
+<p>Hattle H, Burke DL, Trikalinos T, et al. Multiple imputation of within-study correlations in multivariate meta-analysis. Res Synth Methods. 2022;13:297-316.</p>
+<p>Talts S, Betancourt M, Simpson D, Vehtari A, Gelman A. Validating Bayesian inference algorithms with simulation-based calibration. arXiv:1804.06788.2018.</p>
+<p>Vehtari A, Gelman A, Simpson D, Carpenter B, Bürkner P-C. Rank-normalization, folding, and localization: an improved for assessing convergence of MCMC. R̂ Bayesian Anal. 2021;16:667-718.</p>
+<p>Zeng J, Li Y, Wang X, et al. A global meta-analysis of N2O emission-yield trade-offs in wheat, rice and maize systems under different agricultural management. Resour Conserv Recycl. 2025;226:108703.</p>
+<p>Yao W, Yang Y, Beillouin D, et al. Legume-rice rotations increase rice yields and carbon sequestration potential globally. One Earth. 2025;8:101170.</p>
+<p>Riley RD, Abrams KR, Sutton AJ, Lambert PC, Thompson JR. Bivariate random-effects meta-analysis and the estimation of between-study correlation. BMC Med Res Methodol. 2007;7:3.</p>
+<p>Bijma P, Bastiaansen JWM. Standard error of the genetic correlation: how much data do we need to estimate a purebred-crossbred genetic correlation? Genet Sel Evol. 2014;46:79.</p>
+<p>Burke DL, Bujkiewicz S, Riley RD. Bayesian bivariate meta-analysis of correlated effects: impact of the prior distributions on the between-study correlation and hierarchical variances. Stat Methods Med Res. 2018;27:428-450.</p>
+<p>DerSimonian R, Laird N. Meta-analysis in clinical trials. Control Clin Trials. 1986;7:177- 188.</p>
+<p>Lewandowski D, Kurowicka D, Joe H. Generating random correlation matrices based on vines and extended onion method. J Multivar Anal. 2009;100:1989-2001.</p>
+<p>Bürkner P-C. brms: an R package for Bayesian multilevel models using Stan. J Stat Softw. 2017;80:1-28.</p>
+<p>Hedges LV, Tipton E, Johnson MC. Robust variance estimation in meta-regression with dependent effect size estimates. Res Synth Methods. 2010;1:39-65.</p>
+<p>Pustejovsky JE, Tipton E. Meta-analysis with robust variance estimation: expanding the range of working models. Prev Sci. 2022;23:425-438.</p>
+<p>Gleser LJ, Olkin I. Stochastically dependent effect sizes. In: Cooper H, Hedges LV, Valentine JC, eds. The Handbook of Research Synthesis and Meta-Analysis. 2nd ed. New York: Russell Sage Foundation; 2009:357-376.</p>
+<p>Lajeunesse MJ. On the meta-analysis of response ratios for studies with correlated and multi-group designs. Ecology. 2011;92:2049-2055.</p>
+<p>Wei Y, Higgins JPT. Estimating within-study covariances in multivariate meta-analysis with multiple outcomes. Stat Med. 2013;32:1191-1205.</p>
+<p>Kirkham JJ, Riley RD, Williamson PR. A multivariate meta-analysis approach for reducing the impact of outcome reporting bias in systematic reviews. Stat Med. 2012;31:2179-2195.</p>
+<p>Altman DG, Bland JM. Absence of evidence is not evidence of absence. BMJ. 1995;311:485.</p>
+<p>Riley RD, Price MJ, Jackson D, et al. Multivariate meta-analysis using individual participant data. Res Synth Methods. 2015;6:157-174.</p>
+<p>Jackson D, Riley RD. A refined method for multivariate meta-analysis and meta- regression. Stat Med. 2014;33:541-554.</p>
+<p>[0.44, 0.55]. It also remained positive within the main management subgroups, each well-informed in its own right: straw return ( ρ = 0.55, N e f f ≈ 175 ), enhanced-efficiency fertilisers (0.43, N e f f ≈ 131 ) and organic fertilisers (0.43, N e f f ≈ 86</p>
+<p>Fig 1 | Between-outcome dependence changes the probability of joint improvement. Illustration for two outcomes with identical marginal probabilities of success (0.5 each), showing how the dependence structure redistributes probability across the four joint outcome regions. Under independence ( ρ = 0), each region contains 0.25 of the probability mass, with concordant outcomes (both succeed or both fail) and discordant outcomes (one succeeds and the other fails) each accounting for 0.50. Positive dependence shifts probability towards concordant outcomes, increasing the probability of simultaneous success, whereas negative dependence shifts probability towards discordant outcomes. The dashed horizontal line indicates the joint-success probability under independence ( W i n d = 0.25 ). Departures from this reference illustrate how assuming independence can misrepresent the probability of simultaneous improvement when outcomes are dependent.</p>
+<p>Fig 2 | How the effective sample size is built. The effective sample size for a pair of outcomes combines the number of studies that report both outcomes with the signal fraction of each outcome, the share of a study&#x27;s observed variance that reflects genuine between-study heterogeneity (τ² ) rather than sampling noise (v), s k = τ k 2 / ( τ k 2 + v k ). In the balanced case it is their product, N e f f = n b o t h s 1 s 2 , and in general the sum of the per-study products, ∑ i s i 1 s i 2 . A database with many studies but a low signal fraction on either outcome, or little outcome overlap, therefore carries a small effective sample size: in the example shown, 100 jointly reporting studies with signal fractions of 0.5 give 25 effective studies.</p>
+<p>Fig 4 | Fisher-information predictions agree with posterior uncertainty across ten agricultural evidence bases. Posterior standard deviations of the between-study correlations plotted against the corresponding standard deviations predicted from the full Fisher-information expression, 1 / √ I k l ( ρk l ), calculated using the study-specific signal fractions and fitted correlation. The solid diagonal represents agreement between predicted and observed uncertainty. The dashed reference indicates the standard deviation of the corresponding LKJ prior (the marginal prior SD depends on the number of outcomes K ); posterior uncertainty approaching this value indicates that the data provide little information beyond the prior. Evidence bases with sufficient effective information follow the identity relationship, whereas low-information corpora remain prior-dominated. The nitrogen and residue management corpus (yield × N 2 O ; 792 studies) had N e f f = 587 , with a predicted standard deviation of 0.027 and an observed posterior standard deviation of 0.028. The legume-rice corpus (yield × SOC; 22 studies) had N e f f ≈ 0.003 and remained largely prior-driven. The full corpus-level characteristics and uncertainty estimates are reported in Supplementary TableS1.</p>
+<p>Fig 5 | Effective sample size, not the number of studies, predicts the accuracy of jointoutcome inference. (A) Absolute error in the estimated probability of a win-win (both outcomes improving) relative to the true value, across the simulation grid, plotted against the effective sample size N e f f . Points are coloured by the number of studies N and shaped by the strength of the between-study coupling; the solid line is the median with the interquartile range shaded. The dashed horizontal line marks the size of the dependence effect in the nitrogen and residue corpus (a shift in win-win probability of about 0.07, from 0.26 to 0.19); where the estimation error exceeds this, the correction is swamped by estimation noise, and below N e f f = 5 the joint inference is not supported. (B) The ten empirical evidence bases in the space of study count N versus effective sample size N e f f . Evidence bases with almost the same number of studies carry very different information (legume-rice, N = 22, N e f f ≈ 0.003 ; biochar, N = 23, N e f f = 15 ). The dashed diagonal is N e f f = N ; dotted lines mark 50% and 10% of that ceiling. Panel A is simulation, where the true winwin probability is known; panel B uses the observed corpora.</p>
+<p>Fig.6| Requiring an agronomically meaningful benefit on both outcomes sharply reduces the win-win share. Posterior predictive probabilities of four mutually exclusive and exhaustive joint-outcome categories in the nitrogen and residue management corpus (yield and N 2 O emissions; n = 792; estimated between-study correlation ρ = 0.57 [0.51, 0.62]), as a function of the minimum improvement δ required on each outcome for it to count as improved. N 2 O is beneficial when it decreases, so improvement means a yield increase above δ and an N 2 O decrease below -δ. Win-win: both improved; yield only: yield improved, N 2 O not reduced; N 2 O only: N 2 O reduced, yield not improved; neither: neither improved. δ is on the log-response-ratio scale, so δ = 0.10 corresponds to about a 10% change. Marked points show the two decision situations δ = 0 (any benefit counts) and δ = 0.15 (a 15% minimum benefit); panel titles give the two values. Shaded bands are 95% credible intervals. Requiring a 15% benefit lowers the win-win probability from 0.19 to 0.06 and raises the probability of no improvement from 0.07 to 0.25, a change in classification rather than in the practices themselves. These are aggregate posterior predictive probabilities and do not identify which individual practices change category.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
