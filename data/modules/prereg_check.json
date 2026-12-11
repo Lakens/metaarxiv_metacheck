@@ -50,6 +50,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "fjnd5_v1",
   "fqezp_v2",
   "gdx9b_v1",
   "gfe8s_v1",
@@ -274,6 +275,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 1 preregistration.",
+   "findings": []
+  },
+  {
+   "id": "fjnd5_v1",
+   "title": "An item bank of reporting items and concepts in evidence synthesis reporting guidelines",
+   "url": "https://osf.io/preprints/metaarxiv/fjnd5_v1/",
+   "published": "2026-08-31T18:29:41.067157",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 3 OSF links, but no registrations. The article calls 1 linked OSF project registered.",
    "findings": []
   }
  ]

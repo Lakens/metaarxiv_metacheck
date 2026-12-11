@@ -50,6 +50,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "fjnd5_v1",
   "fqezp_v2",
   "gdx9b_v1",
   "gfe8s_v1",
@@ -1452,6 +1453,22 @@
      "reference": "Salganik, M. J., Lundberg, I., Kindel, A. T., Ahearn, C. E., Al-Ghoneim, K., Almaatouq, A., Altschul, D .M., Brand, J. E., Carnegie, N. B., Compton, R. J., Datta, D., Davidson, T., Filippova, A., Gilroy, C., Goode, B. J., Jahani, E., Kashyap, R., Kirchner, A., McKay, S., Morgan, A. C., … McLanahan, S. (2020). Measuring the predictability of life outcomes with a scientific mass collaboration. Proceedings of the National Academy of Sciences, 117(15), 8398-8403. https://doi.org/10.1073/pnas.1915006117",
      "link": "https://pubpeer.com/publications/1D95172E858E991FF0C4DF4AB5CFBD",
      "note": "1 comment on PubPeer (by Ivan Smirnov)"
+    }
+   ]
+  },
+  {
+   "id": "fjnd5_v1",
+   "title": "An item bank of reporting items and concepts in evidence synthesis reporting guidelines",
+   "url": "https://osf.io/preprints/metaarxiv/fjnd5_v1/",
+   "published": "2026-08-31T18:29:41.067157",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Haddaway, N.R., Macura, B., Whaley, P., Pullin, A.S., 2018a. ROSES RepOrting standards for Systematic Evidence Syntheses: pro forma, flow-diagram and descriptive summary of the plan and conduct of environmental systematic reviews and systematic maps. Environmental Evidence 7, 7. https://doi.org/10.1186/s13750-018-0121-7",
+     "link": "https://pubpeer.com/publications/3C0A753937515D4ACAEDB31CAE22C2",
+     "note": "1 comment on PubPeer (by Kenyentulus ciliciocalyci)"
     }
    ]
   }

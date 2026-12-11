@@ -50,6 +50,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "fjnd5_v1",
   "fqezp_v2",
   "gdx9b_v1",
   "gfe8s_v1",
@@ -55500,6 +55501,1499 @@
      "column": null,
      "label": "Posting_Update_CTG_v3",
      "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
+  },
+  {
+   "id": "fjnd5_v1",
+   "title": "An item bank of reporting items and concepts in evidence synthesis reporting guidelines",
+   "url": "https://osf.io/preprints/metaarxiv/fjnd5_v1/",
+   "published": "2026-08-31T18:29:41.067157",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 128 files: 72 data, 4 code, 23 documentation, 23 materials, 4 output, 2 unknown.\n-  We found 71 tabular data files and extracted 922 columns from 68 of them.\n-  We grouped the files into 2 study groups (ex1, ex2), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 922 columns; 209 columns have at least one potential issue (79 columns with no observed values (entirely empty); 64 columns with inconsistent category casing; 37 columns of free text that may contain personal detail; 26 columns whose values look like personal information; 18 columns with values in a legacy (non-UTF-8) encoding; 8 columns with leading/trailing whitespace; 5 columns with numeric values stored as text; 5 columns whose name suggests personal information; 3 columns whose name contains file-illegal characters or is excessively long; 1 column whose names become identical when special characters are removed).",
+   "findings": [
+    {
+     "file": "item_bank_string_development.csv",
+     "column": "string",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"string\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "item_bank_string_development.csv",
+     "column": "string",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"TITLE ( ( guide* OR checklist* OR advice* OR guidance* OR standard* OR item* OR approach OR PRISMA OR ROSES OR cochrane OR campbell OR CEE OR “collaboration for environmental evidence” OR statement* OR extension* OR enhanc* ) AND ( report* OR conduct* OR t…"
+    },
+    {
+     "file": "item_bank_string_development.csv",
+     "column": "string",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"string\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "directive_verbs_anno.rds",
+     "column": "sentence",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Present results of any assessment of risk of bias across studies (see item 15)./Present results of any assessment of risk of bias across studies (see Item 15).; Present data on risk of bias of each study and, if available, any outcome-level assessment (see Item 12…"
+    },
+    {
+     "file": "directive_verbs_anno.rds",
+     "column": "token",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: if/If; Identify/identify; Describe/describe; report/Report; provide/Provide; indicate/Indicate; ideally/Ideally; Present/present; for/For; justify/Justify; List/list; clear/Clear; eligible/Eligible; Populations/populations; time/Time; reference/Reference; Registri…"
+    },
+    {
+     "file": "directive_verbs_anno.rds",
+     "column": "lemma",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Lsr/LSR; justify/Justify; Registry/registry; process/Process; number/Number; statistical/Statistical; table/Table; general/General; PRISMA/PRISMa; abstract/Abstract; research/Research; communications/Communications; authors/Authors; sr/Sr/SR; state/State; interven…"
+    },
+    {
+     "file": "directive_verbs_anno.rds",
+     "column": "deps",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50046 values are missing."
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "section",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Title/title/TITLE; Discussion/discussion/DISCUSSION; Methods/methods/METHODS; Results/results/RESULTS; other/Other; Abstract/abstract/ABSTRACT; Introduction/introduction/INTRODUCTION; background/Background; Title and purpose/title and purpose; FUNDING/funding/Fund…"
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "section",
+     "label": "Mixed encoding",
+     "detail": "92 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "topic",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Title/title/TITLE; Objectives/objectives; Eligibility criteria/eligibility criteria; Information sources/information sources; interpretation/Interpretation; funding/Funding; registration/Registration; synthesis of results/Synthesis of results; included studies/Inc…"
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "topic",
+     "label": "Mixed encoding",
+     "detail": "92 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "reporting_item_number",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A1/a1; 4a/4A; 6a/6A; 2a/2A; 26a/26A; 2b/2B; 3a/3A"
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "reporting_item_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (26 values, 2%). Review before sharing."
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Present data on risk of bias of each study and, if available, any outcome-level assessment (see Item 12)./Present data on risk of bias of each study and, if available, any outcome-level assessment (see item 12).; Indicate if a review protocol exists, if and where …"
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "reporting_item",
+     "label": "Mixed encoding",
+     "detail": "159 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "text_clean",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Present results of any assessment of risk of bias across studies (see item 15)./Present results of any assessment of risk of bias across studies (see Item 15).; Present data on risk of bias of each study and, if available, any outcome-level assessment (see Item 12…"
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "verb_token",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: indicate/Indicate; Present/present; Provide/provide; Describe/describe; Make/make; Specify/specify; summarise/Summarise; use/Use; Include/include; Define/define; State/state; Report/report; Identify/identify; Explain/explain; Consider/consider; Give/give; List/lis…"
+    },
+    {
+     "file": "directive_verbs_items.rds",
+     "column": "first_sentence",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Present results of any assessment of risk of bias across studies (see item 15)./Present results of any assessment of risk of bias across studies (see Item 15).; Present data on risk of bias of each study and, if available, any outcome-level assessment (see Item 12…"
+    },
+    {
+     "file": "item_metrics_for_brms.rds",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression [see Item 16])./Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression [see item 16]).; Present results of any asse…"
+    },
+    {
+     "file": "items_with_year.rds",
+     "column": "section",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Discussion/discussion/DISCUSSION; Results/results/RESULTS; Title/title/TITLE; Methods/methods/METHODS; Funding/FUNDING/funding; Introduction/INTRODUCTION/introduction; Abstract/ABSTRACT/abstract; other/Other; background/Background; Title and purpose/title and purp…"
+    },
+    {
+     "file": "items_with_year.rds",
+     "column": "topic",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Title/title/TITLE; Information sources/information sources; Funding/funding; Synthesis of results/synthesis of results; Eligibility criteria/eligibility criteria; Objectives/objectives; Discussion/DISCUSSION/discussion; Introduction/INTRODUCTION; Results/RESULTS; …"
+    },
+    {
+     "file": "items_with_year.rds",
+     "column": "topic",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "items_with_year.rds",
+     "column": "reporting_item_number",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 3A/3a; 2A/2a; 2B/2b; 6A/6a; A1/a1; 26A/26a; 4A/4a"
+    },
+    {
+     "file": "items_with_year.rds",
+     "column": "reporting_item_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (24 values, 2%). Review before sharing."
+    },
+    {
+     "file": "items_with_year.rds",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression [see Item 16])./Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression [see item 16]).; Present results of any asse…"
+    },
+    {
+     "file": "model_dat_mattr_lexdens.rds",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression [see Item 16])./Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression [see item 16]).; Present results of any asse…"
+    },
+    {
+     "file": "guidelines.csv",
+     "column": "initials_extractor",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: initials). Review before sharing."
+    },
+    {
+     "file": "guidelines.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement/Preferred reporting items for systematic reviews and meta-analyses: The PRISMA statement/Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Stateme…"
+    },
+    {
+     "file": "reporting_items.csv",
+     "column": "topic",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Limitations of the review/Limitations of the Review; Search Strategies/Search strategies; Data items/Data Items"
+    },
+    {
+     "file": "reporting_items.csv",
+     "column": "reporting_item_number",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A1/a1; 2a/2A; 2b/2B; 4a/4A; 3a/3A; 6a/6A; 26A/26a"
+    },
+    {
+     "file": "reporting_items.csv",
+     "column": "reporting_item_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (26 values, 2%). Review before sharing."
+    },
+    {
+     "file": "reporting_items.csv",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Indicate if a review protocol exists, if and where it can be accessed (e.g., web address), and, if available, provide registration information including registration number./Indicate if a review protocol exists, if and where it can be accessed (e.g., Web address),…"
+    },
+    {
+     "file": "directive_verbs_edge_cases.csv",
+     "column": "reporting_item",
+     "label": "Mixed encoding",
+     "detail": "52 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "directive_verbs_manual_check_sample_100.csv",
+     "column": "reporting_item",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "directive_verbs_manual_check_sample_100.csv",
+     "column": "manual_verb",
+     "label": "Empty column",
+     "detail": "Column is empty: all 100 values are missing."
+    },
+    {
+     "file": "directive_verbs_manual_check_sample_100.csv",
+     "column": "manual_agree",
+     "label": "Empty column",
+     "detail": "Column is empty: all 100 values are missing."
+    },
+    {
+     "file": "directive_verbs_manual_check_sample_100.csv",
+     "column": "comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 100 values are missing."
+    },
+    {
+     "file": "item_bank_reporting_guideline.csv",
+     "column": "initials_extractor",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: initials). Review before sharing."
+    },
+    {
+     "file": "item_bank_reporting_guideline.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Preferred reporting items for systematic reviews and meta-analyses: the PRISMA statement/Preferred reporting items for systematic reviews and meta-analyses: The PRISMA statement/Preferred Reporting Items for Systematic Reviews and Meta-Analyses: The PRISMA Stateme…"
+    },
+    {
+     "file": "item_bank_reporting_guideline.csv",
+     "column": "title",
+     "label": "Mixed encoding",
+     "detail": "10 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "item_bank_reporting_guideline.csv",
+     "column": "DOI",
+     "label": "Mixed encoding",
+     "detail": "2 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "item_bank_reporting_guideline.csv",
+     "column": "journal",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "item_bank_reporting_guideline.csv",
+     "column": "JCR",
+     "label": "Empty column",
+     "detail": "Column is empty: all 83 values are missing."
+    },
+    {
+     "file": "item_bank_reporting_guideline.csv",
+     "column": "comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 83 values are missing."
+    },
+    {
+     "file": "item_bank_reporting_guideline_compiled.csv",
+     "column": "section",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: discussion/Discussion/DISCUSSION; other/Other; methods/Methods/METHODS; results/Results/RESULTS; Abstract/abstract/ABSTRACT; Title and purpose/title and purpose; title/Title/TITLE; background/Background; Métodos/MÉTODOS; Resultados/RESULTADOS; introduction/Introdu…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_compiled.csv",
+     "column": "section",
+     "label": "Mixed encoding",
+     "detail": "92 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_compiled.csv",
+     "column": "topic",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: title/Title/TITLE; interpretation/Interpretation; funding/Funding; registration/Registration; objectives/Objectives; eligibility criteria/Eligibility criteria; information sources/Information sources; synthesis of results/Synthesis of results; included studies/Inc…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_compiled.csv",
+     "column": "topic",
+     "label": "Mixed encoding",
+     "detail": "92 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_compiled.csv",
+     "column": "reporting_item_number",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A1/a1; 2a/2A; 2b/2B; 4a/4A; 3a/3A; 6a/6A; 26A/26a"
+    },
+    {
+     "file": "item_bank_reporting_guideline_compiled.csv",
+     "column": "reporting_item_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (26 values, 2%). Review before sharing."
+    },
+    {
+     "file": "item_bank_reporting_guideline_compiled.csv",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Indicate if a review protocol exists, if and where it can be accessed (e.g., web address), and, if available, provide registration information including registration number./Indicate if a review protocol exists, if and where it can be accessed (e.g., Web address),…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_compiled.csv",
+     "column": "reporting_item",
+     "label": "Whitespace",
+     "detail": "10 values with leading/trailing whitespace: \"Detail the search strategy used, including: database names accessed, dates of searching, institutional subscriptions (or date ranges subscribed for each database), search options (e.g. topic words or full text search facility), efforts to source grey…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_compiled.csv",
+     "column": "reporting_item",
+     "label": "Mixed encoding",
+     "detail": "159 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_directive_verbs.csv",
+     "column": "reporting_item_number",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A1/a1; 4a/4A; 6a/6A; 2a/2A; 26a/26A; 2b/2B; 3a/3A"
+    },
+    {
+     "file": "item_bank_reporting_guideline_directive_verbs.csv",
+     "column": "reporting_item_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (26 values, 2%). Review before sharing."
+    },
+    {
+     "file": "item_bank_reporting_guideline_directive_verbs.csv",
+     "column": "section",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Title/title/TITLE; Discussion/discussion/DISCUSSION; Methods/methods/METHODS; Results/results/RESULTS; other/Other; Abstract/abstract/ABSTRACT; Introduction/introduction/INTRODUCTION; background/Background; Title and purpose/title and purpose; FUNDING/funding/Fund…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_directive_verbs.csv",
+     "column": "section",
+     "label": "Mixed encoding",
+     "detail": "92 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_directive_verbs.csv",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Present data on risk of bias of each study and, if available, any outcome-level assessment (see Item 12)./Present data on risk of bias of each study and, if available, any outcome-level assessment (see item 12).; Indicate if a review protocol exists, if and where …"
+    },
+    {
+     "file": "item_bank_reporting_guideline_directive_verbs.csv",
+     "column": "reporting_item",
+     "label": "Mixed encoding",
+     "detail": "159 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_directive_verbs.csv",
+     "column": "text_clean",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Present results of any assessment of risk of bias across studies (see item 15)./Present results of any assessment of risk of bias across studies (see Item 15).; Present data on risk of bias of each study and, if available, any outcome-level assessment (see Item 12…"
+    },
+    {
+     "file": "item_bank_reporting_guideline_directive_verbs.csv",
+     "column": "verb_token",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: indicate/Indicate; Present/present; Provide/provide; Describe/describe; Make/make; Specify/specify; summarise/Summarise; use/Use; Include/include; Define/define; State/state; Report/report; Identify/identify; Explain/explain; Consider/consider; Give/give; List/lis…"
+    },
+    {
+     "file": "tables_by_section.xlsx [Methodology]",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Indicate if a review protocol exists, if and where it can be accessed (e.g., Web address), and, if available, provide registration information including registration number/Indicate if a review protocol exists, if and where it can be accessed (e.g., web address), …"
+    },
+    {
+     "file": "tables_by_section.xlsx [Results]",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression [see Item 16])/Give results of additional analyses, if done (e.g., sensitivity or subgroup analyses, meta-regression [see item 16]); Present results of any assess…"
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "day",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: BUILT ENVIRONMENT PROJECT AND ASSET MANAGEMENT/Built Environment Project and Asset Management; JOURNAL OF ROBOTIC SURGERY/Journal of Robotic Surgery; JOURNAL OF CLINICAL EPIDEMIOLOGY/Journal of Clinical Epidemiology; ECOPSYCHOLOGY/Ecopsychology; NEUROLOGY/Neurolog…"
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: SPRINGER/Springer; BMJ PUBLISHING GROUP/BMJ Publishing Group; IOP PUBLISHING LTD/IOP Publishing Ltd"
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1270 characters, 100% distinct, 60% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "PDF.files",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/ayumi.csv",
+     "column": "X..",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "combined_yes_108.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: DEUTSCHE MEDIZINISCHE WOCHENSCHRIFT/Deutsche Medizinische Wochenschrift; PHYSICAL THERAPY/Physical Therapy; JBI EVIDENCE SYNTHESIS/JBI evidence synthesis; SYSTEMATIC REVIEWS/Systematic reviews; JOURNAL OF ADVANCED NURSING/Journal of advanced nursing; RESEARCH SYNT…"
+    },
+    {
+     "file": "combined_yes_108.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 97 characters, 94% distinct, 12% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "combined_yes_108.csv",
+     "column": "publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 1%). Review before sharing."
+    },
+    {
+     "file": "combined_yes_108.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1620 characters, 100% distinct, 47% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_ivimey.csv",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"18-24\""
+    },
+    {
+     "file": "literature_screen/abstract/ed_ivimey.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Medicine/MEDICINE; Journal of clinical epidemiology/JOURNAL OF CLINICAL EPIDEMIOLOGY; PloS one/PLOS ONE; Iranian journal of public health/IRANIAN JOURNAL OF PUBLIC HEALTH; Journal of affective disorders/JOURNAL OF AFFECTIVE DISORDERS; BMC medical research methodol…"
+    },
+    {
+     "file": "literature_screen/abstract/ed_ivimey.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: McKechnie, Tyler and Kazi, Tania and Wang, Austine and Zhang, Sophia and Thabane, Alex and Nanji, Keean and Staibano, Phillip and Park, Lily J. and Doumouras, Aristithes and Eskicioglu, Cagla and Thabane, Lehana and Parpia, Sameer and Bhandari, Mohit/Mckechnie, Ty…"
+    },
+    {
+     "file": "literature_screen/abstract/ed_ivimey.csv",
+     "column": "location",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" CAMBRIDGE, MA 02139\""
+    },
+    {
+     "file": "literature_screen/abstract/ed_ivimey.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1458 characters, 100% distinct, 55% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_ivimey.csv",
+     "column": "PDF.files",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_ivimey.csv",
+     "column": "X..",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_santos.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 72 characters, 98% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_santos.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_santos.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_santos.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1736 characters, 100% distinct, 59% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_santos.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_santos.csv",
+     "column": "PDF.files",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/ed_santos.csv",
+     "column": "X..",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/losia.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 70 characters, 99% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/losia.csv",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/losia.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1690 characters, 100% distinct, 54% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/losia.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/losia.csv",
+     "column": "PDF.files",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/losia.csv",
+     "column": "X..",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/manu.csv",
+     "column": "day",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/manu.csv",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/manu.csv",
+     "column": "publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: IOP PUBLISHING LTD/IOP Publishing Ltd"
+    },
+    {
+     "file": "literature_screen/abstract/manu.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1380 characters, 100% distinct, 57% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/manu.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/manu.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/manu.csv",
+     "column": "PDF.files",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/manu.csv",
+     "column": "X..",
+     "label": "Empty column",
+     "detail": "Column is empty: all 650 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/zach.csv",
+     "column": "month",
+     "label": "Empty column",
+     "detail": "Column is empty: all 504 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/zach.csv",
+     "column": "day",
+     "label": "Empty column",
+     "detail": "Column is empty: all 504 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/zach.csv",
+     "column": "publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (105 values, 33%). Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/zach.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1029 characters, 100% distinct, 51% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/abstract/zach.csv",
+     "column": "keywords",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Erratum;Error;erratum;error/Erratum;Error;Erratum;error; Erratum;Error;Priority Journal;Erratum;error;priority journal/Erratum;Error;Priority Journal;erratum;error;priority journal"
+    },
+    {
+     "file": "literature_screen/abstract/zach.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 504 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/zach.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 504 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/zach.csv",
+     "column": "PDF.files",
+     "label": "Empty column",
+     "detail": "Column is empty: all 504 values are missing."
+    },
+    {
+     "file": "literature_screen/abstract/zach.csv",
+     "column": "X..",
+     "label": "Empty column",
+     "detail": "Column is empty: all 504 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/ayumi.csv",
+     "column": "day",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/ayumi.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 430 characters, 100% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/ayumi.csv",
+     "column": "publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (7 values, 33%). Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/ayumi.csv",
+     "column": "location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/ayumi.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1300 characters, 100% distinct, 58% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/ayumi.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/ayumi.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/ed_ivimey.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1650 characters, 100% distinct, 58% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/ed_ivimey.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/ed_ivimey.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/ed_santos.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 147 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/ed_santos.csv",
+     "column": "publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 5%). Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/ed_santos.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1661 characters, 100% distinct, 56% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/ed_santos.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/ed_santos.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "full_text_screening.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Journal of Clinical Epidemiology/JOURNAL OF CLINICAL EPIDEMIOLOGY/Journal of clinical epidemiology; Annals of Internal Medicine/ANNALS OF INTERNAL MEDICINE/Annals of internal medicine; PLOS Medicine/PLOS MEDICINE; Systematic Reviews/SYSTEMATIC REVIEWS/Systematic r…"
+    },
+    {
+     "file": "full_text_screening.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 112 characters, 98% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "full_text_screening.csv",
+     "column": "publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: BMJ Publishing Group/BMJ PUBLISHING GROUP"
+    },
+    {
+     "file": "full_text_screening.csv",
+     "column": "publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (12 values, 12%). Review before sharing."
+    },
+    {
+     "file": "full_text_screening.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1550 characters, 100% distinct, 52% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/losia.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Journal of Clinical Epidemiology/JOURNAL OF CLINICAL EPIDEMIOLOGY"
+    },
+    {
+     "file": "literature_screen/full_text/losia.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 123 characters, 100% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/losia.csv",
+     "column": "publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (4 values, 21%). Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/losia.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1447 characters, 100% distinct, 54% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/losia.csv",
+     "column": "pubmed_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/losia.csv",
+     "column": "pmc_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "literature_screen/full_text/manu.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1248 characters, 100% distinct, 40% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/zach.csv",
+     "column": "authors",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 85 characters, 100% distinct, 24% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/zach.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1796 characters, 100% distinct, 44% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "literature_screen/full_text/zach.csv",
+     "column": "notes",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Affiliations",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 495 characters, 99% distinct, 13% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Authors with affiliations",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Rethlefsen, Melissa Lyle, UNM Health Sciences Center, Albuquerque, NM, United States, The University of Utah, Salt Lake City, UT, United States; Kirtley, Shona, University of Oxford Medical Sciences Division, Oxford, Oxfordshire, United Kingdom; Waffensch…"
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Authors with affiliations",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 781 characters, 99% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1714 characters, 97% distinct, 55% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Molecular Sequence Numbers",
+     "label": "Empty column",
+     "detail": "Column is empty: all 71 values are missing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Chemicals/CAS",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Tradenames",
+     "label": "Empty column",
+     "detail": "Column is empty: all 71 values are missing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Manufacturers",
+     "label": "Empty column",
+     "detail": "Column is empty: all 71 values are missing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Funding Texts",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 405 characters, 100% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "References",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1468 characters, 100% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Correspondence Address",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (64 values, 100%). Review before sharing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Correspondence Address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Editors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 71 values are missing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (23 values, 37%). Review before sharing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Sponsors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 71 values are missing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Conference name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 71 values are missing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Conference date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 71 values are missing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Conference location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 71 values are missing."
+    },
+    {
+     "file": "EQUATOR.13.01.2026.csv",
+     "column": "Conference code",
+     "label": "Empty column",
+     "detail": "Column is empty: all 71 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: The PRISMA 2020 statement: an updated guideline for reporting systematic reviews/The PRISMA 2020 statement: An updated guideline for reporting systematic reviews; Extending the PRISMA statement to equity-focused systematic reviews (PRISMA-E 2012): explanation and …"
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Page start",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"W-65\", \"b2700\""
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Page end",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"W-94\""
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Affiliations",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1006 characters, 94% distinct, 22% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Authors with affiliations",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \"Akl, Elie A., Department of Internal Medicine, American University of Beirut, Beirut, Beirut Governorate, Lebanon, Department of Health Research Methods, McMaster University, Hamilton, ON, Canada; Khabsa, Joanne, Clinical Research Institute, American Univ…"
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Authors with affiliations",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 2412 characters, 94% distinct, 43% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Author Keywords",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: health equity; reporting guidelines; research methodology; systematic reviews/Health equity; Reporting guidelines; Research methodology; Systematic reviews"
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Molecular Sequence Numbers",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Chemicals/CAS",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Tradenames",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Manufacturers",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Funding Texts",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 650 characters, 100% distinct, 28% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Correspondence Address",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (45 values, 100%). Review before sharing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Correspondence Address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Editors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (13 values, 30%). Review before sharing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Sponsors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Conference name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Conference date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Conference location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "Conference code",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Morrison.et.al.2026.csv",
+     "column": "ISBN",
+     "label": "Empty column",
+     "detail": "Column is empty: all 49 values are missing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Affiliations",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 622 characters, 96% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Authors with affiliations",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Zorzela, Liliane M., Department of Pediatrics, University of Alberta, Edmonton, AB, Canada; Loke, Yoon K., University of East Anglia, Norwich Medical School, Norwich, Norfolk, United Kingdom; Ioannidis, John P.A., Stanford University School of Medicine, S…"
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Authors with affiliations",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 859 characters, 98% distinct, 29% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1630 characters, 90% distinct, 48% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Molecular Sequence Numbers",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Chemicals/CAS",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Tradenames",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Manufacturers",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Funding Texts",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 808 characters, 100% distinct, 45% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "References",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1419 characters, 100% distinct, 31% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Correspondence Address",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (44 values, 100%). Review before sharing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Correspondence Address",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Editors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (26 values, 67%). Review before sharing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Sponsors",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Conference name",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Conference date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Conference location",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "Page.et.al.2020.csv",
+     "column": "Conference code",
+     "label": "Empty column",
+     "detail": "Column is empty: all 50 values are missing."
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Improving reporting of meta-ethnography: The eMERGe reporting guidance./Improving reporting of meta-ethnography: the eMERGe reporting guidance.; Transcatheter therapy for hepatic malignancy: standardization of terminology and reporting criteria./Transcatheter Ther…"
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"18-24\""
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Journal of oral rehabilitation/JOURNAL OF ORAL REHABILITATION/Journal of Oral Rehabilitation; Systematic reviews/SYSTEMATIC REVIEWS/Systematic Reviews; BMC medical research methodology/BMC MEDICAL RESEARCH METHODOLOGY/BMC Medical Research Methodology; Annals of in…"
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "pages",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: e466-e468/E466-E468; e79-e81/E79-E81; e77-e78/E77-E78; 950e-958e/950E-958E; e10-e11/E10-E11; e75-e76/E75-E76; e56-e64/E56-E64; e280-e286/E280-E286; e517-e525/E517-E525; e1-e8/E1-E8; e146-e148/E146-E148; e280-e298/E280-E298; e509/E509; e483-e503/E483-E503; e136/E13…"
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: McKechnie, Tyler and Kazi, Tania and Wang, Austine and Zhang, Sophia and Thabane, Alex and Nanji, Keean and Staibano, Phillip and Park, Lily J. and Doumouras, Aristithes and Eskicioglu, Cagla and Thabane, Lehana and Parpia, Sameer and Bhandari, Mohit/Mckechnie, Ty…"
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: IOP Publishing Ltd/IOP PUBLISHING LTD; BIOMED CENTRAL LTD/BioMed Central Ltd; SPRINGER/Springer; CHURCHILL LIVINGSTONE/Churchill Livingstone; SAGE PUBLICATIONS LTD/SAGE Publications Ltd; BMJ PUBLISHING GROUP/BMJ Publishing Group; EDIZIONI LUIGI POZZI/Edizioni Luig…"
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (461 values, 9%). Review before sharing."
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "location",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" CAMBRIDGE, MA 02139\""
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "abstract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: BACKGROUND: Designing and implementing high-quality health care services and interventions requires robustly synthesised evidence. Syntheses of qualitative research studies can provide evidence of patients' experiences of health conditions; intervention feasibilit…"
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%); ip_address (3 values, 0%). Review before sharing."
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1597 characters, 97% distinct, 57% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.7196/samj.8215/10.7196/SAMJ.8215; 10.1161/01.str.31.11.2719/10.1161/01.STR.31.11.2719; 10.1161/01.cir.13.4.617/10.1161/01.CIR.13.4.617; 10.1002/1097-4679(197707)33:3<861::aid-jclp2270330353>3.0.co;2-0/10.1002/1097-4679(197707)33:3<861::AID-JCLP2270330353>3.0.CO…"
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "keywords",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: systematic reviews; reporting guidelines; search strategies; literature search; information retri.../Systematic reviews; Reporting guidelines; Search strategies; Literature search; Information retri...; Guideline; meta-ethnography; nursing; publication standards; …"
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "keywords",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "PDF files",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7099 values are missing."
+    },
+    {
+     "file": "all_searches_7099.csv",
+     "column": "[]",
+     "label": "Empty column",
+     "detail": "Column is empty: all 7099 values are missing."
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "day",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"18-24\""
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Systematic reviews/SYSTEMATIC REVIEWS/Systematic Reviews; Medicine/MEDICINE; BMJ open/BMJ OPEN/BMJ Open; JAMA surgery/JAMA SURGERY; Clinical chemistry/CLINICAL CHEMISTRY; PLoS medicine/PLOS MEDICINE; Journal of oral rehabilitation/JOURNAL OF ORAL REHABILITATION; J…"
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "pages",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: e509/E509; e136/E136; e109-e111/E109-E111; e188-e189/E188-E189; e190-e191/E190-E191; e1187/E1187; e835/E835; e145/E145; E282/e282; E25/e25"
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: McKechnie, Tyler and Kazi, Tania and Wang, Austine and Zhang, Sophia and Thabane, Alex and Nanji, Keean and Staibano, Phillip and Park, Lily J. and Doumouras, Aristithes and Eskicioglu, Cagla and Thabane, Lehana and Parpia, Sameer and Bhandari, Mohit/Mckechnie, Ty…"
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: IOP Publishing Ltd/IOP PUBLISHING LTD; SPRINGER/Springer; BIOMED CENTRAL LTD/BioMed Central Ltd; ELSEVIER GMBH/Elsevier GmbH; BMJ PUBLISHING GROUP/BMJ Publishing Group; AME PUBLISHING COMPANY/AME Publishing Company; DOVE MEDICAL PRESS LTD/Dove Medical Press Ltd; S…"
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "publisher",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (106 values, 5%). Review before sharing."
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "location",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" CAMBRIDGE, MA 02139\""
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "abstract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: OBJECTIVE: A structured and transparent approach is instrumental in translating research evidence to health recommendations and evidence informed clinical decisions. The aim was to conduct an overview and analysis of principles and methodologies for health guideli…"
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%); ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1459 characters, 100% distinct, 56% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "doi",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: 10.1002/1097-4679(197707)33:3<861::aid-jclp2270330353>3.0.co;2-0/10.1002/1097-4679(197707)33:3<861::AID-JCLP2270330353>3.0.CO;2-0; 10.2105/ajph.70.3.222/10.2105/AJPH.70.3.222; 10.1016/s0959-8049(01)00284-2/10.1016/S0959-8049(01)00284-2; 10.1590/s0102-311x201300010…"
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "keywords",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Erratum;Error;erratum;error/Erratum;Error;Erratum;error; Erratum;Error;Priority Journal;Erratum;error;priority journal/Erratum;Error;Priority Journal;erratum;error;priority journal"
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "PDF.files",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3754 values are missing."
+    },
+    {
+     "file": "all_searches_deduplicated_3754.csv",
+     "column": "X..",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3754 values are missing."
+    },
+    {
+     "file": "edge_cases.csv",
+     "column": "reporting_item",
+     "label": "Mixed encoding",
+     "detail": "52 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "item_level_verbs.csv",
+     "column": "reporting_item_number",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A1/a1; 4a/4A; 6a/6A; 2a/2A; 26a/26A; 2b/2B; 3a/3A"
+    },
+    {
+     "file": "item_level_verbs.csv",
+     "column": "reporting_item_number",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (26 values, 2%). Review before sharing."
+    },
+    {
+     "file": "item_level_verbs.csv",
+     "column": "section",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Title/title/TITLE; Discussion/discussion/DISCUSSION; Methods/methods/METHODS; Results/results/RESULTS; other/Other; Abstract/abstract/ABSTRACT; Introduction/introduction/INTRODUCTION; background/Background; Title and purpose/title and purpose; FUNDING/funding/Fund…"
+    },
+    {
+     "file": "item_level_verbs.csv",
+     "column": "section",
+     "label": "Mixed encoding",
+     "detail": "92 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "item_level_verbs.csv",
+     "column": "reporting_item",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Present data on risk of bias of each study and, if available, any outcome-level assessment (see Item 12)./Present data on risk of bias of each study and, if available, any outcome-level assessment (see item 12).; Indicate if a review protocol exists, if and where …"
+    },
+    {
+     "file": "item_level_verbs.csv",
+     "column": "reporting_item",
+     "label": "Mixed encoding",
+     "detail": "159 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding…"
+    },
+    {
+     "file": "item_level_verbs.csv",
+     "column": "text_clean",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Present results of any assessment of risk of bias across studies (see item 15)./Present results of any assessment of risk of bias across studies (see Item 15).; Present data on risk of bias of each study and, if available, any outcome-level assessment (see Item 12…"
+    },
+    {
+     "file": "item_level_verbs.csv",
+     "column": "verb_token",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: indicate/Indicate; Present/present; Provide/provide; Describe/describe; Make/make; Specify/specify; summarise/Summarise; use/Use; Include/include; Define/define; State/state; Report/report; Identify/identify; Explain/explain; Consider/consider; Give/give; List/lis…"
+    },
+    {
+     "file": "manual_check_sample_100.csv",
+     "column": "reporting_item",
+     "label": "Mixed encoding",
+     "detail": "3 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: …"
+    },
+    {
+     "file": "manual_check_sample_100.csv",
+     "column": "manual_verb",
+     "label": "Empty column",
+     "detail": "Column is empty: all 100 values are missing."
+    },
+    {
+     "file": "manual_check_sample_100.csv",
+     "column": "manual_agree",
+     "label": "Empty column",
+     "detail": "Column is empty: all 100 values are missing."
+    },
+    {
+     "file": "manual_check_sample_100.csv",
+     "column": "comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 100 values are missing."
     }
    ]
   }

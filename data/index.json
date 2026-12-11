@@ -3610,6 +3610,47 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "fjnd5_v1",
+   "base_id": "fjnd5",
+   "version": 1,
+   "title": "An item bank of reporting items and concepts in evidence synthesis reporting guidelines",
+   "authors": [
+    "Kyle Morrison",
+    "Edward R. Ivimey-Cook",
+    "Malgorzata Lagisz",
+    "Ayumi Mizuno",
+    "Manuela Santos Santana",
+    "Eduardo S. A. Santos",
+    "Alfredo Sanchez-Tojar",
+    "Zachary P. Simpson",
+    "Matthew Grainger",
+    "Biljana Macura",
+    "Shinichi Nakagawa"
+   ],
+   "published": "2026-08-31T18:29:41.067157",
+   "url": "https://osf.io/preprints/metaarxiv/fjnd5_v1/",
+   "checked": "2026-12-11T06:01:41+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "yellow",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "red",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

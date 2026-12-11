@@ -50,6 +50,7 @@
   "esw4c_v1",
   "et5fw_v3",
   "fb2h6_v1",
+  "fjnd5_v1",
   "fqezp_v2",
   "gdx9b_v1",
   "gfe8s_v1",
@@ -524,6 +525,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 175 variable definitions from codebook/README files.\n-  511 of 511 data columns (100%) are documented in a codebook; 0 are not.\n-  123 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "findings": []
+  },
+  {
+   "id": "fjnd5_v1",
+   "title": "An item bank of reporting items and concepts in evidence synthesis reporting guidelines",
+   "url": "https://osf.io/preprints/metaarxiv/fjnd5_v1/",
+   "published": "2026-08-31T18:29:41.067157",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 922 extracted data columns.",
    "findings": []
   }
  ]
