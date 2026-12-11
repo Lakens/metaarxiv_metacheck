@@ -54,6 +54,7 @@
   "gfe8s_v1",
   "gqdcb_v1",
   "gvfk5_v5",
+  "hkudx_v1",
   "ht2x6_v1",
   "hxq32_v1",
   "j64ct_v1",
@@ -55377,6 +55378,125 @@
      "column": null,
      "label": "Sheet1",
      "detail": "23 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "hkudx_v1",
+   "title": "Outcome definitions in clinical trial registrations: a cross-sectional study",
+   "url": "https://osf.io/preprints/metaarxiv/hkudx_v1/",
+   "published": "2026-09-08T18:59:52.482652",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 61 files: 16 data, 23 code, 22 documentation.\n-  We found 16 tabular data files and extracted 511 columns from 15 of them.\n-  We grouped the files into 1 study group (ex1), plus 10 collection-level files (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (PROJECT UPDATE.txt: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: PROJECT UPDATE.txt. We ran automated data-quality checks on 511 columns; 17 columns have at least one potential issue (15 columns with inconsistent category casing; 2 columns with numeric values stored as text). 1 of 9 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Completeness_outcome_level_data.csv",
+     "column": "outcome_measure",
+     "label": "Name of the outcome extracted by the LLM",
+     "detail": "Categories differing only by case: Overall survival/Overall Survival/overall survival; Progression-Free Survival (PFS)/Progression-free Survival (PFS)/Progression-free survival (PFS); Overall response Rate (ORR)/Overall Response Rate (ORR); Overall Survival (OS)/Overall survival (OS)/Overall Surviv…"
+    },
+    {
+     "file": "Completeness_outcome_level_data.csv",
+     "column": "outcome_description",
+     "label": "Outcome description from ClinicalTrials.gov that was extracted by the LLM",
+     "detail": "Categories differing only by case: Changes in serum immunoglobulin level at the EOS compared to baseline/Changes in serum Immunoglobulin level at the EOS compared to baseline; Change from Baseline in Body Weight/Change from baseline in body weight"
+    },
+    {
+     "file": "Completeness_outcome_level_data.csv",
+     "column": "measurement",
+     "label": "Data extracted by the LLM regarding measurement",
+     "detail": "Categories differing only by case: Modified Rankin Scale (mRS)/modified Rankin scale (mRS)/modified Rankin Scale (mRS); 6-Minute Walk Test/6-minute walk test; Overall Survival/Overall survival; New York Heart Association (NYHA) classification/New York Heart Association (NYHA) Classification; Anti-d…"
+    },
+    {
+     "file": "Completeness_outcome_level_data.csv",
+     "column": "cutoffs",
+     "label": "Data extracted by the LLM regarding cut-offs",
+     "detail": "Categories differing only by case: modified Rankin Scale (mRS) : 0-2/Modified Rankin Scale (mRS) : 0-2; Modified Rankin Scale (mRS) : 0-3/modified Rankin Scale (mRS) : 0-3; Modified Rankin Scale (mRS) : 0-1/modified Rankin Scale (mRS) : 0-1"
+    },
+    {
+     "file": "Completeness_outcome_level_data.csv",
+     "column": "timeframe",
+     "label": "Data extracted by the LLM regarding Timeframe",
+     "detail": "Categories differing only by case: 6 months/6 Months; Month 12/month 12; Baseline to Day 9 (9 days)/Baseline to Day 9 (9 Days); day 90/Day 90; Day 28/DAY 28; Week 12/week 12; 12 months/12 Months; up to 4.5 years/Up to 4.5 years; Up to 24 months/up to 24 months; Day 0/day 0"
+    },
+    {
+     "file": "Outcome_level_data.csv",
+     "column": "outcome_measure",
+     "label": "Name of the outcome extracted by the LLM",
+     "detail": "Categories differing only by case: Overall survival/Overall Survival/overall survival; Progression-Free Survival (PFS)/Progression-free Survival (PFS)/Progression-free survival (PFS); Overall response Rate (ORR)/Overall Response Rate (ORR); Overall Survival (OS)/Overall survival (OS)/Overall Surviv…"
+    },
+    {
+     "file": "Outcome_level_data.csv",
+     "column": "outcome_description",
+     "label": "Outcome description from ClinicalTrials.gov that was extracted by the LLM",
+     "detail": "Categories differing only by case: Changes in serum immunoglobulin level at the EOS compared to baseline/Changes in serum Immunoglobulin level at the EOS compared to baseline; Change from Baseline in Body Weight/Change from baseline in body weight"
+    },
+    {
+     "file": "Outcome_level_data.csv",
+     "column": "measurement",
+     "label": "Data extracted by the LLM regarding measurement",
+     "detail": "Categories differing only by case: Modified Rankin Scale (mRS)/modified Rankin scale (mRS)/modified Rankin Scale (mRS); 6-Minute Walk Test/6-minute walk test; Overall Survival/Overall survival; New York Heart Association (NYHA) classification/New York Heart Association (NYHA) Classification; Anti-d…"
+    },
+    {
+     "file": "Outcome_level_data.csv",
+     "column": "cutoffs",
+     "label": "Data extracted by the LLM regarding cut-offs",
+     "detail": "Categories differing only by case: modified Rankin Scale (mRS) : 0-2/Modified Rankin Scale (mRS) : 0-2; Modified Rankin Scale (mRS) : 0-3/modified Rankin Scale (mRS) : 0-3; Modified Rankin Scale (mRS) : 0-1/modified Rankin Scale (mRS) : 0-1"
+    },
+    {
+     "file": "Outcome_level_data.csv",
+     "column": "timeframe",
+     "label": "Data extracted by the LLM regarding Timeframe",
+     "detail": "Categories differing only by case: 6 months/6 Months; Month 12/month 12; Baseline to Day 9 (9 days)/Baseline to Day 9 (9 Days); day 90/Day 90; Day 28/DAY 28; Week 12/week 12; 12 months/12 Months; up to 4.5 years/Up to 4.5 years; Up to 24 months/up to 24 months; Day 0/day 0"
+    },
+    {
+     "file": "cleanagree.csv",
+     "column": "rater1_out",
+     "label": "Completeness of an element as rated by rater 1",
+     "detail": "Column is 85% numeric but 51 values cannot be parsed: \"0,1,0,0,0,0,0,0,0\", \"1,0,1,0,1,0,0,0,0\", \"1,0,1,0,0,0,0,0,0\", \"0,0,0,1,0,0,0,0,0\", \"1,0,1,1,1,0,0,0,0\", \"1,0,0,0,0,0,0,0,0\", \"0,0,1,0,0,0,0,0,0\", \"1,0,1,0,1,0,1,0,0\", \"1,0,0,0,0,0,1,0,0\", \"0,1,0,0,1,0,0,0,0\""
+    },
+    {
+     "file": "cleanagree.csv",
+     "column": "rater2_out",
+     "label": "Completeness of an element as rated by rater 2",
+     "detail": "Column is 85% numeric but 44 values cannot be parsed: \"0,1,0,0,0,0,0,0,0\", \"1,0,1,0,1,0,0,0,0\", \"1,0,1,0,0,0,0,0,0\", \"0,0,0,1,0,0,0,0,0\", \"1,0,1,1,1,0,0,0,0\", \"1,0,0,0,0,0,0,0,0\", \"0,0,1,0,1,0,0,0,0\", \"0,0,0,1,1,0,0,0,0\", \"1,0,0,0,0,0,1,0,0\", \"0,0,1,0,0,0,0,0,0\""
+    },
+    {
+     "file": "Data files.zip/Completeness_outcome_level_data.csv",
+     "column": "outcome_measure",
+     "label": "Name of the outcome extracted by the LLM",
+     "detail": "Categories differing only by case: Overall survival/Overall Survival/overall survival; Progression-Free Survival (PFS)/Progression-free Survival (PFS)/Progression-free survival (PFS); Overall response Rate (ORR)/Overall Response Rate (ORR); Overall Survival (OS)/Overall survival (OS)/Overall Surviv…"
+    },
+    {
+     "file": "Data files.zip/Completeness_outcome_level_data.csv",
+     "column": "outcome_description",
+     "label": "Outcome description from ClinicalTrials.gov that was extracted by the LLM",
+     "detail": "Categories differing only by case: Changes in serum immunoglobulin level at the EOS compared to baseline/Changes in serum Immunoglobulin level at the EOS compared to baseline; Change from Baseline in Body Weight/Change from baseline in body weight"
+    },
+    {
+     "file": "Data files.zip/Completeness_outcome_level_data.csv",
+     "column": "measurement",
+     "label": "Data extracted by the LLM regarding measurement",
+     "detail": "Categories differing only by case: Modified Rankin Scale (mRS)/modified Rankin scale (mRS)/modified Rankin Scale (mRS); 6-Minute Walk Test/6-minute walk test; Overall Survival/Overall survival; New York Heart Association (NYHA) classification/New York Heart Association (NYHA) Classification; Anti-d…"
+    },
+    {
+     "file": "Data files.zip/Completeness_outcome_level_data.csv",
+     "column": "cutoffs",
+     "label": "Data extracted by the LLM regarding cut-offs",
+     "detail": "Categories differing only by case: modified Rankin Scale (mRS) : 0-2/Modified Rankin Scale (mRS) : 0-2; Modified Rankin Scale (mRS) : 0-3/modified Rankin Scale (mRS) : 0-3; Modified Rankin Scale (mRS) : 0-1/modified Rankin Scale (mRS) : 0-1"
+    },
+    {
+     "file": "Data files.zip/Completeness_outcome_level_data.csv",
+     "column": "timeframe",
+     "label": "Data extracted by the LLM regarding Timeframe",
+     "detail": "Categories differing only by case: 6 months/6 Months; Month 12/month 12; Baseline to Day 9 (9 days)/Baseline to Day 9 (9 Days); day 90/Day 90; Day 28/DAY 28; Week 12/week 12; 12 months/12 Months; up to 4.5 years/Up to 4.5 years; Up to 24 months/up to 24 months; Day 0/day 0"
+    },
+    {
+     "file": "Posting results AEs codebook_v3.xlsx",
+     "column": null,
+     "label": "Posting_Update_CTG_v3",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
     }
    ]
   }

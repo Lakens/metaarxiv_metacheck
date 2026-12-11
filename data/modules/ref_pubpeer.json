@@ -54,6 +54,7 @@
   "gfe8s_v1",
   "gqdcb_v1",
   "gvfk5_v5",
+  "hkudx_v1",
   "ht2x6_v1",
   "hxq32_v1",
   "j64ct_v1",
@@ -1411,6 +1412,22 @@
      "reference": "Munafò MR, Nosek BA, Bishop DVM, Button KS, Chambers CD, Percie du Sert N, et al. A manifesto for reproducible science. Nat Hum Behav. 2017;1:0021. https://doi.org/10.1038/s41562-016-0021.",
      "link": "https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320",
      "note": "3 comments on PubPeer (by Saara asmussi, Peer 1)"
+    }
+   ]
+  },
+  {
+   "id": "hkudx_v1",
+   "title": "Outcome definitions in clinical trial registrations: a cross-sectional study",
+   "url": "https://osf.io/preprints/metaarxiv/hkudx_v1/",
+   "published": "2026-09-08T18:59:52.482652",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Mayo-Wilson E, Fusco N, Li T, Hong H, Canner JK, Dickersin K. Multiple outcomes and analyses in clinical trials create challenges for interpretation and research synthesis. J Clin Epidemiol. Jun 2017;86:39-50. doi:10.1016/j.jclinepi.2017.05.007",
+     "link": "https://pubpeer.com/publications/4985521B7D48F5007A87B8DE32B0F0",
+     "note": "2 comments on PubPeer (by Achillea wilhelmsii, Evan Mayo-Wilson)"
     }
    ]
   }

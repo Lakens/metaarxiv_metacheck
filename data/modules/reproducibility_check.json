@@ -54,6 +54,7 @@
   "gfe8s_v1",
   "gqdcb_v1",
   "gvfk5_v5",
+  "hkudx_v1",
   "ht2x6_v1",
   "hxq32_v1",
   "j64ct_v1",
@@ -4164,6 +4165,93 @@
     }
    ],
    "scripts": 8
+  },
+  {
+   "id": "hkudx_v1",
+   "title": "Outcome definitions in clinical trial registrations: a cross-sectional study",
+   "url": "https://osf.io/preprints/metaarxiv/hkudx_v1/",
+   "published": "2026-09-08T18:59:52.482652",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Bootstrapping_95%_CIs_v2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'C:/your/filepath/here/Completeness_outcome_level_data.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "LLM_Performance_Metrics.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'C:/your/filepath/here/Completeness_outcome_level_data.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "Plotting Completeness.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'C:/your/filepath/here/bootstrap_results_complete_stratification_v2.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "Github Code Upload/LLM_Performance_Metrics.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'C:/Your/filepath/here/Outcome_level_data.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "Bootstrapping_95%_CIs.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'C:/Your/filepath/here/Outcome_level_data.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "Plots_First Registration_Study Start.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'C:/Your/filepath/here/CTG_Trial_level_data.csv' does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "CTG posting results AEs analysis_v2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'ENTER_FILE_PATH/Posting_Update_CTG_trial_level_data_v2.csv' does not exist in current working directory: '/sandbox/Posting Adverse Events_Code'.",
+     "missing_files": null
+    },
+    {
+     "file": "Plotting results posting_v2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'ENTER_FILE_PATH/Posting_Update_CTG_trial_level_data_v2.csv' does not exist in current working directory: '/sandbox/Posting Adverse Events_Code'.",
+     "missing_files": null
+    },
+    {
+     "file": "Trial characteristics table.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'ENTER_FILE_PATH/Posting_Update_CTG_trial_level_data_v3.csv' does not exist in current working directory: '/sandbox/Posting Adverse Events_Code_Revised'.",
+     "missing_files": null
+    },
+    {
+     "file": "CTG posting results AEs analysis_v3.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'ENTER_FILE_PATH/Posting_Update_CTG_trial_level_data_v3.csv' does not exist in current working directory: '/sandbox/Posting Adverse Events_Code_Revised'.",
+     "missing_files": null
+    },
+    {
+     "file": "Plotting_results_posting_v3.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! 'ENTER_FILE_PATH/Posting_Update_CTG_trial_level_data_v3.csv' does not exist in current working directory: '/sandbox/Posting Adverse Events_Code_Revised'.",
+     "missing_files": null
+    }
+   ],
+   "scripts": 11
   }
  ]
 }

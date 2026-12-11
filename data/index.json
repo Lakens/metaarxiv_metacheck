@@ -3472,6 +3472,47 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "hkudx_v1",
+   "base_id": "hkudx",
+   "version": 1,
+   "title": "Outcome definitions in clinical trial registrations: a cross-sectional study",
+   "authors": [
+    "Kiran Ninan",
+    "Jean-Pierre Oberste",
+    "Xiangji Ying",
+    "Nicholas J DeVito",
+    "Tianjing Li",
+    "David Blanco",
+    "Carolina Grana",
+    "Isabelle Boutron",
+    "Carrie Baldwin-SoRelle",
+    "Halil Kilicoglu",
+    "Evan Mayo-Wilson"
+   ],
+   "published": "2026-09-08T18:59:52.482652",
+   "url": "https://osf.io/preprints/metaarxiv/hkudx_v1/",
+   "checked": "2026-12-11T01:53:47+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "yellow",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

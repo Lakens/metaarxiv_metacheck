@@ -54,6 +54,7 @@
   "gfe8s_v1",
   "gqdcb_v1",
   "gvfk5_v5",
+  "hkudx_v1",
   "ht2x6_v1",
   "hxq32_v1",
   "j64ct_v1",
@@ -500,6 +501,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 134 files in 2 repositories.\n-  We found 3 README files and 0 repositories without READMEs.\n-  We found 36 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "hkudx_v1",
+   "title": "Outcome definitions in clinical trial registrations: a cross-sectional study",
+   "url": "https://osf.io/preprints/metaarxiv/hkudx_v1/",
+   "published": "2026-09-08T18:59:52.482652",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 61 files in 1 repository.\n-  We found 10 README files and 0 repositories without READMEs.\n-  We found 29 file naming problems to fix.",
    "findings": []
   }
  ]

@@ -54,6 +54,7 @@
   "gfe8s_v1",
   "gqdcb_v1",
   "gvfk5_v5",
+  "hkudx_v1",
   "ht2x6_v1",
   "hxq32_v1",
   "j64ct_v1",
@@ -510,6 +511,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 716 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "hkudx_v1",
+   "title": "Outcome definitions in clinical trial registrations: a cross-sectional study",
+   "url": "https://osf.io/preprints/metaarxiv/hkudx_v1/",
+   "published": "2026-09-08T18:59:52.482652",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 175 variable definitions from codebook/README files.\n-  511 of 511 data columns (100%) are documented in a codebook; 0 are not.\n-  123 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   }
  ]
