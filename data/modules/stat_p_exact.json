@@ -89,6 +89,7 @@
   "t3nmr_v1",
   "t8cm5_v1",
   "tj9n5_v1",
+  "u2pb9_v1",
   "uwqxa_v1",
   "vdzwg_v1",
   "vgyed_v2",
@@ -487,6 +488,167 @@
     {
      "sentence": "However, the overlapping intervals, combined with pairwise comparisons yielding small differences in correlation coefficients, suggest that no single metric is significantly better than the others (p > 0.05).",
      "mark": "p > 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "u2pb9_v1",
+   "title": "Reconstruction of individual patient data from Kaplan-Meier curves is widely used in oncology and cardiology: 211 oncology studies and 137 cardiology studies (preprint)",
+   "url": "https://osf.io/preprints/metaarxiv/u2pb9_v1/",
+   "published": "2026-08-31T18:27:34.038803",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 30 imprecise *p* values out of 421 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Compared with MT, CA reduced all-cause mortality (odds ratio [OR] 0.55; 95% confidence interval [CI] 0.42-0.71; P < .01), including among patients with HF with reduced ejection fraction (OR 0.44; 95% CI 0.30-0.65; P < .01).",
+     "mark": "P < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Compared with MT, CA reduced all-cause mortality (odds ratio [OR] 0.55; 95% confidence interval [CI] 0.42-0.71; P < .01), including among patients with HF with reduced ejection fraction (OR 0.44; 95% CI 0.30-0.65; P < .01).",
+     "mark": "P < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "CA also reduced HF events (OR 0.51; 95% CI 0.33-0.77; P < .01) and the composite endpoint (hazard ratio [HR] 0.77; 95% CI 0.67-0.90; P < .01) and improved left ventricular ejection fraction (mean difference 6.23%; 95% CI 3.31-9.",
+     "mark": "P < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "CA also reduced HF events (OR 0.51; 95% CI 0.33-0.77; P < .01) and the composite endpoint (hazard ratio [HR] 0.77; 95% CI 0.67-0.90; P < .01) and improved left ventricular ejection fraction (mean difference 6.23%; 95% CI 3.31-9.",
+     "mark": "P < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "IL2-AR induction was associated with improved overall survival compared to standard of care (HR 0.88; 95%CI 0.85-0.93; p < 0.01).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Secondary endpoints-including major adverse cardiovascular events (MACE), cardiovascular death, stroke, and revascularization-were neutral (P > 0.05).",
+     "mark": "P > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The PH assumption was tested using Schoenfeld residuals (p < 0.05 indicating violation).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "ICI plus other agent showed more OS and PFS benefits comparing with mono or dual ICI therapy (All P < .05).",
+     "mark": "P < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Time-dependent Cox regression confirmed a significant treatment-by-time interaction (p < 0.01).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Postoperative atrial fibrillation was significantly higher after LAAC (31.1% vs 26.1%, RR 1.20, 95% CI 1.03-1.39; P < 0.01; I² = 72%).",
+     "mark": "P < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Pem+Len yielded significantly superior PFS (HR = 0.52, 95% CI, 0.34-0.81, P < .01) and OS (HR = 0.50, 95% CI, 0.28-0.89, P = .02) compared with Cabo.",
+     "mark": "P < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The subgroup analysis for pRCC demonstrated significantly better PFS with Pem+Len (HR = 0.48, 95% CI, 0.29-0.77, P < .01) compared with Cabo, while the benefit of Nivo+Cabo was not significant (HR = 0.66, 95% CI, 0.37-1.15, P = .14).",
+     "mark": "P < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, questions have been raised regarding the high rate of treatment discontinuation in the CHT arm for reasons unrelated to adverse events or progression (33% vs. 10% with EVP, P < .01), potentially resulting in loss of unaccounted information, or informative censoring, and affecting survival results interpretation.",
+     "mark": "P < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Overall, censoring favored RC in overall survival (OS), metastasis-free survival, and disease-free survival (Log-rank: all p < 0.01).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The Kaplan-Meier curves showed that abiraterone significantly improved OS and PFS across all subgroups (All p < 0.05).",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "TEER significantly reduced HFH (RR 0.73, 95% CI 0.58-0.92, p < 0.01) and CV mortality (RR 0.79, 95% CI 0.66-0.95, p = 0.01), and improved KCCQ scores (mean Cardiologycardiovascular BACKGROUND: Breast cancer (BC) is the most common cancer in women worldwide.",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Procedural duration was significantly longer in the surgical revascularization cohort (p < 0.01).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, subgroup analysis of studies focusing on the chimney technique showed that surgical revascularization was associated with a significantly lower rate of postoperative endoleak [odds ratio; OR (95% confidence interval; CI) = 0.17 (0.06-0.49), p < 0.01].",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The pooled all-cause mortality of the meta-analysis demonstrated a significant reduction in patients whose MR improved compared to those with persistent MR after aortic valve replacement (AVR) (HR [95% CI] = 0.55 [0.47-0.64], p < .01).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The hazard ratio, derived from Reconstructed time-to-event data, indicated lower allcause mortality in patients with improved MR after AVR relative to the other cohort (HR [95% CI] = 0.50 [0.40-0.62], p < .01 in all patients, 0.48 [0.34-0.68], p < .01 in patients undergoing SAVR, and 0.58 [0.42-0.80], p < .01 in those receiving TAVR).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The hazard ratio, derived from Reconstructed time-to-event data, indicated lower allcause mortality in patients with improved MR after AVR relative to the other cohort (HR [95% CI] = 0.50 [0.40-0.62], p < .01 in all patients, 0.48 [0.34-0.68], p < .01 in patients undergoing SAVR, and 0.58 [0.42-0.80], p < .01 in those receiving TAVR).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The hazard ratio, derived from Reconstructed time-to-event data, indicated lower allcause mortality in patients with improved MR after AVR relative to the other cohort (HR [95% CI] = 0.50 [0.40-0.62], p < .01 in all patients, 0.48 [0.34-0.68], p < .01 in patients undergoing SAVR, and 0.58 [0.42-0.80], p < .01 in those receiving TAVR).",
+     "mark": "p < .01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "In the pooled Kaplan-Meier analysis, PCI showed a significantly higher risk of death in the follow-up compared with CABG (hazard ratio [HR]: 2.12, 95% confidence interval [CI]: 1.88-2.38, p < 0.01).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "During the observation period, PCI was also associated with higher rates of MI (odds ratio [OR]: 2.86, 95% CI: 1.82-4.48, p < 0.01) and more repeat revascularization (OR: 4.88, 95% CI: 1.99-11.91, p = 0.0005).",
+     "mark": "p < 0.01",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Subgroup analysis based on the type of cardiomyopathy revealed that patients with arrhythmogenic right ventricular cardiomyopathy and ischemic cardiomyopathy (ICM) benefited significantly from Endo-epi in reducing the risk of VA recurrence (HR 0.835, 0.55 to 0.87, p <0.021).",
+     "mark": "p <0.021",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "However, there was no significant difference with non-ICM (HR 0.440, 0.55 to 0.87, p <0.33).",
+     "mark": "p <0.33",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Analysis of 6 studies with available RMST data showed a significant inverse association between adjusted RMST differences and cutoff years (slope, -0.028 [95% CI, -0.042 to -0.013] year difference per 1-year longer cutoff; P < .005), suggesting a longer survival benefit in the CABG arm compared with the PCI arm with longer follow-up.",
+     "mark": "P < .005",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Better tumor regression was associated with better survival outcomes (p < 0.005).",
+     "mark": "p < 0.005",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "According to the time-to-event data and the Reconstructed Kaplan-Meier curves, the cumulative overall survival rate was 49.0% and 50.9% in the LH and OH cohorts, respectively, a log-rank test did not demonstrate statistical significance (p > 0.05).",
+     "mark": "p > 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "The difference in disease status was statistically significant by the Log-rank test (p < 0.05).",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]

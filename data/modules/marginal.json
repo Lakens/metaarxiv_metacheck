@@ -89,6 +89,7 @@
   "t3nmr_v1",
   "t8cm5_v1",
   "tj9n5_v1",
+  "u2pb9_v1",
   "uwqxa_v1",
   "vdzwg_v1",
   "vgyed_v2",
@@ -107,5 +108,20 @@
   "zjkd2_v3",
   "zrs84_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "u2pb9_v1",
+   "title": "Reconstruction of individual patient data from Kaplan-Meier curves is widely used in oncology and cardiology: 211 oncology studies and 137 cardiology studies (preprint)",
+   "url": "https://osf.io/preprints/metaarxiv/u2pb9_v1/",
+   "published": "2026-08-31T18:27:34.038803",
+   "report_page": true,
+   "light": "red",
+   "summary": "You described 1 effect with terms related to 'marginally significant'.",
+   "findings": [
+    {
+     "sentence": "Nivolumab+ipilumumab had a better HR compared with pembrolizumab (0.65, 95% confidence interval [CI], 0.43 to 1.002, p=0.051); the difference being close to statistical significance."
+    }
+   ]
+  }
+ ]
 }

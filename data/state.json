@@ -2,16 +2,8 @@
  "newest": "2026-12-10T23:13:39.981078",
  "backfill_day": "2026-08-30",
  "backfill_sent": 93,
- "queue": [
-  {
-   "id": "u2pb9_v1",
-   "published": "2026-08-31T18:27:34.038803",
-   "source": "older"
-  }
- ],
- "tries": {
-  "u2pb9_v1": 1
- },
+ "queue": [],
+ "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
   "4qk3v_v1": "file type .doc",
@@ -29,7 +21,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-11T08:03:48+00:00",
+ "older_sent_at": "2026-12-11T09:22:06+00:00",
  "not_stored": {},
  "restarts": {},
  "source_down": {}

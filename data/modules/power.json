@@ -89,6 +89,7 @@
   "t3nmr_v1",
   "t8cm5_v1",
   "tj9n5_v1",
+  "u2pb9_v1",
   "uwqxa_v1",
   "vdzwg_v1",
   "vgyed_v2",
@@ -254,6 +255,21 @@
    "light": "yellow",
    "summary": "No power analyses were detected. 1 of 2 paragraphs could not be checked by the LLM, so power analyses in it are not counted. Re-run the check, or check it manually.",
    "findings": []
+  },
+  {
+   "id": "u2pb9_v1",
+   "title": "Reconstruction of individual patient data from Kaplan-Meier curves is widely used in oncology and cardiology: 211 oncology studies and 137 cardiology studies (preprint)",
+   "url": "https://osf.io/preprints/metaarxiv/u2pb9_v1/",
+   "published": "2026-08-31T18:27:34.038803",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Neoadjuvant therapy versus upfront surgery for resectable pancreatic cancer: Updated systematic review, individual-patient-data meta-analysis and trial sequential analysis of randomized controlled trials. Tan HL(1), Zhao Y(2), Chua DW(3), Ng KYY(4), Lee SY(4), Lee JJX(4), Tai DW( 4 BACKGROUND: The oncologic benefit of neoadjuvant therapy in resectable pancreatic ductal adenocarcinoma remains uncertain. We conducted an updated systematic review and meta-analysis to evaluate the efficacy of neoadjuvant therapy versus upfront surgery in patients with resectable pancreatic cancer. METHODS: Search…",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    }
+   ]
   }
  ]
 }
