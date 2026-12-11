@@ -3,6 +3,7 @@
  "module": "ethics_check",
  "looked_at": [
   "26zag_v2",
+  "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
   "468vt_v1",
@@ -331,6 +332,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "2wq3b_v1",
+   "title": "Platform Peers: The Little-Known Market for Peer Reviews",
+   "url": "https://osf.io/preprints/metaarxiv/2wq3b_v1/",
+   "published": "2026-09-08T18:59:22.085347",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]
