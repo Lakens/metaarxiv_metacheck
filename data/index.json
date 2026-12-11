@@ -3887,6 +3887,38 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "x7n9h_v1",
+   "base_id": "x7n9h",
+   "version": 1,
+   "title": "How Much Replication Is Enough? Balancing Novelty and Replication in a Truth-Driven Evolutionary Simulation",
+   "authors": [
+    "Kaitlyn Harper",
+    "Felix Schönbrodt"
+   ],
+   "published": "2026-08-28T19:59:08.465170",
+   "url": "https://osf.io/preprints/metaarxiv/x7n9h_v1/",
+   "checked": "2026-12-11T15:34:53+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "codebook_check": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "na",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

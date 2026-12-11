@@ -103,6 +103,7 @@
   "wfbd9_v2",
   "whm6a_v1",
   "x64tn_v2",
+  "x7n9h_v1",
   "xr6ds_v1",
   "xs64q_v1",
   "yqxmf_v1",
@@ -304,6 +305,21 @@
     {
      "sentence": "In exploratory follow-up analyses, we will also run both the proposed frequentist and Bayesian analyses to see if there is any difference between conditions in decision inconsistencies (i.e., the computed p-value and reported p-value fall on different sides of .05). However, we expect the general prevalence of decision inconsistencies to be low (around 1-2% of reported statistics), which will substantially lower our power and limit the validity of the conclusions we can draw (we estimate a power of 11% with 1000 articles; see https://osf.io/qn7e8?view_only=dd4d8db8a1f240a393cf6f15211351ea).",
      "note": "Not found: the alpha level, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "x7n9h_v1",
+   "title": "How Much Replication Is Enough? Balancing Novelty and Replication in a Truth-Driven Evolutionary Simulation",
+   "url": "https://osf.io/preprints/metaarxiv/x7n9h_v1/",
+   "published": "2026-08-28T19:59:08.465170",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "published. Replicators study published effects, prioritising those with the fewest published replications. Sample size per group for original studies is fixed within each simulation and varied across simulations (from 10 to 200 per group). Replication sample sizes are chosen dynamically to provide 80% power to detect the original reported effect when it was significant, or an effect of d = 0.3 when it was non-significant. Study duration increases by 0.1 timesteps for each observation per group, and original studies require one additional timestep for planning. All studies are simulated as ind…",
+     "note": "Not found: the sample size, the alpha level, the software."
     }
    ]
   }

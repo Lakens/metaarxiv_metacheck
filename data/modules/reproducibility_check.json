@@ -103,6 +103,7 @@
   "wfbd9_v2",
   "whm6a_v1",
   "x64tn_v2",
+  "x7n9h_v1",
   "xr6ds_v1",
   "xs64q_v1",
   "yqxmf_v1",
@@ -4311,6 +4312,37 @@
     }
    ],
    "scripts": 52
+  },
+  {
+   "id": "x7n9h_v1",
+   "title": "How Much Replication Is Enough? Balancing Novelty and Replication in a Truth-Driven Evolutionary Simulation",
+   "url": "https://osf.io/preprints/metaarxiv/x7n9h_v1/",
+   "published": "2026-08-28T19:59:08.465170",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Count_agent_studies.R",
+     "outcome": "empty",
+     "reason": "other",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "Generate_studies.R",
+     "outcome": "empty",
+     "reason": "other",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "run_simulation.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(pryr) : there is no package called ‘pryr’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 10
   }
  ]
 }

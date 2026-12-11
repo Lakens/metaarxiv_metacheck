@@ -103,6 +103,7 @@
   "wfbd9_v2",
   "whm6a_v1",
   "x64tn_v2",
+  "x7n9h_v1",
   "xr6ds_v1",
   "xs64q_v1",
   "yqxmf_v1",
@@ -602,6 +603,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 52 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  6 code files (README.Rmd, testthat.R, test-APAfactor.R, test-compute-pvalues.R, testthat.R, test-shinytest2.R) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "x7n9h_v1",
+   "title": "How Much Replication Is Enough? Balancing Novelty and Replication in a Truth-Driven Evolutionary Simulation",
+   "url": "https://osf.io/preprints/metaarxiv/x7n9h_v1/",
+   "published": "2026-08-28T19:59:08.465170",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 10 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

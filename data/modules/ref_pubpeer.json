@@ -103,6 +103,7 @@
   "wfbd9_v2",
   "whm6a_v1",
   "x64tn_v2",
+  "x7n9h_v1",
   "xr6ds_v1",
   "xs64q_v1",
   "yqxmf_v1",
@@ -1518,6 +1519,32 @@
      "reference": "Nuijten, M. B., Hartgerink, C. H. J., van Assen, M. A. L. M., Epskamp, S., & Wicherts, J. M. (2016). The prevalence of statistical reporting errors in psychology (1985-2013). Behavior Research Methods, 48(4), 1205-1226. https://doi.org/10.3758/s13428-015-0664-2",
      "link": "https://pubpeer.com/publications/2B9320F0BCF7929F575AA29450599F",
      "note": "31 comments on PubPeer (by Peer 1, Thomas Schmidt, Michèle B. Nuijten, Chris H. J. Hartgerink, Nicholas J. L. Brown, Unregistered Submission, Peer 7, Peer 8, Peer 9, Peer 10)"
+    }
+   ]
+  },
+  {
+   "id": "x7n9h_v1",
+   "title": "How Much Replication Is Enough? Balancing Novelty and Replication in a Truth-Driven Evolutionary Simulation",
+   "url": "https://osf.io/preprints/metaarxiv/x7n9h_v1/",
+   "published": "2026-08-28T19:59:08.465170",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "De Winter, J., & Happee, R. (2013). Why Selective Publication of Statistically Significant Results Can Be Effective. PLoS ONE, 8(6), e66463. https://doi.org/10.1371/journal.pone.0066463",
+     "link": "https://pubpeer.com/publications/B05DA81125F24D4808F53DB0BA28A5",
+     "note": "1 comment on PubPeer (by Peer 1)"
+    },
+    {
+     "reference": "Ioannidis, J. P. A. (2005). Why Most Published Research Findings Are False. PLoS Medicine, 2(8), e124. https://doi.org/10.1371/journal.pmed.0020124",
+     "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
+     "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
+    },
+    {
+     "reference": "Smaldino, P. E., & McElreath, R. (2016). The natural selection of bad science. Royal Society Open Science, 3(9), 160384. https://doi.org/10.1098/rsos.160384",
+     "link": "https://pubpeer.com/publications/75CF8A1B2CE4E6B4BE2C97436CFD44",
+     "note": "8 comments on PubPeer (by Spilogona novemmaculata, Digitivalva pappella, Anolis jacare, Lydia M. Maniatis, Jose D. Perezgonzalez, Celmisia mackaui, Exobasidium ferrugineae)"
     }
    ]
   }

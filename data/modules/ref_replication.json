@@ -103,6 +103,7 @@
   "wfbd9_v2",
   "whm6a_v1",
   "x64tn_v2",
+  "x7n9h_v1",
   "xr6ds_v1",
   "xs64q_v1",
   "yqxmf_v1",
@@ -265,6 +266,22 @@
      "reference": "Wicherts, J. M., Bakker, M., & Molenaar, D. (2011). Willingness to share research data is related to the strength of the evidence and the quality of reporting of statistical results. PLOS ONE, 6(11), e26828. https://doi.org/10.1371/journal.pone.0026828",
      "link": "https://doi.org/10.1371/journal.pone.0284243",
      "note": "Replication, outcome: failed. Claesen, A., Vanpaemel, W., Maerten, A.-S., Verliefde, T., Tuerlinckx, F., & Heyman, T. (2023). Data sharing upon request and statistical consistency errors in psychology: A replication of Wicherts, Bakker and Molenaar (2011). PLOS ONE, 18(4), e0284243."
+    }
+   ]
+  },
+  {
+   "id": "x7n9h_v1",
+   "title": "How Much Replication Is Enough? Balancing Novelty and Replication in a Truth-Driven Evolutionary Simulation",
+   "url": "https://osf.io/preprints/metaarxiv/x7n9h_v1/",
+   "published": "2026-08-28T19:59:08.465170",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Smaldino, P. E., & McElreath, R. (2016). The natural selection of bad science. Royal Society Open Science, 3(9), 160384. https://doi.org/10.1098/rsos.160384",
+     "link": "https://doi.org/10.1098/rsos.221306",
+     "note": "Replication, outcome: successful. Kohrt, F., Smaldino, P. E., McElreath, R., & Schönbrodt, F. (2023). Replication of the natural selection of bad science. Royal Society Open Science, 10(2)."
     }
    ]
   }
