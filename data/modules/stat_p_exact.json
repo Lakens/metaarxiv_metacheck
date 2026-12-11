@@ -82,6 +82,7 @@
   "pguh7_v1",
   "praxg_v3",
   "ps6vq_v1",
+  "px7sm_v1",
   "q59x4_v1",
   "qf9ze_v1",
   "qg5x6_v5",
@@ -702,6 +703,27 @@
    "findings": [
     {
      "sentence": "With this choice of threshold, positive effects that are statistically significant at the two-sided level of p < .05 have a different probability of selection than effects that are not statistically significant or not in the anticipated direction.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "px7sm_v1",
+   "title": "How has the disciplinary composition and preregistration practice of psychology evolved on the OSF (2020–2025)? A meta-science analysis of the diffusion of preregistration.",
+   "url": "https://osf.io/preprints/metaarxiv/px7sm_v1/",
+   "published": "2026-08-20T21:19:07.212846",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 19 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Of the 16 subdiscipline coefficients, 14 were individually significant at p < .05.",
+     "mark": "p < .05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Dark bars indicate p < .05; error bars are 95% confidence intervals.",
      "mark": "p < .05",
      "note": "imprecise"
     }

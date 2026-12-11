@@ -82,6 +82,7 @@
   "pguh7_v1",
   "praxg_v3",
   "ps6vq_v1",
+  "px7sm_v1",
   "q59x4_v1",
   "qf9ze_v1",
   "qg5x6_v5",
@@ -639,6 +640,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 14 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in 1_estimation.R, estimate_comparison_methods.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "px7sm_v1",
+   "title": "How has the disciplinary composition and preregistration practice of psychology evolved on the OSF (2020–2025)? A meta-science analysis of the diffusion of preregistration.",
+   "url": "https://osf.io/preprints/metaarxiv/px7sm_v1/",
+   "published": "2026-08-20T21:19:07.212846",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 12 R, 12 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/dgjsf (could not be listed: closed registration source).\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in labels.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  A list of Python packages was found (requirements.txt).",
    "findings": []
   }
  ]

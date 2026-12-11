@@ -82,6 +82,7 @@
   "pguh7_v1",
   "praxg_v3",
   "ps6vq_v1",
+  "px7sm_v1",
   "q59x4_v1",
   "qf9ze_v1",
   "qg5x6_v5",
@@ -4530,6 +4531,79 @@
     }
    ],
    "scripts": 14
+  },
+  {
+   "id": "px7sm_v1",
+   "title": "How has the disciplinary composition and preregistration practice of psychology evolved on the OSF (2020–2025)? A meta-science analysis of the diffusion of preregistration.",
+   "url": "https://osf.io/preprints/metaarxiv/px7sm_v1/",
+   "published": "2026-08-20T21:19:07.212846",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "figure1.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "psych_yearly_subdiscipline_counts.csv"
+    },
+    {
+     "file": "figure2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "psych_subdiscipline_trends.csv"
+    },
+    {
+     "file": "table1.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "psych_chisq_year_by_category.csv"
+    },
+    {
+     "file": "table2.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "psych_subdiscipline_trends.csv"
+    },
+    {
+     "file": "table3.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "psych_chisq_category_by_template.csv, psych_chisq_category_by_template_counts.csv"
+    },
+    {
+     "file": "labels.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: 'primary_subject'",
+     "missing_files": null
+    },
+    {
+     "file": "load.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/data/raw/preregistrations-2025.jsonl'",
+     "missing_files": null
+    },
+    {
+     "file": "standardize.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: /sandbox/data/processed/preregistrations.parquet",
+     "missing_files": null
+    },
+    {
+     "file": "rigor_features.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: \"Text column 'registration_responses_text' not found in DataFrame.\"",
+     "missing_files": null
+    }
+   ],
+   "scripts": 24
   }
  ]
 }

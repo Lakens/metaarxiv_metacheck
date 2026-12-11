@@ -82,6 +82,7 @@
   "pguh7_v1",
   "praxg_v3",
   "ps6vq_v1",
+  "px7sm_v1",
   "q59x4_v1",
   "qf9ze_v1",
   "qg5x6_v5",
@@ -589,6 +590,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 33 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 2 files with a naming suggestion.",
+   "findings": []
+  },
+  {
+   "id": "px7sm_v1",
+   "title": "How has the disciplinary composition and preregistration practice of psychology evolved on the OSF (2020–2025)? A meta-science analysis of the diffusion of preregistration.",
+   "url": "https://osf.io/preprints/metaarxiv/px7sm_v1/",
+   "published": "2026-08-20T21:19:07.212846",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: https://osf.io/dgjsf (closed registration source).\n-  We found 29 files in 2 repositories.\n-  We found 1 README file and 0 repositories without READMEs.\n-  We found 1 registration-linked OSF project that is closed with no files reachable anywhere.",
    "findings": []
   }
  ]
