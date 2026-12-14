@@ -7,6 +7,7 @@
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
+  "3zm5r_v2",
   "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
@@ -146,6 +147,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 56 files in 2 repositories.\n-  The paper links to or names a repository registered at re3data.org (brainlife), which we list but cannot read.\n-  We found 3 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.\n-  We left out 15 files that do not belong in a repository: operating system (14), R history (1). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "3zm5r_v2",
+   "title": "Lost in transition. Quantifying the funding metadata gap in Crossref",
+   "url": "https://osf.io/preprints/metaarxiv/3zm5r_v2/",
+   "published": "2026-12-14T20:15:03.035998",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 4 files in 1 repository. The paper cites https://doi.org/10.5281/zenodo.19475976 only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 2 file naming problems to fix.",
    "findings": []
   },
   {

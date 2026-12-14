@@ -107,6 +107,38 @@
    }
   },
   {
+   "id": "3zm5r_v2",
+   "base_id": "3zm5r",
+   "version": 2,
+   "title": "Lost in transition. Quantifying the funding metadata gap in Crossref",
+   "authors": [
+    "Hans de Jonge",
+    "Katharina Rieck"
+   ],
+   "published": "2026-12-14T20:15:03.035998",
+   "url": "https://osf.io/preprints/metaarxiv/3zm5r_v2/",
+   "checked": "2026-12-14T20:32:58+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "red",
+    "codebook_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "4e3ps_v3",
    "base_id": "4e3ps",
    "version": 3,

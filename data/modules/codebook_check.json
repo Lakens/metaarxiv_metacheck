@@ -7,6 +7,7 @@
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
+  "3zm5r_v2",
   "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
@@ -146,6 +147,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 6 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "3zm5r_v2",
+   "title": "Lost in transition. Quantifying the funding metadata gap in Crossref",
+   "url": "https://osf.io/preprints/metaarxiv/3zm5r_v2/",
+   "published": "2026-12-14T20:15:03.035998",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 15 variable definitions from codebook/README files.\n-  15 of 24 data columns (62%) are documented in a codebook; 9 are not.",
    "findings": []
   },
   {

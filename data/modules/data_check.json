@@ -7,6 +7,7 @@
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
+  "3zm5r_v2",
   "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
@@ -225,6 +226,89 @@
      "column": null,
      "label": "Sheet1",
      "detail": "5 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "3zm5r_v2",
+   "title": "Lost in transition. Quantifying the funding metadata gap in Crossref",
+   "url": "https://osf.io/preprints/metaarxiv/3zm5r_v2/",
+   "published": "2026-12-14T20:15:03.035998",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 4 files: 2 data, 1 code, 1 documentation.\n-  We found 2 tabular data files and extracted 24 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 24 columns; 7 columns have at least one potential issue (5 columns with inconsistent category casing; 4 columns whose values look like personal information; 2 columns of free text that may contain personal detail; 1 column with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "Lost in transition data to share - NWO.csv",
+     "column": "CF_Pub_year",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"N/A\""
+    },
+    {
+     "file": "Lost in transition data to share - NWO.csv",
+     "column": "Funding_text_scraper",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (2 values, 0%); ip_address (6 values, 0%); ssn (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Lost in transition data to share - NWO.csv",
+     "column": "Funding_text_scraper",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 604 characters, 99% distinct, 52% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Lost in transition data to share - NWO.csv",
+     "column": "Has funder_name_NWO",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Dutch Research Council/Dutch research council; Nederlandse Organisatie voor Wetenschappelijk Onderzoek/nederlandse organisatie voor wetenschappelijk onderzoek/Nederlandse organisatie voor wetenschappelijk onderzoek/Nederlandse Organisatie voor Wetenschappelijk ond…"
+    },
+    {
+     "file": "Lost in transition data to share - NWO.csv",
+     "column": "Has_NWO_award",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: VI.VENI.212.215/VI.Veni.212.215; Vi.Vidi.203.093/VI.Vidi.203.093; Vidi.195.099/VIDI.195.099; VI.VENI.211F.078/VI.Veni.211F.078; VIDI/Vidi"
+    },
+    {
+     "file": "Lost in transition data to share - NWO.csv",
+     "column": "Has_NWO_award",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "Lost in transition data to share - FWF.csv",
+     "column": "Funding_text_scraper",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Funding Open access funding provided by University of Vienna. Open access funding provided by University of Vienna./Funding Open Access funding provided by University of Vienna. Open Access funding provided by University of Vienna.; This work was supported by the …"
+    },
+    {
+     "file": "Lost in transition data to share - FWF.csv",
+     "column": "Funding_text_scraper",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (4 values, 0%); ssn (2 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Lost in transition data to share - FWF.csv",
+     "column": "Funding_text_scraper",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 549 characters, 96% distinct, 61% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Lost in transition data to share - FWF.csv",
+     "column": "CF_has_FWF_name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: AUSTRIAN SCIENCE FUND (FWF)/Austrian Science Fund (FWF)/Austrian science fund (FWF); Austrian Science Fund/austrian science fund/Austrian science fund/Austrian Science fund; FWF Austrian Science Fund/fwf austrian science fund; FWF/fwf; Austrian Science foundation …"
+    },
+    {
+     "file": "Lost in transition data to share - FWF.csv",
+     "column": "Has_FWF_award",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Start Prize Y847-N20/START Prize Y847-N20/START prize Y847-N20; P-31990-BIO/P-31990-Bio"
+    },
+    {
+     "file": "Lost in transition data to share - FWF.csv",
+     "column": "Has_FWF_award",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ssn (1 value, 0%). Review before sharing."
     }
    ]
   },
