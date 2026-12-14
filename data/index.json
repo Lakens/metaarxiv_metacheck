@@ -1,6 +1,39 @@
 {
  "papers": [
   {
+   "id": "43r8z_v1",
+   "base_id": "43r8z",
+   "version": 1,
+   "title": "Who Can Afford Not to Charge for Open Access?  Funding, Staffing, and Sustainability Among Journals Using Open Journal Systems",
+   "authors": [
+    "Juan Pablo Alperin",
+    "Müge Bakioglu",
+    "Natascha Chtena"
+   ],
+   "published": "2026-12-14T20:23:21.017033",
+   "url": "https://osf.io/preprints/metaarxiv/43r8z_v1/",
+   "checked": "2026-12-14T20:29:05+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "na",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "wvx48_v3",
    "base_id": "wvx48",
    "version": 3,

@@ -7,6 +7,7 @@
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
+  "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
   "4qmua_v4",
@@ -126,6 +127,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "43r8z_v1",
+   "title": "Who Can Afford Not to Charge for Open Access?  Funding, Staffing, and Sustainability Among Journals Using Open Journal Systems",
+   "url": "https://osf.io/preprints/metaarxiv/43r8z_v1/",
+   "published": "2026-12-14T20:23:21.017033",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
   {
    "id": "b78x2_v1",
    "title": "AI-Accelerated Meta-Analysis for Nutrition Research: A Cochrane-Aligned Open-Source R and Multi-Model (\"2 + 1\") Workflow with Explicit Human Gates",

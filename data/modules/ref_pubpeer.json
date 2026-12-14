@@ -7,6 +7,7 @@
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
+  "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
   "4qmua_v4",
@@ -126,6 +127,27 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "43r8z_v1",
+   "title": "Who Can Afford Not to Charge for Open Access?  Funding, Staffing, and Sustainability Among Journals Using Open Journal Systems",
+   "url": "https://osf.io/preprints/metaarxiv/43r8z_v1/",
+   "published": "2026-12-14T20:23:21.017033",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Khanna S, Ball J, Alperin JP, Willinsky J. Recalibrating the scope of scholarly publishing: A modest step in a vast decolonization process. Quantitative Science Studies. 2022;3: 912-930. doi:10.1162/qss_a_00228",
+     "link": "https://pubpeer.com/publications/3F6D90BE9A678C01FB700E084E8B7F",
+     "note": "2 comments on PubPeer (by Corylopsis omeiensis, John Willinsky)"
+    },
+    {
+     "reference": "Matthias L, Alperin JP, Laakso M. Diamond fractures: tracing journal transitions away from diamond open access. arXiv; 2026. doi:10.48550/arXiv.2606.31302",
+     "link": "https://pubpeer.com/publications/6D6E33B21D630449B5118AEA298766",
+     "note": "1 comment on PubPeer (by Lukas Röseler)"
+    }
+   ]
+  },
   {
    "id": "7rgsw_v2",
    "title": "Whose responsibility is research culture change? Insights from research communities in UK universities",

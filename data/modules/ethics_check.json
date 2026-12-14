@@ -7,6 +7,7 @@
   "2wq3b_v1",
   "3gd2x_v1",
   "3x2zw_v1",
+  "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
   "4qmua_v4",
@@ -126,6 +127,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "43r8z_v1",
+   "title": "Who Can Afford Not to Charge for Open Access?  Funding, Staffing, and Sustainability Among Journals Using Open Journal Systems",
+   "url": "https://osf.io/preprints/metaarxiv/43r8z_v1/",
+   "published": "2026-12-14T20:23:21.017033",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
   {
    "id": "ctbzg_v2",
    "title": "Improving causal inference in neighbourhood-health research by applying target trial emulation to relocation data",
