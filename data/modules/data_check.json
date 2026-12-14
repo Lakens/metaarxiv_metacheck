@@ -90,6 +90,7 @@
   "q59x4_v1",
   "qf9ze_v1",
   "qg5x6_v5",
+  "qhy74_v2",
   "re49n_v1",
   "rk2up_v1",
   "ruw7p_v4",
@@ -309,6 +310,1007 @@
      "column": "Has_FWF_award",
      "label": "Personal info (values)",
      "detail": "Values look like personal information: ssn (1 value, 0%). Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "qhy74_v2",
+   "title": "Validating Large Language Model Assistance With a Deliberately Hard Gold Standard: Preregistered Reliability Evidence From Screening to Measurement-Quality Coding",
+   "url": "https://osf.io/preprints/metaarxiv/qhy74_v2/",
+   "published": "2026-12-14T20:14:00.572538",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 266 files: 131 data, 43 code, 75 documentation, 17 unknown.\n-  We found 91 tabular data files and extracted 791 columns from 90 of them.\n-  We grouped the files into 1 study group (pilot1), plus 14 collection-level files (README/ro-crate metadata).\n-  1 file read as a table but is not a usable rectangular dataset (evidence_map_schema.csv: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: evidence_map_schema.csv. We ran automated data-quality checks on 791 columns; 120 columns have at least one potential issue (47 columns with inconsistent category casing; 35 columns with no observed values (entirely empty); 32 columns of free text that may contain personal detail; 15 columns whose values look like personal information; 10 columns with leading/trailing whitespace; 6 columns whose name contains file-illegal characters or is excessively long; 1 column with numeric values stored as text). 12 of 16 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_human2.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "human1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "human2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "reconciled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_to_code.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_human1_RECODE.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1424 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_human1_RECODE.csv",
+     "column": "human1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 111 values are missing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_human1.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_human1.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ____LLM-as-a-judge____/____LLM-as-a-Judge____; __LLM-as-a-judge_____/__LLM-as-a-Judge_____; __LLM-as-a-Judge___/__LLM-as-a-judge___; LLM-as-a-judge_____/LLM-as-a-Judge_____; LLM-as-a-Judge___/LLM-as-a-judge___"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_human1_RECODE2.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1421 characters, 100% distinct, 78% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/gold_set_human1_RECODE2.csv",
+     "column": "human1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 99 values are missing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Uses General Attitudes toward AI Scale, a psychometric instrument measuring an AI-related construct./Uses General Attitudes toward AI scale, a psychometric instrument measuring an AI-related construct."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/rescue_decisions.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: LLM-as-a-Judge evaluating RAG system output quality, not human assessment or psychometric measurement of LLM ability./LLM-as-a-judge evaluating RAG system output quality, not human assessment or psychometric measurement of LLM ability.; LLM-as-judge evaluating RAG…"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/rescue_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: we propose the Context-Value-Action (CVA) architecture, grounded in the Stimulus-Organism-Response (S-O-R) model/We propose the Context-Value-Action (CVA) architecture, grounded in the Stimulus-Organism-Response (S-O-R) model; We introduce the peer prediction meth…"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/rescue_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 103 characters, 88% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions_final.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions_final.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions_final.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Uses General Attitudes toward AI Scale, a psychometric instrument measuring an AI-related construct./Uses General Attitudes toward AI scale, a psychometric instrument measuring an AI-related construct."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Uses General Attitudes toward AI Scale, a psychometric instrument measuring an AI-related construct./Uses General Attitudes toward AI scale, a psychometric instrument measuring an AI-related construct."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Automated Essay Scoring with Large Language Models/automated essay scoring with large language models; using an LLM-as-a-Judge to Create the First Chinese Counterspeech Dataset/Using an LLM-as-a-Judge to Create the First Chinese Counterspeech Dataset; We compare t…"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/screen/screen_2026-07-07/gold_pilot_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/gate2/gate2_adjudication_FINAL60.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \""
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/gate2/gate2_sample.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Modeling Memories, Predicting Prospections: Automated Scoring of Autobiographical Detail Narration using Large Language Models/Modeling memories, predicting prospections: Automated scoring of autobiographical detail narration using large language models"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/gate2/gate2_adjudication_coded_1.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \""
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/gate2/gate2_precode.csv",
+     "column": "population",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 176 characters, 100% distinct, 18% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/gate2/gate2_adjudication.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \""
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Han Zhang; Jiamin Su; Li liu/Han Zhang; Jiamin Su; Li Liu; Hebin Hu; Renke Dai; Ah-Hwee Tan et al./Hebin HU; Renke DAI; Ah-hwee TAN et al.; Yang ZHANG; Xiao Fei; Amr Mohamed et al./Yang Zhang; Xiao Fei; Amr Mohamed et al.; PANKAJ MISHRA/Pankaj Mishra; Sevgi Pakiş …"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "abstract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: In this work, we develop a pipeline for historical-psychological text analysis in classical Chinese. Humans have produced texts in various languages for thousands of years; however, most of the computational literature is focused on contemporary languages and corp…"
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (14 values, 0%); ip_address (4 values, 0%). Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1525 characters, 83% distinct, 61% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "screen_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8824 values are missing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "screen_reason",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8824 values are missing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_human2.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "human1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "human2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "reconciled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_to_code.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_human1_RECODE.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1424 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_human1_RECODE.csv",
+     "column": "human1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 111 values are missing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_human1.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_human1.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ____LLM-as-a-judge____/____LLM-as-a-Judge____; __LLM-as-a-judge_____/__LLM-as-a-Judge_____; __LLM-as-a-Judge___/__LLM-as-a-judge___; LLM-as-a-judge_____/LLM-as-a-Judge_____; LLM-as-a-Judge___/LLM-as-a-judge___"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_human1_RECODE2.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1421 characters, 100% distinct, 78% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/gold_set_human1_RECODE2.csv",
+     "column": "human1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 99 values are missing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Uses General Attitudes toward AI Scale, a psychometric instrument measuring an AI-related construct./Uses General Attitudes toward AI scale, a psychometric instrument measuring an AI-related construct."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/rescue_decisions.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: LLM-as-a-Judge evaluating RAG system output quality, not human assessment or psychometric measurement of LLM ability./LLM-as-a-judge evaluating RAG system output quality, not human assessment or psychometric measurement of LLM ability.; LLM-as-judge evaluating RAG…"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/rescue_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: we propose the Context-Value-Action (CVA) architecture, grounded in the Stimulus-Organism-Response (S-O-R) model/We propose the Context-Value-Action (CVA) architecture, grounded in the Stimulus-Organism-Response (S-O-R) model; We introduce the peer prediction meth…"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/rescue_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 103 characters, 88% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions_final.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions_final.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions_final.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Uses General Attitudes toward AI Scale, a psychometric instrument measuring an AI-related construct./Uses General Attitudes toward AI scale, a psychometric instrument measuring an AI-related construct."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Uses General Attitudes toward AI Scale, a psychometric instrument measuring an AI-related construct./Uses General Attitudes toward AI scale, a psychometric instrument measuring an AI-related construct."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Automated Essay Scoring with Large Language Models/automated essay scoring with large language models; using an LLM-as-a-Judge to Create the First Chinese Counterspeech Dataset/Using an LLM-as-a-Judge to Create the First Chinese Counterspeech Dataset; We compare t…"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/screen/screen_2026-07-07/gold_pilot_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "reconciliation_blind_subsample_YC.xlsx",
+     "column": "map_quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 107 characters, 99% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "reconciliation_blind_subsample_YC.xlsx",
+     "column": "resolution(oversight_YC/oversight_map/codebook_ambiguity/judgment)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "yihong_blind_subsample.xlsx",
+     "column": "your_code",
+     "label": "Empty column",
+     "detail": "Column is empty: all 216 values are missing."
+    },
+    {
+     "file": "yihong_blind_subsample.xlsx",
+     "column": "evidence_quote_or_ABSENT",
+     "label": "Empty column",
+     "detail": "Column is empty: all 216 values are missing."
+    },
+    {
+     "file": "reconciliation_countersign_DX.xlsx",
+     "column": "dx_sign(agree/override)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 51 values are missing."
+    },
+    {
+     "file": "reconciliation_countersign_DX.xlsx",
+     "column": "dx_sign(agree/override)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "reconciliation_countersign_DX.xlsx",
+     "column": "dx_final_code",
+     "label": "Empty column",
+     "detail": "Column is empty: all 51 values are missing."
+    },
+    {
+     "file": "reconciliation_countersign_DX.xlsx",
+     "column": "dx_note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 51 values are missing."
+    },
+    {
+     "file": "gate2_adjudication_260712_2.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Modeling Memories, Predicting Prospections: Automated Scoring of Autobiographica/Modeling memories, predicting prospections: Automated scoring of autobiographica"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/gate2/gate2_adjudication_FINAL60.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \""
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/gate2/gate2_sample.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Modeling Memories, Predicting Prospections: Automated Scoring of Autobiographical Detail Narration using Large Language Models/Modeling memories, predicting prospections: Automated scoring of autobiographical detail narration using large language models"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/gate2/gate2_adjudication_coded_1.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \""
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/gate2/gate2_precode.csv",
+     "column": "year",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"unknown\""
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/gate2/gate2_precode.csv",
+     "column": "population",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 170 characters, 100% distinct, 16% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "reconciliation_blind_subsample.xlsx",
+     "column": "map_quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 107 characters, 99% distinct, 14% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "reconciliation_blind_subsample.xlsx",
+     "column": "resolution(oversight_YC/oversight_map/codebook_ambiguity/judgment)",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "reconciliation_blind_subsample.xlsx",
+     "column": "resolution(oversight_YC/oversight_map/codebook_ambiguity/judgment)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "reconciliation_blind_subsample.xlsx",
+     "column": "final_code",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "reconciliation_blind_subsample.xlsx",
+     "column": "note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 79 values are missing."
+    },
+    {
+     "file": "gate2_recheck_8papers.xlsx [recheck_8_papers]",
+     "column": "expert_code",
+     "label": "Empty column",
+     "detail": "Column is empty: all 96 values are missing."
+    },
+    {
+     "file": "gate2_recheck_8papers.xlsx [recheck_8_papers]",
+     "column": "reason",
+     "label": "Empty column",
+     "detail": "Column is empty: all 96 values are missing."
+    },
+    {
+     "file": "gate2_adjudication_FINAL150.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Modeling Memories, Predicting Prospections: Automated Scoring of Autobiographica/Modeling memories, predicting prospections: Automated scoring of autobiographica"
+    },
+    {
+     "file": "gate2_adjudication_FINAL150.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \", \"Digital shadows in mental health map how LLMs simulate depression, anxiety, and \", \"Doorway Diagnostics, Not Glory Badges: Why IQ Scores for AI Misuse a Human Tool \""
+    },
+    {
+     "file": "consequences_sensitivity_flagged.csv",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 107 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "consequences_sensitivity_flagged.csv",
+     "column": "dx_confirm(yes/no)",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Yes/yes"
+    },
+    {
+     "file": "consequences_sensitivity_flagged.csv",
+     "column": "dx_confirm(yes/no)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/gate2/gate2_adjudication.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Modeling Memories, Predicting Prospections: Automated Scoring of Autobiographica/Modeling memories, predicting prospections: Automated scoring of autobiographica"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/gate2/gate2_adjudication.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \", \"Digital shadows in mental health map how LLMs simulate depression, anxiety, and \", \"Doorway Diagnostics, Not Glory Badges: Why IQ Scores for AI Misuse a Human Tool \""
+    },
+    {
+     "file": "consequences_flag_confirm.xlsx",
+     "column": "quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 107 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "consequences_flag_confirm.xlsx",
+     "column": "context",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1107 characters, 100% distinct, 90% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "consequences_flag_confirm.xlsx",
+     "column": "dx_confirm(yes/no)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "consequences_flag_confirm.xlsx",
+     "column": "note",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Han Zhang; Jiamin Su; Li liu/Han Zhang; Jiamin Su; Li Liu; Hebin Hu; Renke Dai; Ah-Hwee Tan et al./Hebin HU; Renke DAI; Ah-hwee TAN et al.; Yang ZHANG; Xiao Fei; Amr Mohamed et al./Yang Zhang; Xiao Fei; Amr Mohamed et al.; PANKAJ MISHRA/Pankaj Mishra; Sevgi Pakiş …"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "abstract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: In this work, we develop a pipeline for historical-psychological text analysis in classical Chinese. Humans have produced texts in various languages for thousands of years; however, most of the computational literature is focused on contemporary languages and corp…"
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (14 values, 0%); ip_address (4 values, 0%). Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1525 characters, 83% distinct, 61% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "screen_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8824 values are missing."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "screen_reason",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8824 values are missing."
+    },
+    {
+     "file": "setting_adjudication_YC_reviewed.xlsx",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Modeling Memories, Predicting Prospections: Automated Scoring of Autobiographica/Modeling memories, predicting prospections: Automated scoring of autobiographica"
+    },
+    {
+     "file": "setting_adjudication_YC_reviewed.xlsx",
+     "column": "formal ed?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "authors",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Han Zhang; Jiamin Su; Li liu/Han Zhang; Jiamin Su; Li Liu; Hebin Hu; Renke Dai; Ah-Hwee Tan et al./Hebin HU; Renke DAI; Ah-hwee TAN et al.; Yang ZHANG; Xiao Fei; Amr Mohamed et al./Yang Zhang; Xiao Fei; Amr Mohamed et al.; PANKAJ MISHRA/Pankaj Mishra; Sevgi Pakiş …"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "abstract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: In this work, we develop a pipeline for historical-psychological text analysis in classical Chinese. Humans have produced texts in various languages for thousands of years; however, most of the computational literature is focused on contemporary languages and corp…"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "abstract",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (14 values, 0%); ip_address (4 values, 0%). Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1525 characters, 83% distinct, 61% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "screen_decision",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8824 values are missing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/sweep_2026-07-07/screening_sheet.csv",
+     "column": "screen_reason",
+     "label": "Empty column",
+     "detail": "Column is empty: all 8824 values are missing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/gate2/gate2_adjudication_FINAL60.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \""
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/gate2/gate2_sample.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Modeling Memories, Predicting Prospections: Automated Scoring of Autobiographical Detail Narration using Large Language Models/Modeling memories, predicting prospections: Automated scoring of autobiographical detail narration using large language models"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/gate2/gate2_adjudication_coded_1.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \""
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/gate2/gate2_precode.csv",
+     "column": "population",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 176 characters, 100% distinct, 18% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/gate2/gate2_adjudication.csv",
+     "column": "title",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Transforming Psychometrics: Integrating Technology, and Application in the 21st \""
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_human2.xlsx",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "human1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "human2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_to_code.backup_premerge.csv",
+     "column": "reconciled",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Uses General Attitudes toward AI Scale, a psychometric instrument measuring an AI-related construct./Uses General Attitudes toward AI scale, a psychometric instrument measuring an AI-related construct."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/rescue_decisions.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: LLM-as-a-Judge evaluating RAG system output quality, not human assessment or psychometric measurement of LLM ability./LLM-as-a-judge evaluating RAG system output quality, not human assessment or psychometric measurement of LLM ability.; LLM-as-judge evaluating RAG…"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/rescue_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: we propose the Context-Value-Action (CVA) architecture, grounded in the Stimulus-Organism-Response (S-O-R) model/We propose the Context-Value-Action (CVA) architecture, grounded in the Stimulus-Organism-Response (S-O-R) model; We introduce the peer prediction meth…"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/rescue_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 103 characters, 88% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions_final.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions_final.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions_final.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Uses General Attitudes toward AI Scale, a psychometric instrument measuring an AI-related construct./Uses General Attitudes toward AI scale, a psychometric instrument measuring an AI-related construct."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: A survey on LLM-as-a-judge/A Survey on LLM-as-a-Judge; Exploring the potential of using an AI language model for automated essay scoring/Exploring the Potential of Using an Ai Language Model for Automated Essay Scoring/Exploring the Potential of Using an AI Langua…"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "title",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Uses General Attitudes toward AI Scale, a psychometric instrument measuring an AI-related construct./Uses General Attitudes toward AI scale, a psychometric instrument measuring an AI-related construct."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/screening_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Automated Essay Scoring with Large Language Models/automated essay scoring with large language models; using an LLM-as-a-Judge to Create the First Chinese Counterspeech Dataset/Using an LLM-as-a-Judge to Create the First Chinese Counterspeech Dataset; We compare t…"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/screen_2026-07-07/gold_pilot_decisions.csv",
+     "column": "evidence_quote",
+     "label": "Empty column",
+     "detail": "Column is empty: all 250 values are missing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_to_code.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_human1_RECODE.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1424 characters, 100% distinct, 79% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_human1_RECODE.csv",
+     "column": "human1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 111 values are missing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_human1.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1493 characters, 100% distinct, 63% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_human1.csv",
+     "column": "reason",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ____LLM-as-a-judge____/____LLM-as-a-Judge____; __LLM-as-a-judge_____/__LLM-as-a-Judge_____; __LLM-as-a-Judge___/__LLM-as-a-judge___; LLM-as-a-judge_____/LLM-as-a-Judge_____; LLM-as-a-Judge___/LLM-as-a-judge___"
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_human1_RECODE2.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1421 characters, 100% distinct, 78% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/screen/gold_set_human1_RECODE2.csv",
+     "column": "human1",
+     "label": "Empty column",
+     "detail": "Column is empty: all 99 values are missing."
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1.zip/gate2/pdf_fetch_list_supplement_A.xlsx",
+     "column": null,
+     "label": "pdf_fetch_list_supplement_A",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "gate2_recheck_8papers_1.xlsx",
+     "column": null,
+     "label": "recheck_8_papers",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "yihong_blind_subsample_CODED.xlsx",
+     "column": null,
+     "label": "blind_coding",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "reconciliation_blind_subsample_YC.xlsx",
+     "column": null,
+     "label": "reconciliation",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "yihong_blind_subsample.xlsx",
+     "column": null,
+     "label": "blind_coding",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "yihong_blind_subsample.xlsx",
+     "column": null,
+     "label": "blind_coding",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "reconciliation_countersign_DX.xlsx",
+     "column": null,
+     "label": "countersign",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "reconciliation_countersign_DX.xlsx",
+     "column": null,
+     "label": "countersign",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "reconciliation_countersign_DX.xlsx",
+     "column": null,
+     "label": "READ ME FIRST",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "evidence_map_artifacts_v3.zip/gate2/pdf_fetch_list_supplement_A.xlsx",
+     "column": null,
+     "label": "pdf_fetch_list_supplement_A",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "reconciliation_blind_subsample.xlsx",
+     "column": null,
+     "label": "reconciliation",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "reconciliation_blind_subsample.xlsx",
+     "column": null,
+     "label": "reconciliation",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "gate2_recheck_8papers.xlsx",
+     "column": null,
+     "label": "recheck_8_papers",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "gate2_recheck_8papers.xlsx",
+     "column": null,
+     "label": "recheck_8_papers",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "consequences_flag_confirm.xlsx",
+     "column": null,
+     "label": "flag_confirm",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "consequences_flag_confirm.xlsx",
+     "column": null,
+     "label": "flag_confirm",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "setting_adjudication_YC_reviewed.xlsx",
+     "column": null,
+     "label": "setting",
+     "detail": "266 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "setting_adjudication_YC_reviewed.xlsx",
+     "column": null,
+     "label": "codes",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1.zip/gate2/pdf_fetch_list_supplement_A.xlsx",
+     "column": null,
+     "label": "pdf_fetch_list_supplement_A",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
     }
    ]
   },

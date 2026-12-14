@@ -90,6 +90,7 @@
   "q59x4_v1",
   "qf9ze_v1",
   "qg5x6_v5",
+  "qhy74_v2",
   "re49n_v1",
   "rk2up_v1",
   "ruw7p_v4",
@@ -157,6 +158,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 15 variable definitions from codebook/README files.\n-  15 of 24 data columns (62%) are documented in a codebook; 9 are not.",
+   "findings": []
+  },
+  {
+   "id": "qhy74_v2",
+   "title": "Validating Large Language Model Assistance With a Deliberately Hard Gold Standard: Preregistered Reliability Evidence From Screening to Measurement-Quality Coding",
+   "url": "https://osf.io/preprints/metaarxiv/qhy74_v2/",
+   "published": "2026-12-14T20:14:00.572538",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 791 extracted data columns.",
    "findings": []
   },
   {

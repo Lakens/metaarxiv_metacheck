@@ -90,6 +90,7 @@
   "q59x4_v1",
   "qf9ze_v1",
   "qg5x6_v5",
+  "qhy74_v2",
   "re49n_v1",
   "rk2up_v1",
   "ruw7p_v4",
@@ -313,6 +314,65 @@
     }
    ],
    "scripts": 25
+  },
+  {
+   "id": "qhy74_v2",
+   "title": "Validating Large Language Model Assistance With a Deliberately Hard Gold Standard: Preregistered Reliability Evidence From Screening to Measurement-Quality Coding",
+   "url": "https://osf.io/preprints/metaarxiv/qhy74_v2/",
+   "published": "2026-12-14T20:14:00.572538",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "paper_aie.qmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '../screen/screen_2026-07-07/screening_decisions_FINAL_v2.csv' does not exist in current working directory: '/sandbox/evidence_map_artifacts_v4/paper_a'.",
+     "missing_files": null
+    },
+    {
+     "file": "rescue_screen.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "rescue_screen.py: error: one of the arguments --submit --poll is required",
+     "missing_files": null
+    },
+    {
+     "file": "llm_screen.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "llm_screen.py: error: one of the arguments --submit --poll --dry-run is required",
+     "missing_files": null
+    },
+    {
+     "file": "confirmatory_sweep.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "RuntimeError: Gave up after 6 retries: https://api.openalex.org/works?filter=title_and_abstract.search%3A%28%22automated+scoring%22+OR+%22automated+essay+scoring%22+OR+%22automatic+scoring%22+OR+%22LLM-as-a-judge%22+OR+%22AI+scoring%22+OR+%22machine+scoring%22%29+AND+%28%22large+language+model%22+O…",
+     "missing_files": null
+    },
+    {
+     "file": "pilot_openalex_queries.py",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "urllib.error.URLError: <urlopen error [Errno -3] Temporary failure in name resolution>",
+     "missing_files": null
+    },
+    {
+     "file": "rsm_paper_b_artifacts_v1/paper_b/fix_docx_header.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'anchor_dif.docx'",
+     "missing_files": null
+    },
+    {
+     "file": "campbell_paper_b_artifacts_v2.1/paper_b/fix_docx_header.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'paper_b.docx'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 20
   },
   {
    "id": "4e3ps_v3",

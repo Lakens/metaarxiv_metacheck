@@ -90,6 +90,7 @@
   "q59x4_v1",
   "qf9ze_v1",
   "qg5x6_v5",
+  "qhy74_v2",
   "re49n_v1",
   "rk2up_v1",
   "ruw7p_v4",
@@ -137,6 +138,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 25 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 13 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in H2a_pval_analysis_BIC.R, H3a_pval_analysis_BIC.R, Agreement_level_all_H.R, Distribution_BarPlot_analysis_all_H.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "qhy74_v2",
+   "title": "Validating Large Language Model Assistance With a Deliberately Hard Gold Standard: Preregistered Reliability Evidence From Screening to Measurement-Quality Coding",
+   "url": "https://osf.io/preprints/metaarxiv/qhy74_v2/",
+   "published": "2026-12-14T20:14:00.572538",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 8 R, 35 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in rescue_screen.py, gold_sample.py, llm_screen.py, gate2_sample.py, gate2_precode.py, rescue_screen.py, gold_sample.py, llm_screen.py, consequences_sensitivity.py, gate2_sample.py, gate2_precode.py, setting_precode.py, gate2_sample.py, gate2_precode.py, rescue_screen.py, gold_sample.py, llm_screen.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {

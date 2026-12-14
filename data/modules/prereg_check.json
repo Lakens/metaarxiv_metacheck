@@ -90,6 +90,7 @@
   "q59x4_v1",
   "qf9ze_v1",
   "qg5x6_v5",
+  "qhy74_v2",
   "re49n_v1",
   "rk2up_v1",
   "ruw7p_v4",
@@ -129,6 +130,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "qhy74_v2",
+   "title": "Validating Large Language Model Assistance With a Deliberately Hard Gold Standard: Preregistered Reliability Evidence From Screening to Measurement-Quality Coding",
+   "url": "https://osf.io/preprints/metaarxiv/qhy74_v2/",
+   "published": "2026-12-14T20:14:00.572538",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 preregistration.",
+   "findings": []
+  },
   {
    "id": "rk2up_v1",
    "title": "Large language models as primary screeners in a live systematic review: what pre-registered safeguards caught, and where the human work went",
