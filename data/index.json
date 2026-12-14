@@ -1,6 +1,47 @@
 {
  "papers": [
   {
+   "id": "wvx48_v3",
+   "base_id": "wvx48",
+   "version": 3,
+   "title": "Many Pipelines, One Dataset: Analytic Flexibility and Its Impact in EEG Research",
+   "authors": [
+    "Elena Cesnaite",
+    "Johannes Algermissen",
+    "Mikkel C. Vinding",
+    "andrea vitale",
+    "Annalisa Pascarella",
+    "Nastassja L. Fischer",
+    "Yu-Fang Yang",
+    "Darinka Trübutschek",
+    "Claudia Gianelli",
+    "Gustav Nilsonne",
+    "Niko Busch"
+   ],
+   "published": "2026-12-14T20:22:04.310329",
+   "url": "https://osf.io/preprints/metaarxiv/wvx48_v3/",
+   "checked": "2026-12-14T20:26:20+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "red",
+    "code_check": "yellow",
+    "data_check": "red",
+    "codebook_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "4e3ps_v3",
    "base_id": "4e3ps",
    "version": 3,

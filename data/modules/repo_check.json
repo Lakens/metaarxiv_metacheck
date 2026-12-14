@@ -111,6 +111,7 @@
   "vqh39_v3",
   "wfbd9_v2",
   "whm6a_v1",
+  "wvx48_v3",
   "x64tn_v2",
   "x7n9h_v1",
   "xr6ds_v1",
@@ -125,6 +126,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "wvx48_v3",
+   "title": "Many Pipelines, One Dataset: Analytic Flexibility and Its Impact in EEG Research",
+   "url": "https://osf.io/preprints/metaarxiv/wvx48_v3/",
+   "published": "2026-12-14T20:22:04.310329",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 56 files in 2 repositories.\n-  The paper links to or names a repository registered at re3data.org (brainlife), which we list but cannot read.\n-  We found 3 README files and 1 repository without READMEs.\n-  We found 1 file naming problem to fix.\n-  We left out 15 files that do not belong in a repository: operating system (14), R history (1). Remove them from the repository.",
+   "findings": []
+  },
   {
    "id": "4e3ps_v3",
    "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",

@@ -111,6 +111,7 @@
   "vqh39_v3",
   "wfbd9_v2",
   "whm6a_v1",
+  "wvx48_v3",
   "x64tn_v2",
   "x7n9h_v1",
   "xr6ds_v1",
@@ -125,6 +126,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "wvx48_v3",
+   "title": "Many Pipelines, One Dataset: Analytic Flexibility and Its Impact in EEG Research",
+   "url": "https://osf.io/preprints/metaarxiv/wvx48_v3/",
+   "published": "2026-12-14T20:22:04.310329",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 25 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 13 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  Libraries/imports were loaded in multiple places in H2a_pval_analysis_BIC.R, H3a_pval_analysis_BIC.R, Agreement_level_all_H.R, Distribution_BarPlot_analysis_all_H.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
   {
    "id": "4e3ps_v3",
    "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",

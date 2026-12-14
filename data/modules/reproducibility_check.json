@@ -111,6 +111,7 @@
   "vqh39_v3",
   "wfbd9_v2",
   "whm6a_v1",
+  "wvx48_v3",
   "x64tn_v2",
   "x7n9h_v1",
   "xr6ds_v1",
@@ -125,6 +126,191 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "wvx48_v3",
+   "title": "Many Pipelines, One Dataset: Analytic Flexibility and Its Impact in EEG Research",
+   "url": "https://osf.io/preprints/metaarxiv/wvx48_v3/",
+   "published": "2026-12-14T20:22:04.310329",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "Plot_mean_diff_waves_ref_plugin_hf.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h1_corrected.csv, ids_linear_models.csv"
+    },
+    {
+     "file": "H1_analysis_BIC_final_time_series.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h1_corrected.csv, h1_difference_wave_cpz_n100.csv, ids_linear_models.csv"
+    },
+    {
+     "file": "H2a_analysis_BIC_time_series.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h2a_corrected.csv, h2a_difference_wave_front_tw_v2_081026.csv"
+    },
+    {
+     "file": "H3a_analysis_BIC_time_series.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h3a_corrected.csv, h3a_difference_wave_lpc_reversed_2.csv"
+    },
+    {
+     "file": "H1_effect_sizes_as_DV_BIC.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h1_with_cohens_d_new.csv"
+    },
+    {
+     "file": "H2_effect_sizes_as_DV_BIC.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h2a_with_cohens_d.csv"
+    },
+    {
+     "file": "H3_effect_sizes_as_DV_BIC.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h3a_with_cohens_d.csv"
+    },
+    {
+     "file": "H1_analysis_BIC_pval.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h1_corrected.csv"
+    },
+    {
+     "file": "H2a_pval_analysis_BIC.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h2a_corrected.csv"
+    },
+    {
+     "file": "H3a_pval_analysis_BIC.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h3a_corrected.csv"
+    },
+    {
+     "file": "Main_paper_descriptive_plots.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "final_data.csv, manypipelines_table_prior_questionnaire_cleaned.csv, analysis questionnaire final sample 168 corrected.csv, categorized_eeg_topics.csv"
+    },
+    {
+     "file": "Agreement_level_all_H.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "log_output.r, all_var_aq_h1_corrected.csv, all_var_aq_h2a_corrected.csv, all_var_aq_h3a_corrected.csv"
+    },
+    {
+     "file": "Distribution_BarPlot_analysis_all_H.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "log_output.r, all_var_aq_h1_corrected.csv, all_var_aq_h2a_corrected.csv, all_var_aq_h3a_corrected.csv"
+    },
+    {
+     "file": "Distribution_BarPlot_preprocessing.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "missing_files": "log_output.r, all_var_aq_h1_corrected.csv"
+    },
+    {
+     "file": "Plot_confidence_rating.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "manypipelines_table_posterior_questionnaire.csv"
+    },
+    {
+     "file": "Plot_confirm_and_pval_3H.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h1.csv, variables_h2a_0801.xlsx, variables_h3a_0402.xlsx"
+    },
+    {
+     "file": "Plot_diff_waves_3H.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(con, open = \"rb\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Plot_sig_topoplot_3H.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: ! '/Users/ecesnaite/Desktop/BuschLab/EEGManyPipelines/git/EEGManyPipelines-personal/Matlab/Result forms/Data/res_topoplot_h1.csv' does not exist.",
+     "missing_files": "res_topoplot_h1.csv, res_topoplot_h2a.csv, res_topoplot_h3a_19072023.csv"
+    },
+    {
+     "file": "Plot_time_window_3H.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "results_resubmitted_h1_168.csv, analysis questionnaire final sample 168 corrected.csv, kopie von results_resubmitted_h1_2a_4a_168(h2a).csv, results_overview_h3a_corrected.xlsx"
+    },
+    {
+     "file": "Plot_variability_in_GA_ERP.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "ga_cpz_team_new_2.csv, standard_time.csv, ga_cpz_sbj_new_103_teams.csv"
+    },
+    {
+     "file": "Plot_variability_in_H1_difference_waves.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "difference_wave_h1_across_subjects_131026.csv, difference_wave_h1_across_teams_131026.csv, standard_time.csv"
+    },
+    {
+     "file": "Diff_waves_and_Lev_dist_3H.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Choice_prototypicality_index.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "all_var_aq_h1_corrected.csv, ids_linear_models.csv"
+    },
+    {
+     "file": "Step_order_Levenshtein_distance.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "script_order_168_cor_filt.csv"
+    },
+    {
+     "file": "Transition_probabilites_and_prototypical_pipeline.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "script_order_168_cor_filt.csv"
+    }
+   ],
+   "scripts": 25
+  },
   {
    "id": "4e3ps_v3",
    "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",
