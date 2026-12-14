@@ -1,6 +1,50 @@
 {
  "papers": [
   {
+   "id": "4e3ps_v3",
+   "base_id": "4e3ps",
+   "version": 3,
+   "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",
+   "authors": [
+    "Noam Tal-Perry",
+    "Lara Abel",
+    "Tomos Robinson",
+    "Allison Beggs",
+    "Mollie Etheridge",
+    "Molly Smith",
+    "Yingjie Li",
+    "Becky Ioppolo",
+    "ARRC - Debbie Birkett",
+    "Marie Collier",
+    "Katherine M. Dawson",
+    "Kate Murray",
+    "Liz Simmonds",
+    "Steven Wooding"
+   ],
+   "published": "2026-12-14T20:10:05.375083",
+   "url": "https://osf.io/preprints/metaarxiv/4e3ps_v3/",
+   "checked": "2026-12-14T20:12:43+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
+  },
+  {
    "id": "vfw57_v1",
    "base_id": "vfw57",
    "version": 1,

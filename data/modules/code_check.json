@@ -8,6 +8,7 @@
   "3gd2x_v1",
   "3x2zw_v1",
   "468vt_v1",
+  "4e3ps_v3",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -124,6 +125,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "4e3ps_v3",
+   "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",
+   "url": "https://osf.io/preprints/metaarxiv/4e3ps_v3/",
+   "published": "2026-12-14T20:10:05.375083",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 4 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  setwd() calls were found.\n-  install.packages() calls were found.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
   {
    "id": "gdx9b_v1",
    "title": "When published data stop at a spreadsheet limit: A cross-sectional audit of supplementary data in one million PubMed Central articles",

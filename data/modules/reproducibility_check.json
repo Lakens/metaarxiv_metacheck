@@ -8,6 +8,7 @@
   "3gd2x_v1",
   "3x2zw_v1",
   "468vt_v1",
+  "4e3ps_v3",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -124,6 +125,44 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "4e3ps_v3",
+   "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",
+   "url": "https://osf.io/preprints/metaarxiv/4e3ps_v3/",
+   "published": "2026-12-14T20:10:05.375083",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "online_spe_analysis_v2.qmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "actionresearchonrese-s3onlinespedata_data_2026-01-29_1113.csv"
+    },
+    {
+     "file": "SystematicLiteratureReview_AggregationScript.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: Invalid file path: File is not readable.",
+     "missing_files": null
+    },
+    {
+     "file": "Literature review analysis.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in read.xlsx.default(file.path(data_folder, filename)) : File does not exist.",
+     "missing_files": null
+    },
+    {
+     "file": "attribute_solicitation_ICA_analysis.R",
+     "outcome": "errored",
+     "reason": "from_report",
+     "message": "Error in read.xlsx(file.path(\"Data/Preliminary phase\", \"Attribute coding.xlsx\"), : unused argument (sheetIndex = 1)",
+     "missing_files": null
+    }
+   ],
+   "scripts": 4
+  },
   {
    "id": "gdx9b_v1",
    "title": "When published data stop at a spreadsheet limit: A cross-sectional audit of supplementary data in one million PubMed Central articles",

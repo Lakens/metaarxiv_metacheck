@@ -8,6 +8,7 @@
   "3gd2x_v1",
   "3x2zw_v1",
   "468vt_v1",
+  "4e3ps_v3",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -124,6 +125,671 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "4e3ps_v3",
+   "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",
+   "url": "https://osf.io/preprints/metaarxiv/4e3ps_v3/",
+   "published": "2026-12-14T20:10:05.375083",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 69 files: 19 data, 3 code, 28 documentation, 15 materials, 4 unknown.\n-  We found 15 tabular data files and extracted 367 columns from 15 of them.\n-  We grouped the files into 1 study group (pilot1). We ran automated data-quality checks on 367 columns; 66 columns have at least one potential issue (48 columns whose name contains file-illegal characters or is excessively long; 15 columns with numeric values stored as text; 5 columns with no observed values (entirely empty); 4 columns with inconsistent category casing; 4 columns with leading/trailing whitespace; 2 columns with values in a legacy (non-UTF-8) encoding; 1 column whose names become identical when special characters are removed; 1 column of free text that may contain personal detail; 1 column whose name suggests personal information). We detected demographic columns for Gender, Race. 8 of 9 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "AutonomyDegree of freedom to pursue own research ideas and decide how to perform tasks",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "AutonomyDegree of freedom to pursue own research ideas and decide how to perform tasks",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 86 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "BenefitsAvailability of non-salaried benefits, such as private healthcare, childcare support, vacation and sick leave, etc.",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "BenefitsAvailability of non-salaried benefits, such as private healthcare, childcare support, vacation and sick leave, etc.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 123 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Development opportunitiesExistence of opportunities to learn and acquire new skills, experience, or outputs that promote your career progression",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 144 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Equipment, facilities, and infrastucture  The quality, availability, and access to equipment, research facilities, and research materials ",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Equipment, facilities, and infrastucture  The quality, availability, and access to equipment, research facilities, and research materials ",
+     "label": "Problematic column name",
+     "detail": "Column name has leading/trailing whitespace; a length of 139 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Family considerations  Job characteristics that relate to the caring responsibilities, e.g. closeness to family members, suitability to partner's work, quality of surrounding childcare, etc. ",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Family considerations  Job characteristics that relate to the caring responsibilities, e.g. closeness to family members, suitability to partner's work, quality of surrounding childcare, etc. ",
+     "label": "Problematic column name",
+     "detail": "Column name has leading/trailing whitespace; a length of 192 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Flexibility  The degree of flexibility in place (hybrid/remotely) and time (days and hours of the day)",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Flexibility  The degree of flexibility in place (hybrid/remotely) and time (days and hours of the day)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 102 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Job security  Contract length and the existence of redundancy reassurances",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Job security  Contract length and the existence of redundancy reassurances",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 74 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Location  The geographical location of the workplace, the commuting distance to work, and whether moving is required ",
+     "label": "Problematic column name",
+     "detail": "Column name has leading/trailing whitespace; a length of 118 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Managerial support  The degree of support and guidance offered by your principal investigator (PI) or direct line manager",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Managerial support  The degree of support and guidance offered by your principal investigator (PI) or direct line manager",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 121 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Prestige and reputation  The esteem attached to the research institute, department, group, or principal investigator (PI) ",
+     "label": "Problematic column name",
+     "detail": "Column name has leading/trailing whitespace; a length of 123 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Research culture  The degree of alignment of the group's, lab's, or department's norms and values with one's own ",
+     "label": "Problematic column name",
+     "detail": "Column name has leading/trailing whitespace; a length of 114 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Research interest  The attractiveness of the research topic and tasks in this position",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Research interest  The attractiveness of the research topic and tasks in this position",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 86 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Salary  The monthly salaried payment for the job",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Societal impact  The potential effect the work has on society or the community",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 78 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Teaching load  The amount of time expected to spend on teaching and other non-research-related activities in this role",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Teaching load  The amount of time expected to spend on teaching and other non-research-related activities in this role",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 118 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Teamwork and collaboration opportunities  The degree of collegiality in the workplace to work with and learn from",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Teamwork and collaboration opportunities  The degree of collegiality in the workplace to work with and learn from",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 113 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Work-life balance  The number of weekly working hours expected in this job",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Work-life balance  The number of weekly working hours expected in this job",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 74 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Workload  The intensity of work and the frequency of pressuring deadlines",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Not applicable\""
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Workload  The intensity of work and the frequency of pressuring deadlines",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 73 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Salary (as percentage of current salary, such that 100 stands for current salary)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 81 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Percentage research time (as opposed to time spent teaching and/or on administrative tasks). Please report as number between 0-100",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 130 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Full-time equivalence (FTE), such that 100% means full-time and anything between 0 and 100 means part-time",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 106 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Academic, research-intensive role  A postdoc or lectureship position in a research-intensive higher-education institute or research institute ",
+     "label": "Problematic column name",
+     "detail": "Column name has leading/trailing whitespace; a length of 143 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Academic, teaching-intensive role  A postdoc or lectureship position in a teaching-intensive higher-education institute ",
+     "label": "Problematic column name",
+     "detail": "Column name has leading/trailing whitespace; a length of 121 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Academic-related role  An academic-adjacent position in a higher education or research institute, e.g. science communication, administration, management, governance, engagement, etc.  ",
+     "label": "Problematic column name",
+     "detail": "Column name has leading/trailing whitespace; a length of 185 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": " Non-academic, research-intensive role  A research-focused position outside academia, e.g. in industry, government, think-tank, consultancy, NGO and non-profit organisations, etc.  ",
+     "label": "Problematic column name",
+     "detail": "Column name has leading/trailing whitespace; a length of 181 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please indicate how you identify in terms of gender:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please specify:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please specify:",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Please_specify_\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Which of the following best describes your sexual orientation? ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please specify:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please specify:",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Please_specify_\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "How would you describe your ethnicity or ethnic background? (Please select only one; you can provide more context in the box provided if you select 'In another way'.)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 166 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "How would you describe your ethnicity or ethnic background?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "The Disability Discrimination Act 1995 (DDA) defines a person as disabled if they have a physical or mental impairment, which has a substantial and long term effect (i.e., has lasted or is expected to last at least 12 months) on the person's ability to carry out normal day-to-day activities.Do you consider yourself to have a disability according to the terms given in the DDA?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 378 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Do you have caring responsibilities, including children, elders, or partners who require assistance?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 100 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Which university, research institute, or higher education institute are you currently affiliated with?(Leave blank if prefer not to say)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 136 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Which of the academic disciplines below most closely matches your current research field?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 89 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please specify:",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please specify:",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"Please_specify_\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please indicate the time percentage you spend on research in your current role, as opposed to teaching and administration (as a figure between 0-100; leave blank if prefer not to say)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 183 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please indicate the number of years you have worked full-time in an academic position since completing your PhD. Use 0 in case you have not worked in a full-time position since then.(Leave blank if prefer not to say) ",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 217 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please indicate the number of years you have worked part-time (less than 100% full-time equivalent) in an academic position since completing your PhD. Use 0 in case you have not worked in a part-time position since then. (Leave blank if prefer not to say)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 255 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please indicate the percentage of part-time work (relative to 100% full-time equivalent) as a number between 0-100. In case you have worked in multiple part-time jobs concurrently, please sum them up. In case you have worked in multiple part-time jobs in different years and with different full-time equivalent percentages, please indicate the average part-time work percentage.(Leave blank if prefer not to say)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 412 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "If you have career breaks, please indicate the total number of years you did not work.(Leave blank if prefer not to say)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 120 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Please indicate how many postdoc/fellowships/academic positions have you held since completing your PhD. If your current position is your first position since completing your PhD, please indicate this with '1'.(Leave blank if prefer not to say)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 244 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "Are you currently under immigration control status, i.e. require a UK visa for your current position?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 101 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "As part of filling out this survey, we would be happy to make a £2 donation to the charity of your choice. Please indicate if you'd like us to donate on your behalf.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 165 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "SPE_results_pseudonomised.csv",
+     "column": "The charities in the following list were verified by the research team as genuine charities registered by the UK Charity. Please select the charity you would like us to donate on your behalf. You may also choose to let us randomly pick from within this list for you. You can find additional information on each charity in the following links: Alzheimer's Society British Heart Foundation British Red Cross Research intensive university Refugee Resettlement Support (CRRS) Campaign for Female Education (CAMFED) Cancer Research UK Jimmy's Research intensive university NHS Forest Samaritans Save the Children United Nations Children's Fund (UNICEF) World Wide Fund for Nature (WWF)  ",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"); a length of 682 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx [covariates]",
+     "column": "IP",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ip). Review before sharing."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx [covariates]",
+     "column": "EXTID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx [timestamps]",
+     "column": "PAGE_DISPLAY_21",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx [timestamps]",
+     "column": "PAGE_DISPLAY_27",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx [timestamps]",
+     "column": "PAGE_SUBMIT_29",
+     "label": "Empty column",
+     "detail": "Column is empty: all 13 values are missing."
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "Journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: The European Journal of Health Economics/The European Journal Of Health Economics; Human Resources for Health/Human Resources For Health; BMC Medical Education/Bmc Medical Education; Bmj Open/BMJ Open; Plos One/PLoS ONE; Health Policy And Planning/Health Policy an…"
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "Number of eligible respondents",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 3 values cannot be parsed: \"102; 100\", \"490 (334 health professionals and 123 students)\", \"284; 258\""
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "Attributes labels",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Starting salary; Type of Firm; Work environment; Location; Distance from home/family; Fit with company culture \""
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "Attribute levels",
+     "label": "Whitespace",
+     "detail": "5 values with leading/trailing whitespace: \"Location: Private hospital; Public hospital Clinical rotations: None; Three Work hours: Fulltime only; Part-time or fulltime Rostering: Inflexible, does not allow requests; Flexible, usually accommodating requests Staffing levels: Frequently short of staf…"
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "Attribute levels",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 522 characters, 99% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "Attribute description (if included)",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"Location: The type of hospital where the new graduate programme is located. Clinical rotations: The number of rotations to different clinical areas Wok hours: Whether the new graduate programme offers full-time and part-time positions, or full-time only R…"
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "Number of alternatives (ex. opt out)",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 3 values cannot be parsed: \"N/A\", \"Undisclosed\", \"4; 3\""
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "Willingness to pay /accept/stay measure",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "DOI/PMID",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"10.14507/epaa.27.4276 \""
+    },
+    {
+     "file": "Aggregated literature review results.xlsx",
+     "column": "DOI/PMID",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Sorted_aggregated_attributes.csv",
+     "column": "Attribute.name",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Raw_aggregated_attributes.csv",
+     "column": "Attribute.name",
+     "label": "Mixed encoding",
+     "detail": "1 value is not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted it as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding: in E…"
+    },
+    {
+     "file": "Raw_aggregated_attributes.csv",
+     "column": "Checked",
+     "label": "Empty column",
+     "detail": "Column is empty: all 462 values are missing."
+    },
+    {
+     "file": "Attribute coding.xlsx [Researcher1]",
+     "column": "Factor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Flexibility/flexibility"
+    },
+    {
+     "file": "Attribute coding.xlsx [Researcher1]",
+     "column": "Existing?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Attribute coding.xlsx [Researcher1]",
+     "column": "AltCodeExisting?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Attribute coding.xlsx [Researcher2]",
+     "column": "Factor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Flexibility/flexibility"
+    },
+    {
+     "file": "Attribute coding.xlsx [Researcher2]",
+     "column": "Existing?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Attribute coding.xlsx [Researcher2]",
+     "column": "AltCode",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Research culture/Research Culture"
+    },
+    {
+     "file": "Attribute coding.xlsx [Researcher2]",
+     "column": "AltCodeExisting?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "covariates",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "timestamps",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "cov_dictionary",
+     "detail": "28 fully empty rows inside the data range."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "cov_dictionary",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "opt_out_DCE_dictionary",
+     "detail": "26 fully empty rows inside the data range."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "opt_out_DCE_dictionary",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "forced_choice_DCE_dictionary",
+     "detail": "19 fully empty rows inside the data range."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "forced_choice_DCE_dictionary",
+     "detail": "5 columns are empty or have a blank header."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "timestamps_dictionary",
+     "detail": "59 fully empty rows inside the data range."
+    },
+    {
+     "file": "SurveyEngineOutput_pilotDCE.xlsx",
+     "column": null,
+     "label": "timestamps_dictionary",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Attribute coding.xlsx",
+     "column": null,
+     "label": "Disagreements",
+     "detail": "7 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Version1_forcedDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 3; above it is a partial label row (SurveyEngine Design Template - Test); then a partial label row (Project: TUTORIAL 0 - A SIMPLE SURVEY). Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads with invented column…"
+    },
+    {
+     "file": "Version1_forcedDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "design",
+     "detail": "14 columns are empty or have a blank header."
+    },
+    {
+     "file": "Version1_fullDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 3; above it is a partial label row (SurveyEngine Design Template - Test); then a partial label row (Project: TUTORIAL 0 - A SIMPLE SURVEY). Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads with invented column…"
+    },
+    {
+     "file": "Version1_fullDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "design",
+     "detail": "21 columns are empty or have a blank header."
+    },
+    {
+     "file": "Version2_forcedDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 3; above it is a partial label row (SurveyEngine Design Template - Test); then a partial label row (Project: TUTORIAL 0 - A SIMPLE SURVEY). Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads with invented column…"
+    },
+    {
+     "file": "Version2_forcedDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "design",
+     "detail": "14 columns are empty or have a blank header."
+    },
+    {
+     "file": "Version2_fullDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 3; above it is a partial label row (SurveyEngine Design Template - Test); then a partial label row (Project: TUTORIAL 0 - A SIMPLE SURVEY). Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads with invented column…"
+    },
+    {
+     "file": "Version2_fullDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "design",
+     "detail": "21 columns are empty or have a blank header."
+    },
+    {
+     "file": "Version3_forcedDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 3; above it is a partial label row (SurveyEngine Design Template - Test); then a partial label row (Project: TUTORIAL 0 - A SIMPLE SURVEY). Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads with invented column…"
+    },
+    {
+     "file": "Version3_forcedDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "design",
+     "detail": "112 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Version3_forcedDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "design",
+     "detail": "15 columns are empty or have a blank header."
+    },
+    {
+     "file": "Version3_fullDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "Header not on first row",
+     "detail": "The column header is on row 3; above it is a partial label row (SurveyEngine Design Template - Test); then a partial label row (Project: TUTORIAL 0 - A SIMPLE SURVEY). Remove the rows above the header so the first row of the sheet is the column header — otherwise the file reads with invented column…"
+    },
+    {
+     "file": "Version3_fullDesign_with_exampleq.xlsx",
+     "column": null,
+     "label": "design",
+     "detail": "21 columns are empty or have a blank header."
+    }
+   ]
+  },
   {
    "id": "gdx9b_v1",
    "title": "When published data stop at a spreadsheet limit: A cross-sectional audit of supplementary data in one million PubMed Central articles",

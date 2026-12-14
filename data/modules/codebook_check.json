@@ -8,6 +8,7 @@
   "3gd2x_v1",
   "3x2zw_v1",
   "468vt_v1",
+  "4e3ps_v3",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -124,6 +125,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "4e3ps_v3",
+   "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",
+   "url": "https://osf.io/preprints/metaarxiv/4e3ps_v3/",
+   "published": "2026-12-14T20:10:05.375083",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 112 variable definitions from codebook/README files.\n-  243 of 367 data columns (66%) are documented in a codebook; 124 are not.\n-  2 matched columns have a conflicting or ambiguous label that needs resolution.",
+   "findings": []
+  },
   {
    "id": "gdx9b_v1",
    "title": "When published data stop at a spreadsheet limit: A cross-sectional audit of supplementary data in one million PubMed Central articles",

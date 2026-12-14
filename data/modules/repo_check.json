@@ -8,6 +8,7 @@
   "3gd2x_v1",
   "3x2zw_v1",
   "468vt_v1",
+  "4e3ps_v3",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -124,6 +125,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "4e3ps_v3",
+   "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",
+   "url": "https://osf.io/preprints/metaarxiv/4e3ps_v3/",
+   "published": "2026-12-14T20:10:05.375083",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 69 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We could not classify 4 files.\n-  We found 11 file naming problems to fix.",
+   "findings": []
+  },
   {
    "id": "vfw57_v1",
    "title": "When can meta-analysis reliably estimate synergies and trade-offs between outcomes?",
