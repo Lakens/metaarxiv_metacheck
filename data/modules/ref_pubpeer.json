@@ -45,6 +45,7 @@
   "b78x2_v1",
   "bfy2x_v1",
   "c4xwg_v2",
+  "cahw9_v1",
   "cdqtu_v1",
   "ctbzg_v1",
   "ctbzg_v2",
@@ -199,6 +200,22 @@
      "reference": "Pitre T, Zeraatkar D, Granton J, Busse J, Rochwerg B, Guyatt G. A biomedical BERT ensemble (TITAN-SR) outperformed active-learning and large language model chatbots for systematic review title and abstract screening: development and external validation. J Clin Epidemiol. 2026;200:112514. doi:10.1016/j.jclinepi.2026.112514",
      "link": "https://pubpeer.com/publications/E84B99407F80789653FA0F16FFF704",
      "note": "1 comment on PubPeer (by Yuki Kataoka)"
+    }
+   ]
+  },
+  {
+   "id": "cahw9_v1",
+   "title": "Understanding the contribution of collaborative cohort data infrastructures to life course research",
+   "url": "https://osf.io/preprints/metaarxiv/cahw9_v1/",
+   "published": "2026-12-16T17:50:57.733294",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Wilkinson MD, Dumontier M, Aalbersberg IJ, Appleton G, Axton M, Baak A, et al. The FAIR Guiding Principles for scientific data management and stewardship. Scientific data. 2016;3(1):1-9.",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   },

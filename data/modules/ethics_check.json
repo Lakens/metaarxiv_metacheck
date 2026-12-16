@@ -45,6 +45,7 @@
   "b78x2_v1",
   "bfy2x_v1",
   "c4xwg_v2",
+  "cahw9_v1",
   "cdqtu_v1",
   "ctbzg_v1",
   "ctbzg_v2",
@@ -134,6 +135,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "cahw9_v1",
+   "title": "Understanding the contribution of collaborative cohort data infrastructures to life course research",
+   "url": "https://osf.io/preprints/metaarxiv/cahw9_v1/",
+   "published": "2026-12-16T17:50:57.733294",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
+   "findings": []
+  },
   {
    "id": "43r8z_v1",
    "title": "Who Can Afford Not to Charge for Open Access?  Funding, Staffing, and Sustainability Among Journals Using Open Journal Systems",
