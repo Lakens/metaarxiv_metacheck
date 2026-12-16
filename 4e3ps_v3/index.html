@@ -208,13 +208,13 @@ Developing a Discrete Choice Experiment for eliciting job preferences
 among UK-based postdocs
 </p>
 <p class="meta">
-2026-12-14 · Metacheck 0.6.0.6
+2026-12-16 · Metacheck 0.6.0.19
 </p>
 </header>
 <div class="mc-main">
 <nav class="counts" aria-label="Results">
 <a class="count fix" href="#fix"><b>1</b><span>to
-fix</span></a><a class="count improve" href="#improve"><b>4</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>5</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
 by
 hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>10</b><span>not
@@ -248,7 +248,7 @@ for the details.</p>
 </div>
 </div>
 </div>
-<h2 id="improve">To check <span class="n">(4)</span></h2>
+<h2 id="improve">To check <span class="n">(5)</span></h2>
 <div class="check improve">
 <div class="check-head">
 <p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
@@ -703,6 +703,107 @@ once. Consider re-exporting with per-iteration column names.</li>
 </div>
 </details>
 </div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Scale Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 0 scales in the shared data, and columns that could be a
+scale but were not recognised as one: 3 sets of columns that we could
+not name, 8 files with rating columns in no scale.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div id="scales" class="fold">
+<h4>Scales</h4>
+<p>We detected 3 column groups (judged from their names, answers, labels
+and the authors’ scripts) that look like scales; 0 were matched to a
+named instrument from the paper text or dictionary. Groups we could not
+name are listed too — they are real scale-like column families whose
+instrument the manuscript did not identify. Identified scales are
+exported in the OpenScales OSD structure.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Abbrev</th><th class="dt-right">Columns</th><th>Max item</th><th>Scale</th><th>Confidence</th><th>Source</th></tr></thead><tbody><tr><td>SurveyEngineOutput_pilotDCE.xlsx [covariates]</td><td>RAND_A_slot</td><td class="dt-right">12</td><td>12</td><td>— not matched to a named scale —</td><td></td><td></td></tr><tr><td>SurveyEngineOutput_pilotDCE.xlsx [forced_choice_DCE]</td><td>a1_x</td><td class="dt-right">6</td><td>7</td><td>— not matched to a named scale —</td><td></td><td></td></tr><tr><td>Version1_forcedDesign_with_exampleq.xlsx</td><td>a2_x</td><td class="dt-right">7</td><td>7</td><td>— not matched to a named scale —</td><td></td><td></td></tr></tbody></table></div>
+<p>To let metacheck (and anyone reusing the data) find and name these
+scales: - <strong>Number the items, with one shared start</strong>, and
+keep a scale’s columns next to each other: <code>DASS_1</code>,
+<code>DASS_2</code>, … <code>DASS_21</code>. Scales named this way were
+found 84% of the time, other scales 43%. - <strong>Define the instrument
+in the paper with its abbreviation, and begin the column names with
+it</strong>: “the Depression Anxiety Stress Scales (DASS-21)” with
+columns <code>DASS_1</code>, <code>DASS_2</code>, …. Scales whose
+abbreviation the paper does not define were named correctly 1% of the
+time or less. - <strong>Give the wording of each item</strong>: as
+variable labels in an SPSS, Stata, jamovi or JASP file, in a codebook
+table with a column of variable names and a column of labels, or in the
+Qualtrics (.qsf) or LimeSurvey (.lss) survey file. - <strong>Share the
+script that scores the scales.</strong> metacheck reads R, R Markdown,
+Quarto, Python, SPSS and Stata scripts in the deposit. A line that
+averages or sums columns (<code>rowMeans()</code> or
+<code>rowSums()</code> in R, <code>COMPUTE ... = MEAN(...)</code> in
+SPSS, <code>egen ... = rowmean()</code> in Stata,
+<code>.mean(axis=1)</code> in pandas), a reliability test
+(<code>alpha()</code>, <code>omega()</code>, SPSS
+<code>RELIABILITY</code>) or a factor model (<code>F =~ a + b + c</code>
+in lavaan) tells it that those columns are the items of one scale. The
+columns can be named one by one, as a range (<code>a:b</code>,
+<code>a TO b</code>) or with <code>starts_with()</code>. A mean or sum
+that only compares or counts, such as <code>mean(x == 1)</code>, is not
+taken as a score. The line also tells metacheck whether the scale is
+scored as a mean or a sum. In a jamovi (.omv) file, the columns a
+computed variable’s formula uses (<code>MEAN(a, b, c)</code>) count in
+the same way. - <strong>Or store each scale score in the data</strong>,
+as the exact mean or sum of its items: a column that equals the mean or
+sum of other columns in at least 95% of the complete rows tells
+metacheck that those columns are its items, also when some items are
+reversed. - <strong>Mark measurement occasions in the column
+names</strong>, with T and a number (<code>T1_anx_1</code>,
+<code>T2_anx_1</code>), with wave or session and a number
+(<code>wave1_anx_1</code>), or with pre, post or baseline
+(<code>anx_1_pre</code>, <code>anx_1_post</code>). metacheck then knows
+these are one scale answered at several times, not two scales. A bare
+number (<code>anx1_1</code>, <code>anx2_1</code>) can as well number
+different questions, so it is not read as a time.</p>
+<p><strong>Rating columns in no scale.</strong> These files hold many
+columns of ratings that we could not place in a scale. If they are the
+items of scales, name each item with the scale’s abbreviation and its
+number (for example <code>bfi_1</code>, <code>bfi_2</code>), or add a
+codebook that lists the items of each scale:</p>
+<ul>
+<li><p>SurveyEngineOutput_pilotDCE.xlsx [opt_out_DCE]: 14 columns
+(<code>a1_x1</code>, <code>a1_x2</code>, <code>a1_x3</code>,
+<code>a1_x4</code>, <code>a1_x5</code>, <code>a1_x6</code>, …)</p></li>
+<li><p>SurveyEngineOutput_pilotDCE.xlsx [forced_choice_DCE]: 8 columns
+(<code>a1_x1</code>, <code>a2_x1</code>, <code>a2_x2</code>,
+<code>a2_x3</code>, <code>a2_x4</code>, <code>a2_x5</code>, …)</p></li>
+<li><p>Version1_forcedDesign_with_exampleq.xlsx: 7 columns
+(<code>a1_x1</code>, <code>a1_x2</code>, <code>a1_x3</code>,
+<code>a1_x4</code>, <code>a1_x5</code>, <code>a1_x6</code>, …)</p></li>
+<li><p>Version1_fullDesign_with_exampleq.xlsx: 14 columns
+(<code>a1_x1</code>, <code>a1_x2</code>, <code>a1_x3</code>,
+<code>a1_x4</code>, <code>a1_x5</code>, <code>a1_x6</code>, …)</p></li>
+<li><p>Version2_forcedDesign_with_exampleq.xlsx: 14 columns
+(<code>a1_x1</code>, <code>a1_x2</code>, <code>a1_x3</code>,
+<code>a1_x4</code>, <code>a1_x5</code>, <code>a1_x6</code>, …)</p></li>
+<li><p>Version2_fullDesign_with_exampleq.xlsx: 14 columns
+(<code>a1_x1</code>, <code>a1_x2</code>, <code>a1_x3</code>,
+<code>a1_x4</code>, <code>a1_x5</code>, <code>a1_x6</code>, …)</p></li>
+<li><p>Version3_forcedDesign_with_exampleq.xlsx: 14 columns
+(<code>a1_x1</code>, <code>a1_x2</code>, <code>a1_x3</code>,
+<code>a1_x4</code>, <code>a1_x5</code>, <code>a1_x6</code>, …)</p></li>
+<li><p>Version3_fullDesign_with_exampleq.xlsx: 14 columns
+(<code>a1_x1</code>, <code>a1_x2</code>, <code>a1_x3</code>,
+<code>a1_x4</code>, <code>a1_x5</code>, <code>a1_x6</code>, …)</p></li>
+</ul>
+</div>
+</details>
+</div>
 <h2 id="fine">Fine <span class="n">(1)</span></h2>
 <div class="done">
 <div class="done-row">
@@ -804,7 +905,7 @@ statistics written in APA format.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-14">PubPeer Comments</a></p>
+<p><a href="#detail-15">PubPeer Comments</a></p>
 </div>
 <div class="d">
 <p>No references with comments in PubPeer were found.</p>
@@ -815,7 +916,7 @@ statistics written in APA format.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-15">RetractionWatch</a></p>
+<p><a href="#detail-16">RetractionWatch</a></p>
 </div>
 <div class="d">
 <p>No citations to articles in the RetractionWatch database were
@@ -827,7 +928,7 @@ found.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-16">Replication Check</a></p>
+<p><a href="#detail-17">Replication Check</a></p>
 </div>
 <div class="d">
 <p>No citations to articles in the FLoRA database were found.</p>
@@ -975,7 +1076,7 @@ argues for pinning versions.</p>
 <p><em>a script hit a <code>could not find function &quot;...&quot;</code> error;
 we added the <code>library()</code> calls it needs (see below), and
 re-ran once. The outcomes above are from that corrected run.</em></p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>online_spe_analysis_v2.qmd</td><td>errored</td><td>runtime</td><td class="dt-right">2.1</td></tr><tr><td>attribute_solicitation_ICA_analysis.R</td><td>errored</td><td>runtime</td><td class="dt-right">2.8</td></tr><tr><td>Literature review analysis.Rmd</td><td>errored</td><td>runtime</td><td class="dt-right">2.1</td></tr><tr><td>SystematicLiteratureReview_AggregationScript.Rmd</td><td>errored</td><td>runtime</td><td class="dt-right">2.8</td></tr></tbody></table></div>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>online_spe_analysis_v2.qmd</td><td>errored</td><td>runtime</td><td class="dt-right">3.1</td></tr><tr><td>attribute_solicitation_ICA_analysis.R</td><td>errored</td><td>runtime</td><td class="dt-right">3.2</td></tr><tr><td>Literature review analysis.Rmd</td><td>errored</td><td>runtime</td><td class="dt-right">2.4</td></tr><tr><td>SystematicLiteratureReview_AggregationScript.Rmd</td><td>errored</td><td>runtime</td><td class="dt-right">3</td></tr></tbody></table></div>
 <p><strong><code>setwd()</code> in the code</strong></p>
 <p><strong>1 script calls <code>setwd()</code>.</strong> This is bad
 practice: it hardcodes where the code must run (often an absolute path
@@ -1443,7 +1544,7 @@ indicated that with 64 participants in each group, and an alpha level of
 </details>
 </div>
 </details>
-<details id="detail-14">
+<details id="detail-15">
 <summary>
 PubPeer Comments
 </summary>
@@ -1452,7 +1553,7 @@ PubPeer Comments
 PubPeer were found.</p>
 </div>
 </details>
-<details id="detail-15">
+<details id="detail-16">
 <summary>
 RetractionWatch
 </summary>
@@ -1461,7 +1562,7 @@ RetractionWatch
 RetractionWatch database were found.</p>
 </div>
 </details>
-<details id="detail-16">
+<details id="detail-17">
 <summary>
 Replication Check
 </summary>
@@ -2265,6 +2366,54 @@ manual</a>.</p>
 codebook_check module have unknown error rates. Carefully evaluate the
 output of this module. You can help improve this module by reporting an
 issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a set
+named after what the paper says it measures and not after an instrument
+(scale_source “topic”), a score without its items, or a file with five
+or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
 </div>
 </div>
 </details>

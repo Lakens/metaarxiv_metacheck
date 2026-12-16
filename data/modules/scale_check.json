@@ -129,5 +129,16 @@
   "zjkd2_v3",
   "zrs84_v1"
  ],
- "papers": []
+ "papers": [
+  {
+   "id": "4e3ps_v3",
+   "title": "Developing a Discrete Choice Experiment for eliciting job preferences among UK-based postdocs",
+   "url": "https://osf.io/preprints/metaarxiv/4e3ps_v3/",
+   "published": "2026-12-14T20:10:05.375083",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 3 sets of columns that we could not name, 8 files with rating columns in no scale.",
+   "findings": []
+  }
+ ]
 }
