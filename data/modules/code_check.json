@@ -16,6 +16,7 @@
   "4wdg8_v1",
   "58yda_v2",
   "5fjuh_v1",
+  "5hk96_v1",
   "5nf6m_v1",
   "5qbxe_v1",
   "5rb94_v2",
@@ -161,6 +162,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 3 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 16 MATLAB, and 0 JASP code files.\n-  3 code files (makefig_legend.m, makefig_topo.m, mmean.m) had no comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "5hk96_v1",
+   "title": "Re-evaluate concordant exclusions instead of debating disagreements: an estimation study of large language model agent pairs in title–abstract screening",
+   "url": "https://osf.io/preprints/metaarxiv/5hk96_v1/",
+   "published": "2026-12-16T17:53:04.272937",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 25 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  3 code files (33_verificar_rsm.py, 34_docx_rsm.py, 35_anios_registros.py) had no comments.\n-  Libraries/imports were loaded in multiple places in ejecutor_rob_b.py, ejecutor_rob_b_R-ab.py, 13_clef_sensibilidad.py, 18b_union_resumenes.py, 25_muestra_b.py, 26_analisis_b.py.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {

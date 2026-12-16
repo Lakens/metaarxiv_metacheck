@@ -16,6 +16,7 @@
   "4wdg8_v1",
   "58yda_v2",
   "5fjuh_v1",
+  "5hk96_v1",
   "5nf6m_v1",
   "5qbxe_v1",
   "5rb94_v2",
@@ -141,6 +142,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 37 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "5hk96_v1",
+   "title": "Re-evaluate concordant exclusions instead of debating disagreements: an estimation study of large language model agent pairs in title–abstract screening",
+   "url": "https://osf.io/preprints/metaarxiv/5hk96_v1/",
+   "published": "2026-12-16T17:53:04.272937",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 42 extracted data columns.",
    "findings": []
   },
   {

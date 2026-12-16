@@ -16,6 +16,7 @@
   "4wdg8_v1",
   "58yda_v2",
   "5fjuh_v1",
+  "5hk96_v1",
   "5nf6m_v1",
   "5qbxe_v1",
   "5rb94_v2",
@@ -173,6 +174,177 @@
     }
    ],
    "scripts": 3
+  },
+  {
+   "id": "5hk96_v1",
+   "title": "Re-evaluate concordant exclusions instead of debating disagreements: an estimation study of large language model agent pairs in title–abstract screening",
+   "url": "https://osf.io/preprints/metaarxiv/5hk96_v1/",
+   "published": "2026-12-16T17:53:04.272937",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "ejecutor_b.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Falta datos/muestra_b.json (se arma después de la etapa 2).",
+     "missing_files": "claves.json"
+    },
+    {
+     "file": "ejecutor_rob_b.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "ejecutor_rob_b.py: error: one of the arguments --autoprueba --sellar --real is required",
+     "missing_files": "claves.json"
+    },
+    {
+     "file": "ejecutor_rob_b_R-ab.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "ejecutor_rob_b_R-ab.py: error: one of the arguments --autoprueba --sellar --real is required",
+     "missing_files": "claves.json"
+    },
+    {
+     "file": "reproduce.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Directory does not exist: instrucciones/b/",
+     "missing_files": null
+    },
+    {
+     "file": "10_potencia_b.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'analisis_agentes'",
+     "missing_files": null
+    },
+    {
+     "file": "12_clef_etapa1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/CRITERIOS_CLEF_B.sha256.json'",
+     "missing_files": null
+    },
+    {
+     "file": "13_clef_sensibilidad.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/CRITERIOS_CLEF_B.sha256.json'",
+     "missing_files": null
+    },
+    {
+     "file": "14_precision_b.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'analisis_agentes'",
+     "missing_files": null
+    },
+    {
+     "file": "16_synergyplus_meta.py",
+     "outcome": "errored",
+     "reason": "environment",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'curl'",
+     "missing_files": null
+    },
+    {
+     "file": "17_synergyplus_etapa1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'datos/synergy_plus/meta/reviews.csv'",
+     "missing_files": "reviews.csv"
+    },
+    {
+     "file": "18_synergyplus_etapa1b.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/CRITERIOS_CLEF_B.sha256.json'",
+     "missing_files": "synergyplus_tipo.json"
+    },
+    {
+     "file": "18b_union_resumenes.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/CRITERIOS_CLEF_B.sha256.json'",
+     "missing_files": null
+    },
+    {
+     "file": "25_muestra_b.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/'",
+     "missing_files": "20_etapa2_minimo.py, etapa2_minimo.json, reviews.csv"
+    },
+    {
+     "file": "26_analisis_b.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/'",
+     "missing_files": "clave_piloto_b.json"
+    },
+    {
+     "file": "27_diagnostico_sensibilidad.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/'",
+     "missing_files": null
+    },
+    {
+     "file": "28_preparar_v2_memoria.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/'",
+     "missing_files": "muestra_b.json"
+    },
+    {
+     "file": "29_analisis_v_memoria.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/'",
+     "missing_files": "muestra_b.json"
+    },
+    {
+     "file": "31_figuras_suplementos.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/B_zenodo_v1.0/code/instrucciones/b/R2a.txt'",
+     "missing_files": null
+    },
+    {
+     "file": "32_rsm_en.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/B_zenodo_v1.0/code/resultados/analisis_b.json'",
+     "missing_files": null
+    },
+    {
+     "file": "33_verificar_rsm.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/B_zenodo_v1.0/code/paper/rsm/manuscript_RSM_v1.md'",
+     "missing_files": "manuscript_rsm_v1.md"
+    },
+    {
+     "file": "34_docx_rsm.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/B_zenodo_v1.0/code/paper/rsm/manuscript_RSM_v1.md'",
+     "missing_files": "manuscript_rsm_v1.md"
+    },
+    {
+     "file": "35_anios_registros.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "RuntimeError: https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esummary.fcgi?db=pubmed&retmode=json&id=1000469,1001864,10025068,10029803,",
+     "missing_files": null
+    },
+    {
+     "file": "37_analisis_robustez.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/Users/eduardo/robot/ensamble-agentes/'",
+     "missing_files": null
+    }
+   ],
+   "scripts": 25
   },
   {
    "id": "wvx48_v3",

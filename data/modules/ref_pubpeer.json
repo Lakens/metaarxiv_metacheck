@@ -16,6 +16,7 @@
   "4wdg8_v1",
   "58yda_v2",
   "5fjuh_v1",
+  "5hk96_v1",
   "5nf6m_v1",
   "5qbxe_v1",
   "5rb94_v2",
@@ -182,6 +183,22 @@
      "reference": "Wilkinson, M. D. et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci Data 3, 160018 (2016).",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "5hk96_v1",
+   "title": "Re-evaluate concordant exclusions instead of debating disagreements: an estimation study of large language model agent pairs in title–abstract screening",
+   "url": "https://osf.io/preprints/metaarxiv/5hk96_v1/",
+   "published": "2026-12-16T17:53:04.272937",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Pitre T, Zeraatkar D, Granton J, Busse J, Rochwerg B, Guyatt G. A biomedical BERT ensemble (TITAN-SR) outperformed active-learning and large language model chatbots for systematic review title and abstract screening: development and external validation. J Clin Epidemiol. 2026;200:112514. doi:10.1016/j.jclinepi.2026.112514",
+     "link": "https://pubpeer.com/publications/E84B99407F80789653FA0F16FFF704",
+     "note": "1 comment on PubPeer (by Yuki Kataoka)"
     }
    ]
   },
