@@ -12,7 +12,7 @@
    ],
    "published": "2026-12-14T20:23:21.017033",
    "url": "https://osf.io/preprints/metaarxiv/43r8z_v1/",
-   "checked": "2026-12-14T20:29:05+00:00",
+   "checked": "2026-12-16T06:36:05+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "yellow",
@@ -27,6 +27,7 @@
     "code_check": "na",
     "data_check": "yellow",
     "codebook_check": "yellow",
+    "scale_check": "na",
     "reproducibility_check": "na",
     "ref_pubpeer": "info",
     "ref_retraction": "na",

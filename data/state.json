@@ -2,7 +2,633 @@
  "newest": "2026-12-14T20:23:21.017033",
  "backfill_day": "2026-08-19",
  "backfill_sent": 107,
- "queue": [],
+ "queue": [
+  {
+   "id": "wvx48_v3",
+   "published": "2026-12-14T20:22:04.310329",
+   "source": "rerun"
+  },
+  {
+   "id": "rywc9_v1",
+   "published": "2026-12-14T20:17:48.351744",
+   "source": "rerun"
+  },
+  {
+   "id": "3zm5r_v2",
+   "published": "2026-12-14T20:15:03.035998",
+   "source": "rerun"
+  },
+  {
+   "id": "qhy74_v2",
+   "published": "2026-12-14T20:14:00.572538",
+   "source": "rerun"
+  },
+  {
+   "id": "4e3ps_v3",
+   "published": "2026-12-14T20:10:05.375083",
+   "source": "rerun"
+  },
+  {
+   "id": "vfw57_v1",
+   "published": "2026-12-11T16:25:58.252713",
+   "source": "rerun"
+  },
+  {
+   "id": "7rgsw_v2",
+   "published": "2026-12-10T23:13:39.981078",
+   "source": "rerun"
+  },
+  {
+   "id": "np297_v1",
+   "published": "2026-12-10T23:08:06.358640",
+   "source": "rerun"
+  },
+  {
+   "id": "gdx9b_v1",
+   "published": "2026-12-10T23:05:56.263957",
+   "source": "rerun"
+  },
+  {
+   "id": "jhxqv_v1",
+   "published": "2026-12-10T23:05:11.451072",
+   "source": "rerun"
+  },
+  {
+   "id": "jw9na_v1",
+   "published": "2026-12-10T23:01:31.055104",
+   "source": "rerun"
+  },
+  {
+   "id": "djrtv_v1",
+   "published": "2026-12-10T22:48:30.442582",
+   "source": "rerun"
+  },
+  {
+   "id": "b78x2_v1",
+   "published": "2026-12-10T22:46:37.232934",
+   "source": "rerun"
+  },
+  {
+   "id": "ctbzg_v2",
+   "published": "2026-12-10T22:42:39.587507",
+   "source": "rerun"
+  },
+  {
+   "id": "rk2up_v1",
+   "published": "2026-12-10T22:40:48.500884",
+   "source": "rerun"
+  },
+  {
+   "id": "j9dv7_v1",
+   "published": "2026-12-10T22:37:23.229801",
+   "source": "rerun"
+  },
+  {
+   "id": "gvfk5_v5",
+   "published": "2026-12-10T19:13:55.334472",
+   "source": "rerun"
+  },
+  {
+   "id": "5qbxe_v1",
+   "published": "2026-12-08T19:33:56.868644",
+   "source": "rerun"
+  },
+  {
+   "id": "hxq32_v1",
+   "published": "2026-12-08T19:33:11.414555",
+   "source": "rerun"
+  },
+  {
+   "id": "vdzwg_v1",
+   "published": "2026-12-02T17:26:33.209459",
+   "source": "rerun"
+  },
+  {
+   "id": "t8cm5_v1",
+   "published": "2026-12-02T17:25:07.081532",
+   "source": "rerun"
+  },
+  {
+   "id": "4wdg8_v1",
+   "published": "2026-12-02T17:24:13.565334",
+   "source": "rerun"
+  },
+  {
+   "id": "yqxmf_v1",
+   "published": "2026-12-02T17:23:15.768242",
+   "source": "rerun"
+  },
+  {
+   "id": "96hcu_v1",
+   "published": "2026-12-01T20:35:28.677835",
+   "source": "rerun"
+  },
+  {
+   "id": "vh2jz_v1",
+   "published": "2026-12-01T20:33:39.600366",
+   "source": "rerun"
+  },
+  {
+   "id": "ps6vq_v1",
+   "published": "2026-12-01T20:33:04.345106",
+   "source": "rerun"
+  },
+  {
+   "id": "et5fw_v3",
+   "published": "2026-12-01T19:44:03.322837",
+   "source": "rerun"
+  },
+  {
+   "id": "dv69t_v1",
+   "published": "2026-12-01T19:43:12.411373",
+   "source": "rerun"
+  },
+  {
+   "id": "dntmq_v1",
+   "published": "2026-11-24T14:19:33.267319",
+   "source": "rerun"
+  },
+  {
+   "id": "fb2h6_v1",
+   "published": "2026-11-24T14:17:34.510899",
+   "source": "rerun"
+  },
+  {
+   "id": "zjkd2_v3",
+   "published": "2026-11-24T14:13:22.972011",
+   "source": "rerun"
+  },
+  {
+   "id": "9kwnq_v2",
+   "published": "2026-11-24T14:12:18.408216",
+   "source": "rerun"
+  },
+  {
+   "id": "qf9ze_v1",
+   "published": "2026-11-24T14:11:53.368388",
+   "source": "rerun"
+  },
+  {
+   "id": "whm6a_v1",
+   "published": "2026-11-24T14:10:23.695544",
+   "source": "rerun"
+  },
+  {
+   "id": "deg87_v1",
+   "published": "2026-11-24T14:06:03.519283",
+   "source": "rerun"
+  },
+  {
+   "id": "63qwr_v1",
+   "published": "2026-11-17T18:53:03.653522",
+   "source": "rerun"
+  },
+  {
+   "id": "esw4c_v1",
+   "published": "2026-11-17T18:37:30.852316",
+   "source": "rerun"
+  },
+  {
+   "id": "6wj82_v3",
+   "published": "2026-11-17T18:36:23.401536",
+   "source": "rerun"
+  },
+  {
+   "id": "6r24v_v1",
+   "published": "2026-11-17T18:31:29.296558",
+   "source": "rerun"
+  },
+  {
+   "id": "wfbd9_v2",
+   "published": "2026-11-12T17:22:25.420841",
+   "source": "rerun"
+  },
+  {
+   "id": "s9fy5_v2",
+   "published": "2026-11-12T17:21:36.343256",
+   "source": "rerun"
+  },
+  {
+   "id": "8cws4_v1",
+   "published": "2026-11-12T17:21:11.623927",
+   "source": "rerun"
+  },
+  {
+   "id": "syfkn_v1",
+   "published": "2026-11-10T21:04:57.610556",
+   "source": "rerun"
+  },
+  {
+   "id": "94a6f_v2",
+   "published": "2026-11-10T21:03:52.632318",
+   "source": "rerun"
+  },
+  {
+   "id": "nzyx4_v1",
+   "published": "2026-11-10T01:00:56.372611",
+   "source": "rerun"
+  },
+  {
+   "id": "knjea_v2",
+   "published": "2026-11-06T23:43:10.776515",
+   "source": "rerun"
+  },
+  {
+   "id": "cz2tr_v1",
+   "published": "2026-11-04T17:14:32.193759",
+   "source": "rerun"
+  },
+  {
+   "id": "5nf6m_v1",
+   "published": "2026-11-02T20:09:00.731664",
+   "source": "rerun"
+  },
+  {
+   "id": "zfw8n_v1",
+   "published": "2026-11-02T20:07:34.981390",
+   "source": "rerun"
+  },
+  {
+   "id": "4vsny_v1",
+   "published": "2026-11-02T20:06:58.482071",
+   "source": "rerun"
+  },
+  {
+   "id": "9wgpy_v2",
+   "published": "2026-11-02T20:06:23.803515",
+   "source": "rerun"
+  },
+  {
+   "id": "s6tj8_v1",
+   "published": "2026-11-02T20:05:03.783341",
+   "source": "rerun"
+  },
+  {
+   "id": "xr6ds_v1",
+   "published": "2026-11-02T20:01:01.102677",
+   "source": "rerun"
+  },
+  {
+   "id": "gqdcb_v1",
+   "published": "2026-11-02T19:59:49.404090",
+   "source": "rerun"
+  },
+  {
+   "id": "krdpw_v1",
+   "published": "2026-11-02T19:58:14.460982",
+   "source": "rerun"
+  },
+  {
+   "id": "aynh6_v2",
+   "published": "2026-11-02T19:56:26.981835",
+   "source": "rerun"
+  },
+  {
+   "id": "pguh7_v1",
+   "published": "2026-10-27T20:19:49.194459",
+   "source": "rerun"
+  },
+  {
+   "id": "jz6tv_v1",
+   "published": "2026-10-27T20:11:31.676994",
+   "source": "rerun"
+  },
+  {
+   "id": "x64tn_v2",
+   "published": "2026-10-27T20:10:31.198305",
+   "source": "rerun"
+  },
+  {
+   "id": "uwqxa_v1",
+   "published": "2026-10-27T20:08:05.207172",
+   "source": "rerun"
+  },
+  {
+   "id": "tj9n5_v1",
+   "published": "2026-10-22T17:14:02.045759",
+   "source": "rerun"
+  },
+  {
+   "id": "3gd2x_v1",
+   "published": "2026-10-22T17:12:25.980040",
+   "source": "rerun"
+  },
+  {
+   "id": "z5v2s_v5",
+   "published": "2026-10-21T18:47:37.027204",
+   "source": "rerun"
+  },
+  {
+   "id": "7vsbw_v1",
+   "published": "2026-10-21T18:46:19.484136",
+   "source": "rerun"
+  },
+  {
+   "id": "d5hsu_v1",
+   "published": "2026-10-21T18:45:31.496913",
+   "source": "rerun"
+  },
+  {
+   "id": "7fh5y_v1",
+   "published": "2026-10-21T18:44:33.482071",
+   "source": "rerun"
+  },
+  {
+   "id": "9ntxg_v4",
+   "published": "2026-10-19T21:17:17.658769",
+   "source": "rerun"
+  },
+  {
+   "id": "58yda_v2",
+   "published": "2026-10-19T21:10:34.278181",
+   "source": "rerun"
+  },
+  {
+   "id": "njb39_v1",
+   "published": "2026-10-15T19:35:15.754769",
+   "source": "rerun"
+  },
+  {
+   "id": "6ja2r_v1",
+   "published": "2026-10-15T19:33:01.640731",
+   "source": "rerun"
+  },
+  {
+   "id": "ht2x6_v1",
+   "published": "2026-10-15T19:31:29.044133",
+   "source": "rerun"
+  },
+  {
+   "id": "ruw7p_v4",
+   "published": "2026-10-15T19:30:07.942257",
+   "source": "rerun"
+  },
+  {
+   "id": "vgyed_v2",
+   "published": "2026-10-15T18:01:00.825731",
+   "source": "rerun"
+  },
+  {
+   "id": "4qmua_v4",
+   "published": "2026-10-15T17:38:33.831308",
+   "source": "rerun"
+  },
+  {
+   "id": "9tnr8_v3",
+   "published": "2026-10-15T16:45:31.400766",
+   "source": "rerun"
+  },
+  {
+   "id": "zrs84_v1",
+   "published": "2026-10-09T21:26:52.005988",
+   "source": "rerun"
+  },
+  {
+   "id": "szuh5_v1",
+   "published": "2026-10-09T21:25:40.169430",
+   "source": "rerun"
+  },
+  {
+   "id": "5fjuh_v1",
+   "published": "2026-10-09T21:11:54.857922",
+   "source": "rerun"
+  },
+  {
+   "id": "d8gcu_v5",
+   "published": "2026-10-08T21:11:15.195468",
+   "source": "rerun"
+  },
+  {
+   "id": "ctbzg_v1",
+   "published": "2026-10-06T22:11:05.581064",
+   "source": "rerun"
+  },
+  {
+   "id": "fqezp_v2",
+   "published": "2026-10-06T22:06:43.470718",
+   "source": "rerun"
+  },
+  {
+   "id": "6xuhr_v1",
+   "published": "2026-10-06T21:58:45.526160",
+   "source": "rerun"
+  },
+  {
+   "id": "468vt_v1",
+   "published": "2026-10-02T21:42:52.835317",
+   "source": "rerun"
+  },
+  {
+   "id": "t3nmr_v1",
+   "published": "2026-10-01T17:35:29.966776",
+   "source": "rerun"
+  },
+  {
+   "id": "zctw7_v1",
+   "published": "2026-10-01T17:33:21.579978",
+   "source": "rerun"
+  },
+  {
+   "id": "26zag_v2",
+   "published": "2026-10-01T17:28:09.801937",
+   "source": "rerun"
+  },
+  {
+   "id": "t2p56_v5",
+   "published": "2026-09-30T21:37:20.357485",
+   "source": "rerun"
+  },
+  {
+   "id": "gfe8s_v1",
+   "published": "2026-09-30T21:01:45.080395",
+   "source": "rerun"
+  },
+  {
+   "id": "7rgsw_v1",
+   "published": "2026-09-30T20:58:46.974656",
+   "source": "rerun"
+  },
+  {
+   "id": "3x2zw_v1",
+   "published": "2026-09-30T18:48:33.586964",
+   "source": "rerun"
+  },
+  {
+   "id": "bfy2x_v1",
+   "published": "2026-09-21T23:18:34.334502",
+   "source": "rerun"
+  },
+  {
+   "id": "z9kjf_v4",
+   "published": "2026-09-21T22:39:36.833395",
+   "source": "rerun"
+  },
+  {
+   "id": "8g7ja_v1",
+   "published": "2026-09-21T22:39:12.528855",
+   "source": "rerun"
+  },
+  {
+   "id": "ehcvm_v2",
+   "published": "2026-09-16T18:16:19.897272",
+   "source": "rerun"
+  },
+  {
+   "id": "smxe5_v3",
+   "published": "2026-09-16T18:16:02.264341",
+   "source": "rerun"
+  },
+  {
+   "id": "cyu3m_v1",
+   "published": "2026-09-16T18:14:32.354007",
+   "source": "rerun"
+  },
+  {
+   "id": "praxg_v3",
+   "published": "2026-09-16T18:10:44.645503",
+   "source": "rerun"
+  },
+  {
+   "id": "5wrsm_v2",
+   "published": "2026-09-16T18:08:51.503246",
+   "source": "rerun"
+  },
+  {
+   "id": "ja7bs_v1",
+   "published": "2026-09-16T18:03:19.823171",
+   "source": "rerun"
+  },
+  {
+   "id": "xs64q_v1",
+   "published": "2026-09-16T17:59:53.232921",
+   "source": "rerun"
+  },
+  {
+   "id": "my9es_v1",
+   "published": "2026-09-08T20:07:56.703847",
+   "source": "rerun"
+  },
+  {
+   "id": "re49n_v1",
+   "published": "2026-09-08T20:07:31.114969",
+   "source": "rerun"
+  },
+  {
+   "id": "j64ct_v1",
+   "published": "2026-09-08T20:00:40.591852",
+   "source": "rerun"
+  },
+  {
+   "id": "cdqtu_v1",
+   "published": "2026-09-08T19:01:04.557904",
+   "source": "rerun"
+  },
+  {
+   "id": "hkudx_v1",
+   "published": "2026-09-08T18:59:52.482652",
+   "source": "rerun"
+  },
+  {
+   "id": "2wq3b_v1",
+   "published": "2026-09-08T18:59:22.085347",
+   "source": "rerun"
+  },
+  {
+   "id": "q59x4_v1",
+   "published": "2026-09-08T17:35:24.744159",
+   "source": "rerun"
+  },
+  {
+   "id": "s7xvj_v1",
+   "published": "2026-09-08T17:24:02.133807",
+   "source": "rerun"
+  },
+  {
+   "id": "fjnd5_v1",
+   "published": "2026-08-31T18:29:41.067157",
+   "source": "rerun"
+  },
+  {
+   "id": "vqh39_v3",
+   "published": "2026-08-31T18:29:01.242270",
+   "source": "rerun"
+  },
+  {
+   "id": "u2pb9_v1",
+   "published": "2026-08-31T18:27:34.038803",
+   "source": "rerun"
+  },
+  {
+   "id": "asrhy_v1",
+   "published": "2026-08-28T20:17:57.281680",
+   "source": "rerun"
+  },
+  {
+   "id": "gs4ft_v1",
+   "published": "2026-08-28T20:16:49.837885",
+   "source": "rerun"
+  },
+  {
+   "id": "tvxc5_v1",
+   "published": "2026-08-28T20:07:48.308275",
+   "source": "rerun"
+  },
+  {
+   "id": "fztqn_v1",
+   "published": "2026-08-28T20:06:07.396045",
+   "source": "rerun"
+  },
+  {
+   "id": "6sa5k_v1",
+   "published": "2026-08-28T20:05:57.998887",
+   "source": "rerun"
+  },
+  {
+   "id": "x7n9h_v1",
+   "published": "2026-08-28T19:59:08.465170",
+   "source": "rerun"
+  },
+  {
+   "id": "duymx_v1",
+   "published": "2026-08-20T21:48:28.992483",
+   "source": "rerun"
+  },
+  {
+   "id": "5sz8u_v1",
+   "published": "2026-08-20T21:47:56.004769",
+   "source": "rerun"
+  },
+  {
+   "id": "2b7z5_v2",
+   "published": "2026-08-20T21:38:29.124346",
+   "source": "rerun"
+  },
+  {
+   "id": "g95t8_v1",
+   "published": "2026-08-20T21:38:10.196431",
+   "source": "rerun"
+  },
+  {
+   "id": "qg5x6_v5",
+   "published": "2026-08-20T21:27:27.662786",
+   "source": "rerun"
+  },
+  {
+   "id": "px7sm_v1",
+   "published": "2026-08-20T21:19:07.212846",
+   "source": "rerun"
+  },
+  {
+   "id": "5rb94_v2",
+   "published": "2026-08-20T21:15:03.765654",
+   "source": "rerun"
+  },
+  {
+   "id": "z2uxb_v1",
+   "published": "2026-08-20T21:14:00.492413",
+   "source": "rerun"
+  }
+ ],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
