@@ -43,6 +43,7 @@
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
+  "c4xwg_v2",
   "cdqtu_v1",
   "ctbzg_v1",
   "ctbzg_v2",
@@ -140,6 +141,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We could not check 1 repository: gitlab.uzh.ch/crsuzh (invalid or inaccessible GitLab repository).\n-  We found 0 files in 1 repository.\n-  We did not check 1 linked deposit that is not this paper's own: https://osf.io/g5sny (others' data).\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
+  {
+   "id": "c4xwg_v2",
+   "title": "The EEGManyPipelines Dataset: Metascientific Data on 168 Independent Analyses of a Single EEG Dataset",
+   "url": "https://osf.io/preprints/metaarxiv/c4xwg_v2/",
+   "published": "2026-12-16T17:54:08.633656",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 23 files in 1 repository.\n-  The paper links to or names a repository registered at re3data.org (brainlife), which we list but cannot read.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We left out 3 files that do not belong in a repository: operating system (3). Remove them from the repository.",
    "findings": []
   },
   {

@@ -43,6 +43,7 @@
   "aynh6_v2",
   "b78x2_v1",
   "bfy2x_v1",
+  "c4xwg_v2",
   "cdqtu_v1",
   "ctbzg_v1",
   "ctbzg_v2",
@@ -148,6 +149,30 @@
     }
    ],
    "scripts": 2
+  },
+  {
+   "id": "c4xwg_v2",
+   "title": "The EEGManyPipelines Dataset: Metascientific Data on 168 Independent Analyses of a Single EEG Dataset",
+   "url": "https://osf.io/preprints/metaarxiv/c4xwg_v2/",
+   "published": "2026-12-16T17:54:08.633656",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "correct_data.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "demographic_final_sample_teamid_reduced.csv"
+    },
+    {
+     "file": "plot_experience_job_gender.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "missing_files": "final_data.csv, demographic_country_gender.csv"
+    }
+   ],
+   "scripts": 3
   },
   {
    "id": "wvx48_v3",
