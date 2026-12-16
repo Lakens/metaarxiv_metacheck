@@ -144,6 +144,16 @@
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 3 sets of columns that we could not name, 8 files with rating columns in no scale.",
    "findings": []
+  },
+  {
+   "id": "5qbxe_v1",
+   "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",
+   "url": "https://osf.io/preprints/metaarxiv/5qbxe_v1/",
+   "published": "2026-12-08T19:33:56.868644",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 2 sets of columns that we could not name.",
+   "findings": []
   }
  ]
 }
