@@ -50,6 +50,7 @@
   "cz2tr_v1",
   "d5hsu_v1",
   "d8gcu_v5",
+  "dbxak_v1",
   "deg87_v1",
   "djrtv_v1",
   "dntmq_v1",
@@ -131,6 +132,23 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "dbxak_v1",
+   "title": "Declining Proportion of Generative AI Nonuse Declarations Under a Mandatory Disclosure Form",
+   "url": "https://osf.io/preprints/metaarxiv/dbxak_v1/",
+   "published": "2026-12-16T17:58:49.874146",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "cluster_sensitivity.py",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    }
+   ],
+   "scripts": 2
+  },
   {
    "id": "wvx48_v3",
    "title": "Many Pipelines, One Dataset: Analytic Flexibility and Its Impact in EEG Research",
