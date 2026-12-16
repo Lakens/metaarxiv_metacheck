@@ -4,11 +4,6 @@
  "backfill_sent": 107,
  "queue": [
   {
-   "id": "hxq32_v1",
-   "published": "2026-12-08T19:33:11.414555",
-   "source": "rerun"
-  },
-  {
    "id": "vdzwg_v1",
    "published": "2026-12-02T17:26:33.209459",
    "source": "rerun"
