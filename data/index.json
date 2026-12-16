@@ -54,7 +54,7 @@
    ],
    "published": "2026-12-14T20:22:04.310329",
    "url": "https://osf.io/preprints/metaarxiv/wvx48_v3/",
-   "checked": "2026-12-14T20:26:20+00:00",
+   "checked": "2026-12-16T07:42:56+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "na",
@@ -69,6 +69,7 @@
     "code_check": "yellow",
     "data_check": "red",
     "codebook_check": "yellow",
+    "scale_check": "na",
     "reproducibility_check": "red",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
