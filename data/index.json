@@ -120,7 +120,7 @@
    ],
    "published": "2026-12-14T20:15:03.035998",
    "url": "https://osf.io/preprints/metaarxiv/3zm5r_v2/",
-   "checked": "2026-12-14T20:32:58+00:00",
+   "checked": "2026-12-16T11:58:10+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "yellow",
@@ -135,6 +135,7 @@
     "code_check": "na",
     "data_check": "red",
     "codebook_check": "yellow",
+    "scale_check": "na",
     "reproducibility_check": "na",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
