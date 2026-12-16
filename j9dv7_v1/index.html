@@ -206,21 +206,22 @@ MetaCheck Report
 (no title found in the file)
 </p>
 <p class="meta">
-2026-12-10 · Metacheck 0.5.2.32
+2026-12-16 · Metacheck 0.6.0.19
 </p>
 </header>
 <div class="mc-main">
 <nav class="counts" aria-label="Results">
-<span class="count fix zero"><b>0</b><span>to
-fix</span></span><a class="count improve" href="#improve"><b>3</b><span>to
+<a class="count fix" href="#fix"><b>1</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>1</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
-by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>12</b><span>not
+by
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>13</b><span>not
 applicable</span></a>
 </nav>
-<h2 id="improve">To check <span class="n">(3)</span></h2>
-<div class="check improve">
+<h2 id="fix">To fix <span class="n">(1)</span></h2>
+<div class="check fix">
 <div class="check-head">
-<p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
+<p><span class="tag fix">To fix</span> <span class="check-title">Reproducibility Check</span></p>
 </div>
 <div class="rows">
 <div class="label">
@@ -228,36 +229,30 @@ applicable</span></a>
 </div>
 <div class="text">
 <ul>
-<li>We could not check 1 repository: <a href="https://github.com/ssycmd/TRACE-SR" class="uri">https://github.com/ssycmd/TRACE-SR</a> (invalid or
-inaccessible GitHub repository).</li>
-<li>We found 0 files in 1 repository.</li>
-<li>We found 0 README files and 0 repositories without READMEs.</li>
+<li>We assessed 1 R code file for reproducibility and ran it (each in an
+isolated Docker container).</li>
+<li>0 of 1 script ran without error when executed.</li>
+<li>Of the others, 1 did not reproduce.</li>
+<li>1 installable dependency detected.</li>
+<li>We assessed 60 Python code files for reproducibility and ran 52 of
+them.</li>
+<li>13 of 52 Python scripts ran without error when executed (1 more file
+is imported by other files, not run on its own).</li>
+<li>Of the others, 3 did not reproduce and 36 could not be checked
+automatically.</li>
+<li>0 installable Python dependencies detected.</li>
 </ul>
 </div>
+<div class="label">
+<p>Note</p>
 </div>
-<details>
-<summary>
-Show details
-</summary>
-<div class="fold">
-<h4 id="repositories-that-could-not-be-checked">Repositories that could
-not be checked</h4>
-<p>These repositories are linked in the paper, but their contents could
-not be retrieved, so nothing below describes them. When the reason is
-that the platform did not answer, running the check again later may
-work.</p>
-<ul>
-<li><a href="https://github.com/ssycmd/TRACE-SR" class="uri">https://github.com/ssycmd/TRACE-SR</a>: invalid or
-inaccessible GitHub repository</li>
-</ul>
-<h4 id="whose-deposits">Whose Deposits</h4>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://github.com/ssycmd/TRACE-SR" target="_blank">github.com/ssycmd/TRACE-SR</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr></tbody></table></div>
-<h4 id="repositories">Repositories</h4>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th>Error</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://github.com/ssycmd/TRACE-SR" target="_blank">github.com/ssycmd/TRACE-SR</a></td><td>github</td><td>invalid or inaccessible GitHub repository</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr></tbody></table></div>
-<p>README files were found in all repositories.</p>
+<div class="text">
+<p>See the section <a href="#section-reproducibility_check">Reproducibility Check</a> below
+for the details.</p>
 </div>
-</details>
 </div>
+</div>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
 <div class="check improve">
 <div class="check-head">
 <p><span class="tag improve">To check</span> <span class="check-title">Code Check</span></p>
@@ -268,11 +263,17 @@ inaccessible GitHub repository</li>
 </div>
 <div class="text">
 <ul>
-<li>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+<li>We found 1 R, 60 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
 and 0 JASP code files.</li>
-<li>We could not list every file of 1 repository, so the checks did not
-see all its files: <a href="https://github.com/ssycmd/TRACE-SR" class="uri">https://github.com/ssycmd/TRACE-SR</a> (could not be listed:
-invalid or inaccessible GitHub repository).</li>
+<li>1 code file (stage45_fixtures.py) had no comments.</li>
+<li>Libraries/imports were loaded in multiple places in
+verify_bundle.py, validate_pairwise.py, test_pairwise.py.</li>
+<li>No pinned R/package environment (renv.lock, sessionInfo(), or
+groundhog/checkpoint) was found. Consider adding a solution to improve
+computational reproducibility.</li>
+<li>No list of Python package versions (requirements.txt or similar) was
+found. Consider adding one to improve computational
+reproducibility.</li>
 </ul>
 </div>
 </div>
@@ -280,48 +281,87 @@ invalid or inaccessible GitHub repository).</li>
 <summary>
 Show details
 </summary>
-<div id="repositories-not-listed-in-full" class="fold">
-<h4>Repositories not listed in full</h4>
-<p>The checks below did not see every file of this repository, because
-it could not be listed in full:</p>
-<ul>
-<li><a href="https://github.com/ssycmd/TRACE-SR" class="uri">https://github.com/ssycmd/TRACE-SR</a>: could not be listed
-(invalid or inaccessible GitHub repository), so none of its files were
-checked.</li>
-</ul>
-</div>
-</details>
-</div>
-<div class="check improve">
-<div class="check-head">
-<p><span class="tag improve">To check</span> <span class="check-title">Data Check</span></p>
-</div>
-<div class="rows">
-<div class="label">
-<p>What we found</p>
-</div>
-<div class="text">
-<ul>
-<li>We found no files to analyse.</li>
-<li>We could not list every file of 1 repository, so the checks did not
-see all its files: <a href="https://github.com/ssycmd/TRACE-SR" class="uri">https://github.com/ssycmd/TRACE-SR</a> (could not be listed:
-invalid or inaccessible GitHub repository).</li>
-</ul>
-</div>
-</div>
-<details>
-<summary>
-Show details
-</summary>
-<div id="repositories-not-listed-in-full-1" class="fold">
-<h4>Repositories not listed in full</h4>
-<p>The checks below did not see every file of this repository, because
-it could not be listed in full:</p>
-<ul>
-<li><a href="https://github.com/ssycmd/TRACE-SR" class="uri">https://github.com/ssycmd/TRACE-SR</a>: could not be listed
-(invalid or inaccessible GitHub repository), so none of its files were
-checked.</li>
-</ul>
+<div class="fold">
+<p>Below, we describe some best coding practices and give the results of
+automatic evaluation of these practices in the code files below. This
+check may miss things or produce false positives if your scripts are
+less typical.</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:15em;overflow:auto;"><table class="dt-static"><thead><tr><th>File Name</th><th>% Comments</th><th class="dt-right">Missing Files</th><th class="dt-right">Absolute Paths</th><th class="dt-right">Code Between Libraries</th></tr></thead><tbody><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/scripts/install_skills.py" target="_blank">install_skills.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/scripts/verify_bundle.py" target="_blank">verify_bundle.py</a></td><td>1%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">105</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/advanced_analysis_handoff.py" target="_blank">advanced_analysis_handoff.py</a></td><td>1%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_citation_search.py" target="_blank">audit_citation_search.py</a></td><td>1%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_dedup.py" target="_blank">audit_dedup.py</a></td><td>1%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_dedup_v1_1_legacy.py" target="_blank">audit_dedup_v1_1_legacy.py</a></td><td>2%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_extraction.py" target="_blank">audit_extraction.py</a></td><td>1%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_extraction_provenance.py" target="_blank">audit_extraction_provenance.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_fulltext_transparency.py" target="_blank">audit_fulltext_transparency.py</a></td><td>1%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_human_screening_review.py" target="_blank">audit_human_screening_review.py</a></td><td>1%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_model_screening_provenance.py" target="_blank">audit_model_screening_provenance.py</a></td><td>1%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_reconciliation.py" target="_blank">audit_reconciliation.py</a></td><td>1%</td><td class="dt-right">2</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_report_study_linkage.py" target="_blank">audit_report_study_linkage.py</a></td><td>2%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_retrieval.py" target="_blank">audit_retrieval.py</a></td><td>2%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_screening_transparency.py" target="_blank">audit_screening_transparency.py</a></td><td>1%</td><td class="dt-right">2</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_screening_transparency_v1_1_legacy.py" target="_blank">audit_screening_transparency_v1_1_legacy.py</a></td><td>1%</td><td class="dt-right">3</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_search_design.py" target="_blank">audit_search_design.py</a></td><td>1%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_search_runs.py" target="_blank">audit_search_runs.py</a></td><td>2%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_source_package.py" target="_blank">audit_source_package.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_stage3_isolation.py" target="_blank">audit_stage3_isolation.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">3</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_stage4_coverage.py" target="_blank">audit_stage4_coverage.py</a></td><td>1%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/build_dedup_clusters.py" target="_blank">build_dedup_clusters.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/build_model_screening_requests.py" target="_blank">build_model_screening_requests.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/build_prisma.py" target="_blank">build_prisma.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/freeze_search_plan.py" target="_blank">freeze_search_plan.py</a></td><td>1%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/generate_dedup_candidates.py" target="_blank">generate_dedup_candidates.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/generate_dedup_candidates_v1_1_legacy.py" target="_blank">generate_dedup_candidates_v1_1_legacy.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/init_review_project.py" target="_blank">init_review_project.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/migrate_screening_v1_1_to_v1_2.py" target="_blank">migrate_screening_v1_1_to_v1_2.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/pairwise_backend.R" target="_blank">pairwise_backend.R</a></td><td>4%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right" data-na="1"></td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/reference_lookup.py" target="_blank">reference_lookup.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/reporting_toolkit.py" target="_blank">reporting_toolkit.py</a></td><td>1%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/run_pairwise.py" target="_blank">run_pairwise.py</a></td><td>0%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/run_stage3.py" target="_blank">run_stage3.py</a></td><td>0%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/sample_consensus_citation_context.py" target="_blank">sample_consensus_citation_context.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/sample_consensus_exclusions.py" target="_blank">sample_consensus_exclusions.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/stage56_workflow.py" target="_blank">stage56_workflow.py</a></td><td>1%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/validate_pairwise.py" target="_blank">validate_pairwise.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">13</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/legacy_test_screening_transparency_v1_1.py" target="_blank">legacy_test_screening_transparency_v1_1.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/legacy_test_search_and_dedup_v1_1.py" target="_blank">legacy_test_search_and_dedup_v1_1.py</a></td><td>5%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/stage45_fixtures.py" target="_blank">stage45_fixtures.py</a></td><td>0%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_advanced_analysis_handoff.py" target="_blank">test_advanced_analysis_handoff.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_citation_search.py" target="_blank">test_citation_search.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_extraction_and_prisma.py" target="_blank">test_extraction_and_prisma.py</a></td><td>7%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_extraction_freeze.py" target="_blank">test_extraction_freeze.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_extraction_provenance.py" target="_blank">test_extraction_provenance.py</a></td><td>1%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_fulltext_transparency.py" target="_blank">test_fulltext_transparency.py</a></td><td>4%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_human_screening_review.py" target="_blank">test_human_screening_review.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_model_screening_provenance.py" target="_blank">test_model_screening_provenance.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_pairwise.py" target="_blank">test_pairwise.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">64</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_report_study_linkage.py" target="_blank">test_report_study_linkage.py</a></td><td>8%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_reporting_toolkit.py" target="_blank">test_reporting_toolkit.py</a></td><td>1%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_retrieval_audit.py" target="_blank">test_retrieval_audit.py</a></td><td>8%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_screening_transparency.py" target="_blank">test_screening_transparency.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_search_and_dedup.py" target="_blank">test_search_and_dedup.py</a></td><td>2%</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_stage3_orchestrator.py" target="_blank">test_stage3_orchestrator.py</a></td><td>5%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_stage45_source_controls.py" target="_blank">test_stage45_source_controls.py</a></td><td>1%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/tests/test_stage56_workflow.py" target="_blank">test_stage56_workflow.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-question-refiner/scripts/run_gate1_questionnaire.py" target="_blank">run_gate1_questionnaire.py</a></td><td>0%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-question-refiner/scripts/validate_gate1.py" target="_blank">validate_gate1.py</a></td><td>2%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-question-refiner/tests/test_gate1_questionnaire_runner.py" target="_blank">test_gate1_questionnaire_runner.py</a></td><td>3%</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">1</td></tr></tbody></table></div></div>
+<h4 id="code-comments">Code Comments</h4>
+<p>Best programming practice is to add comments to code, to explain what
+the code does (to yourself in the future, or peers who want to re-use
+your code). Note: this percentage counts only <code>#</code> comments; 1
+of these Python file is documented via docstrings
+(<code>&quot;&quot;&quot;...&quot;&quot;&quot;</code>), which are not counted as comments here since
+they are string literals, not comment syntax.</p>
+<h4 id="missing-files">Missing Files</h4>
+<p>The scripts load files, but 17 scripts loaded 21 files that could not
+be automatically identified in the repository. Check if the following
+files are made available, so that others can reproduce your code, or
+that the files are missing:</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:15em;overflow:auto;"><table class="dt-static"><thead><tr><th>File name</th><th>Missing Files</th></tr></thead><tbody><tr><td>audit_citation_search.py</td><td>citation_search_flags.csv</td></tr><tr><td>audit_dedup.py</td><td>dedup_flags.csv</td></tr><tr><td>audit_dedup_v1_1_legacy.py</td><td>dedup_flags.csv</td></tr><tr><td>audit_extraction.py</td><td>extraction_audit_flags.csv</td></tr><tr><td>audit_fulltext_transparency.py</td><td>fulltext_transparency_flags.csv</td></tr><tr><td>audit_human_screening_review.py</td><td>human_screening_audit_flags.csv</td></tr><tr><td>audit_model_screening_provenance.py</td><td>model_provenance_flags.csv</td></tr><tr><td>audit_reconciliation.py</td><td>reconciliation_transition_matrix.csv, reconciliation_audit_flags.csv</td></tr><tr><td>audit_report_study_linkage.py</td><td>report_study_linkage_flags.csv</td></tr><tr><td>audit_retrieval.py</td><td>retrieval_audit_flags.csv</td></tr><tr><td>audit_screening_transparency.py</td><td>screening_transparency_flags.csv, screening_audit_public.csv</td></tr><tr><td>audit_screening_transparency_v1_1_legacy.py</td><td>screening_transparency_flags.csv, a1_a2_agreement.csv, screening_audit_public.csv</td></tr><tr><td>audit_search_design.py</td><td>search_design_flags.csv</td></tr><tr><td>audit_search_runs.py</td><td>search_run_flags.csv</td></tr><tr><td>run_pairwise.py</td><td>validated-input.csv</td></tr><tr><td>stage56_workflow.py</td><td>summary-of-findings.csv</td></tr><tr><td>test_search_and_dedup.py</td><td>1.3</td></tr></tbody></table></div></div>
+<h4 id="absolute-paths">Absolute Paths</h4>
+<p>Best programming practice is to use relative file paths (e.g.,
+‘./files’) instead of absolute file paths (e.g.,
+‘C://Lakens/project_dir/files’) as these folder names do not exist on
+other computers. The following absolute file paths were found in 1 code
+file. However, these may be false positives in code like
+<code>paste0(dir, &#39;/file.csv&#39;)</code>.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File name</th><th>Absolute paths found</th></tr></thead><tbody><tr><td>audit_stage3_isolation.py</td><td>/passes/A1/output | /passes/A2/output | /passes/{other}/</td></tr></tbody></table></div>
+<h4 id="working-directory-setwd">Working Directory (setwd)</h4>
+<p>Best programming practice is to avoid <code>setwd()</code> in
+analysis code: it hardcodes an assumption about the working directory
+(often an absolute path on the author’s own machine), so the code breaks
+when run anywhere else. Keep the working directory as the caller sets it
+and use relative paths. No <code>setwd()</code> calls were found in any
+of the code files.</p>
+<h4 id="package-installation-install.packages">Package Installation
+(install.packages)</h4>
+<p>Best programming practice is to avoid <code>install.packages()</code>
+in analysis code: it installs software on whoever runs the script
+without asking, which is at minimum disruptive (an unexpected install,
+network access, a package version the author never tested against) and
+at worst a security risk if it points at an untrusted repository.
+Document required packages instead (a README, or a list of them: an
+<code>renv.lock</code>/<code>DESCRIPTION</code> for R, a
+<code>requirements.txt</code> for Python). No
+<code>install.packages()</code> calls were found in any of the code
+files.</p>
+<h4 id="libraries-imports">Libraries / Imports</h4>
+<p>Best programming practice is to load all required libraries/imports
+in one block near the top of the code. In 3 code files,
+libraries/imports were at multiple places (i.e., with more than 3
+non-comment lines in between).</p>
+<h4 id="packages-dependencies">Packages / Dependencies</h4>
+<p>The code files load 29 distinct packages/libraries: argparse,
+collections, copy, csv, datetime, difflib, grDevices, hashlib, html,
+importlib, io, json, math, metafor, os, pathlib, random, re, shutil,
+stage45_fixtures, subprocess, sys, tempfile, textwrap, unicodedata,
+unittest, urllib, utils, uuid. These are the names found in the source
+(no version information is available from static analysis).</p>
+<h4 id="reproducible-environment">Reproducible Environment</h4>
+<p>No <code>renv.lock</code> file,
+<code>sessionInfo()</code>/<code>session_info()</code> record, or
+<code>groundhog</code>/<code>checkpoint</code> date-pin call was found
+anywhere in the repository. Without one of these, the exact R and
+package versions used for the analysis are not recoverable, and package
+versions may drift between when this analysis was run and any later
+reproduction attempt. Consider depositing an <code>renv.lock</code> (via
+the <code>renv</code> package), a <code>sessionInfo()</code> text dump,
+or a <code>groundhog</code>/<code>checkpoint</code> date-pin alongside
+the code.</p>
+<p>No list of the Python packages the code needs (a
+<code>requirements.txt</code>, <code>environment.yml</code>,
+<code>Pipfile.lock</code>, <code>poetry.lock</code>,
+<code>uv.lock</code> or <code>pyproject.toml</code>) was found anywhere
+in the repository. Without one, the package versions used for the
+analysis are not recoverable, and they may drift between when this
+analysis was run and any later reproduction attempt. Consider depositing
+a <code>requirements.txt</code> that lists each package with its version
+(for example the output of <code>pip freeze</code>).</p>
+<h4 id="parsable-code">Parsable code</h4>
+<p>All R-type code files (.R, .Rmd, .qmd) could be read in. There were
+no parsing issues.</p>
 </div>
 </details>
 </div>
@@ -332,14 +372,32 @@ checked.</li>
 <p><span class="tag info">Info</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-14">PubPeer Comments</a></p>
+<p><a href="#detail-15">PubPeer Comments</a></p>
 </div>
 <div class="d">
 <p>You cited 1 reference with comments in PubPeer.</p>
 </div>
 </div>
 </div>
-<h2 id="na">Not applicable <span class="n">(12)</span></h2>
+<h2 id="fine">Fine <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-9">Repository Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We found 161 files in 1 repository.</li>
+<li>We found 3 README files and 0 repositories without READMEs.</li>
+<li>We could not classify 13 files.</li>
+</ul>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(13)</span></h2>
 <div class="done">
 <div class="done-row">
 <div class="tagcell">
@@ -437,6 +495,25 @@ statistics written in APA format.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
+<p><a href="#detail-11">Data Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We classified 161 files: 46 data, 63 code, 38 documentation, 1
+output, 13 unknown.</li>
+<li>We found 0 tabular data files and extracted 0 columns from 0 of
+them.</li>
+<li>We grouped the files into 1 study group (ex1), plus 3
+collection-level files (README/ro-crate metadata). We found no readable
+tabular data files to validate.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
 <p>Codebook Check</p>
 </div>
 <div class="d">
@@ -448,13 +525,11 @@ statistics written in APA format.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p>Reproducibility Check</p>
+<p>Scale Check</p>
 </div>
 <div class="d">
-<ul>
-<li>We found no R or Python code files to assess for
-reproducibility.</li>
-</ul>
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
 </div>
 </div>
 <div class="done-row">
@@ -462,7 +537,7 @@ reproducibility.</li>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-15">RetractionWatch</a></p>
+<p><a href="#detail-16">RetractionWatch</a></p>
 </div>
 <div class="d">
 <p>No citations to articles in the RetractionWatch database were
@@ -474,12 +549,1206 @@ found.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-16">Replication Check</a></p>
+<p><a href="#detail-17">Replication Check</a></p>
 </div>
 <div class="d">
 <p>No citations to articles in the FLoRA database were found.</p>
 </div>
 </div>
+</div>
+<h2 id="section-reproducibility_check">Reproducibility Check</h2>
+<p>We ran the paper’s 1 R script and 52 Python scripts in the order they
+depend on each other, each in an isolated container, for at most 5
+minutes per script.</p>
+<p><strong>13 of 53 scripts ran to the end</strong>: 4 did not
+reproduce, and 36 could not be checked automatically (36 needed a
+person).</p>
+<table>
+<colgroup>
+<col width="33%" />
+<col width="33%" />
+<col width="33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Script</th>
+<th>Result</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>pairwise_backend.R</td>
+<td>Stopped with an error</td>
+<td><code>Error in eval(e, envir = env) : input.csv output_dir measure
+method required</code></td>
+</tr>
+<tr class="even">
+<td>migrate_screening_v1_1_to_v1_2.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>audit_dedup_v1_1_legacy.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>audit_screening_transparency_v1_1_legacy.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>generate_dedup_candidates_v1_1_legacy.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>run_gate1_questionnaire.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>validate_gate1.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>audit_stage3_isolation.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>run_stage3.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>test_stage3_orchestrator.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>audit_stage4_coverage.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>stage45_fixtures.py</td>
+<td>Ran inside another script</td>
+<td>Another script imports it, so it ran as part of that script.</td>
+</tr>
+<tr class="odd">
+<td>test_stage45_source_controls.py</td>
+<td>Not run</td>
+<td>It is a test of a package or the file that installs it, not part of
+the analysis.</td>
+</tr>
+<tr class="even">
+<td>advanced_analysis_handoff.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>audit_citation_search.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>audit_dedup.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>audit_extraction_provenance.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>audit_extraction.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>audit_fulltext_transparency.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>audit_human_screening_review.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>audit_model_screening_provenance.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>audit_reconciliation.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>audit_report_study_linkage.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>audit_retrieval.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>audit_screening_transparency.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>audit_search_design.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>audit_search_runs.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>audit_source_package.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>build_dedup_clusters.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>build_model_screening_requests.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>build_prisma.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>freeze_search_plan.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>generate_dedup_candidates.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>init_review_project.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>install_skills.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>reference_lookup.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>reporting_toolkit.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>run_pairwise.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>test_stage56_workflow.py</td>
+<td>Not run</td>
+<td>It is a test of a package or the file that installs it, not part of
+the analysis.</td>
+</tr>
+<tr class="even">
+<td>sample_consensus_citation_context.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>sample_consensus_exclusions.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="even">
+<td>test_advanced_analysis_handoff.py</td>
+<td>Not run</td>
+<td>It is a test of a package or the file that installs it, not part of
+the analysis.</td>
+</tr>
+<tr class="odd">
+<td>test_extraction_freeze.py</td>
+<td>Not run</td>
+<td>It is a test of a package or the file that installs it, not part of
+the analysis.</td>
+</tr>
+<tr class="even">
+<td>test_extraction_provenance.py</td>
+<td>Not run</td>
+<td>It is a test of a package or the file that installs it, not part of
+the analysis.</td>
+</tr>
+<tr class="odd">
+<td>test_model_screening_provenance.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>stage56_workflow.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>test_pairwise.py</td>
+<td>Not run</td>
+<td>It is a test of a package or the file that installs it, not part of
+the analysis.</td>
+</tr>
+<tr class="even">
+<td>test_reporting_toolkit.py</td>
+<td>Not run</td>
+<td>It is a test of a package or the file that installs it, not part of
+the analysis.</td>
+</tr>
+<tr class="odd">
+<td>test_retrieval_audit.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>validate_pairwise.py</td>
+<td>Stopped</td>
+<td>It asks a person to choose a file or answer a question, starts an
+app, or is a program that needs its arguments.</td>
+</tr>
+<tr class="odd">
+<td>verify_bundle.py</td>
+<td>Stopped with an error</td>
+<td>The script stopped with an error (see its output below).</td>
+</tr>
+<tr class="even">
+<td>legacy_test_screening_transparency_v1_1.py</td>
+<td>Stopped with an error</td>
+<td><code>AssertionError: valid isolated passes should be allowed to
+freeze</code></td>
+</tr>
+<tr class="odd">
+<td>legacy_test_search_and_dedup_v1_1.py</td>
+<td>Stopped with an error</td>
+<td><code>AssertionError</code></td>
+</tr>
+<tr class="even">
+<td>test_citation_search.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>test_extraction_and_prisma.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>test_fulltext_transparency.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>test_human_screening_review.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>test_report_study_linkage.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>test_screening_transparency.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="even">
+<td>test_search_and_dedup.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+<tr class="odd">
+<td>test_gate1_questionnaire_runner.py</td>
+<td>Ran to the end</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-to-make-your-code-run-on-another-computer">How to make your
+code run on another computer</h3>
+<p>We ran your code on a clean computer, the way a reader or reviewer
+would. Below is each problem we found, the scripts it affects, and how
+to fix it. Fix them in the order given: a problem near the top can cause
+the ones below it.</p>
+<p><strong>A script waits for a person to choose a file, answer a
+question, or give arguments on the command line.</strong></p>
+<ul>
+<li><code>migrate_screening_v1_1_to_v1_2.py</code></li>
+<li><code>audit_dedup_v1_1_legacy.py</code></li>
+<li><code>audit_screening_transparency_v1_1_legacy.py</code></li>
+<li><code>generate_dedup_candidates_v1_1_legacy.py</code></li>
+<li><code>run_gate1_questionnaire.py</code></li>
+<li><code>validate_gate1.py</code></li>
+<li><code>audit_stage3_isolation.py</code></li>
+<li><code>run_stage3.py</code></li>
+<li><code>audit_stage4_coverage.py</code></li>
+<li><code>audit_citation_search.py</code></li>
+<li>and 26 more</li>
+</ul>
+<p>Nobody can answer when the code is checked automatically. Write the
+file name into the script, and put the exact command with its arguments
+in the README.</p>
+<p><strong>Metacheck can’t automatically establish what caused the
+error, or how it should be improved.</strong></p>
+<ul>
+<li><code>pairwise_backend.R</code></li>
+<li><code>verify_bundle.py</code></li>
+<li><code>legacy_test_screening_transparency_v1_1.py</code></li>
+<li><code>legacy_test_search_and_dedup_v1_1.py</code></li>
+</ul>
+<p>The error message of each script is in the table above.</p>
+<h3 id="comparison-with-the-paper">Comparison with the paper</h3>
+<p>We found no statistical tests in the paper to compare with the output
+of the code.</p>
+<details>
+<summary>
+All details of the Reproducibility Check
+</summary>
+<div class="fold">
+<p>This module assesses whether the paper’s code could be run on its
+data, and — because <code>execute = TRUE</code> — <strong>actually ran
+it</strong>. We examined 1 R code file.</p>
+<h4 id="run-order">Run order</h4>
+<p>The scripts were ordered by their data dependencies (a script writing
+a file another reads runs first), <code>source()</code> calls, and
+numeric filename prefixes.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th class="dt-right">Order</th><th>File</th><th>Runs after</th><th>Basis</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>pairwise_backend.R</td><td>—</td><td>none</td></tr></tbody></table></div>
+<h4 id="file-paths">File paths</h4>
+<p>Every data path in the code works in the repository as deposited.</p>
+<h4 id="execution">Execution</h4>
+<p><strong>The code was run.</strong> Each script ran in an isolated
+Docker container against a throwaway copy of the repository, in the run
+order above, with a 300-second per-script timeout. Of 1 script: 0 ran
+without error, 1 errored, 0 timed out, 0 could not run because one of
+its own dependencies is unavailable, 0 did not parse. Running against
+current package versions: a break can reflect version drift, which
+argues for pinning versions.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>pairwise_backend.R</td><td>errored</td><td>runtime</td><td class="dt-right">1.9</td></tr></tbody></table></div>
+<p><em>Expand a row below to see the output each script
+produced.</em></p>
+<details>
+<summary>
+Output — pairwise_backend.R (errored)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">&gt; args &lt;- commandArgs(trailingOnly=TRUE)
+&gt; if (!(length(args) %in% c(4,5))) stop(&#39;input.csv output_dir measure method required&#39;)</pre>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">Error in eval(e, envir = env) : 
+  input.csv output_dir measure method required
+Calls: .repro_docker_run -&gt; withVisible -&gt; eval -&gt; eval
+Execution halted</pre>
+</details>
+<p>Dependencies were installed into a throwaway library before running:
+1 succeeded, 0 failed. metafor was installed.</p>
+<h3 id="python-code">Python code</h3>
+<p>This module also assesses whether the paper’s Python code could be
+run on its data, and — because <code>execute = TRUE</code> —
+<strong>actually ran it</strong>. We examined 60 Python code files.</p>
+<h4 id="run-order-1">Run order</h4>
+<p>A dependency <strong>cycle</strong> was detected among 10 files
+(legacy_test_screening_transparency_v1_1.py,
+legacy_test_search_and_dedup_v1_1.py, test_citation_search.py,
+test_extraction_and_prisma.py, test_fulltext_transparency.py,
+test_human_screening_review.py, test_report_study_linkage.py,
+test_screening_transparency.py, test_search_and_dedup.py,
+test_gate1_questionnaire_runner.py): each reads a file another writes,
+so no run order satisfies all of them. This must be resolved before the
+code can run.</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th class="dt-right">Order</th><th>File</th><th>Runs after</th><th>Basis</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>migrate_screening_v1_1_to_v1_2.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">2</td><td>audit_dedup_v1_1_legacy.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">3</td><td>audit_screening_transparency_v1_1_legacy.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">4</td><td>generate_dedup_candidates_v1_1_legacy.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">5</td><td>run_gate1_questionnaire.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">6</td><td>validate_gate1.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">7</td><td>audit_stage3_isolation.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">8</td><td>run_stage3.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">9</td><td>test_stage3_orchestrator.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">10</td><td>audit_stage4_coverage.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">11</td><td>stage45_fixtures.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">12</td><td>test_stage45_source_controls.py</td><td>—</td><td>numeric</td></tr><tr><td class="dt-right">13</td><td>advanced_analysis_handoff.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">14</td><td>audit_citation_search.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">15</td><td>audit_dedup.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">16</td><td>audit_extraction_provenance.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">17</td><td>audit_extraction.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">18</td><td>audit_fulltext_transparency.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">19</td><td>audit_human_screening_review.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">20</td><td>audit_model_screening_provenance.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">21</td><td>audit_reconciliation.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">22</td><td>audit_report_study_linkage.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">23</td><td>audit_retrieval.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">24</td><td>audit_screening_transparency.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">25</td><td>audit_search_design.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">26</td><td>audit_search_runs.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">27</td><td>audit_source_package.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">28</td><td>build_dedup_clusters.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">29</td><td>build_model_screening_requests.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">30</td><td>build_prisma.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">31</td><td>freeze_search_plan.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">32</td><td>generate_dedup_candidates.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">33</td><td>init_review_project.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">34</td><td>install_skills.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">35</td><td>reference_lookup.py</td><td>test_stage45_source_controls.py</td><td>dependency</td></tr><tr><td class="dt-right">36</td><td>reporting_toolkit.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">37</td><td>run_pairwise.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">38</td><td>test_stage56_workflow.py</td><td>run_pairwise.py</td><td>dependency</td></tr><tr><td class="dt-right">39</td><td>sample_consensus_citation_context.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">40</td><td>sample_consensus_exclusions.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">41</td><td>test_advanced_analysis_handoff.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">42</td><td>test_extraction_freeze.py</td><td>audit_extraction.py</td><td>dependency</td></tr><tr><td class="dt-right">43</td><td>test_extraction_provenance.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">44</td><td>test_model_screening_provenance.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">45</td><td>stage56_workflow.py</td><td>test_model_screening_provenance.py, reference_lookup.py, test_stage56_workflow.py</td><td>dependency</td></tr><tr><td class="dt-right">46</td><td>test_pairwise.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">47</td><td>test_reporting_toolkit.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">48</td><td>test_retrieval_audit.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">49</td><td>validate_pairwise.py</td><td>—</td><td>none</td></tr><tr><td class="dt-right">50</td><td>verify_bundle.py</td><td>—</td><td>none</td></tr></tbody></table></div></div>
+<h4 id="file-paths-1">File paths</h4>
+<p><strong>1 data path in the code does not work in the repository as
+deposited.</strong> We pointed it to where the file is, so the code
+could run: <code>reference_lookup.py</code> to
+<code>scripts/reference_lookup.py</code> (in
+test_stage45_source_controls.py). The code should be changed, because as
+written it does not find the file.</p>
+<h4 id="files-the-deposit-does-not-hold">Files the deposit does not
+hold</h4>
+<p>The scripts that did not run through read 17 data files that are not
+in the deposit, and no script of the deposit writes:
+<code>citation_search_flags.csv</code>, <code>dedup_flags.csv</code>,
+<code>extraction_audit_flags.csv</code>,
+<code>fulltext_transparency_flags.csv</code>,
+<code>human_screening_audit_flags.csv</code>,
+<code>model_provenance_flags.csv</code>,
+<code>reconciliation_transition_matrix.csv</code>,
+<code>reconciliation_audit_flags.csv</code>,
+<code>report_study_linkage_flags.csv</code>,
+<code>retrieval_audit_flags.csv</code>,
+<code>screening_transparency_flags.csv</code>,
+<code>screening_audit_public.csv</code>,
+<code>a1_a2_agreement.csv</code>, <code>search_design_flags.csv</code>,
+<code>search_run_flags.csv</code>, <code>validated-input.csv</code>,
+<code>summary-of-findings.csv</code>.</p>
+<h4 id="files-not-run-on-their-own">Files not run on their own</h4>
+<p>7 files are not part of the analysis but of software (a package, its
+tests or documentation, a tool, a web application), so they were not run
+or counted as scripts.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Why</th></tr></thead><tbody><tr><td>test_advanced_analysis_handoff.py</td><td>It is a test of a package or the file that installs it, not part of the analysis.</td></tr><tr><td>test_extraction_freeze.py</td><td>It is a test of a package or the file that installs it, not part of the analysis.</td></tr><tr><td>test_extraction_provenance.py</td><td>It is a test of a package or the file that installs it, not part of the analysis.</td></tr><tr><td>test_pairwise.py</td><td>It is a test of a package or the file that installs it, not part of the analysis.</td></tr><tr><td>test_reporting_toolkit.py</td><td>It is a test of a package or the file that installs it, not part of the analysis.</td></tr><tr><td>test_stage45_source_controls.py</td><td>It is a test of a package or the file that installs it, not part of the analysis.</td></tr><tr><td>test_stage56_workflow.py</td><td>It is a test of a package or the file that installs it, not part of the analysis.</td></tr></tbody></table></div>
+<h4 id="execution-1">Execution</h4>
+<p><strong>The Python code was run.</strong> Each script ran in an
+isolated Docker container against a throwaway copy of the repository, in
+the run order above, with a 300-second per-script timeout. Of 53
+scripts: 13 ran without error, 3 errored, 0 timed out, 0 could not run
+because one of its own dependencies is unavailable, 0 did not parse, and
+0 are written for Python 2 and not run. 1 file was not run on its own,
+because other files import it: stage45_fixtures.py (by
+test_fulltext_transparency.py). Running against current package
+versions: a break can reflect version drift, which argues for pinning
+versions (e.g. in a <code>requirements.txt</code>). <strong>36 scripts
+need a person</strong> to answer a question or use an app, which cannot
+be reproduced without one: migrate_screening_v1_1_to_v1_2.py,
+audit_dedup_v1_1_legacy.py, audit_screening_transparency_v1_1_legacy.py,
+generate_dedup_candidates_v1_1_legacy.py, run_gate1_questionnaire.py,
+validate_gate1.py, audit_stage3_isolation.py, run_stage3.py,
+audit_stage4_coverage.py, audit_citation_search.py, audit_dedup.py,
+audit_extraction_provenance.py, audit_extraction.py,
+audit_fulltext_transparency.py, audit_human_screening_review.py,
+audit_model_screening_provenance.py, audit_reconciliation.py,
+audit_report_study_linkage.py, audit_retrieval.py,
+audit_screening_transparency.py, audit_search_design.py,
+audit_search_runs.py, audit_source_package.py, build_dedup_clusters.py,
+build_model_screening_requests.py, build_prisma.py,
+freeze_search_plan.py, generate_dedup_candidates.py,
+init_review_project.py, reference_lookup.py, reporting_toolkit.py,
+run_pairwise.py, sample_consensus_citation_context.py,
+sample_consensus_exclusions.py, stage56_workflow.py,
+validate_pairwise.py. Reading the answer from a file or an argument,
+with a default, solves this.</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:40em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Outcome</th><th>Detail</th><th class="dt-right">Time (s)</th></tr></thead><tbody><tr><td>migrate_screening_v1_1_to_v1_2.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.4</td></tr><tr><td>audit_dedup_v1_1_legacy.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.3</td></tr><tr><td>audit_screening_transparency_v1_1_legacy.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.5</td></tr><tr><td>generate_dedup_candidates_v1_1_legacy.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.1</td></tr><tr><td>run_gate1_questionnaire.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.3</td></tr><tr><td>validate_gate1.py</td><td>needs_a_person</td><td></td><td class="dt-right">0.8</td></tr><tr><td>audit_stage3_isolation.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.7</td></tr><tr><td>run_stage3.py</td><td>needs_a_person</td><td></td><td class="dt-right">2.1</td></tr><tr><td>test_stage3_orchestrator.py</td><td>ran_ok</td><td></td><td class="dt-right">1.4</td></tr><tr><td>audit_stage4_coverage.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.2</td></tr><tr><td>test_stage45_source_controls.py</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>advanced_analysis_handoff.py</td><td>ran_ok</td><td></td><td class="dt-right">1.4</td></tr><tr><td>audit_citation_search.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.5</td></tr><tr><td>audit_dedup.py</td><td>needs_a_person</td><td></td><td class="dt-right">3.1</td></tr><tr><td>audit_extraction_provenance.py</td><td>needs_a_person</td><td></td><td class="dt-right">2.2</td></tr><tr><td>audit_extraction.py</td><td>needs_a_person</td><td></td><td class="dt-right">2.8</td></tr><tr><td>audit_fulltext_transparency.py</td><td>needs_a_person</td><td></td><td class="dt-right">2.6</td></tr><tr><td>audit_human_screening_review.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.8</td></tr><tr><td>audit_model_screening_provenance.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.6</td></tr><tr><td>audit_reconciliation.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.3</td></tr><tr><td>audit_report_study_linkage.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.2</td></tr><tr><td>audit_retrieval.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.3</td></tr><tr><td>audit_screening_transparency.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.2</td></tr><tr><td>audit_search_design.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.1</td></tr><tr><td>audit_search_runs.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.2</td></tr><tr><td>audit_source_package.py</td><td>needs_a_person</td><td></td><td class="dt-right">1</td></tr><tr><td>build_dedup_clusters.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.2</td></tr><tr><td>build_model_screening_requests.py</td><td>needs_a_person</td><td></td><td class="dt-right">1</td></tr><tr><td>build_prisma.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.8</td></tr><tr><td>freeze_search_plan.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.2</td></tr><tr><td>generate_dedup_candidates.py</td><td>needs_a_person</td><td></td><td class="dt-right">0.9</td></tr><tr><td>init_review_project.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.5</td></tr><tr><td>install_skills.py</td><td>ran_ok</td><td></td><td class="dt-right">1.8</td></tr><tr><td>reference_lookup.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.5</td></tr><tr><td>reporting_toolkit.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.9</td></tr><tr><td>run_pairwise.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.8</td></tr><tr><td>test_stage56_workflow.py</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>sample_consensus_citation_context.py</td><td>needs_a_person</td><td></td><td class="dt-right">2</td></tr><tr><td>sample_consensus_exclusions.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.5</td></tr><tr><td>test_advanced_analysis_handoff.py</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>test_extraction_freeze.py</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>test_extraction_provenance.py</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>test_model_screening_provenance.py</td><td>ran_ok</td><td></td><td class="dt-right">1.4</td></tr><tr><td>stage56_workflow.py</td><td>needs_a_person</td><td></td><td class="dt-right">1.4</td></tr><tr><td>test_pairwise.py</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>test_reporting_toolkit.py</td><td>not_analysis</td><td></td><td class="dt-right">0</td></tr><tr><td>test_retrieval_audit.py</td><td>ran_ok</td><td></td><td class="dt-right">1.2</td></tr><tr><td>validate_pairwise.py</td><td>needs_a_person</td><td></td><td class="dt-right">0.9</td></tr><tr><td>verify_bundle.py</td><td>errored</td><td>runtime</td><td class="dt-right">5.9</td></tr><tr><td>legacy_test_screening_transparency_v1_1.py</td><td>errored</td><td>AssertionError</td><td class="dt-right">1.4</td></tr><tr><td>legacy_test_search_and_dedup_v1_1.py</td><td>errored</td><td>runtime</td><td class="dt-right">1.2</td></tr><tr><td>test_citation_search.py</td><td>ran_ok</td><td></td><td class="dt-right">1.2</td></tr><tr><td>test_extraction_and_prisma.py</td><td>ran_ok</td><td></td><td class="dt-right">1.4</td></tr><tr><td>test_fulltext_transparency.py</td><td>ran_ok</td><td></td><td class="dt-right">0.9</td></tr><tr><td>test_human_screening_review.py</td><td>ran_ok</td><td></td><td class="dt-right">1.3</td></tr><tr><td>test_report_study_linkage.py</td><td>ran_ok</td><td></td><td class="dt-right">0.7</td></tr><tr><td>test_screening_transparency.py</td><td>ran_ok</td><td></td><td class="dt-right">1.8</td></tr><tr><td>test_search_and_dedup.py</td><td>ran_ok</td><td></td><td class="dt-right">1.6</td></tr><tr><td>test_gate1_questionnaire_runner.py</td><td>ran_ok</td><td></td><td class="dt-right">1.7</td></tr><tr><td>stage45_fixtures.py</td><td>run_by_import</td><td></td><td class="dt-right" data-na="1"></td></tr></tbody></table></div></div>
+<p><em>Expand a row below to see the output each script
+produced.</em></p>
+<details>
+<summary>
+Output — migrate_screening_v1_1_to_v1_2.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: migrate_screening_v1_1_to_v1_2.py [-h] --legacy-decisions
+                                         LEGACY_DECISIONS --corpus CORPUS
+                                         --out OUT --flags FLAGS
+migrate_screening_v1_1_to_v1_2.py: error: the following arguments are required: --legacy-decisions, --corpus, --out, --flags</pre>
+</details>
+<details>
+<summary>
+Output — audit_dedup_v1_1_legacy.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_dedup_v1_1_legacy.py [-h] --records RECORDS --candidates
+                                  CANDIDATES --decisions DECISIONS --out-dir
+                                  OUT_DIR
+audit_dedup_v1_1_legacy.py: error: the following arguments are required: --records, --candidates, --decisions, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_screening_transparency_v1_1_legacy.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_screening_transparency_v1_1_legacy.py [-h] --pass-a1 PASS_A1
+                                                   --pass-a2 PASS_A2
+                                                   --rulebook RULEBOOK
+                                                   --corpus CORPUS --out-dir
+                                                   OUT_DIR
+audit_screening_transparency_v1_1_legacy.py: error: the following arguments are required: --pass-a1, --pass-a2, --rulebook, --corpus, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — generate_dedup_candidates_v1_1_legacy.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: generate_dedup_candidates_v1_1_legacy.py [-h] --records RECORDS --out
+                                                OUT
+                                                [--fuzzy-threshold FUZZY_THRESHOLD]
+generate_dedup_candidates_v1_1_legacy.py: error: the following arguments are required: --records, --out</pre>
+</details>
+<details>
+<summary>
+Output — run_gate1_questionnaire.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: run_gate1_questionnaire.py [-h]
+                                  {init,answer,enable-module,status,finalize,verify}
+                                  ...
+run_gate1_questionnaire.py: error: the following arguments are required: command</pre>
+</details>
+<details>
+<summary>
+Output — validate_gate1.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: validate_gate1.py [-h] gate1_json
+validate_gate1.py: error: the following arguments are required: gate1_json</pre>
+</details>
+<details>
+<summary>
+Output — audit_stage3_isolation.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_stage3_isolation.py [-h] --run-dir RUN_DIR [--out OUT]
+audit_stage3_isolation.py: error: the following arguments are required: --run-dir</pre>
+</details>
+<details>
+<summary>
+Output — run_stage3.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: run_stage3.py [-h]
+                     {prepare,register-pass,audit-passes,register-human-review,register-reconciliation,close,status,verify}
+                     ...
+run_stage3.py: error: the following arguments are required: command</pre>
+</details>
+<details>
+<summary>
+Output — test_stage3_orchestrator.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">Stage 3 orchestrator/isolation tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — audit_stage4_coverage.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_stage4_coverage.py [-h] --manifest MANIFEST --output OUTPUT
+audit_stage4_coverage.py: error: the following arguments are required: --manifest, --output</pre>
+</details>
+<details>
+<summary>
+Output — audit_citation_search.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_citation_search.py [-h] --plan PLAN --runs RUNS --crosswalk
+                                CROSSWALK --master-records MASTER_RECORDS
+                                [--prisma-state PRISMA_STATE] --out-dir
+                                OUT_DIR
+audit_citation_search.py: error: the following arguments are required: --plan, --runs, --crosswalk, --master-records, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_dedup.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_dedup.py [-h] --records RECORDS --candidates CANDIDATES
+                      --pair-decisions PAIR_DECISIONS --clusters CLUSTERS
+                      --cluster-decisions CLUSTER_DECISIONS --out-dir OUT_DIR
+audit_dedup.py: error: the following arguments are required: --records, --candidates, --pair-decisions, --clusters, --cluster-decisions, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_extraction_provenance.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_extraction_provenance.py [-h] --input INPUT --source-root
+                                      SOURCE_ROOT --output OUTPUT
+                                      [--require-freeze]
+audit_extraction_provenance.py: error: the following arguments are required: --input, --source-root, --output</pre>
+</details>
+<details>
+<summary>
+Output — audit_extraction.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_extraction.py [-h] --extraction EXTRACTION --out-dir OUT_DIR
+                           [--require-freeze]
+audit_extraction.py: error: the following arguments are required: --extraction, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_fulltext_transparency.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_fulltext_transparency.py [-h] --decisions DECISIONS --rulebook
+                                      RULEBOOK --out-dir OUT_DIR
+                                      [--coverage-manifest COVERAGE_MANIFEST]
+                                      [--legacy-report-only]
+audit_fulltext_transparency.py: error: the following arguments are required: --decisions, --rulebook, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_human_screening_review.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_human_screening_review.py [-h] --pass-a1 PASS_A1 --pass-a2
+                                       PASS_A2 --human-reviews HUMAN_REVIEWS
+                                       --sample-manifest SAMPLE_MANIFEST
+                                       --context-sample-manifest
+                                       CONTEXT_SAMPLE_MANIFEST
+                                       [--review-mode {operational_unblinded,benchmark_blinded}]
+                                       --out-dir OUT_DIR
+audit_human_screening_review.py: error: the following arguments are required: --pass-a1, --pass-a2, --human-reviews, --sample-manifest, --context-sample-manifest, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_model_screening_provenance.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_model_screening_provenance.py [-h] --pass-id {A1,A2} --corpus
+                                           CORPUS --requests REQUESTS
+                                           --decisions DECISIONS --events
+                                           EVENTS --raw-responses
+                                           RAW_RESPONSES --out-dir OUT_DIR
+audit_model_screening_provenance.py: error: the following arguments are required: --pass-id, --corpus, --requests, --decisions, --events, --raw-responses, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_reconciliation.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_reconciliation.py [-h] --pass-a1 PASS_A1 --pass-a2 PASS_A2
+                               --reconciled RECONCILED --out-dir OUT_DIR
+                               [--id-column ID_COLUMN]
+                               [--a1-decision A1_DECISION]
+                               [--a2-decision A2_DECISION]
+                               [--final-decision FINAL_DECISION]
+                               [--final-code FINAL_CODE]
+                               [--protocol-criterion PROTOCOL_CRITERION]
+                               [--quoted-evidence QUOTED_EVIDENCE]
+                               [--adjudicator ADJUDICATOR]
+                               [--adjudication-date ADJUDICATION_DATE]
+                               [--confidence CONFIDENCE]
+                               [--retrieval-inventory RETRIEVAL_INVENTORY]
+                               [--retrieval-id-column RETRIEVAL_ID_COLUMN]
+audit_reconciliation.py: error: the following arguments are required: --pass-a1, --pass-a2, --reconciled, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_report_study_linkage.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_report_study_linkage.py [-h] --linkage LINKAGE
+                                     --fulltext-decisions FULLTEXT_DECISIONS
+                                     --out-dir OUT_DIR
+audit_report_study_linkage.py: error: the following arguments are required: --linkage, --fulltext-decisions, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_retrieval.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_retrieval.py [-h] --attempts ATTEMPTS --closures CLOSURES
+                          --out-dir OUT_DIR
+audit_retrieval.py: error: the following arguments are required: --attempts, --closures, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_screening_transparency.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_screening_transparency.py [-h] --pass-a1 PASS_A1 --pass-a2
+                                       PASS_A2 --rulebook RULEBOOK --corpus
+                                       CORPUS
+                                       [--review-mode {operational_unblinded,benchmark_blinded}]
+                                       --out-dir OUT_DIR
+audit_screening_transparency.py: error: the following arguments are required: --pass-a1, --pass-a2, --rulebook, --corpus, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_search_design.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_search_design.py [-h] --plan PLAN --out-dir OUT_DIR
+audit_search_design.py: error: the following arguments are required: --plan, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_search_runs.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_search_runs.py [-h] --frozen-plan FROZEN_PLAN --runs RUNS
+                            --out-dir OUT_DIR
+audit_search_runs.py: error: the following arguments are required: --frozen-plan, --runs, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — audit_source_package.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: audit_source_package.py [-h] --manifest MANIFEST --output OUTPUT
+audit_source_package.py: error: the following arguments are required: --manifest, --output</pre>
+</details>
+<details>
+<summary>
+Output — build_dedup_clusters.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: build_dedup_clusters.py [-h] --records RECORDS --candidates CANDIDATES
+                               --pair-decisions PAIR_DECISIONS --out OUT
+build_dedup_clusters.py: error: the following arguments are required: --records, --candidates, --pair-decisions, --out</pre>
+</details>
+<details>
+<summary>
+Output — build_model_screening_requests.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: build_model_screening_requests.py [-h] --corpus CORPUS --rulebook
+                                         RULEBOOK --prompt PROMPT --pass-id
+                                         {A1,A2} --run-id RUN_ID
+                                         --reference-answer-state
+                                         {sealed,not_available} --out OUT
+build_model_screening_requests.py: error: the following arguments are required: --corpus, --rulebook, --prompt, --pass-id, --run-id, --reference-answer-state, --out</pre>
+</details>
+<details>
+<summary>
+Output — build_prisma.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: build_prisma.py [-h] --state STATE --out-dir OUT_DIR
+build_prisma.py: error: the following arguments are required: --state, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — freeze_search_plan.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: freeze_search_plan.py [-h] --plan PLAN --gate1 GATE1 --stage2-handoff
+                             STAGE2_HANDOFF --out-dir OUT_DIR
+freeze_search_plan.py: error: the following arguments are required: --plan, --gate1, --stage2-handoff, --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — generate_dedup_candidates.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: generate_dedup_candidates.py [-h] --records RECORDS --out OUT
+                                    [--fuzzy-threshold FUZZY_THRESHOLD]
+generate_dedup_candidates.py: error: the following arguments are required: --records, --out</pre>
+</details>
+<details>
+<summary>
+Output — init_review_project.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: init_review_project.py [-h] --topic TOPIC project_dir
+init_review_project.py: error: the following arguments are required: project_dir, --topic</pre>
+</details>
+<details>
+<summary>
+Output — install_skills.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">Source: /sandbox/skills
+Target: /tmp/.codex/skills
+  install: systematic-review-question-refiner
+  install: systematic-review-pipeline
+Installed: /tmp/.codex/skills/systematic-review-question-refiner
+Installed: /tmp/.codex/skills/systematic-review-pipeline
+Installation complete. Restart Codex and test in a new task.</pre>
+</details>
+<details>
+<summary>
+Output — reference_lookup.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: reference_lookup.py [-h] {prepare,record} ...
+reference_lookup.py: error: the following arguments are required: cmd</pre>
+</details>
+<details>
+<summary>
+Output — reporting_toolkit.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: reporting_toolkit.py [-h]
+                            {init,audit,export,import-catalog,audit-statistics,plan}
+                            ...
+reporting_toolkit.py: error: the following arguments are required: command</pre>
+</details>
+<details>
+<summary>
+Output — run_pairwise.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: run_pairwise.py [-h] --input INPUT --plan PLAN --out-dir OUT_DIR
+                       --source-root SOURCE_ROOT [--rscript RSCRIPT]
+run_pairwise.py: error: the following arguments are required: --input, --plan, --out-dir, --source-root</pre>
+</details>
+<details>
+<summary>
+Output — sample_consensus_citation_context.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: sample_consensus_citation_context.py [-h] --pass-a1 PASS_A1 --pass-a2
+                                            PASS_A2 --out-dir OUT_DIR --seed
+                                            SEED [--minimum MINIMUM]
+sample_consensus_citation_context.py: error: the following arguments are required: --pass-a1, --pass-a2, --out-dir, --seed</pre>
+</details>
+<details>
+<summary>
+Output — sample_consensus_exclusions.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: sample_consensus_exclusions.py [-h] --pass-a1 PASS_A1 --pass-a2 PASS_A2
+                                      --out-dir OUT_DIR --seed SEED
+                                      [--minimum MINIMUM]
+sample_consensus_exclusions.py: error: the following arguments are required: --pass-a1, --pass-a2, --out-dir, --seed</pre>
+</details>
+<details>
+<summary>
+Output — test_model_screening_provenance.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">Model screening provenance tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — stage56_workflow.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: stage56_workflow.py [-h] --root ROOT
+                           {init,register,decide,dataset,run,no-analysis,audit,status,sof,freeze,export}
+                           ...
+stage56_workflow.py: error: the following arguments are required: --root, cmd</pre>
+</details>
+<details>
+<summary>
+Output — test_retrieval_audit.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">retrieval audit tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — validate_pairwise.py (needs_a_person)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">usage: validate_pairwise.py [-h] --out-dir OUT_DIR
+validate_pairwise.py: error: the following arguments are required: --out-dir</pre>
+</details>
+<details>
+<summary>
+Output — verify_bundle.py (errored)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">BUNDLE VERIFICATION FAILED
+- missing required file: .codex-plugin/plugin.json
+- missing: .codex-plugin/plugin.json
+- checksum mismatch: README.md</pre>
+</details>
+<details>
+<summary>
+Output — legacy_test_screening_transparency_v1_1.py (errored)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">Traceback (most recent call last):
+  File &quot;/sandbox/skills/systematic-review-pipeline/tests/legacy_test_screening_transparency_v1_1.py&quot;, line 54, in &lt;module&gt;
+    assert run_case(False) == 0, &quot;valid isolated passes should be allowed to freeze&quot;
+           ^^^^^^^^^^^^^^^^^^^^
+AssertionError: valid isolated passes should be allowed to freeze</pre>
+</details>
+<details>
+<summary>
+Output — legacy_test_search_and_dedup_v1_1.py (errored)
+</summary>
+<strong>Messages / errors (stderr):</strong>
+<pre class="repro-output">Traceback (most recent call last):
+  File &quot;/sandbox/skills/systematic-review-pipeline/tests/legacy_test_search_and_dedup_v1_1.py&quot;, line 11, in &lt;module&gt;
+    assert subprocess.run([&quot;python3&quot;,str(ROOT/&quot;scripts&quot;/&quot;freeze_search_plan.py&quot;),&quot;--plan&quot;,str(plan_path),&quot;--gate1&quot;,str(gate1),&quot;--out-dir&quot;,str(freeze)],capture_output=True).returncode==0
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError</pre>
+</details>
+<details>
+<summary>
+Output — test_citation_search.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">citation-search plan, run, crosswalk, and omission audit tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — test_extraction_and_prisma.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">extraction and PRISMA tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — test_fulltext_transparency.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">full-text transparency audit tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — test_human_screening_review.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">v1.4 human screening review tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — test_report_study_linkage.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">report-study linkage audit tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — test_screening_transparency.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">v1.4 screening transparency tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — test_search_and_dedup.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">v1.3 single-primary search and cluster-first dedup tests: PASS</pre>
+</details>
+<details>
+<summary>
+Output — test_gate1_questionnaire_runner.py (ran_ok)
+</summary>
+<strong>Output (stdout):</strong>
+<pre class="repro-output">Gate 1 questionnaire runner tests: PASS</pre>
+</details>
+</div>
+</details>
+<h2 id="files">Files in the repository</h2>
+<p>Where the files sit within each repository. Each file is followed by
+how it was classified, which study it belongs to; junk files, hidden
+files and empty folders are marked.</p>
+<p><strong>Repository: <a href="https://github.com/ssycmd/TRACE-SR" class="uri">https://github.com/ssycmd/TRACE-SR</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>├── scripts/
+│   ├── install_skills.py                                    💻 code          ex1
+│   └── verify_bundle.py                                     💻 code          ex1
+├── skills/
+│   ├── systematic-review-pipeline/
+│   │   ├── agents/
+│   │   │   └── openai.yaml                                  💻 code          ex1
+│   │   ├── references/
+│   │   │   ├── advanced-analysis-handoff.md                 📖 documentation ex1
+│   │   │   ├── article-type-routing-contract.md             📖 documentation ex1
+│   │   │   ├── automation-runbook.md                        📖 documentation ex1
+│   │   │   ├── citation-search-plan.schema.json             📊 data          ex1
+│   │   │   ├── citation-search-run.schema.json              📊 data          ex1
+│   │   │   ├── data-contract.md                             📖 documentation ex1
+│   │   │   ├── dedup-candidate.schema.json                  📊 data          ex1
+│   │   │   ├── dedup-cluster-decision.schema.json           📊 data          ex1
+│   │   │   ├── dedup-decision.schema.json                   📊 data          ex1
+│   │   │   ├── eligibility-rulebook.schema.json             📊 data          ex1
+│   │   │   ├── extraction-cell.schema.json                  📊 data          ex1
+│   │   │   ├── extraction-provenance.schema.json            📊 data          ex1
+│   │   │   ├── extraction-self-verification.md              📖 documentation ex1
+│   │   │   ├── fulltext-decision.schema.json                📊 data          ex1
+│   │   │   ├── gates-and-deliverables.md                    📖 documentation ex1
+│   │   │   ├── handoff-schema.md                            📖 documentation ex1
+│   │   │   ├── human-ai-responsibility-matrix.md            📖 documentation ex1
+│   │   │   ├── human-screening-review-contract.md           📖 documentation ex1
+│   │   │   ├── human-screening-review.schema.json           📊 data          ex1
+│   │   │   ├── migration-v1.1-to-v1.2.md                    📖 documentation ex1
+│   │   │   ├── migration-v1.2-to-v1.3.md                    📖 documentation ex1
+│   │   │   ├── migration-v1.3-to-v1.4.md                    📖 documentation ex1
+│   │   │   ├── migration-v1.4-to-v1.5.md                    📖 documentation ex1
+│   │   │   ├── model-inference-event.schema.json            📊 data          ex1
+│   │   │   ├── model-screening-contract.md                  📖 documentation ex1
+│   │   │   ├── pairwise-analysis-contract.md                📖 documentation ex1
+│   │   │   ├── pairwise-input.schema.json                   📊 data          ex1
+│   │   │   ├── pairwise-plan.schema.json                    📊 data          ex1
+│   │   │   ├── prior-review-crosswalk.schema.json           📊 data          ex1
+│   │   │   ├── prisma-state.schema.json                     📊 data          ex1
+│   │   │   ├── reconciliation-audit.md                      📖 documentation ex1
+│   │   │   ├── report-study-linkage.schema.json             📊 data          ex1
+│   │   │   ├── reporting-and-analysis-contract.md           📖 documentation ex1
+│   │   │   ├── reporting-profile.schema.json                📊 data          ex1
+│   │   │   ├── retrieval-attempt.schema.json                📊 data          ex1
+│   │   │   ├── retrieval-closure.schema.json                📊 data          ex1
+│   │   │   ├── run-manifest.schema.json                     📊 data          ex1
+│   │   │   ├── screening-decision-v1.2.schema.json          📊 data          ex1
+│   │   │   ├── screening-decision-v1.3.schema.json          📊 data          ex1
+│   │   │   ├── screening-decision-v1.4.schema.json          📊 data          ex1
+│   │   │   ├── screening-decision.schema.json               📊 data          ex1
+│   │   │   ├── screening-transparency-contract.md           📖 documentation ex1
+│   │   │   ├── search-block-selection.schema.json           📊 data          ex1
+│   │   │   ├── search-design-contract.md                    📖 documentation ex1
+│   │   │   ├── search-peer-review.schema.json               📊 data          ex1
+│   │   │   ├── search-plan.schema.json                      📊 data          ex1
+│   │   │   ├── search-run.schema.json                       📊 data          ex1
+│   │   │   ├── sentinel-validation.schema.json              📊 data          ex1
+│   │   │   ├── source-package.schema.json                   📊 data          ex1
+│   │   │   ├── stage2-handoff.schema.json                   📊 data          ex1
+│   │   │   ├── stage4-coverage-manifest.schema.json         📊 data          ex1
+│   │   │   ├── stage45-source-controls.md                   📖 documentation ex1
+│   │   │   ├── stage56-contract.schema.json                 📊 data          ex1
+│   │   │   ├── stage56-workflow-contract.md                 📖 documentation ex1
+│   │   │   ├── statistic-annotation.schema.json             📊 data          ex1
+│   │   │   └── term-candidate-ledger.schema.json            📊 data          ex1
+│   │   ├── scripts/
+│   │   │   ├── advanced_analysis_handoff.py                 💻 code          ex1
+│   │   │   ├── audit_citation_search.py                     💻 code          ex1
+│   │   │   ├── audit_dedup_v1_1_legacy.py                   💻 code          ex1
+│   │   │   ├── audit_dedup.py                               💻 code          ex1
+│   │   │   ├── audit_extraction_provenance.py               💻 code          ex1
+│   │   │   ├── audit_extraction.py                          💻 code          ex1
+│   │   │   ├── audit_fulltext_transparency.py               💻 code          ex1
+│   │   │   ├── audit_human_screening_review.py              💻 code          ex1
+│   │   │   ├── audit_model_screening_provenance.py          💻 code          ex1
+│   │   │   ├── audit_reconciliation.py                      💻 code          ex1
+│   │   │   ├── audit_report_study_linkage.py                💻 code          ex1
+│   │   │   ├── audit_retrieval.py                           💻 code          ex1
+│   │   │   ├── audit_screening_transparency_v1_1_legacy.py  💻 code          ex1
+│   │   │   ├── audit_screening_transparency.py              💻 code          ex1
+│   │   │   ├── audit_search_design.py                       💻 code          ex1
+│   │   │   ├── audit_search_runs.py                         💻 code          ex1
+│   │   │   ├── audit_source_package.py                      💻 code          ex1
+│   │   │   ├── audit_stage3_isolation.py                    💻 code          ex1
+│   │   │   ├── audit_stage4_coverage.py                     💻 code          ex1
+│   │   │   ├── build_dedup_clusters.py                      💻 code          ex1
+│   │   │   ├── build_model_screening_requests.py            💻 code          ex1
+│   │   │   ├── build_prisma.py                              💻 code          ex1
+│   │   │   ├── freeze_search_plan.py                        💻 code          ex1
+│   │   │   ├── generate_dedup_candidates_v1_1_legacy.py     💻 code          ex1
+│   │   │   ├── generate_dedup_candidates.py                 💻 code          ex1
+│   │   │   ├── init_review_project.py                       💻 code          ex1
+│   │   │   ├── migrate_screening_v1_1_to_v1_2.py            💻 code          ex1
+│   │   │   ├── pairwise_backend.R                           💻 code          ex1
+│   │   │   ├── reference_lookup.py                          💻 code          ex1
+│   │   │   ├── reporting_toolkit.py                         💻 code          ex1
+│   │   │   ├── run_pairwise.py                              💻 code          ex1
+│   │   │   ├── run_stage3.py                                💻 code          ex1
+│   │   │   ├── sample_consensus_citation_context.py         💻 code          ex1
+│   │   │   ├── sample_consensus_exclusions.py               💻 code          ex1
+│   │   │   ├── stage56_workflow.py                          💻 code          ex1
+│   │   │   └── validate_pairwise.py                         💻 code          ex1
+│   │   ├── templates/
+│   │   │   ├── citation-search-plan.template.json           📊 data          ex1
+│   │   │   ├── citation-search-run.template.jsonl           ❓ unknown
+│   │   │   ├── dedup-cluster-decision.template.jsonl        ❓ unknown
+│   │   │   ├── model-inference-event.template.jsonl         ❓ unknown
+│   │   │   ├── prior-review-crosswalk.template.jsonl        ❓ unknown
+│   │   │   ├── retrieval-attempt.template.jsonl             ❓ unknown
+│   │   │   ├── screening-decision-v1.2.template.jsonl       ❓ unknown
+│   │   │   ├── screening-decision-v1.4.template.jsonl       ❓ unknown
+│   │   │   ├── screening-decision.template.jsonl            ❓ unknown
+│   │   │   ├── search-block-selection.template.json         📊 data          ex1
+│   │   │   ├── search-peer-review.template.jsonl            ❓ unknown
+│   │   │   ├── search-strategy-adjustment-prompt.md         📖 documentation ex1
+│   │   │   ├── sentinel-validation.template.jsonl           ❓ unknown
+│   │   │   └── term-candidate-ledger.template.jsonl         ❓ unknown
+│   │   ├── tests/
+│   │   │   ├── legacy_test_screening_transparency_v1_1.py   💻 code          ex1
+│   │   │   ├── legacy_test_search_and_dedup_v1_1.py         💻 code          ex1
+│   │   │   ├── stage45_fixtures.py                          💻 code          ex1
+│   │   │   ├── test_advanced_analysis_handoff.py            💻 code          ex1
+│   │   │   ├── test_citation_search.py                      💻 code          ex1
+│   │   │   ├── test_extraction_and_prisma.py                💻 code          ex1
+│   │   │   ├── test_extraction_freeze.py                    💻 code          ex1
+│   │   │   ├── test_extraction_provenance.py                💻 code          ex1
+│   │   │   ├── test_fulltext_transparency.py                💻 code          ex1
+│   │   │   ├── test_human_screening_review.py               💻 code          ex1
+│   │   │   ├── test_model_screening_provenance.py           💻 code          ex1
+│   │   │   ├── test_pairwise.py                             💻 code          ex1
+│   │   │   ├── test_report_study_linkage.py                 💻 code          ex1
+│   │   │   ├── test_reporting_toolkit.py                    💻 code          ex1
+│   │   │   ├── test_retrieval_audit.py                      💻 code          ex1
+│   │   │   ├── test_screening_transparency.py               💻 code          ex1
+│   │   │   ├── test_search_and_dedup.py                     💻 code          ex1
+│   │   │   ├── test_stage3_orchestrator.py                  💻 code          ex1
+│   │   │   ├── test_stage45_source_controls.py              💻 code          ex1
+│   │   │   └── test_stage56_workflow.py                     💻 code          ex1
+│   │   └── SKILL.md                                         📖 documentation ex1
+│   └── systematic-review-question-refiner/
+│       ├── agents/
+│       │   └── openai.yaml                                  💻 code          ex1
+│       ├── references/
+│       │   ├── eligibility-rulebook.schema.json             📊 data          ex1
+│       │   ├── framework-modules.md                         📖 documentation ex1
+│       │   ├── gate1-output-contract.md                     📈 output
+│       │   ├── gate1-specification.schema.json              📊 data          ex1
+│       │   ├── question-domains.md                          📖 documentation ex1
+│       │   ├── questionnaire-specification.md               📖 documentation ex1
+│       │   ├── source-questionnaire-crosswalk.md            📖 documentation ex1
+│       │   └── stage2-handoff.schema.json                   📊 data          ex1
+│       ├── scripts/
+│       │   ├── run_gate1_questionnaire.py                   💻 code          ex1
+│       │   └── validate_gate1.py                            💻 code          ex1
+│       ├── templates/
+│       │   ├── eligibility-rulebook.template.json           📊 data          ex1
+│       │   └── gate1-specification.template.json            📊 data          ex1
+│       ├── tests/
+│       │   └── test_gate1_questionnaire_runner.py           💻 code          ex1
+│       └── SKILL.md                                         📖 documentation ex1
+├── CHANGELOG.md                                             📖 documentation ex1
+├── LICENSE-NOTICE.md                                        📖 documentation ex1
+├── marketplace-entry.example.json                           📊 data          ex1
+├── plugin.json                                              📊 data          ex1
+├── README.en.md                                             📄 readme
+├── README.md                                                📄 readme
+├── README.zh-TW.md                                          📄 readme
+├── RELEASE_MANIFEST.json                                    📊 data          ex1
+├── RELEASE_NOTES_v1.6.0.zh-TW.md                            📖 documentation ex1
+├── RELEASE_NOTES_v1.6.1.zh-TW.md                            📖 documentation ex1
+├── RELEASE_NOTES_v1.7.0.zh-TW.md                            📖 documentation ex1
+├── RELEASE_NOTES_v1.7.1.zh-TW.md                            📖 documentation ex1
+├── RELEASE_NOTES_v1.8.0.zh-TW.md                            📖 documentation ex1
+├── SHA256SUMS                                               ❓ unknown
+├── UPSTREAM_V151_PROTECTION.json                            📊 data          ex1
+└── VERSION                                                  ❓ unknown</code></pre>
 </div>
 <h2 id="more-detail">More detail</h2>
 <div class="more">
@@ -541,7 +1810,58 @@ indicated that with 64 participants in each group, and an alpha level of
 </details>
 </div>
 </details>
-<details id="detail-14">
+<details id="detail-9">
+<summary>
+Repository Check
+</summary>
+<div class="fold">
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://github.com/ssycmd/TRACE-SR" target="_blank">github.com/ssycmd/TRACE-SR</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://github.com/ssycmd/TRACE-SR" target="_blank">github.com/ssycmd/TRACE-SR</a></td><td>github</td><td class="dt-right">161</td><td class="dt-right">46</td><td class="dt-right">63</td><td class="dt-right">3</td><td class="dt-right">0</td></tr></tbody></table></div>
+<h4 id="files-1">Files</h4>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/CHANGELOG.md" target="_blank">CHANGELOG.md</a></td><td>6.9 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/LICENSE-NOTICE.md" target="_blank">LICENSE-NOTICE.md</a></td><td>422 B</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/README.en.md" target="_blank">README.en.md</a></td><td>16.8 kB</td><td>readme</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/README.md" target="_blank">README.md</a></td><td>3.9 kB</td><td>readme</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/README.zh-TW.md" target="_blank">README.zh-TW.md</a></td><td>16 kB</td><td>readme</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/RELEASE_MANIFEST.json" target="_blank">RELEASE_MANIFEST.json</a></td><td>6.2 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/RELEASE_NOTES_v1.6.0.zh-TW.md" target="_blank">RELEASE_NOTES_v1.6.0.zh-TW.md</a></td><td>4.2 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/RELEASE_NOTES_v1.6.1.zh-TW.md" target="_blank">RELEASE_NOTES_v1.6.1.zh-TW.md</a></td><td>3.7 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/RELEASE_NOTES_v1.7.0.zh-TW.md" target="_blank">RELEASE_NOTES_v1.7.0.zh-TW.md</a></td><td>3.8 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/RELEASE_NOTES_v1.7.1.zh-TW.md" target="_blank">RELEASE_NOTES_v1.7.1.zh-TW.md</a></td><td>2.1 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/RELEASE_NOTES_v1.8.0.zh-TW.md" target="_blank">RELEASE_NOTES_v1.8.0.zh-TW.md</a></td><td>2.4 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/SHA256SUMS" target="_blank">SHA256SUMS</a></td><td>21.4 kB</td><td>other</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/UPSTREAM_V151_PROTECTION.json" target="_blank">UPSTREAM_V151_PROTECTION.json</a></td><td>18.5 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/VERSION" target="_blank">VERSION</a></td><td>6 B</td><td>other</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/marketplace-entry.example.json" target="_blank">marketplace-entry.example.json</a></td><td>245 B</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/plugin.json" target="_blank">plugin.json</a></td><td>250 B</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/scripts/install_skills.py" target="_blank">install_skills.py</a></td><td>2.7 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/scripts/verify_bundle.py" target="_blank">verify_bundle.py</a></td><td>9.6 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/SKILL.md" target="_blank">SKILL.md</a></td><td>44.9 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/agents/openai.yaml" target="_blank">openai.yaml</a></td><td>361 B</td><td>config</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/advanced-analysis-handoff.md" target="_blank">advanced-analysis-handoff.md</a></td><td>5.2 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/article-type-routing-contract.md" target="_blank">article-type-routing-contract.md</a></td><td>3.4 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/automation-runbook.md" target="_blank">automation-runbook.md</a></td><td>6.8 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/citation-search-plan.schema.json" target="_blank">citation-search-plan.schema.json</a></td><td>2.1 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/citation-search-run.schema.json" target="_blank">citation-search-run.schema.json</a></td><td>1.8 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/data-contract.md" target="_blank">data-contract.md</a></td><td>9.8 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/dedup-candidate.schema.json" target="_blank">dedup-candidate.schema.json</a></td><td>810 B</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/dedup-cluster-decision.schema.json" target="_blank">dedup-cluster-decision.schema.json</a></td><td>757 B</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/dedup-decision.schema.json" target="_blank">dedup-decision.schema.json</a></td><td>909 B</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/eligibility-rulebook.schema.json" target="_blank">eligibility-rulebook.schema.json</a></td><td>4.2 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/extraction-cell.schema.json" target="_blank">extraction-cell.schema.json</a></td><td>3 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/extraction-provenance.schema.json" target="_blank">extraction-provenance.schema.json</a></td><td>2.2 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/extraction-self-verification.md" target="_blank">extraction-self-verification.md</a></td><td>5.7 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/fulltext-decision.schema.json" target="_blank">fulltext-decision.schema.json</a></td><td>6.5 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/gates-and-deliverables.md" target="_blank">gates-and-deliverables.md</a></td><td>2.3 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/handoff-schema.md" target="_blank">handoff-schema.md</a></td><td>892 B</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/human-ai-responsibility-matrix.md" target="_blank">human-ai-responsibility-matrix.md</a></td><td>4.2 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/human-screening-review-contract.md" target="_blank">human-screening-review-contract.md</a></td><td>4.3 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/human-screening-review.schema.json" target="_blank">human-screening-review.schema.json</a></td><td>3.2 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/migration-v1.1-to-v1.2.md" target="_blank">migration-v1.1-to-v1.2.md</a></td><td>2.8 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/migration-v1.2-to-v1.3.md" target="_blank">migration-v1.2-to-v1.3.md</a></td><td>1.6 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/migration-v1.3-to-v1.4.md" target="_blank">migration-v1.3-to-v1.4.md</a></td><td>900 B</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/migration-v1.4-to-v1.5.md" target="_blank">migration-v1.4-to-v1.5.md</a></td><td>826 B</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/model-inference-event.schema.json" target="_blank">model-inference-event.schema.json</a></td><td>1.8 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/model-screening-contract.md" target="_blank">model-screening-contract.md</a></td><td>3.3 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/pairwise-analysis-contract.md" target="_blank">pairwise-analysis-contract.md</a></td><td>5.8 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/pairwise-input.schema.json" target="_blank">pairwise-input.schema.json</a></td><td>1.8 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/pairwise-plan.schema.json" target="_blank">pairwise-plan.schema.json</a></td><td>1.4 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/prior-review-crosswalk.schema.json" target="_blank">prior-review-crosswalk.schema.json</a></td><td>1.1 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/prisma-state.schema.json" target="_blank">prisma-state.schema.json</a></td><td>2.4 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/reconciliation-audit.md" target="_blank">reconciliation-audit.md</a></td><td>1.4 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/report-study-linkage.schema.json" target="_blank">report-study-linkage.schema.json</a></td><td>1.7 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/reporting-and-analysis-contract.md" target="_blank">reporting-and-analysis-contract.md</a></td><td>9.6 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/reporting-profile.schema.json" target="_blank">reporting-profile.schema.json</a></td><td>1 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/retrieval-attempt.schema.json" target="_blank">retrieval-attempt.schema.json</a></td><td>3.2 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/retrieval-closure.schema.json" target="_blank">retrieval-closure.schema.json</a></td><td>941 B</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/run-manifest.schema.json" target="_blank">run-manifest.schema.json</a></td><td>1.7 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/screening-decision-v1.2.schema.json" target="_blank">screening-decision-v1.2.schema.json</a></td><td>5.3 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/screening-decision-v1.3.schema.json" target="_blank">screening-decision-v1.3.schema.json</a></td><td>10.4 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/screening-decision-v1.4.schema.json" target="_blank">screening-decision-v1.4.schema.json</a></td><td>10.9 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/screening-decision.schema.json" target="_blank">screening-decision.schema.json</a></td><td>3.3 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/screening-transparency-contract.md" target="_blank">screening-transparency-contract.md</a></td><td>4.6 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/search-block-selection.schema.json" target="_blank">search-block-selection.schema.json</a></td><td>1.5 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/search-design-contract.md" target="_blank">search-design-contract.md</a></td><td>4.1 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/search-peer-review.schema.json" target="_blank">search-peer-review.schema.json</a></td><td>956 B</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/search-plan.schema.json" target="_blank">search-plan.schema.json</a></td><td>4 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/search-run.schema.json" target="_blank">search-run.schema.json</a></td><td>1.8 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/sentinel-validation.schema.json" target="_blank">sentinel-validation.schema.json</a></td><td>924 B</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/source-package.schema.json" target="_blank">source-package.schema.json</a></td><td>1.3 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/stage2-handoff.schema.json" target="_blank">stage2-handoff.schema.json</a></td><td>1.7 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/stage4-coverage-manifest.schema.json" target="_blank">stage4-coverage-manifest.schema.json</a></td><td>1.9 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/stage45-source-controls.md" target="_blank">stage45-source-controls.md</a></td><td>8.9 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/stage56-contract.schema.json" target="_blank">stage56-contract.schema.json</a></td><td>6.4 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/stage56-workflow-contract.md" target="_blank">stage56-workflow-contract.md</a></td><td>12.9 kB</td><td>text</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/statistic-annotation.schema.json" target="_blank">statistic-annotation.schema.json</a></td><td>1.8 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/references/term-candidate-ledger.schema.json" target="_blank">term-candidate-ledger.schema.json</a></td><td>1.6 kB</td><td>data</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/advanced_analysis_handoff.py" target="_blank">advanced_analysis_handoff.py</a></td><td>11.8 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_citation_search.py" target="_blank">audit_citation_search.py</a></td><td>9.2 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_dedup.py" target="_blank">audit_dedup.py</a></td><td>6 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_dedup_v1_1_legacy.py" target="_blank">audit_dedup_v1_1_legacy.py</a></td><td>4 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_extraction.py" target="_blank">audit_extraction.py</a></td><td>6.7 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_extraction_provenance.py" target="_blank">audit_extraction_provenance.py</a></td><td>9.8 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_fulltext_transparency.py" target="_blank">audit_fulltext_transparency.py</a></td><td>9.8 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_human_screening_review.py" target="_blank">audit_human_screening_review.py</a></td><td>8.5 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_model_screening_provenance.py" target="_blank">audit_model_screening_provenance.py</a></td><td>8.7 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_reconciliation.py" target="_blank">audit_reconciliation.py</a></td><td>6.6 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_report_study_linkage.py" target="_blank">audit_report_study_linkage.py</a></td><td>3.9 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_retrieval.py" target="_blank">audit_retrieval.py</a></td><td>5.4 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_screening_transparency.py" target="_blank">audit_screening_transparency.py</a></td><td>15.7 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_screening_transparency_v1_1_legacy.py" target="_blank">audit_screening_transparency_v1_1_legacy.py</a></td><td>9 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_search_design.py" target="_blank">audit_search_design.py</a></td><td>9.7 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_search_runs.py" target="_blank">audit_search_runs.py</a></td><td>3.5 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_source_package.py" target="_blank">audit_source_package.py</a></td><td>8.8 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_stage3_isolation.py" target="_blank">audit_stage3_isolation.py</a></td><td>2.6 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/audit_stage4_coverage.py" target="_blank">audit_stage4_coverage.py</a></td><td>6.7 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/build_dedup_clusters.py" target="_blank">build_dedup_clusters.py</a></td><td>2.6 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/build_model_screening_requests.py" target="_blank">build_model_screening_requests.py</a></td><td>3 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/build_prisma.py" target="_blank">build_prisma.py</a></td><td>6.5 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/freeze_search_plan.py" target="_blank">freeze_search_plan.py</a></td><td>4.2 kB</td><td>code</td></tr><tr><td>https://github.com/ssycmd/TRACE-SR</td><td><a href="https://raw.githubusercontent.com/ssycmd/TRACE-SR/main/skills/systematic-review-pipeline/scripts/generate_dedup_candidates.py" target="_blank">generate_dedup_candidates.py</a></td><td>2.5 kB</td><td>code</td></tr></tbody></table></div></div>
+<p><em>Showing the first 100 of 161 rows.</em></p>
+<p>README files were found in all repositories.</p>
+<h4 id="unclassified-files">Unclassified Files</h4>
+<p>13 files are of a kind metacheck does not know, so they are not
+counted as data, code or documentation: SHA256SUMS, VERSION,
+citation-search-run.template.jsonl,
+dedup-cluster-decision.template.jsonl,
+model-inference-event.template.jsonl,
+prior-review-crosswalk.template.jsonl, retrieval-attempt.template.jsonl,
+screening-decision-v1.2.template.jsonl,
+screening-decision-v1.4.template.jsonl,
+screening-decision.template.jsonl. This is no problem in itself.</p>
+<h4 id="file-classification">File Classification</h4>
+<details>
+<summary>
+See how every file was classified and grouped
+</summary>
+<p><strong>code</strong> (63 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>install_skills.py</td><td>ex1</td><td>scripts/install_skills.py</td></tr><tr><td>verify_bundle.py</td><td>ex1</td><td>scripts/verify_bundle.py</td></tr><tr><td>openai.yaml</td><td>ex1</td><td>skills/systematic-review-pipeline/agents/openai.yaml</td></tr><tr><td>advanced_analysis_handoff.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/advanced_analysis_handoff.py</td></tr><tr><td>audit_citation_search.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_citation_search.py</td></tr><tr><td>audit_dedup.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_dedup.py</td></tr><tr><td>audit_dedup_v1_1_legacy.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_dedup_v1_1_legacy.py</td></tr><tr><td>audit_extraction.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_extraction.py</td></tr><tr><td>audit_extraction_provenance.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_extraction_provenance.py</td></tr><tr><td>audit_fulltext_transparency.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_fulltext_transparency.py</td></tr><tr><td>audit_human_screening_review.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_human_screening_review.py</td></tr><tr><td>audit_model_screening_provenance.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_model_screening_provenance.py</td></tr><tr><td>audit_reconciliation.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_reconciliation.py</td></tr><tr><td>audit_report_study_linkage.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_report_study_linkage.py</td></tr><tr><td>audit_retrieval.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_retrieval.py</td></tr><tr><td>audit_screening_transparency.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_screening_transparency.py</td></tr><tr><td>audit_screening_transparency_v1_1_legacy.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_screening_transparency_v1_1_legacy.py</td></tr><tr><td>audit_search_design.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_search_design.py</td></tr><tr><td>audit_search_runs.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_search_runs.py</td></tr><tr><td>audit_source_package.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_source_package.py</td></tr><tr><td>audit_stage3_isolation.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_stage3_isolation.py</td></tr><tr><td>audit_stage4_coverage.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/audit_stage4_coverage.py</td></tr><tr><td>build_dedup_clusters.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/build_dedup_clusters.py</td></tr><tr><td>build_model_screening_requests.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/build_model_screening_requests.py</td></tr><tr><td>build_prisma.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/build_prisma.py</td></tr><tr><td>freeze_search_plan.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/freeze_search_plan.py</td></tr><tr><td>generate_dedup_candidates.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/generate_dedup_candidates.py</td></tr><tr><td>generate_dedup_candidates_v1_1_legacy.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/generate_dedup_candidates_v1_1_legacy.py</td></tr><tr><td>init_review_project.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/init_review_project.py</td></tr><tr><td>migrate_screening_v1_1_to_v1_2.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/migrate_screening_v1_1_to_v1_2.py</td></tr><tr><td>pairwise_backend.R</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/pairwise_backend.R</td></tr><tr><td>reference_lookup.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/reference_lookup.py</td></tr><tr><td>reporting_toolkit.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/reporting_toolkit.py</td></tr><tr><td>run_pairwise.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/run_pairwise.py</td></tr><tr><td>run_stage3.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/run_stage3.py</td></tr><tr><td>sample_consensus_citation_context.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/sample_consensus_citation_context.py</td></tr><tr><td>sample_consensus_exclusions.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/sample_consensus_exclusions.py</td></tr><tr><td>stage56_workflow.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/stage56_workflow.py</td></tr><tr><td>validate_pairwise.py</td><td>ex1</td><td>skills/systematic-review-pipeline/scripts/validate_pairwise.py</td></tr><tr><td>legacy_test_screening_transparency_v1_1.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/legacy_test_screening_transparency_v1_1.py</td></tr><tr><td>legacy_test_search_and_dedup_v1_1.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/legacy_test_search_and_dedup_v1_1.py</td></tr><tr><td>stage45_fixtures.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/stage45_fixtures.py</td></tr><tr><td>test_advanced_analysis_handoff.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_advanced_analysis_handoff.py</td></tr><tr><td>test_citation_search.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_citation_search.py</td></tr><tr><td>test_extraction_and_prisma.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_extraction_and_prisma.py</td></tr><tr><td>test_extraction_freeze.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_extraction_freeze.py</td></tr><tr><td>test_extraction_provenance.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_extraction_provenance.py</td></tr><tr><td>test_fulltext_transparency.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_fulltext_transparency.py</td></tr><tr><td>test_human_screening_review.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_human_screening_review.py</td></tr><tr><td>test_model_screening_provenance.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_model_screening_provenance.py</td></tr><tr><td>test_pairwise.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_pairwise.py</td></tr><tr><td>test_report_study_linkage.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_report_study_linkage.py</td></tr><tr><td>test_reporting_toolkit.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_reporting_toolkit.py</td></tr><tr><td>test_retrieval_audit.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_retrieval_audit.py</td></tr><tr><td>test_screening_transparency.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_screening_transparency.py</td></tr><tr><td>test_search_and_dedup.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_search_and_dedup.py</td></tr><tr><td>test_stage3_orchestrator.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_stage3_orchestrator.py</td></tr><tr><td>test_stage45_source_controls.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_stage45_source_controls.py</td></tr><tr><td>test_stage56_workflow.py</td><td>ex1</td><td>skills/systematic-review-pipeline/tests/test_stage56_workflow.py</td></tr><tr><td>openai.yaml</td><td>ex1</td><td>skills/systematic-review-question-refiner/agents/openai.yaml</td></tr><tr><td>run_gate1_questionnaire.py</td><td>ex1</td><td>skills/systematic-review-question-refiner/scripts/run_gate1_questionnaire.py</td></tr><tr><td>validate_gate1.py</td><td>ex1</td><td>skills/systematic-review-question-refiner/scripts/validate_gate1.py</td></tr><tr><td>test_gate1_questionnaire_runner.py</td><td>ex1</td><td>skills/systematic-review-question-refiner/tests/test_gate1_questionnaire_runner.py</td></tr></tbody></table></div></div>
+<p><strong>data</strong> (46 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>RELEASE_MANIFEST.json</td><td>ex1</td><td>RELEASE_MANIFEST.json</td></tr><tr><td>UPSTREAM_V151_PROTECTION.json</td><td>ex1</td><td>UPSTREAM_V151_PROTECTION.json</td></tr><tr><td>marketplace-entry.example.json</td><td>ex1</td><td>marketplace-entry.example.json</td></tr><tr><td>plugin.json</td><td>ex1</td><td>plugin.json</td></tr><tr><td>citation-search-plan.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/citation-search-plan.schema.json</td></tr><tr><td>citation-search-run.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/citation-search-run.schema.json</td></tr><tr><td>dedup-candidate.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/dedup-candidate.schema.json</td></tr><tr><td>dedup-cluster-decision.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/dedup-cluster-decision.schema.json</td></tr><tr><td>dedup-decision.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/dedup-decision.schema.json</td></tr><tr><td>eligibility-rulebook.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/eligibility-rulebook.schema.json</td></tr><tr><td>extraction-cell.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/extraction-cell.schema.json</td></tr><tr><td>extraction-provenance.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/extraction-provenance.schema.json</td></tr><tr><td>fulltext-decision.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/fulltext-decision.schema.json</td></tr><tr><td>human-screening-review.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/human-screening-review.schema.json</td></tr><tr><td>model-inference-event.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/model-inference-event.schema.json</td></tr><tr><td>pairwise-input.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/pairwise-input.schema.json</td></tr><tr><td>pairwise-plan.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/pairwise-plan.schema.json</td></tr><tr><td>prior-review-crosswalk.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/prior-review-crosswalk.schema.json</td></tr><tr><td>prisma-state.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/prisma-state.schema.json</td></tr><tr><td>report-study-linkage.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/report-study-linkage.schema.json</td></tr><tr><td>reporting-profile.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/reporting-profile.schema.json</td></tr><tr><td>retrieval-attempt.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/retrieval-attempt.schema.json</td></tr><tr><td>retrieval-closure.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/retrieval-closure.schema.json</td></tr><tr><td>run-manifest.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/run-manifest.schema.json</td></tr><tr><td>screening-decision-v1.2.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/screening-decision-v1.2.schema.json</td></tr><tr><td>screening-decision-v1.3.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/screening-decision-v1.3.schema.json</td></tr><tr><td>screening-decision-v1.4.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/screening-decision-v1.4.schema.json</td></tr><tr><td>screening-decision.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/screening-decision.schema.json</td></tr><tr><td>search-block-selection.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/search-block-selection.schema.json</td></tr><tr><td>search-peer-review.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/search-peer-review.schema.json</td></tr><tr><td>search-plan.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/search-plan.schema.json</td></tr><tr><td>search-run.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/search-run.schema.json</td></tr><tr><td>sentinel-validation.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/sentinel-validation.schema.json</td></tr><tr><td>source-package.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/source-package.schema.json</td></tr><tr><td>stage2-handoff.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/stage2-handoff.schema.json</td></tr><tr><td>stage4-coverage-manifest.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/stage4-coverage-manifest.schema.json</td></tr><tr><td>stage56-contract.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/stage56-contract.schema.json</td></tr><tr><td>statistic-annotation.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/statistic-annotation.schema.json</td></tr><tr><td>term-candidate-ledger.schema.json</td><td>ex1</td><td>skills/systematic-review-pipeline/references/term-candidate-ledger.schema.json</td></tr><tr><td>citation-search-plan.template.json</td><td>ex1</td><td>skills/systematic-review-pipeline/templates/citation-search-plan.template.json</td></tr><tr><td>search-block-selection.template.json</td><td>ex1</td><td>skills/systematic-review-pipeline/templates/search-block-selection.template.json</td></tr><tr><td>eligibility-rulebook.schema.json</td><td>ex1</td><td>skills/systematic-review-question-refiner/references/eligibility-rulebook.schema.json</td></tr><tr><td>gate1-specification.schema.json</td><td>ex1</td><td>skills/systematic-review-question-refiner/references/gate1-specification.schema.json</td></tr><tr><td>stage2-handoff.schema.json</td><td>ex1</td><td>skills/systematic-review-question-refiner/references/stage2-handoff.schema.json</td></tr><tr><td>eligibility-rulebook.template.json</td><td>ex1</td><td>skills/systematic-review-question-refiner/templates/eligibility-rulebook.template.json</td></tr><tr><td>gate1-specification.template.json</td><td>ex1</td><td>skills/systematic-review-question-refiner/templates/gate1-specification.template.json</td></tr></tbody></table></div></div>
+<p><strong>documentation</strong> (38 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>CHANGELOG.md</td><td>ex1</td><td>CHANGELOG.md</td></tr><tr><td>LICENSE-NOTICE.md</td><td>ex1</td><td>LICENSE-NOTICE.md</td></tr><tr><td>README.en.md</td><td>—</td><td>README.en.md</td></tr><tr><td>README.md</td><td>—</td><td>README.md</td></tr><tr><td>README.zh-TW.md</td><td>—</td><td>README.zh-TW.md</td></tr><tr><td>RELEASE_NOTES_v1.6.0.zh-TW.md</td><td>ex1</td><td>RELEASE_NOTES_v1.6.0.zh-TW.md</td></tr><tr><td>RELEASE_NOTES_v1.6.1.zh-TW.md</td><td>ex1</td><td>RELEASE_NOTES_v1.6.1.zh-TW.md</td></tr><tr><td>RELEASE_NOTES_v1.7.0.zh-TW.md</td><td>ex1</td><td>RELEASE_NOTES_v1.7.0.zh-TW.md</td></tr><tr><td>RELEASE_NOTES_v1.7.1.zh-TW.md</td><td>ex1</td><td>RELEASE_NOTES_v1.7.1.zh-TW.md</td></tr><tr><td>RELEASE_NOTES_v1.8.0.zh-TW.md</td><td>ex1</td><td>RELEASE_NOTES_v1.8.0.zh-TW.md</td></tr><tr><td>SKILL.md</td><td>ex1</td><td>skills/systematic-review-pipeline/SKILL.md</td></tr><tr><td>advanced-analysis-handoff.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/advanced-analysis-handoff.md</td></tr><tr><td>article-type-routing-contract.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/article-type-routing-contract.md</td></tr><tr><td>automation-runbook.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/automation-runbook.md</td></tr><tr><td>data-contract.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/data-contract.md</td></tr><tr><td>extraction-self-verification.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/extraction-self-verification.md</td></tr><tr><td>gates-and-deliverables.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/gates-and-deliverables.md</td></tr><tr><td>handoff-schema.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/handoff-schema.md</td></tr><tr><td>human-ai-responsibility-matrix.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/human-ai-responsibility-matrix.md</td></tr><tr><td>human-screening-review-contract.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/human-screening-review-contract.md</td></tr><tr><td>migration-v1.1-to-v1.2.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/migration-v1.1-to-v1.2.md</td></tr><tr><td>migration-v1.2-to-v1.3.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/migration-v1.2-to-v1.3.md</td></tr><tr><td>migration-v1.3-to-v1.4.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/migration-v1.3-to-v1.4.md</td></tr><tr><td>migration-v1.4-to-v1.5.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/migration-v1.4-to-v1.5.md</td></tr><tr><td>model-screening-contract.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/model-screening-contract.md</td></tr><tr><td>pairwise-analysis-contract.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/pairwise-analysis-contract.md</td></tr><tr><td>reconciliation-audit.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/reconciliation-audit.md</td></tr><tr><td>reporting-and-analysis-contract.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/reporting-and-analysis-contract.md</td></tr><tr><td>screening-transparency-contract.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/screening-transparency-contract.md</td></tr><tr><td>search-design-contract.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/search-design-contract.md</td></tr><tr><td>stage45-source-controls.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/stage45-source-controls.md</td></tr><tr><td>stage56-workflow-contract.md</td><td>ex1</td><td>skills/systematic-review-pipeline/references/stage56-workflow-contract.md</td></tr><tr><td>search-strategy-adjustment-prompt.md</td><td>ex1</td><td>skills/systematic-review-pipeline/templates/search-strategy-adjustment-prompt.md</td></tr><tr><td>SKILL.md</td><td>ex1</td><td>skills/systematic-review-question-refiner/SKILL.md</td></tr><tr><td>framework-modules.md</td><td>ex1</td><td>skills/systematic-review-question-refiner/references/framework-modules.md</td></tr><tr><td>question-domains.md</td><td>ex1</td><td>skills/systematic-review-question-refiner/references/question-domains.md</td></tr><tr><td>questionnaire-specification.md</td><td>ex1</td><td>skills/systematic-review-question-refiner/references/questionnaire-specification.md</td></tr><tr><td>source-questionnaire-crosswalk.md</td><td>ex1</td><td>skills/systematic-review-question-refiner/references/source-questionnaire-crosswalk.md</td></tr></tbody></table></div></div>
+<p><strong>output</strong> (1 file)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>gate1-output-contract.md</td><td>—</td><td>skills/systematic-review-question-refiner/references/gate1-output-contract.md</td></tr></tbody></table></div>
+<p><strong>unknown</strong> (13 files)</p>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>SHA256SUMS</td><td>—</td><td>SHA256SUMS</td></tr><tr><td>VERSION</td><td>—</td><td>VERSION</td></tr><tr><td>citation-search-run.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/citation-search-run.template.jsonl</td></tr><tr><td>dedup-cluster-decision.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/dedup-cluster-decision.template.jsonl</td></tr><tr><td>model-inference-event.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/model-inference-event.template.jsonl</td></tr><tr><td>prior-review-crosswalk.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/prior-review-crosswalk.template.jsonl</td></tr><tr><td>retrieval-attempt.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/retrieval-attempt.template.jsonl</td></tr><tr><td>screening-decision-v1.2.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/screening-decision-v1.2.template.jsonl</td></tr><tr><td>screening-decision-v1.4.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/screening-decision-v1.4.template.jsonl</td></tr><tr><td>screening-decision.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/screening-decision.template.jsonl</td></tr><tr><td>search-peer-review.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/search-peer-review.template.jsonl</td></tr><tr><td>sentinel-validation.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/sentinel-validation.template.jsonl</td></tr><tr><td>term-candidate-ledger.template.jsonl</td><td>—</td><td>skills/systematic-review-pipeline/templates/term-candidate-ledger.template.jsonl</td></tr></tbody></table></div></div>
+</details>
+</div>
+</details>
+<details id="detail-11">
+<summary>
+Data Check
+</summary>
+<div class="fold">
+<p>This module classifies repository files and, for tabular data files
+available locally, extracts each column’s type and summary
+statistics.</p>
+</div>
+</details>
+<details id="detail-15">
 <summary>
 PubPeer Comments
 </summary>
@@ -554,7 +1874,7 @@ comments by visiting the URLs below:</p>
 <div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Wilkinson MD, Dumontier M, Aalbersberg IJJ, et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci Data. 2016;3:160018. doi:10.1038/sdata.2016.18</td><td class="dt-right">5</td><td>Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell</td><td><a href="https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0" target="_blank">link</a></td></tr></tbody></table></div>
 </div>
 </details>
-<details id="detail-15">
+<details id="detail-16">
 <summary>
 RetractionWatch
 </summary>
@@ -563,7 +1883,7 @@ RetractionWatch
 RetractionWatch database were found.</p>
 </div>
 </details>
-<details id="detail-16">
+<details id="detail-17">
 <summary>
 Replication Check
 </summary>
@@ -1003,57 +2323,6 @@ sizes, it correctly indicated coherence in 480 (99%)</p>
 </details>
 <details>
 <summary>
-How Codebook Check works
-</summary>
-<div class="fold">
-<p>This module checks whether the data columns in a repository are
-documented in a codebook or README. It locates codebook/readme files,
-extracts the variable definitions they contain, matches those
-definitions against the data columns extracted by
-<code>data_check</code>, and reports documentation coverage: how many
-data columns are documented, and which documented variables are never
-used.</p>
-<p>The Codebook Check module consumes the columns and file
-classification produced by <code>data_check</code> (and, transitively,
-<code>repo_check</code>). Files classified as <code>codebook</code> or
-<code>readme</code> are parsed with <code>parse_codebook()</code>, which
-reads structured tables (CSV/TSV/Excel with a variable-name column and a
-label column), embedded labels in haven files (SPSS/Stata/SAS), and
-plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
-labels from data files are also harvested directly.</p>
-<p>Each data column is then matched against the parsed variable
-definitions with <code>match_column_labels()</code>, using
-normalised-name matching with experiment-group scoping, haven-label
-priority, and rule-based label-equivalence merging.</p>
-<p>Beyond the variable label, the module harvests the DDI-style
-per-variable properties a source supplies: the <strong>value labels /
-code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
-— from SPSS/Stata value labels and from a codebook “values”/“coding”
-column), the <strong>missing-value scheme</strong> (which codes denote
-missingness, from haven declared missings and labels that read as
-“refused”/“n/a”), and <strong>question text</strong> and columns when
-present. These are carried onto the matched data columns and exported
-into the Psych-DS <code>variableMeasured</code> (as a schema.org code
-list plus namespaced <code>metacheck:</code> fields).</p>
-<p>The module defaults to <strong>rules-only</strong> when
-<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
-optional LLM tiers run: parsing unstructured codebook text that the
-rules could not handle, fuzzy-matching still-unlabelled columns to
-still-unmatched codebook variables, and merging conflicting label
-definitions into a single canonical label.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
-manual</a>.</p>
-<div class="validation">
-<p>Validation: This module has not been validated. All checks in the
-codebook_check module have unknown error rates. Carefully evaluate the
-output of this module. You can help improve this module by reporting an
-issue on GitHub.</p>
-</div>
-</div>
-</details>
-<details>
-<summary>
 How Repository Check works
 </summary>
 <div class="fold">
@@ -1333,6 +2602,139 @@ manual</a>.</p>
 data_check module have unknown error rates. Carefully evaluate the
 output of this module. You can help improve this module by reporting an
 issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a set
+named after what the paper says it measures and not after an instrument
+(scale_source “topic”), a score without its items, or a file with five
+or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
 </div>
 </div>
 </details>

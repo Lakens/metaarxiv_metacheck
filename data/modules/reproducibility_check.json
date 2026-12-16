@@ -863,6 +863,296 @@
    "scripts": 20
   },
   {
+   "id": "j9dv7_v1",
+   "title": "TRACE-SR: A Transparent, Reproducible, and Auditable Human-in-the-Loop Agentic Framework for Systematic Evidence Synthesis: Development and Multi-Stage Validation",
+   "url": "https://osf.io/preprints/metaarxiv/j9dv7_v1/",
+   "published": "2026-12-10T22:37:23.229801",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "pairwise_backend.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in eval(e, envir = env) : input.csv output_dir measure method required",
+     "missing_files": null
+    },
+    {
+     "file": "verify_bundle.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "- checksum mismatch: README.md",
+     "missing_files": null
+    },
+    {
+     "file": "audit_citation_search.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_citation_search.py: error: the following arguments are required: --plan, --runs, --crosswalk, --master-records, --out-dir",
+     "missing_files": "citation_search_flags.csv"
+    },
+    {
+     "file": "audit_dedup.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_dedup.py: error: the following arguments are required: --records, --candidates, --pair-decisions, --clusters, --cluster-decisions, --out-dir",
+     "missing_files": "dedup_flags.csv"
+    },
+    {
+     "file": "audit_dedup_v1_1_legacy.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_dedup_v1_1_legacy.py: error: the following arguments are required: --records, --candidates, --decisions, --out-dir",
+     "missing_files": "dedup_flags.csv"
+    },
+    {
+     "file": "audit_extraction.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_extraction.py: error: the following arguments are required: --extraction, --out-dir",
+     "missing_files": "extraction_audit_flags.csv"
+    },
+    {
+     "file": "audit_extraction_provenance.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_extraction_provenance.py: error: the following arguments are required: --input, --source-root, --output",
+     "missing_files": null
+    },
+    {
+     "file": "audit_fulltext_transparency.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_fulltext_transparency.py: error: the following arguments are required: --decisions, --rulebook, --out-dir",
+     "missing_files": "fulltext_transparency_flags.csv"
+    },
+    {
+     "file": "audit_human_screening_review.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_human_screening_review.py: error: the following arguments are required: --pass-a1, --pass-a2, --human-reviews, --sample-manifest, --context-sample-manifest, --out-dir",
+     "missing_files": "human_screening_audit_flags.csv"
+    },
+    {
+     "file": "audit_model_screening_provenance.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_model_screening_provenance.py: error: the following arguments are required: --pass-id, --corpus, --requests, --decisions, --events, --raw-responses, --out-dir",
+     "missing_files": "model_provenance_flags.csv"
+    },
+    {
+     "file": "audit_reconciliation.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_reconciliation.py: error: the following arguments are required: --pass-a1, --pass-a2, --reconciled, --out-dir",
+     "missing_files": "reconciliation_transition_matrix.csv, reconciliation_audit_flags.csv"
+    },
+    {
+     "file": "audit_report_study_linkage.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_report_study_linkage.py: error: the following arguments are required: --linkage, --fulltext-decisions, --out-dir",
+     "missing_files": "report_study_linkage_flags.csv"
+    },
+    {
+     "file": "audit_retrieval.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_retrieval.py: error: the following arguments are required: --attempts, --closures, --out-dir",
+     "missing_files": "retrieval_audit_flags.csv"
+    },
+    {
+     "file": "audit_screening_transparency.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_screening_transparency.py: error: the following arguments are required: --pass-a1, --pass-a2, --rulebook, --corpus, --out-dir",
+     "missing_files": "screening_transparency_flags.csv, screening_audit_public.csv"
+    },
+    {
+     "file": "audit_screening_transparency_v1_1_legacy.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_screening_transparency_v1_1_legacy.py: error: the following arguments are required: --pass-a1, --pass-a2, --rulebook, --corpus, --out-dir",
+     "missing_files": "screening_transparency_flags.csv, a1_a2_agreement.csv, screening_audit_public.csv"
+    },
+    {
+     "file": "audit_search_design.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_search_design.py: error: the following arguments are required: --plan, --out-dir",
+     "missing_files": "search_design_flags.csv"
+    },
+    {
+     "file": "audit_search_runs.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_search_runs.py: error: the following arguments are required: --frozen-plan, --runs, --out-dir",
+     "missing_files": "search_run_flags.csv"
+    },
+    {
+     "file": "audit_source_package.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_source_package.py: error: the following arguments are required: --manifest, --output",
+     "missing_files": null
+    },
+    {
+     "file": "audit_stage3_isolation.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_stage3_isolation.py: error: the following arguments are required: --run-dir",
+     "missing_files": null
+    },
+    {
+     "file": "audit_stage4_coverage.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "audit_stage4_coverage.py: error: the following arguments are required: --manifest, --output",
+     "missing_files": null
+    },
+    {
+     "file": "build_dedup_clusters.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "build_dedup_clusters.py: error: the following arguments are required: --records, --candidates, --pair-decisions, --out",
+     "missing_files": null
+    },
+    {
+     "file": "build_model_screening_requests.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "build_model_screening_requests.py: error: the following arguments are required: --corpus, --rulebook, --prompt, --pass-id, --run-id, --reference-answer-state, --out",
+     "missing_files": null
+    },
+    {
+     "file": "build_prisma.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "build_prisma.py: error: the following arguments are required: --state, --out-dir",
+     "missing_files": null
+    },
+    {
+     "file": "freeze_search_plan.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "freeze_search_plan.py: error: the following arguments are required: --plan, --gate1, --stage2-handoff, --out-dir",
+     "missing_files": null
+    },
+    {
+     "file": "generate_dedup_candidates.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "generate_dedup_candidates.py: error: the following arguments are required: --records, --out",
+     "missing_files": null
+    },
+    {
+     "file": "generate_dedup_candidates_v1_1_legacy.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "generate_dedup_candidates_v1_1_legacy.py: error: the following arguments are required: --records, --out",
+     "missing_files": null
+    },
+    {
+     "file": "init_review_project.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "init_review_project.py: error: the following arguments are required: project_dir, --topic",
+     "missing_files": null
+    },
+    {
+     "file": "migrate_screening_v1_1_to_v1_2.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "migrate_screening_v1_1_to_v1_2.py: error: the following arguments are required: --legacy-decisions, --corpus, --out, --flags",
+     "missing_files": null
+    },
+    {
+     "file": "reference_lookup.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "reference_lookup.py: error: the following arguments are required: cmd",
+     "missing_files": null
+    },
+    {
+     "file": "reporting_toolkit.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "reporting_toolkit.py: error: the following arguments are required: command",
+     "missing_files": null
+    },
+    {
+     "file": "run_pairwise.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "run_pairwise.py: error: the following arguments are required: --input, --plan, --out-dir, --source-root",
+     "missing_files": "study_effects.csv, validated-input.csv, pooled.csv, runtime.csv"
+    },
+    {
+     "file": "run_stage3.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "run_stage3.py: error: the following arguments are required: command",
+     "missing_files": null
+    },
+    {
+     "file": "sample_consensus_citation_context.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "sample_consensus_citation_context.py: error: the following arguments are required: --pass-a1, --pass-a2, --out-dir, --seed",
+     "missing_files": null
+    },
+    {
+     "file": "sample_consensus_exclusions.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "sample_consensus_exclusions.py: error: the following arguments are required: --pass-a1, --pass-a2, --out-dir, --seed",
+     "missing_files": null
+    },
+    {
+     "file": "stage56_workflow.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "stage56_workflow.py: error: the following arguments are required: --root, cmd",
+     "missing_files": "summary-of-findings.csv"
+    },
+    {
+     "file": "validate_pairwise.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "validate_pairwise.py: error: the following arguments are required: --out-dir",
+     "missing_files": "study_effects.csv"
+    },
+    {
+     "file": "legacy_test_screening_transparency_v1_1.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "AssertionError: valid isolated passes should be allowed to freeze",
+     "missing_files": null
+    },
+    {
+     "file": "legacy_test_search_and_dedup_v1_1.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "AssertionError",
+     "missing_files": "screening_corpus.jsonl"
+    },
+    {
+     "file": "run_gate1_questionnaire.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "run_gate1_questionnaire.py: error: the following arguments are required: command",
+     "missing_files": null
+    },
+    {
+     "file": "validate_gate1.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "validate_gate1.py: error: the following arguments are required: gate1_json",
+     "missing_files": null
+    }
+   ],
+   "scripts": 61
+  },
+  {
    "id": "gvfk5_v5",
    "title": "Analyzing the Consistency of Retraction Indexing",
    "url": "https://osf.io/preprints/metaarxiv/gvfk5_v5/",

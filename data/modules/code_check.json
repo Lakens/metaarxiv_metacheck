@@ -207,7 +207,7 @@
    "published": "2026-12-10T22:37:23.229801",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://github.com/ssycmd/TRACE-SR (could not be listed: invalid or inaccessible GitHub repository).",
+   "summary": "-  We found 1 R, 60 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  1 code file (stage45_fixtures.py) had no comments.\n-  Libraries/imports were loaded in multiple places in verify_bundle.py, validate_pairwise.py, test_pairwise.py.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {
