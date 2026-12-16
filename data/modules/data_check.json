@@ -3291,7 +3291,7 @@
    "title": "Data and Code Availability in Sports Science: A Registered Report",
    "url": "https://osf.io/preprints/metaarxiv/et5fw_v3/",
    "published": "2026-12-01T19:44:03.322837",
-   "report_page": false,
+   "report_page": true,
    "light": "red",
    "summary": "-  We classified 135 files: 38 data, 92 code, 4 documentation, 1 materials.\n-  We found 15 tabular data files and extracted 399 columns from 14 of them.\n-  We grouped the files into 2 study groups (pilot1, pilot2), plus 3 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 399 columns; 128 columns have at least one potential issue (75 columns with no observed values (entirely empty); 29 columns whose name contains file-illegal characters or is excessively long; 9 columns whose names become identical when special characters are removed; 9 columns whose name suggests personal information; 4 columns of free text that may contain personal detail; 3 columns with numeric values stored as text; 1 column with inconsistent category casing; 1 column whose values look like personal information).",
    "findings": [
