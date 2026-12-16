@@ -153,7 +153,7 @@
    ],
    "published": "2026-12-14T20:14:00.572538",
    "url": "https://osf.io/preprints/metaarxiv/qhy74_v2/",
-   "checked": "2026-12-14T20:41:42+00:00",
+   "checked": "2026-12-16T13:19:15+00:00",
    "report_page": true,
    "lights": {
     "ethics_check": "na",
@@ -168,6 +168,7 @@
     "code_check": "yellow",
     "data_check": "yellow",
     "codebook_check": "yellow",
+    "scale_check": "na",
     "reproducibility_check": "red",
     "ref_pubpeer": "na",
     "ref_retraction": "na",
