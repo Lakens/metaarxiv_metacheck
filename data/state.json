@@ -4,11 +4,6 @@
  "backfill_sent": 107,
  "queue": [
   {
-   "id": "rk2up_v1",
-   "published": "2026-12-10T22:40:48.500884",
-   "source": "rerun"
-  },
-  {
    "id": "j9dv7_v1",
    "published": "2026-12-10T22:37:23.229801",
    "source": "rerun"
