@@ -68,6 +68,7 @@
   "gqdcb_v1",
   "gs4ft_v1",
   "gvfk5_v5",
+  "gws7h_v1",
   "hkudx_v1",
   "ht2x6_v1",
   "hxq32_v1",
@@ -130,6 +131,22 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gws7h_v1",
+   "title": "Navigating the landscape of metrics for assessing replication success: Inferential questions, implementation, and recommendations",
+   "url": "https://osf.io/preprints/metaarxiv/gws7h_v1/",
+   "published": "2026-12-16T17:54:42.898814",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Camerer CF et al. 2018 Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour 2, 637-644. (doi:10.1038/s41562-018-0399-z)",
+     "link": "https://doi.org/10.1073/pnas.2103313118",
+     "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
+    }
+   ]
+  },
   {
    "id": "5qbxe_v1",
    "title": "Everyday Language Models Rarely Relay Whether a Psychological Finding Replicated: A Relay Study and the Third Knowledge Regime",

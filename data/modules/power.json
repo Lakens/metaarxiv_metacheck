@@ -68,6 +68,7 @@
   "gqdcb_v1",
   "gs4ft_v1",
   "gvfk5_v5",
+  "gws7h_v1",
   "hkudx_v1",
   "ht2x6_v1",
   "hxq32_v1",
@@ -130,6 +131,21 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gws7h_v1",
+   "title": "Navigating the landscape of metrics for assessing replication success: Inferential questions, implementation, and recommendations",
+   "url": "https://osf.io/preprints/metaarxiv/gws7h_v1/",
+   "published": "2026-12-16T17:54:42.898814",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis. 4 of 9 paragraphs could not be checked by the LLM, so power analyses in them are not counted. Re-run the check, or check them manually.",
+   "findings": [
+    {
+     "sentence": "The sample sizes needed to detect replication failure or to establish equivalence with adequate power can be large. Small telescopes treats 𝜃 33% as the smallest effect of interest. To show that 𝜃 𝑟 < 𝜃 33% with 80% power when the true effect is zero, the replication needs about 2.5 times the sample size of the original study at a one-sided level of 0.05 [23], and about 3.4 times at the level of 0.025 used here; smaller replications rarely conclude failure. Equivalence testing and the correspondence test are limited by the original study instead. Specifically, because the variance of the diff…",
+     "note": "Not found: the sample size, the effect size, the effect size metric."
+    }
+   ]
+  },
   {
    "id": "dntmq_v1",
    "title": "Large language models predict which studies replicate by pattern recognition",

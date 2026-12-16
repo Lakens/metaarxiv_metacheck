@@ -68,6 +68,7 @@
   "gqdcb_v1",
   "gs4ft_v1",
   "gvfk5_v5",
+  "gws7h_v1",
   "hkudx_v1",
   "ht2x6_v1",
   "hxq32_v1",
@@ -130,6 +131,16 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gws7h_v1",
+   "title": "Navigating the landscape of metrics for assessing replication success: Inferential questions, implementation, and recommendations",
+   "url": "https://osf.io/preprints/metaarxiv/gws7h_v1/",
+   "published": "2026-12-16T17:54:42.898814",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We could not check 1 repository: gitlab.uzh.ch/crsuzh (invalid or inaccessible GitLab repository).\n-  We found 0 files in 1 repository.\n-  We did not check 1 linked deposit that is not this paper's own: https://osf.io/g5sny (others' data).\n-  We found 0 README files and 0 repositories without READMEs.",
+   "findings": []
+  },
   {
    "id": "43r8z_v1",
    "title": "Who Can Afford Not to Charge for Open Access?  Funding, Staffing, and Sustainability Among Journals Using Open Journal Systems",

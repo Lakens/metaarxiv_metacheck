@@ -68,6 +68,7 @@
   "gqdcb_v1",
   "gs4ft_v1",
   "gvfk5_v5",
+  "gws7h_v1",
   "hkudx_v1",
   "ht2x6_v1",
   "hxq32_v1",
@@ -130,6 +131,37 @@
   "zrs84_v1"
  ],
  "papers": [
+  {
+   "id": "gws7h_v1",
+   "title": "Navigating the landscape of metrics for assessing replication success: Inferential questions, implementation, and recommendations",
+   "url": "https://osf.io/preprints/metaarxiv/gws7h_v1/",
+   "published": "2026-12-16T17:54:42.898814",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 4 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Open Science Collaboration. 2015 Estimating the reproducibility of psychological science. Science 349, aac4716. (doi:10.1126/science.aac4716)",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro, Heterorhabditis megidis)"
+    },
+    {
+     "reference": "Camerer CF et al. 2018 Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour 2, 637-644. (doi:10.1038/s41562-018-0399-z)",
+     "link": "https://pubpeer.com/publications/897A318DA219E2FBB083E2CEF9B334",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Lydia M. Maniatis)"
+    },
+    {
+     "reference": "Verhagen J, Wagenmakers E-J. 2014 Bayesian tests to quantify the result of a replication attempt. J. Exp. Psychol. Gen. 143, 1457-1475. (doi:10.1037/a0036731)",
+     "link": "https://pubpeer.com/publications/6D02BAC5A4B6576C61F708746FC3E1",
+     "note": "1 comment on PubPeer (by Peer 2)"
+    },
+    {
+     "reference": "Lakens D, Leach NM, Haans A, Uygun Tunç D, Tunç MN. 2026 How to analyze a replication study. PsyArXiv (doi:10.31234/osf.io/7ydgu_v1)",
+     "link": "https://pubpeer.com/publications/62767450B531114D88D86136483F39",
+     "note": "1 comment on PubPeer (by Lukas Röseler)"
+    }
+   ]
+  },
   {
    "id": "43r8z_v1",
    "title": "Who Can Afford Not to Charge for Open Access?  Funding, Staffing, and Sustainability Among Journals Using Open Journal Systems",

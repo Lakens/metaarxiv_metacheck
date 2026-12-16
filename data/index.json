@@ -1,6 +1,41 @@
 {
  "papers": [
   {
+   "id": "gws7h_v1",
+   "base_id": "gws7h",
+   "version": 1,
+   "title": "Navigating the landscape of metrics for assessing replication success: Inferential questions, implementation, and recommendations",
+   "authors": [
+    "Rubens Mita",
+    "Lukas Wallrich",
+    "Leonhard Held",
+    "Rachel Heyard"
+   ],
+   "published": "2026-12-16T17:54:42.898814",
+   "url": "https://osf.io/preprints/metaarxiv/gws7h_v1/",
+   "checked": "2026-12-16T18:45:02+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "yellow",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
+  },
+  {
    "id": "43r8z_v1",
    "base_id": "43r8z",
    "version": 1,
