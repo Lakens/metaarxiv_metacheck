@@ -4,11 +4,6 @@
  "backfill_sent": 107,
  "queue": [
   {
-   "id": "whm6a_v1",
-   "published": "2026-11-24T14:10:23.695544",
-   "source": "rerun"
-  },
-  {
    "id": "deg87_v1",
    "published": "2026-11-24T14:06:03.519283",
    "source": "rerun"
