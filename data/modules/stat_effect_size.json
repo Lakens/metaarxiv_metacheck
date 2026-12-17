@@ -140,7 +140,7 @@
    "title": "Large language models predict which studies replicate by pattern recognition",
    "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
    "published": "2026-11-24T14:19:33.267319",
-   "report_page": false,
+   "report_page": true,
    "light": "yellow",
    "summary": "We found 9 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
    "findings": [

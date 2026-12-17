@@ -154,6 +154,16 @@
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 2 sets of columns that we could not name.",
    "findings": []
+  },
+  {
+   "id": "dntmq_v1",
+   "title": "Large language models predict which studies replicate by pattern recognition",
+   "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
+   "published": "2026-11-24T14:19:33.267319",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 166 sets of columns that we could not name, 26 files with rating columns in no scale.",
+   "findings": []
   }
  ]
 }

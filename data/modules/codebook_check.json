@@ -320,7 +320,7 @@
    "title": "Large language models predict which studies replicate by pattern recognition",
    "url": "https://osf.io/preprints/metaarxiv/dntmq_v1/",
    "published": "2026-11-24T14:19:33.267319",
-   "report_page": false,
+   "report_page": true,
    "light": "yellow",
    "summary": "-  We parsed 3992 variable definitions from codebook/README files.\n-  8067 of 8304 data columns (97%) are documented in a codebook; 237 are not.\n-  9 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
