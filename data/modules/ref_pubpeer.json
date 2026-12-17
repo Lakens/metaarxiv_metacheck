@@ -648,7 +648,7 @@
    "title": "Are replication failures reflected in public knowledge?",
    "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
    "published": "2026-11-12T17:22:25.420841",
-   "report_page": false,
+   "report_page": true,
    "light": "info",
    "summary": "You cited 3 references with comments in PubPeer.",
    "findings": [

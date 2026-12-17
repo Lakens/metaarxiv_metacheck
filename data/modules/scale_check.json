@@ -164,6 +164,16 @@
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 166 sets of columns that we could not name, 26 files with rating columns in no scale.",
    "findings": []
+  },
+  {
+   "id": "wfbd9_v2",
+   "title": "Are replication failures reflected in public knowledge?",
+   "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
+   "published": "2026-11-12T17:22:25.420841",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 7 sets of columns that we could not name, 1 file with rating columns in no scale.",
+   "findings": []
   }
  ]
 }

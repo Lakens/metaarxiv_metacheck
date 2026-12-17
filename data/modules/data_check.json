@@ -4430,9 +4430,9 @@
    "title": "Are replication failures reflected in public knowledge?",
    "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
    "published": "2026-11-12T17:22:25.420841",
-   "report_page": false,
+   "report_page": true,
    "light": "red",
-   "summary": "-  We classified 205 files: 95 data, 27 code, 30 documentation, 46 materials, 5 output, 2 unknown.\n-  We found 95 tabular data files and extracted 3687 columns from 89 of them.\n-  We grouped the files into 1 study group (ex1), plus 4 collection-level files (README/ro-crate metadata).\n-  6 files read as a table but are not a usable rectangular dataset (RR_mockdata.xlsx: 100% of columns are free text, not variables; RR_processeddata.csv: 48% of columns are free text and 74% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 220805_OSFregistries.xlsx: 63% of columns are free text and 68% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 220621_OSFregistries.xlsx: 65% of columns are free text and 67% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 230328_ReD.xlsx: 48% of columns are free text and 58% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; ESconversion.xlsx: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: RR_mockdata.xlsx, RR_processeddata.csv, 220805_OSFregistries.xlsx, 220621_OSFregistries.xlsx, 230328_ReD.xlsx, ESconversion.xlsx. We ran automated data-quality checks on 3687 columns; 1433 columns have at least one potential issue (330 columns whose name contains file-illegal characters or is excessively long; 321 columns with numeric values stored as text; 274 columns with no observed values (entirely empty); 201 columns whose name suggests personal information; 172 columns with leading/trailing whitespace; 149 columns with inconsistent category casing; 68 columns whose values look like personal information; 60 columns of free text that may contain personal detail). 7 survey respondents were flagged for possible careless responding (7 of them only via short-scale straightlining, which can be normal answering). We detected demographic column for Age. 79 of 85 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We classified 205 files: 95 data, 27 code, 30 documentation, 46 materials, 5 output, 2 unknown.\n-  We found 95 tabular data files and extracted 3687 columns from 89 of them.\n-  We grouped the files into 1 study group (ex1), plus 4 collection-level files (README/ro-crate metadata).\n-  6 files read as a table but are not a usable rectangular dataset (RR_mockdata.xlsx: 100% of columns are free text, not variables; RR_processeddata.csv: 48% of columns are free text and 74% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 220805_OSFregistries.xlsx: 63% of columns are free text and 68% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 220621_OSFregistries.xlsx: 65% of columns are free text and 67% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; 230328_ReD.xlsx: 48% of columns are free text and 58% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset; ESconversion.xlsx: 100% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: RR_mockdata.xlsx, RR_processeddata.csv, 220805_OSFregistries.xlsx, 220621_OSFregistries.xlsx, 230328_ReD.xlsx, ESconversion.xlsx. We ran automated data-quality checks on 3687 columns; 1433 columns have at least one potential issue (330 columns whose name contains file-illegal characters or is excessively long; 321 columns with numeric values stored as text; 274 columns with no observed values (entirely empty); 201 columns whose name suggests personal information; 172 columns with leading/trailing whitespace; 149 columns with inconsistent category casing; 68 columns whose values look like personal information; 60 columns of free text that may contain personal detail). We detected demographic column for Age. 79 of 85 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "replicationsperyeardata.csv",
@@ -4449,13 +4449,13 @@
     {
      "file": "replicationsperyeardata.csv",
      "column": "discipline",
-     "label": "Which broad field does the finding come from - e.g., Social Psychology or Labor Economics",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Social Psychology/Social psychology; Developmental Psychology/Developmental psychology/developmental psychology; Experimental philosophy/Experimental Philosophy; Political psychology/Political Psychology; Cognitive psychology/Cognitive Psychology/cognitive psychol…"
     },
     {
      "file": "replicationsperyeardata.csv",
      "column": "discipline",
-     "label": "Which broad field does the finding come from - e.g., Social Psychology or Labor Economics",
+     "label": "Whitespace",
      "detail": "7 values with leading/trailing whitespace: \"applied behavior analytic techniques \", \"Cognitive development \", \"Translational Psychiatry \", \"Pyschology \", \"Psychology \", \"Neuropsychology \", \" Economics/Social psychology\""
     },
     {
@@ -4521,19 +4521,19 @@
     {
      "file": "replicationsperyeardata.csv",
      "column": "notes",
-     "label": "Any further notes",
+     "label": "Whitespace",
      "detail": "9 values with leading/trailing whitespace: \"Two DOIs for same replication outcome - so only dropped https://doi.org/10.17605/OSF.IO/W4DIP \", \"I used the corrected correlations. Because: \"\"Specifically, we used the Spearman-Brown prediction formula and Spearman disattenuation formula to estimate the…"
     },
     {
      "file": "replicationsperyeardata.csv",
      "column": "contributors",
-     "label": "Contributors of the replication study (first name, last name; separated by comma)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Lisa Mathes, Lukas Röseler/Lisa Mathes, Lukas röseler"
     },
     {
      "file": "replicationsperyeardata.csv",
      "column": "contributors",
-     "label": "Contributors of the replication study (first name, last name; separated by comma)",
+     "label": "Whitespace",
      "detail": "3 values with leading/trailing whitespace: \"Robert Reason \", \"Rian O M \", \"Hugh \""
     },
     {
@@ -4557,7 +4557,7 @@
     {
      "file": "replicationsperyeardata.csv",
      "column": "ref_original",
-     "label": "Full APA7 reference to the report describing the original study (including study number if necessary)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Valdesolo, P., & DeSteno, D. (2007). Moral hypocrisy: Social groups and the flexibility of virtue. Psychological science, 18(8), 689-690./Valdesolo, P., & DeSteno, D. (2007). Moral hypocrisy: Social groups and the flexibility of virtue. Psychological Science, 18(8…"
     },
     {
@@ -4587,7 +4587,7 @@
     {
      "file": "replicationsperyeardata.csv",
      "column": "ref_replication",
-     "label": "Full APA7 reference to the report describing the replication study (if possible; including study number if necessary)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Imhoff, R., & Messer, M. (2019). In search of experimental evidence for secondary antisemitism: A file drawer report. Meta-Psychology, 3./Imhoff, R., & Messer, M. (2019). In search of Experimental Evidence for Secondary Antisemitism: A File Drawer Report. Meta-Psy…"
     },
     {
@@ -4635,7 +4635,7 @@
     {
      "file": "replicationsperyeardata.csv",
      "column": "pval_tails_o",
-     "label": "How many tails associated with the p-value, taking on values of one, two, or unknown",
+     "label": "Numeric as text",
      "detail": "Column is 92% numeric but 1 value cannot be parsed: \"F\""
     },
     {
@@ -4665,7 +4665,7 @@
     {
      "file": "replicationsperyeardata.csv",
      "column": "osf_link",
-     "label": "Link to the OSF project or post-completion results report",
+     "label": "Whitespace",
      "detail": "9 values with leading/trailing whitespace: \"Ricker, A. A., & Saide, A. (2016, August 19). Replication of JI Campbell, ND Robert (2008, JEPLMC 34(3), Exp 3). Retrieved from osf.io/gxvd3 \", \" https://osf.io/92ujp/\", \" https://osf.io/s3hfr/\", \" osf.io/zwrxc/.\", \" https://osf.io/5k3vw/\", \" http://osf.i…"
     },
     {
@@ -4821,13 +4821,13 @@
     {
      "file": "replicationsperyeardata.csv",
      "column": "subjects",
-     "label": "The field from which the original study stems (see meta-data for OSF-projects, e.g., Psychology -> Social Psychology",
+     "label": "Empty column",
      "detail": "Column is empty: all 4985 values are missing."
     },
     {
      "file": "replicationsperyeardata.csv",
      "column": "closeness",
-     "label": "Closeness of the replication study (see the sheet \"closeness_scoring\" (replication recipe, Brandt et al., 2014)",
+     "label": "Empty column",
      "detail": "Column is empty: all 4985 values are missing."
     },
     {
@@ -5007,19 +5007,19 @@
     {
      "file": "[superseded, see Zenodo] flora.csv",
      "column": "journal_o",
-     "label": "Journal/publisher of the original study (from CrossRef/DataCite metadata)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: PLoS ONE/PLOS ONE"
     },
     {
      "file": "[superseded, see Zenodo] flora.csv",
      "column": "volume_o",
-     "label": "Volume number of the original study publication",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 3 values cannot be parsed: \"153B\", \"33-34\", \"XXXV\""
     },
     {
      "file": "[superseded, see Zenodo] flora.csv",
      "column": "issue_o",
-     "label": "Issue number of the original study publication",
+     "label": "Numeric as text",
      "detail": "Column is 99% numeric but 9 values cannot be parsed: \"3-4\", \"2-3\", \"Supplement 2\", \"1-2\", \"9-10\", \"suppl_1\", \"7-8\", \"3/4\", \"8/9\""
     },
     {
@@ -5031,19 +5031,19 @@
     {
      "file": "[superseded, see Zenodo] flora.csv",
      "column": "study_o",
-     "label": "Number of study in paper, e.g., 1 or 2A",
+     "label": "Case issues",
      "detail": "Categories differing only by case: 1a/1A; 5a/5A; 3a/3A; 2a/2A; Did New Public Management Matter? An empirical analysis of the outsourcing and decentralization effects on public sector size/Did New Public Management Matter? An Empirical Analysis of the Outsourcing and Decentralization Effects on Pub…"
     },
     {
      "file": "[superseded, see Zenodo] flora.csv",
      "column": "journal_r",
-     "label": "Journal/publisher of the replication study (from CrossRef/DataCite metadata)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: PLOS ONE/PLoS ONE"
     },
     {
      "file": "[superseded, see Zenodo] flora.csv",
      "column": "issue_r",
-     "label": "Issue number of the replication study publication",
+     "label": "Numeric as text",
      "detail": "Column is 99% numeric but 8 values cannot be parsed: \"5-6\", \"4-5\", \"1-2\", \"S2\", \"3-4\", \"10-12\", \"Supplement_2\", \"S1\""
     },
     {
@@ -5061,7 +5061,7 @@
     {
      "file": "[superseded, see Zenodo] flora.csv",
      "column": "url_r",
-     "label": "Link to replication results - only when DOI missing or where DOI refers to aggregate report",
+     "label": "Case issues",
      "detail": "Categories differing only by case: https://doi.org/10.1017/s0261444818000216/https://doi.org/10.1017/S0261444818000216"
     },
     {
@@ -5085,19 +5085,19 @@
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "study_o",
-     "label": "Number of study in paper, e.g., 1 or 2A",
+     "label": "Numeric as text",
      "detail": "Column is 91% numeric but 29 values cannot be parsed: \"1c\", \"2A\", \"2a\", \"2b\", \"1 (younger adults only)\", \"5A\", \"1a\", \"1b-1c\", \"1 (laboratory experiment)\", \"3a\""
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "study_r",
-     "label": "Number of study in paper, e.g., 1 or 2A",
+     "label": "Numeric as text",
      "detail": "Column is 89% numeric but 81 values cannot be parsed: \"1c\", \"1 & 2 (Meta)\", \"10.1016/j.eatbeh.2024.101899\", \"2a\", \"2b\", \"porter_2016_2\", \"porter_2016_4\", \"porter_2016_3\", \"porter_2016_1\", \"porter_2016_5\""
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "discipline",
-     "label": "Which broad field does the finding come from - e.g., Social Psychology or Labor Economics",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Cognitive Psychology/Cognitive psychology; Psychology/psychology; Education/education; Economics/economics; Political Science/political science; Management/management"
     },
     {
@@ -5109,85 +5109,85 @@
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "claim_text_o",
-     "label": "The authors’ key statistical result and its interpretation; verbatim from the paper, can be pieced together",
+     "label": "Free-text (may hold PII)",
      "detail": "Free-text column (median 218 characters, 82% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "es_type_o",
-     "label": "original effect size type (e.g., Cohen's d, r, r², etasq, test statistic, ...)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Mean difference/mean difference"
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "es_repr_o",
-     "label": "Reproducible origin/calculation method for es_value_o (\"p. xx\" when reported, link when available online - e.g., OSF, otherwise calculation process)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: p.6/P.6; p.7/P.7"
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "es_type_r",
-     "label": "replication effect size type (e.g., Cohen's d, r, r², etasq, test statistic, ...)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: mean difference/Mean difference; OR/or; Cohen's f/cohen's f"
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "es_repr_r",
-     "label": "Reproducible origin/calculation method for es_value_r (\"p. xx\" when reported, otherwise calculation process)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: p.19/P.19; p. 3593/ table 4/p. 3593/ Table 4"
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "reported_success_quote",
-     "label": "Outcome statement by replication authors",
+     "label": "Whitespace",
      "detail": "3 values with leading/trailing whitespace: \"One of the main quantitative results from the original paper – respect for teacher increasing in the empathetic condition– was replicated. I consider this to be a successful replication. \", \"Inconclusive because our results are neither significantly diffe…"
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "reported_success_quote_source",
-     "label": "Source of the quote",
+     "label": "Case issues",
      "detail": "Categories differing only by case: results section/Results section; Conclusion/conclusion"
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "journal_o",
-     "label": "Journal/publisher of the original study (from CrossRef/DataCite metadata)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: PLoS ONE/PLOS ONE"
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "volume_o",
-     "label": "Volume number of the original study publication",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 1 value cannot be parsed: \"153B\""
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "issue_o",
-     "label": "Issue number of the original study publication",
+     "label": "Numeric as text",
      "detail": "Column is 95% numeric but 6 values cannot be parsed: \"1-2\", \"9-10\", \"2-3\", \"3-4\", \"Supplement 2\", \"S1\""
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "journal_r",
-     "label": "Journal/publisher of the replication study (from CrossRef/DataCite metadata)",
+     "label": "Case issues",
      "detail": "Categories differing only by case: PLOS ONE/PLoS ONE"
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "issue_r",
-     "label": "Issue number of the replication study publication",
+     "label": "Numeric as text",
      "detail": "Column is 99% numeric but 3 values cannot be parsed: \"4-5\", \"5-6\", \"1-2\""
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "bibtex_o",
-     "label": "BibTeX citation entry for the original study",
+     "label": "Whitespace",
      "detail": "779 values with leading/trailing whitespace: \"@article{Eagly_1999, title={The origins of sex differences in human behavior: Evolved dispositions versus social roles.}, volume={54}, ISSN={0003-066X}, url={http://dx.doi.org/10.1037/0003-066x.54.6.408}, DOI={10.1037/0003-066x.54.6.408}, number={6}, jo…"
     },
     {
      "file": "[superseded, see Zenodo] FReD.xlsx",
      "column": "bibtex_r",
-     "label": "BibTeX citation entry for the replication study",
+     "label": "Whitespace",
      "detail": "312 values with leading/trailing whitespace: \"@article{Zhang_2018, title={Are sex differences in preferences for physical attractiveness and good earning capacity in potential mates smaller in countries with greater gender equality?}, url={http://dx.doi.org/10.31234/osf.io/mtsx8}, DOI={10.31234/osf…"
     },
     {
@@ -5331,13 +5331,13 @@
     {
      "file": "jopd_red_data.csv",
      "column": "notes",
-     "label": "Any further notes",
+     "label": "Whitespace",
      "detail": "1 value with leading/trailing whitespace: \"effect sizes as w (original w= .75, replication w=.44) \""
     },
     {
      "file": "jopd_red_data.csv",
      "column": "contributors",
-     "label": "Contributors of the replication study (first name, last name; separated by comma)",
+     "label": "Whitespace",
      "detail": "2 values with leading/trailing whitespace: \"Eric Y Mah, John Sakaluk (Instructor), Shauna Nedelec, Zack Senay, Christopher Davie, Nick \", \"Shauna Nedelec, Eric Y Mah, John Sakaluk (Instructor), Zack Senay, Christopher Davie, Nick \""
     },
     {
@@ -5349,13 +5349,13 @@
     {
      "file": "jopd_red_data.csv",
      "column": "ref_original",
-     "label": "Full APA7 reference to the report describing the original study (including study number if necessary)",
+     "label": "Whitespace",
      "detail": "12 values with leading/trailing whitespace: \" Farrell, S. (2008). Multiple roles for time in short-term memory: Evidence from serial recall of order and timing. Journal of Experimental Psychology: Learning, Memory, and Cognition, 34(1), 128.\", \" Centerbar, D.B., Schnall, S., Clore, G.L., & Garvin, …"
     },
     {
      "file": "jopd_red_data.csv",
      "column": "ref_replication",
-     "label": "Full APA7 reference to the report describing the replication study (if possible; including study number if necessary)",
+     "label": "Whitespace",
      "detail": "98 values with leading/trailing whitespace: \"Chen, J., Kwan, L., Ma, L., Choi, H., Lo, Y., Au, S., Tsang, C., Cheng, B., & Feldman, G. (2021). Retrospective and prospective Hindsight Bias: Replications and extensions of Fischhoff (1975) and Slovic and Fischhoff (1977). Journal of Experimental Socia…"
     },
     {
@@ -5385,7 +5385,7 @@
     {
      "file": "jopd_red_data.csv",
      "column": "osf_link",
-     "label": "Link to the OSF project or post-completion results report",
+     "label": "Whitespace",
      "detail": "1 value with leading/trailing whitespace: \"Ricker, A. A., & Saide, A. (2016, August 19). Replication of JI Campbell, ND Robert (2008, JEPLMC 34(3), Exp 3). Retrieved from osf.io/gxvd3 \""
     },
     {
@@ -5433,13 +5433,13 @@
     {
      "file": "zcurve_validation_red_data.csv",
      "column": "notes",
-     "label": "Any further notes",
+     "label": "Whitespace",
      "detail": "1 value with leading/trailing whitespace: \"effect sizes as w (original w= .75, replication w=.44) \""
     },
     {
      "file": "zcurve_validation_red_data.csv",
      "column": "contributors",
-     "label": "Contributors of the replication study (first name, last name; separated by comma)",
+     "label": "Whitespace",
      "detail": "2 values with leading/trailing whitespace: \"Eric Y Mah, John Sakaluk (Instructor), Shauna Nedelec, Zack Senay, Christopher Davie, Nick \", \"Shauna Nedelec, Eric Y Mah, John Sakaluk (Instructor), Zack Senay, Christopher Davie, Nick \""
     },
     {
@@ -5451,13 +5451,13 @@
     {
      "file": "zcurve_validation_red_data.csv",
      "column": "ref_original",
-     "label": "Full APA7 reference to the report describing the original study (including study number if necessary)",
+     "label": "Whitespace",
      "detail": "12 values with leading/trailing whitespace: \" Farrell, S. (2008). Multiple roles for time in short-term memory: Evidence from serial recall of order and timing. Journal of Experimental Psychology: Learning, Memory, and Cognition, 34(1), 128.\", \" Centerbar, D.B., Schnall, S., Clore, G.L., & Garvin, …"
     },
     {
      "file": "zcurve_validation_red_data.csv",
      "column": "ref_replication",
-     "label": "Full APA7 reference to the report describing the replication study (if possible; including study number if necessary)",
+     "label": "Whitespace",
      "detail": "97 values with leading/trailing whitespace: \"Chen, J., Kwan, L., Ma, L., Choi, H., Lo, Y., Au, S., Tsang, C., Cheng, B., & Feldman, G. (2021). Retrospective and prospective Hindsight Bias: Replications and extensions of Fischhoff (1975) and Slovic and Fischhoff (1977). Journal of Experimental Socia…"
     },
     {
@@ -5487,7 +5487,7 @@
     {
      "file": "zcurve_validation_red_data.csv",
      "column": "osf_link",
-     "label": "Link to the OSF project or post-completion results report",
+     "label": "Whitespace",
      "detail": "1 value with leading/trailing whitespace: \"Ricker, A. A., & Saide, A. (2016, August 19). Replication of JI Campbell, ND Robert (2008, JEPLMC 34(3), Exp 3). Retrieved from osf.io/gxvd3 \""
     },
     {
@@ -5805,25 +5805,25 @@
     {
      "file": "OSF_scraped-2022-05-31.csv",
      "column": "es_original",
-     "label": "Original effect size converted to Bravais Pearson correlation",
+     "label": "Empty column",
      "detail": "Column is empty: all 132 values are missing."
     },
     {
      "file": "OSF_scraped-2022-05-31.csv",
      "column": "es_replication",
-     "label": "Replication effect size converted to Bravais Pearson correlation",
+     "label": "Empty column",
      "detail": "Column is empty: all 132 values are missing."
     },
     {
      "file": "OSF_scraped-2022-05-31.csv",
      "column": "n_original",
-     "label": "Original sample size",
+     "label": "Empty column",
      "detail": "Column is empty: all 132 values are missing."
     },
     {
      "file": "OSF_scraped-2022-05-31.csv",
      "column": "n_replication",
-     "label": "Replication sample size",
+     "label": "Empty column",
      "detail": "Column is empty: all 132 values are missing."
     },
     {
@@ -5835,7 +5835,7 @@
     {
      "file": "dataset_empty.csv",
      "column": "id",
-     "label": "description",
+     "label": "Empty column",
      "detail": "Column is empty: all 8 values are missing."
     },
     {
@@ -6369,37 +6369,37 @@
     {
      "file": "220627_red_curatescience.xlsx",
      "column": "id",
-     "label": "description",
+     "label": "Empty column",
      "detail": "Column is empty: all 831 values are missing."
     },
     {
      "file": "220627_red_curatescience.xlsx",
      "column": "n_original",
-     "label": "Original sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 1 value cannot be parsed: \"230…\""
     },
     {
      "file": "220627_red_curatescience.xlsx",
      "column": "n_replication",
-     "label": "Replication sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 1 value cannot be parsed: \"455…\""
     },
     {
      "file": "220627_red_curatescience.xlsx",
      "column": "closeness",
-     "label": "Closeness of the replication study (see the sheet \"closeness_scoring\" (replication recipe, Brandt et al., 2014)",
+     "label": "Empty column",
      "detail": "Column is empty: all 831 values are missing."
     },
     {
      "file": "220627_red_curatescience.xlsx",
      "column": "osf_link",
-     "label": "Link to the OSF project or post-completion results report",
+     "label": "Empty column",
      "detail": "Column is empty: all 831 values are missing."
     },
     {
      "file": "220627_red_curatescience.xlsx",
      "column": "contributors",
-     "label": "Contributors of the replication study (first name, last name; separated by comma)",
+     "label": "Empty column",
      "detail": "Column is empty: all 831 values are missing."
     },
     {
@@ -6417,7 +6417,7 @@
     {
      "file": "220627_red_curatescience.xlsx",
      "column": "notes",
-     "label": "Any further notes",
+     "label": "Empty column",
      "detail": "Column is empty: all 831 values are missing."
     },
     {
@@ -6585,7 +6585,7 @@
     {
      "file": "camereretal2018.xlsx",
      "column": "notes",
-     "label": "Any further notes",
+     "label": "Empty column",
      "detail": "Column is empty: all 21 values are missing."
     },
     {
@@ -6747,7 +6747,7 @@
     {
      "file": "camereretal2018.xlsx",
      "column": "result",
-     "label": "Result of the replication study (informative failure to replicate, informative success to replciate, or inconclusive",
+     "label": "Empty column",
      "detail": "Column is empty: all 21 values are missing."
     },
     {
@@ -6891,13 +6891,13 @@
     {
      "file": "core_for_fred.xlsx",
      "column": "es_original",
-     "label": "Original effect size converted to Bravais Pearson correlation",
+     "label": "Empty column",
      "detail": "Column is empty: all 221 values are missing."
     },
     {
      "file": "core_for_fred.xlsx",
      "column": "es_replication",
-     "label": "Replication effect size converted to Bravais Pearson correlation",
+     "label": "Empty column",
      "detail": "Column is empty: all 221 values are missing."
     },
     {
@@ -6957,7 +6957,7 @@
     {
      "file": "core_for_fred.xlsx",
      "column": "osf_link",
-     "label": "Link to the OSF project or post-completion results report",
+     "label": "Empty column",
      "detail": "Column is empty: all 221 values are missing."
     },
     {
@@ -7179,7 +7179,7 @@
     {
      "file": "xphil_for_fred.xlsx",
      "column": "notes",
-     "label": "Any further notes",
+     "label": "Empty column",
      "detail": "Column is empty: all 40 values are missing."
     },
     {
@@ -7263,7 +7263,7 @@
     {
      "file": "xphil_for_fred.xlsx",
      "column": "osf_link",
-     "label": "Link to the OSF project or post-completion results report",
+     "label": "Whitespace",
      "detail": "3 values with leading/trailing whitespace: \"osf.io/pjdkg \", \"osf.io/z2fj8 \", \"osf.io/6yfxz \""
     },
     {
@@ -7839,7 +7839,7 @@
     {
      "file": "[deprecated] ReD.csv",
      "column": "notes",
-     "label": "Any further notes",
+     "label": "Whitespace",
      "detail": "1 value with leading/trailing whitespace: \"effect sizes as w (original w= .75, replication w=.44) \""
     },
     {
@@ -7851,13 +7851,13 @@
     {
      "file": "[deprecated] ReD.csv",
      "column": "ref_replication",
-     "label": "Full APA7 reference to the report describing the replication study (if possible; including study number if necessary)",
+     "label": "Whitespace",
      "detail": "3 values with leading/trailing whitespace: \"Chen, J., Kwan, L., Ma, L., Choi, H., Lo, Y., Au, S., Tsang, C., Cheng, B., & Feldman, G. (2021). Retrospective and prospective Hindsight Bias: Replications and extensions of Fischhoff (1975) and Slovic and Fischhoff (1977). Journal of Experimental Social…"
     },
     {
      "file": "[deprecated] ReD.csv",
      "column": "contributors",
-     "label": "Contributors of the replication study (first name, last name; separated by comma)",
+     "label": "Whitespace",
      "detail": "2 values with leading/trailing whitespace: \"Eric Y Mah, John Sakaluk (Instructor), Shauna Nedelec, Zack Senay, Christopher Davie, Nick \", \"Shauna Nedelec, Eric Y Mah, John Sakaluk (Instructor), Zack Senay, Christopher Davie, Nick \""
     },
     {
@@ -8403,25 +8403,25 @@
     {
      "file": "230712_ReD.xlsx [Data]",
      "column": "es_original",
-     "label": "Original effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Originaleffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "230712_ReD.xlsx [Data]",
      "column": "es_replication",
-     "label": "Replication effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Replikationseffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "230712_ReD.xlsx [Data]",
      "column": "n_original",
-     "label": "Original sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original study's sample size\", \"Original Stichprobenumfang\""
     },
     {
      "file": "230712_ReD.xlsx [Data]",
      "column": "n_replication",
-     "label": "Replication sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication study's sample size\", \"Replikationsstudien Stichprobenumfang\""
     },
     {
@@ -8613,25 +8613,25 @@
     {
      "file": "230728_ReD.xlsx [Data]",
      "column": "es_original",
-     "label": "Original effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Originaleffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "230728_ReD.xlsx [Data]",
      "column": "es_replication",
-     "label": "Replication effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Replikationseffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "230728_ReD.xlsx [Data]",
      "column": "n_original",
-     "label": "Original sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original study's sample size\", \"Original Stichprobenumfang\""
     },
     {
      "file": "230728_ReD.xlsx [Data]",
      "column": "n_replication",
-     "label": "Replication sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication study's sample size\", \"Replikationsstudien Stichprobenumfang\""
     },
     {
@@ -8823,25 +8823,25 @@
     {
      "file": "230808_ReD.xlsx [Data]",
      "column": "es_original",
-     "label": "Original effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Originaleffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "230808_ReD.xlsx [Data]",
      "column": "es_replication",
-     "label": "Replication effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Replikationseffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "230808_ReD.xlsx [Data]",
      "column": "n_original",
-     "label": "Original sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original study's sample size\", \"Original Stichprobenumfang\""
     },
     {
      "file": "230808_ReD.xlsx [Data]",
      "column": "n_replication",
-     "label": "Replication sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication study's sample size\", \"Replikationsstudien Stichprobenumfang\""
     },
     {
@@ -9033,25 +9033,25 @@
     {
      "file": "231002_ReD.xlsx [Data]",
      "column": "es_original",
-     "label": "Original effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Originaleffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "231002_ReD.xlsx [Data]",
      "column": "es_replication",
-     "label": "Replication effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Replikationseffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "231002_ReD.xlsx [Data]",
      "column": "n_original",
-     "label": "Original sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original study's sample size\", \"Original Stichprobenumfang\""
     },
     {
      "file": "231002_ReD.xlsx [Data]",
      "column": "n_replication",
-     "label": "Replication sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication study's sample size\", \"Replikationsstudien Stichprobenumfang\""
     },
     {
@@ -9243,25 +9243,25 @@
     {
      "file": "231014_ReD.xlsx [Data]",
      "column": "es_original",
-     "label": "Original effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Originaleffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "231014_ReD.xlsx [Data]",
      "column": "es_replication",
-     "label": "Replication effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Replikationseffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "231014_ReD.xlsx [Data]",
      "column": "n_original",
-     "label": "Original sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original study's sample size\", \"Original Stichprobenumfang\""
     },
     {
      "file": "231014_ReD.xlsx [Data]",
      "column": "n_replication",
-     "label": "Replication sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication study's sample size\", \"Replikationsstudien Stichprobenumfang\""
     },
     {
@@ -9459,25 +9459,25 @@
     {
      "file": "231016_ReD.xlsx [Data]",
      "column": "es_original",
-     "label": "Original effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Originaleffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "231016_ReD.xlsx [Data]",
      "column": "es_replication",
-     "label": "Replication effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Replikationseffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "231016_ReD.xlsx [Data]",
      "column": "n_original",
-     "label": "Original sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original study's sample size\", \"Original Stichprobenumfang\""
     },
     {
      "file": "231016_ReD.xlsx [Data]",
      "column": "n_replication",
-     "label": "Replication sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication study's sample size\", \"Replikationsstudien Stichprobenumfang\""
     },
     {
@@ -9675,25 +9675,25 @@
     {
      "file": "231024_ReD.xlsx [Data]",
      "column": "es_original",
-     "label": "Original effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Originaleffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "231024_ReD.xlsx [Data]",
      "column": "es_replication",
-     "label": "Replication effect size converted to Bravais Pearson correlation",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication effect size converted to r [please rather enter the unconverted effect size into the variable \"es_orig_value\"]\", \"Replikationseffektstärke in r konvertiert [lieber bei es_orig_value eintragen und nicht selbst konvertieren]\""
     },
     {
      "file": "231024_ReD.xlsx [Data]",
      "column": "n_original",
-     "label": "Original sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Original study's sample size\", \"Original Stichprobenumfang\""
     },
     {
      "file": "231024_ReD.xlsx [Data]",
      "column": "n_replication",
-     "label": "Replication sample size",
+     "label": "Numeric as text",
      "detail": "Column is 100% numeric but 2 values cannot be parsed: \"Replication study's sample size\", \"Replikationsstudien Stichprobenumfang\""
     },
     {
@@ -13851,7 +13851,7 @@
     {
      "file": "FReD_2.4.1.xlsx [Reversals Effects]",
      "column": "status",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Empty column",
      "detail": "Column is empty: all 583 values are missing."
     },
     {
@@ -14014,7 +14014,7 @@
      "file": "FReD - legacy v1.xlsx",
      "column": null,
      "label": "ES calculations",
-     "detail": "44 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "40 cells use fill colour to encode information; colour is lost on CSV export."
     },
     {
      "file": "FReD - legacy v1.xlsx",
@@ -14050,13 +14050,13 @@
      "file": "FReD - legacy v1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "9117 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "8966 cells use fill colour to encode information; colour is lost on CSV export."
     },
     {
      "file": "FReD - legacy v1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "1 column is empty or has a blank header."
+     "detail": "2 columns are empty or have a blank header."
     },
     {
      "file": "FReD - legacy v1.xlsx",
@@ -17404,7 +17404,13 @@
      "file": "FReD_1.0.1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6716 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6571 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.0.1.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.0.1.xlsx",
@@ -17530,7 +17536,13 @@
      "file": "FReD_1.1.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6762 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6617 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.1.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.1.0.xlsx",
@@ -17668,7 +17680,13 @@
      "file": "FReD_1.1.1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6762 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6617 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.1.1.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.1.1.xlsx",
@@ -17806,7 +17824,13 @@
      "file": "FReD_1.2.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6762 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6617 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.0.xlsx",
@@ -17944,7 +17968,13 @@
      "file": "FReD_1.2.1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6762 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6617 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.1.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.1.xlsx",
@@ -18082,7 +18112,13 @@
      "file": "FReD_1.2.2.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6762 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6617 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.2.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.2.xlsx",
@@ -18214,7 +18250,13 @@
      "file": "FReD_1.2.3.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6808 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6662 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.3.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.3.xlsx",
@@ -18346,7 +18388,13 @@
      "file": "FReD_1.2.4.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6808 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6662 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.4.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.4.xlsx",
@@ -18478,7 +18526,13 @@
      "file": "FReD_1.2.5.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6808 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6662 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.5.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.5.xlsx",
@@ -18634,7 +18688,13 @@
      "file": "FReD_1.2.6.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6808 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6662 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.6.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.6.xlsx",
@@ -18784,7 +18844,13 @@
      "file": "FReD_1.2.7.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6808 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6662 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.7.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.7.xlsx",
@@ -18934,7 +19000,13 @@
      "file": "FReD_1.2.8.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6808 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6662 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.8.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.8.xlsx",
@@ -19084,7 +19156,13 @@
      "file": "FReD_1.2.9.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6900 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6752 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.2.9.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.2.9.xlsx",
@@ -19234,7 +19312,13 @@
      "file": "FReD_1.3.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6946 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6797 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.3.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.3.0.xlsx",
@@ -19384,7 +19468,13 @@
      "file": "FReD_1.4.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6946 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6797 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.4.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.4.0.xlsx",
@@ -19534,7 +19624,13 @@
      "file": "FReD_1.5.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6946 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6797 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.5.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.5.0.xlsx",
@@ -19684,7 +19780,13 @@
      "file": "FReD_1.5.1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6946 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6797 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.5.1.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.5.1.xlsx",
@@ -19834,7 +19936,13 @@
      "file": "FReD_1.5.2.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6946 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6797 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.5.2.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.5.2.xlsx",
@@ -19984,7 +20092,13 @@
      "file": "FReD_1.5.3.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6946 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6797 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.5.3.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.5.3.xlsx",
@@ -20134,7 +20248,13 @@
      "file": "FReD_1.5.4.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6946 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6797 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.5.4.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.5.4.xlsx",
@@ -20284,7 +20404,13 @@
      "file": "FReD_1.6.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6946 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6797 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.6.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.6.0.xlsx",
@@ -20434,7 +20560,13 @@
      "file": "FReD_1.7.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6992 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6843 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.7.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.7.0.xlsx",
@@ -20590,7 +20722,13 @@
      "file": "FReD_1.7.1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6992 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6843 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.7.1.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.7.1.xlsx",
@@ -20746,7 +20884,13 @@
      "file": "FReD_1.8.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6992 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6843 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.8.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.8.0.xlsx",
@@ -20902,7 +21046,13 @@
      "file": "FReD_1.9.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "6992 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "6843 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_1.9.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_1.9.0.xlsx",
@@ -21058,7 +21208,13 @@
      "file": "FReD_2.0.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "7191 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "7041 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_2.0.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_2.0.0.xlsx",
@@ -21220,7 +21376,13 @@
      "file": "FReD_2.0.1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "7191 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "7041 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_2.0.1.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_2.0.1.xlsx",
@@ -21382,7 +21544,13 @@
      "file": "FReD_2.0.2.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "7755 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "7605 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_2.0.2.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_2.0.2.xlsx",
@@ -21538,7 +21706,13 @@
      "file": "FReD_2.1.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "7755 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "7605 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_2.1.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_2.1.0.xlsx",
@@ -21694,7 +21868,13 @@
      "file": "FReD_2.2.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "7755 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "7605 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_2.2.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_2.2.0.xlsx",
@@ -21856,7 +22036,13 @@
      "file": "FReD_2.3.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "7849 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "7699 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_2.3.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_2.3.0.xlsx",
@@ -22018,7 +22204,13 @@
      "file": "FReD_2.4.0.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "7896 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "7746 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "FReD_2.4.0.xlsx",
+     "column": null,
+     "label": "Contributors FReD",
+     "detail": "1 column is empty or has a blank header."
     },
     {
      "file": "FReD_2.4.0.xlsx",
@@ -22204,7 +22396,7 @@
      "file": "FReD_2.4.1.xlsx",
      "column": null,
      "label": "ES calculations",
-     "detail": "44 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "40 cells use fill colour to encode information; colour is lost on CSV export."
     },
     {
      "file": "FReD_2.4.1.xlsx",
@@ -22240,13 +22432,13 @@
      "file": "FReD_2.4.1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "9117 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "8966 cells use fill colour to encode information; colour is lost on CSV export."
     },
     {
      "file": "FReD_2.4.1.xlsx",
      "column": null,
      "label": "Contributors FReD",
-     "detail": "1 column is empty or has a blank header."
+     "detail": "2 columns are empty or have a blank header."
     },
     {
      "file": "FReD_2.4.1.xlsx",

@@ -320,7 +320,7 @@
    "title": "Are replication failures reflected in public knowledge?",
    "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
    "published": "2026-11-12T17:22:25.420841",
-   "report_page": false,
+   "report_page": true,
    "light": "yellow",
    "summary": "-  We found 205 files in 1 repository.\n-  We found 4 README files and 0 repositories without READMEs.\n-  We could not classify 2 files.\n-  We found 38 file naming problems to fix.",
    "findings": []

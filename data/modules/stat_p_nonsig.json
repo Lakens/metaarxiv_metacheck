@@ -210,7 +210,7 @@
    "title": "Are replication failures reflected in public knowledge?",
    "url": "https://osf.io/preprints/metaarxiv/wfbd9_v2/",
    "published": "2026-11-12T17:22:25.420841",
-   "report_page": false,
+   "report_page": true,
    "light": "yellow",
    "summary": "We found 3 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
