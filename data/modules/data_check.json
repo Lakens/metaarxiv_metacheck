@@ -43292,154 +43292,9 @@
    "url": "https://osf.io/preprints/metaarxiv/ehcvm_v2/",
    "published": "2026-09-16T18:16:19.897272",
    "report_page": true,
-   "light": "red",
-   "summary": "-  We classified 4 files: 1 data, 1 documentation, 2 materials.\n-  We found 1 tabular data file and extracted 52 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 52 columns; 19 columns have at least one potential issue (11 columns with numeric values stored as text; 6 columns whose name contains file-illegal characters or is excessively long; 3 columns with leading/trailing whitespace; 2 columns of free text that may contain personal detail). 1 of 1 spreadsheet file has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
-   "findings": [
-    {
-     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
-     "column": "OA definitions",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 887 characters, 93% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
-     "column": "OpenAlex/Unpaywall",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
-     "column": "Place_of_OA",
-     "label": "Numeric as text",
-     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
-     "column": "License",
-     "label": "Numeric as text",
-     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
-     "column": "Publication_Version",
-     "label": "Numeric as text",
-     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
-     "column": "Embargo_Period",
-     "label": "Numeric as text",
-     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Dataset Final]",
-     "column": "Conditions_of_OA",
-     "label": "Numeric as text",
-     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "OA definitions",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 887 characters, 93% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "OpenAlex/Unpaywall",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Place_of_OA",
-     "label": "Numeric as text",
-     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "License",
-     "label": "Numeric as text",
-     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Publication_Version",
-     "label": "Numeric as text",
-     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Embargo_Period",
-     "label": "Numeric as text",
-     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Conditions_of_OA",
-     "label": "Numeric as text",
-     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"N/A\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Lead Organisation(s) Name",
-     "label": "Whitespace",
-     "detail": "1 value with leading/trailing whitespace: \"The University of Vienna headed its foundational development (via the AT2OA and AT2OA² projects), while technical and strategic coordination was spearheaded by the Institute of Science and Technology Austria (ISTA) and BOKU University. Its long-term operat…"
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Year Monitoring Initiative Started  / ended",
-     "label": "Numeric as text",
-     "detail": "Column is 90% numeric but 3 values cannot be parsed: \"2020–2021\", \"Not Found\", \"N/A (not in original dataset)\""
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Year Monitoring Initiative Started  / ended",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Open Science Focus / Pillars Monitored",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Data types/sources used for Monitoring",
-     "label": "Whitespace",
-     "detail": "1 value with leading/trailing whitespace: \"This dashboard is based on analysis of data from Scopus, Elsevier, ESAC initiative and the Directory of Open Access Books (DOAB) and will be updated annually. The data supplied by Scopus are from a combination of both proprietary data and data from openly …"
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Data types/sources used for Monitoring",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Monitoring Mechanism / Approach",
-     "label": "Whitespace",
-     "detail": "1 value with leading/trailing whitespace: \"The Monitor contains digital objects, of which at least one author is studying or working in Slovenia. The progress of open science in Slovenia is measured with indicators of the openness of scientific publications, research data, software, doctoral disser…"
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx [Enriched Dataset Final]",
-     "column": "Monitoring Mechanism / Approach",
-     "label": "Problematic column name",
-     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx",
-     "column": null,
-     "label": "Dataset Final",
-     "detail": "47 cells use fill colour to encode information; colour is lost on CSV export."
-    },
-    {
-     "file": "Supplementary_Materials_3.xlsx",
-     "column": null,
-     "label": "Enriched Dataset Final",
-     "detail": "101 cells use fill colour to encode information; colour is lost on CSV export."
-    }
-   ]
+   "light": "yellow",
+   "summary": "-  We found no files to analyse.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.57745/CKI9MX (could not be listed: unfound).",
+   "findings": []
   },
   {
    "id": "smxe5_v3",
@@ -57485,7 +57340,7 @@
      "file": "Raw qualitative and quantitative data.xlsx",
      "column": null,
      "label": "Sheet1",
-     "detail": "23 columns are empty or have a blank header."
+     "detail": "26 columns are empty or have a blank header."
     }
    ]
   },
@@ -57501,103 +57356,103 @@
     {
      "file": "Completeness_outcome_level_data.csv",
      "column": "outcome_measure",
-     "label": "Name of the outcome extracted by the LLM",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Overall survival/Overall Survival/overall survival; Progression-Free Survival (PFS)/Progression-free Survival (PFS)/Progression-free survival (PFS); Overall response Rate (ORR)/Overall Response Rate (ORR); Overall Survival (OS)/Overall survival (OS)/Overall Surviv…"
     },
     {
      "file": "Completeness_outcome_level_data.csv",
      "column": "outcome_description",
-     "label": "Outcome description from ClinicalTrials.gov that was extracted by the LLM",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Changes in serum immunoglobulin level at the EOS compared to baseline/Changes in serum Immunoglobulin level at the EOS compared to baseline; Change from Baseline in Body Weight/Change from baseline in body weight"
     },
     {
      "file": "Completeness_outcome_level_data.csv",
      "column": "measurement",
-     "label": "Data extracted by the LLM regarding measurement",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Modified Rankin Scale (mRS)/modified Rankin scale (mRS)/modified Rankin Scale (mRS); 6-Minute Walk Test/6-minute walk test; Overall Survival/Overall survival; New York Heart Association (NYHA) classification/New York Heart Association (NYHA) Classification; Anti-d…"
     },
     {
      "file": "Completeness_outcome_level_data.csv",
      "column": "cutoffs",
-     "label": "Data extracted by the LLM regarding cut-offs",
+     "label": "Case issues",
      "detail": "Categories differing only by case: modified Rankin Scale (mRS) : 0-2/Modified Rankin Scale (mRS) : 0-2; Modified Rankin Scale (mRS) : 0-3/modified Rankin Scale (mRS) : 0-3; Modified Rankin Scale (mRS) : 0-1/modified Rankin Scale (mRS) : 0-1"
     },
     {
      "file": "Completeness_outcome_level_data.csv",
      "column": "timeframe",
-     "label": "Data extracted by the LLM regarding Timeframe",
+     "label": "Case issues",
      "detail": "Categories differing only by case: 6 months/6 Months; Month 12/month 12; Baseline to Day 9 (9 days)/Baseline to Day 9 (9 Days); day 90/Day 90; Day 28/DAY 28; Week 12/week 12; 12 months/12 Months; up to 4.5 years/Up to 4.5 years; Up to 24 months/up to 24 months; Day 0/day 0"
     },
     {
      "file": "Outcome_level_data.csv",
      "column": "outcome_measure",
-     "label": "Name of the outcome extracted by the LLM",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Overall survival/Overall Survival/overall survival; Progression-Free Survival (PFS)/Progression-free Survival (PFS)/Progression-free survival (PFS); Overall response Rate (ORR)/Overall Response Rate (ORR); Overall Survival (OS)/Overall survival (OS)/Overall Surviv…"
     },
     {
      "file": "Outcome_level_data.csv",
      "column": "outcome_description",
-     "label": "Outcome description from ClinicalTrials.gov that was extracted by the LLM",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Changes in serum immunoglobulin level at the EOS compared to baseline/Changes in serum Immunoglobulin level at the EOS compared to baseline; Change from Baseline in Body Weight/Change from baseline in body weight"
     },
     {
      "file": "Outcome_level_data.csv",
      "column": "measurement",
-     "label": "Data extracted by the LLM regarding measurement",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Modified Rankin Scale (mRS)/modified Rankin scale (mRS)/modified Rankin Scale (mRS); 6-Minute Walk Test/6-minute walk test; Overall Survival/Overall survival; New York Heart Association (NYHA) classification/New York Heart Association (NYHA) Classification; Anti-d…"
     },
     {
      "file": "Outcome_level_data.csv",
      "column": "cutoffs",
-     "label": "Data extracted by the LLM regarding cut-offs",
+     "label": "Case issues",
      "detail": "Categories differing only by case: modified Rankin Scale (mRS) : 0-2/Modified Rankin Scale (mRS) : 0-2; Modified Rankin Scale (mRS) : 0-3/modified Rankin Scale (mRS) : 0-3; Modified Rankin Scale (mRS) : 0-1/modified Rankin Scale (mRS) : 0-1"
     },
     {
      "file": "Outcome_level_data.csv",
      "column": "timeframe",
-     "label": "Data extracted by the LLM regarding Timeframe",
+     "label": "Case issues",
      "detail": "Categories differing only by case: 6 months/6 Months; Month 12/month 12; Baseline to Day 9 (9 days)/Baseline to Day 9 (9 Days); day 90/Day 90; Day 28/DAY 28; Week 12/week 12; 12 months/12 Months; up to 4.5 years/Up to 4.5 years; Up to 24 months/up to 24 months; Day 0/day 0"
     },
     {
      "file": "cleanagree.csv",
      "column": "rater1_out",
-     "label": "Completeness of an element as rated by rater 1",
+     "label": "Numeric as text",
      "detail": "Column is 85% numeric but 51 values cannot be parsed: \"0,1,0,0,0,0,0,0,0\", \"1,0,1,0,1,0,0,0,0\", \"1,0,1,0,0,0,0,0,0\", \"0,0,0,1,0,0,0,0,0\", \"1,0,1,1,1,0,0,0,0\", \"1,0,0,0,0,0,0,0,0\", \"0,0,1,0,0,0,0,0,0\", \"1,0,1,0,1,0,1,0,0\", \"1,0,0,0,0,0,1,0,0\", \"0,1,0,0,1,0,0,0,0\""
     },
     {
      "file": "cleanagree.csv",
      "column": "rater2_out",
-     "label": "Completeness of an element as rated by rater 2",
+     "label": "Numeric as text",
      "detail": "Column is 85% numeric but 44 values cannot be parsed: \"0,1,0,0,0,0,0,0,0\", \"1,0,1,0,1,0,0,0,0\", \"1,0,1,0,0,0,0,0,0\", \"0,0,0,1,0,0,0,0,0\", \"1,0,1,1,1,0,0,0,0\", \"1,0,0,0,0,0,0,0,0\", \"0,0,1,0,1,0,0,0,0\", \"0,0,0,1,1,0,0,0,0\", \"1,0,0,0,0,0,1,0,0\", \"0,0,1,0,0,0,0,0,0\""
     },
     {
      "file": "Data files.zip/Completeness_outcome_level_data.csv",
      "column": "outcome_measure",
-     "label": "Name of the outcome extracted by the LLM",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Overall survival/Overall Survival/overall survival; Progression-Free Survival (PFS)/Progression-free Survival (PFS)/Progression-free survival (PFS); Overall response Rate (ORR)/Overall Response Rate (ORR); Overall Survival (OS)/Overall survival (OS)/Overall Surviv…"
     },
     {
      "file": "Data files.zip/Completeness_outcome_level_data.csv",
      "column": "outcome_description",
-     "label": "Outcome description from ClinicalTrials.gov that was extracted by the LLM",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Changes in serum immunoglobulin level at the EOS compared to baseline/Changes in serum Immunoglobulin level at the EOS compared to baseline; Change from Baseline in Body Weight/Change from baseline in body weight"
     },
     {
      "file": "Data files.zip/Completeness_outcome_level_data.csv",
      "column": "measurement",
-     "label": "Data extracted by the LLM regarding measurement",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Modified Rankin Scale (mRS)/modified Rankin scale (mRS)/modified Rankin Scale (mRS); 6-Minute Walk Test/6-minute walk test; Overall Survival/Overall survival; New York Heart Association (NYHA) classification/New York Heart Association (NYHA) Classification; Anti-d…"
     },
     {
      "file": "Data files.zip/Completeness_outcome_level_data.csv",
      "column": "cutoffs",
-     "label": "Data extracted by the LLM regarding cut-offs",
+     "label": "Case issues",
      "detail": "Categories differing only by case: modified Rankin Scale (mRS) : 0-2/Modified Rankin Scale (mRS) : 0-2; Modified Rankin Scale (mRS) : 0-3/modified Rankin Scale (mRS) : 0-3; Modified Rankin Scale (mRS) : 0-1/modified Rankin Scale (mRS) : 0-1"
     },
     {
      "file": "Data files.zip/Completeness_outcome_level_data.csv",
      "column": "timeframe",
-     "label": "Data extracted by the LLM regarding Timeframe",
+     "label": "Case issues",
      "detail": "Categories differing only by case: 6 months/6 Months; Month 12/month 12; Baseline to Day 9 (9 days)/Baseline to Day 9 (9 Days); day 90/Day 90; Day 28/DAY 28; Week 12/week 12; 12 months/12 Months; up to 4.5 years/Up to 4.5 years; Up to 24 months/up to 24 months; Day 0/day 0"
     },
     {
@@ -59248,7 +59103,7 @@
    "published": "2026-08-20T21:38:29.124346",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We classified 412 files: 185 data, 69 code, 113 documentation, 32 materials, 12 output, 1 unknown.\n-  We found 184 tabular data files and extracted 655 columns from 182 of them.\n-  We grouped the files into 1 study group (ex1), plus 3 collection-level files (README/ro-crate metadata).\n-  1 R workspace file (`.RData`/`.rda`) contains no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: 99_heavy_retractions.RData.\n-  1 file read as a table but is not a usable rectangular dataset (Sentiment_Analysis_nov23.xlsx: 73% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Sentiment_Analysis_nov23.xlsx. We ran automated data-quality checks on 655 columns; 7 columns have at least one potential issue (5 columns with leading/trailing whitespace; 4 columns with inconsistent category casing; 2 columns whose values look like personal information; 1 column of free text that may contain personal detail). 1 of 2 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We classified 412 files: 185 data, 69 code, 113 documentation, 32 materials, 12 output, 1 unknown.\n-  We found 184 tabular data files and extracted 169 columns from 20 of them.\n-  162 data files were not read. They belong to a group of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 1 study group (ex1), plus 3 collection-level files (README/ro-crate metadata).\n-  1 R workspace file (`.RData`/`.rda`) contains no reusable tabular data — only fitted models or saved session objects. Such files need R (and the exact packages used) to open and are not machine-readable. Share the underlying data as CSV (or a documented `.sav`/`.dta`) with a codebook so it can be reused without R: 99_heavy_retractions.RData.\n-  1 file read as a table but is not a usable rectangular dataset (Sentiment_Analysis_nov23.xlsx: 73% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Sentiment_Analysis_nov23.xlsx. We ran automated data-quality checks on 169 columns; 7 columns have at least one potential issue (5 columns with leading/trailing whitespace; 4 columns with inconsistent category casing; 2 columns whose values look like personal information; 1 column of free text that may contain personal detail). 1 of 2 spreadsheet files has at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "0_unprocessed.RData",

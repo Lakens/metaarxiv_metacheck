@@ -5156,20 +5156,6 @@
    "report_page": true,
    "findings": [
     {
-     "file": "1_validate_outcome.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
-     "missing_files": null
-    },
-    {
-     "file": "1_validate_outcome.Rmd",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
-     "missing_files": null
-    },
-    {
      "file": "2_extract_reviews.R",
      "outcome": "errored",
      "reason": "file",
@@ -5182,20 +5168,6 @@
      "reason": "file",
      "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
      "missing_files": "0_my_openalex_get_do_not_share.r"
-    },
-    {
-     "file": "3_validate_data.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
-     "missing_files": null
-    },
-    {
-     "file": "3_validate_data.Rmd",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
-     "missing_files": null
     },
     {
      "file": "4_random_forest.R",
@@ -5212,13 +5184,6 @@
      "missing_files": null
     },
     {
-     "file": "99_citations_cheng.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
-     "missing_files": null
-    },
-    {
      "file": "99_email_table.R",
      "outcome": "errored",
      "reason": "undefined",
@@ -5228,23 +5193,9 @@
     {
      "file": "99_find_repeat_retractions.R",
      "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
+     "reason": "file",
+     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
      "missing_files": "0_my_openalex_key_do_not_share.r"
-    },
-    {
-     "file": "99_flow_chart_excluded.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
-     "missing_files": null
-    },
-    {
-     "file": "99_list_subjects.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
-     "missing_files": null
     },
     {
      "file": "99_open_science_by_country.R",
@@ -5276,16 +5227,16 @@
     },
     {
      "file": "run_all.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in open.connection(con, \"rb\") : cannot open the connection to 'http://dx.doi.org/10.13039/100010418'",
      "missing_files": null
     },
     {
      "file": "run_from_stage_4.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "metacheck-sandbox: refused: image 'metacheck_run_0f7bf3e3f9e0'",
+     "outcome": "out_of_memory",
+     "reason": "environment",
+     "message": "[reproducibility_check] The script was stopped for using more than the memory limit of 7.25 GB that each script has here; this says nothing about the code.",
      "missing_files": null
     }
    ],
@@ -5307,9 +5258,9 @@
     },
     {
      "file": "7_univariate_sim_study.R",
-     "outcome": "errored",
-     "reason": "other",
-     "message": "Timing stopped at: 0.374 0.003 1.787",
+     "outcome": "timed_out",
+     "reason": "time",
+     "message": "timed out after 300s",
      "missing_files": null
     },
     {

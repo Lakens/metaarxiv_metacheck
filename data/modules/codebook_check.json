@@ -566,16 +566,6 @@
    "findings": []
   },
   {
-   "id": "ehcvm_v2",
-   "title": "Open Here, There and Everywhere? A Comparative Review of Open Access Definitions and Typologies in Monitoring Instruments",
-   "url": "https://osf.io/preprints/metaarxiv/ehcvm_v2/",
-   "published": "2026-09-16T18:16:19.897272",
-   "report_page": true,
-   "light": "yellow",
-   "summary": "We found no codebook or README documentation for the 52 extracted data columns.",
-   "findings": []
-  },
-  {
    "id": "smxe5_v3",
    "title": "Crossref as a source of open bibliographic metadata",
    "url": "https://osf.io/preprints/metaarxiv/smxe5_v3/",
@@ -602,7 +592,7 @@
    "published": "2026-09-08T20:00:40.591852",
    "report_page": true,
    "light": "yellow",
-   "summary": "We found no codebook or README documentation for the 176 extracted data columns.",
+   "summary": "We found no codebook or README documentation for the 326 extracted data columns.",
    "findings": []
   },
   {
@@ -662,7 +652,7 @@
    "published": "2026-08-20T21:38:29.124346",
    "report_page": true,
    "light": "yellow",
-   "summary": "We found no codebook or README documentation for the 655 extracted data columns.",
+   "summary": "We found no codebook or README documentation for the 169 extracted data columns.",
    "findings": []
   },
   {
