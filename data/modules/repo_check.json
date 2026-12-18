@@ -362,7 +362,7 @@
    "published": "2026-11-06T23:43:10.776515",
    "report_page": true,
    "light": "red",
-   "summary": "-  We found 526 files in 6 repositories.\n-  We found 0 README files and 6 repositories without READMEs.\n-  We found 1 archive file.\n-  We found 5 file naming problems to fix.\n-  We left out 365 files that do not belong in a repository: open-document lock files (2), operating system (363). Remove them from the repository.",
+   "summary": "-  We found 483 files in 6 repositories.\n-  We found 0 README files and 6 repositories without READMEs.\n-  We found 1 archive file.\n-  We found 5 file naming problems to fix.\n-  We left out 364 files that do not belong in a repository: open-document lock files (1), operating system (363). Remove them from the repository.",
    "findings": []
   },
   {

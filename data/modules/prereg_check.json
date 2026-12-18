@@ -192,7 +192,7 @@
    "published": "2026-11-17T18:36:23.401536",
    "report_page": true,
    "light": "info",
-   "summary": "We found 1 OSF link, but no registrations.",
+   "summary": "We found 1 OSF link, but no accessible registrations. 1 OSF link could not be checked, because the OSF did not answer.",
    "findings": []
   },
   {

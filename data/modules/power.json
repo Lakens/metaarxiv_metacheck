@@ -142,11 +142,19 @@
    "published": "2026-12-16T17:54:42.898814",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 1 potential power analysis. 4 of 9 paragraphs could not be checked by the LLM, so power analyses in them are not counted. Re-run the check, or check them manually.",
+   "summary": "We detected 3 potential power analyses.",
    "findings": [
     {
      "sentence": "The sample sizes needed to detect replication failure or to establish equivalence with adequate power can be large. Small telescopes treats 𝜃 33% as the smallest effect of interest. To show that 𝜃 𝑟 < 𝜃 33% with 80% power when the true effect is zero, the replication needs about 2.5 times the sample size of the original study at a one-sided level of 0.05 [23], and about 3.4 times at the level of 0.025 used here; smaller replications rarely conclude failure. Equivalence testing and the correspondence test are limited by the original study instead. Specifically, because the variance of the diff…",
-     "note": "Not found: the sample size, the effect size, the effect size metric."
+     "note": "Not found: the sample size, the software."
+    },
+    {
+     "sentence": "The sample sizes needed to detect replication failure or to establish equivalence with adequate power can be large. Small telescopes treats 𝜃 33% as the smallest effect of interest. To show that 𝜃 𝑟 < 𝜃 33% with 80% power when the true effect is zero, the replication needs about 2.5 times the sample size of the original study at a one-sided level of 0.05 [23], and about 3.4 times at the level of 0.025 used here; smaller replications rarely conclude failure. Equivalence testing and the correspondence test are limited by the original study instead. Specifically, because the variance of the diff…",
+     "note": "Not found: the sample size, the software."
+    },
+    {
+     "sentence": "The Q1 metrics were calibrated to the overall T1E rate 𝛼 2 (Section 3.2.1), and all other settings were kept at their ReproMetrics defaults. Specifically, for equivalence testing and the correspondence test, we used ℎ = 0.2 in correlation units, and for minimum-effect testing ℎ = 75% of the original correlation, converted to the Fisher-𝑧 scale, in line with the Social Sciences Replication Project, which powered its first stage to detect 75% of the original effect [9]. The remaining defaults were 95% intervals for the CI and PI metrics, a significance level of 0.05 for each one-sided test of e…",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
     }
    ]
   },
@@ -203,7 +211,7 @@
    "findings": [
     {
      "sentence": "We pre-registered the hypothesis that researchers are pessimistic about knowledge revision in the three traditional public channels following replication failure. Their estimated revision rates would fall significantly below the observed rates. A power analysis indicated that 32 participants would be needed to detect a Cohen's d of 0.67 with 95% power.",
-     "note": "Not found: the software."
+     "note": "Not found: the alpha level, the software."
     }
    ]
   },
@@ -218,11 +226,26 @@
    "findings": [
     {
      "sentence": "To evaluate whether our study can detect this practical effect size, we conducted a pre-analysis sensitivity calculation to estimate the minimum detectable effect, which depends on the total sample size (N=1170), the group sample sizes (RR n=143, SA n=1027), and the variability of total scores. Since we did not yet know the standard deviation of scores, we used three possible ranges on the 1-7 scale (0.5, 0.7, 1.0). The minimum detectable effect was calculated by first calculating the power to detect a standardised effect Cohen's d, using the formula below:",
-     "note": "Not found: the alpha level, the power, the effect size, the software."
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the software."
     },
     {
      "sentence": "At 80% power and α = 0.05, this sample size yields 80% power to detect a standardised effect size of approximately Cohen's d = 0.25. Assuming plausible standard deviations of 0.5, 0.7, and 1.0 points on the 1–7 scale, the minimum detectable effects were approximately 0.13, 0.18, and 0.25 points, respectively. Thus, if the variability in total scores is low (SD ≤ 0.7), the design has adequate power to detect the pre-specified practically significant effect size of 0.15. If variability is high (SD ≥ 1.0), the study may lack sufficient power to detect such an effect. Although 0.15 represents a p…",
-     "note": "Not found: the sample size, the software."
+     "note": "Not found: the statistical test, the sample size, the software."
+    }
+   ]
+  },
+  {
+   "id": "8cws4_v1",
+   "title": "Can an LLM Agree with Itself? Repeatability and Reproducibility in Grant Screening",
+   "url": "https://osf.io/preprints/metaarxiv/8cws4_v1/",
+   "published": "2026-11-12T17:21:11.623927",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Testing whether the effect exceeds zero tests exact equality of response distributions across all applications, a condition that will almost never hold in practice. With 1,026 applications, the test has high power; statistical significance alone is therefore not informative. Practical importance depends on effect size and the precision of its estimate. Effects below 0.01, corresponding to a shift in response probability below 0.1, are treated as practically negligible regardless of statistical significance.",
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   },
