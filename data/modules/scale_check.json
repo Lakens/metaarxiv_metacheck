@@ -184,6 +184,16 @@
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 2 sets of columns that we could not name.",
    "findings": []
+  },
+  {
+   "id": "fjnd5_v1",
+   "title": "An item bank of reporting items and concepts in evidence synthesis reporting guidelines",
+   "url": "https://osf.io/preprints/metaarxiv/fjnd5_v1/",
+   "published": "2026-08-31T18:29:41.067157",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 3 sets of columns that we could not name.",
+   "findings": []
   }
  ]
 }

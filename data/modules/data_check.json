@@ -26688,7 +26688,7 @@
    "published": "2026-10-09T21:26:52.005988",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/udj4z).19 (could not be listed: not a valid OSF link).\n-  We classified 39 files: 32 documentation, 7 materials.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 2 study groups (ex1, ex2). We found no readable tabular data files to validate.",
+   "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/udj4z).19 (could not be listed: not a valid OSF link).\n-  We classified 41 files: 34 documentation, 7 materials.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 2 study groups (ex1, ex2). We found no readable tabular data files to validate.",
    "findings": []
   },
   {
@@ -52433,7 +52433,7 @@
     {
      "file": "Quantitative_data_-_2023_12_18_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "(ARRIVE) Are both timing & frequency with which procedures took place specified?",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\"?\"); a length of 80 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
     },
     {
@@ -52535,7 +52535,7 @@
     {
      "file": "Quantitative_data_-_2023_12_18_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of disease model induction:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -52595,7 +52595,7 @@
     {
      "file": "Quantitative_data_-_2023_12_18_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of treatment administration:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -52649,7 +52649,7 @@
     {
      "file": "Quantitative_data_-_2023_12_18_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of outcome measurement: ",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -53009,7 +53009,7 @@
     {
      "file": "Quantitative_data_-_2024_01_04_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "(ARRIVE) Are both timing & frequency with which procedures took place specified?",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\"?\"); a length of 80 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
     },
     {
@@ -53111,7 +53111,7 @@
     {
      "file": "Quantitative_data_-_2024_01_04_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of disease model induction:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -53171,7 +53171,7 @@
     {
      "file": "Quantitative_data_-_2024_01_04_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of treatment administration:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -53225,7 +53225,7 @@
     {
      "file": "Quantitative_data_-_2024_01_04_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of outcome measurement: ",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -53585,7 +53585,7 @@
     {
      "file": "Quantitative_data_-_2024_01_10_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "(ARRIVE) Are both timing & frequency with which procedures took place specified?",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\"?\"); a length of 80 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
     },
     {
@@ -53687,7 +53687,7 @@
     {
      "file": "Quantitative_data_-_2024_01_10_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of disease model induction:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -53747,7 +53747,7 @@
     {
      "file": "Quantitative_data_-_2024_01_10_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of treatment administration:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -53801,7 +53801,7 @@
     {
      "file": "Quantitative_data_-_2024_01_10_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of outcome measurement: ",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -54161,7 +54161,7 @@
     {
      "file": "Quantitative_data_-_2024_01_24_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "(ARRIVE) Are both timing & frequency with which procedures took place specified?",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\"?\"); a length of 80 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
     },
     {
@@ -54263,7 +54263,7 @@
     {
      "file": "Quantitative_data_-_2024_01_24_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of disease model induction:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -54323,7 +54323,7 @@
     {
      "file": "Quantitative_data_-_2024_01_24_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of treatment administration:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -54377,7 +54377,7 @@
     {
      "file": "Quantitative_data_-_2024_01_24_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of outcome measurement: ",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -54737,7 +54737,7 @@
     {
      "file": "Quantitative_data_-_2024_02_01_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "(ARRIVE) Are both timing & frequency with which procedures took place specified?",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\"?\"); a length of 80 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
     },
     {
@@ -54839,7 +54839,7 @@
     {
      "file": "Quantitative_data_-_2024_02_01_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of disease model induction:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -54893,7 +54893,7 @@
     {
      "file": "Quantitative_data_-_2024_02_01_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of treatment administration:",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
@@ -54947,7 +54947,7 @@
     {
      "file": "Quantitative_data_-_2024_02_01_-_c494b1ae-4cf4-4618-b91a-e69a2b815bdd_-_Investigators_Unblinded.csv",
      "column": "Timing of outcome measurement: ",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Problematic column name",
      "detail": "Column name has characters not allowed in file names (\":\"); leading/trailing whitespace. Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     },
     {
