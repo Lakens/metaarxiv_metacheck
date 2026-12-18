@@ -28518,13 +28518,13 @@
     {
      "file": "affiliatedWith.csv",
      "column": "startDate",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Empty column",
      "detail": "Column is empty: all 447 values are missing."
     },
     {
      "file": "affiliatedWith.csv",
      "column": "endDate",
-     "label": "Export machinery / paradata column (not a measured variable).",
+     "label": "Empty column",
      "detail": "Column is empty: all 447 values are missing."
     }
    ]
