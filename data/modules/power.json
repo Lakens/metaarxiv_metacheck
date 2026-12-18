@@ -223,21 +223,6 @@
    ]
   },
   {
-   "id": "zfw8n_v1",
-   "title": "Six years of unacknowledged citation of a retracted meta-analysis on physician burnout and patient safety: a cross-sectional citation-context study",
-   "url": "https://osf.io/preprints/metaarxiv/zfw8n_v1/",
-   "published": "2026-11-02T20:07:34.981390",
-   "report_page": true,
-   "light": "yellow",
-   "summary": "We detected 1 potential power analysis.",
-   "findings": [
-    {
-     "sentence": "Six of 266 text-available works (2.3%; 95% CI 1.0-4.8) acknowledged the retraction in any author-visible form, and one (0.4%; 0.1-2.1) did so in body text (Table 1). By year, acknowledgement over text-available works was 1/80 (2021), 1/67 (2022), 3/42 (2023), 1/38 (2024), 0/24 (2025) and 0/15 (2026) (Fig. 1b), with no trend (Cochran-Armitage z = 0.04, p = 0.96); with six events the test has little power, but in 2025-2026 the rate was 0 of 39 (upper 95% limit 9.0%). Counting works rather than database records gives 6 of 265 (2.3%). The euphemism screen found no further acknowledgements.",
-     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
-    }
-   ]
-  },
-  {
    "id": "ruw7p_v4",
    "title": "Preregistration Works: Increased Reporting Quality, Internal Validity, and Protocol Adherence in Animal Studies",
    "url": "https://osf.io/preprints/metaarxiv/ruw7p_v4/",
@@ -280,6 +265,29 @@
     {
      "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05 (see Methods). For the full set of 3000 claims, the arithmetic mean aggregated group prediction was 0.58 for Replication Markets and 0.57 for repliCATS, with a variance of 0.0188 and 0.0183 respectively, showing that participants from both teams forecasted that these claims were more likely to replicate.",
      "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "9tnr8_v3",
+   "title": "Evaluating methods for testing publication bias in meta-analyses with confounding covariates: A simulation study",
+   "url": "https://osf.io/preprints/metaarxiv/9tnr8_v3/",
+   "published": "2026-10-15T16:45:31.400766",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 3 potential power analyses.",
+   "findings": [
+    {
+     "sentence": "Figure 4 depicts the power rates of different tests when controlling for both covariates, across different levels of selective publication (horizontal axis) for meta-analytic samples with k = 50 studies. Rows represent the residual heterogeneity and columns represent the level of confounding and the binary variable slope. For illustrative purposes, I only include the results under conditions where the correlations between both covariates and the primary study sample size were the same. Across degrees of selective publication, the likelihood ratio test of 3PSM consistently had higher power tha…",
+     "note": "Not found: the alpha level, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "For each estimation method, I calculated the rejection rates of the one-sided hypothesis test for selective publication. The Type I error rates were rejection rates under conditions free of selective publication (λ = 1) and were compared with the nominal level α = 0.05. For the estimation methods that have close-to-nominal Type I error rates, I calculated the statistical power as the reject rate under selective publication (λ < 1). The Monte Carlo standard errors of the rejection rates with 5,000 replications were less than 0.008 across all conditions, which indicates that the performance mea…",
+     "note": "Not found: the statistical test, the sample size, the power, the effect size, the effect size metric, the software."
+    },
+    {
+     "sentence": "I now discuss the relative power of different tests for detecting selective publication when both covariates were modeled for k = 50 and β2 = 0.1. I only examine the statistical power when both confounding covariates were included because most regression methods had well-calibrated Type I error rates. I do not consider the residual regression with modified standard error or sampling variance because they were more conservative compared to Egger-type regression tests. When the residual heterogeneity, the number of studies, and covariate slope parameters were all small, the power of 3PSM likeli…",
+     "note": "Not found: the alpha level, the power, the software."
     }
    ]
   },
