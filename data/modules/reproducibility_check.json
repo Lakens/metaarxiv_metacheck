@@ -3065,9 +3065,16 @@
      "reason": "environment",
      "message": "FileNotFoundError: [Errno 2] No such file or directory: 'tectonic'",
      "missing_files": null
+    },
+    {
+     "file": "build_docx.py",
+     "outcome": "errored",
+     "reason": "package",
+     "message": "ImportError: cannot import name 'anonymize' from 'build' (/sandbox/paper/build.py)",
+     "missing_files": null
     }
    ],
-   "scripts": 50
+   "scripts": 51
   },
   {
    "id": "jz6tv_v1",
@@ -4076,16 +4083,16 @@
    "findings": [
     {
      "file": "analysis.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'directory' not found",
      "missing_files": null
     },
     {
      "file": "Manuscript.Rmd",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in file(file, \"rt\") : cannot open the connection",
      "missing_files": "data_gpt_study1.csv"
     }
    ],
@@ -4116,14 +4123,14 @@
      "file": "Analysis_TA2_joint_paper_lm_DR.Rmd",
      "outcome": "errored",
      "reason": "environment",
-     "message": "Error in fread(\"Data for reporting/trades_denorm_supplemented_2020_08_17.csv\") : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/Rtmp57LEKf'). See ?fread for the tmpdir argument.",
+     "message": "Error in fread(\"Data for reporting/trades_denorm_supplemented_2020_08_17.csv\") : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/RtmpJyEkpr'). See ?fread for the tmpdir argument.",
      "missing_files": null
     },
     {
      "file": "Analysis_TA2_joint_paper_lm_DAR.Rmd",
      "outcome": "errored",
      "reason": "environment",
-     "message": "Error in fread(\"Data for reporting/trades_denorm_supplemented_2020_08_17.csv\") : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/Rtmp6oZFXI'). See ?fread for the tmpdir argument.",
+     "message": "Error in fread(\"Data for reporting/trades_denorm_supplemented_2020_08_17.csv\") : External command failed with exit code 127. This can happen when the disk is full in the temporary directory ('/tmp/RtmpHJY9go'). See ?fread for the tmpdir argument.",
      "missing_files": null
     }
    ],

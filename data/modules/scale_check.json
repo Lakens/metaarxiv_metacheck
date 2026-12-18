@@ -196,6 +196,16 @@
    "findings": []
   },
   {
+   "id": "vgyed_v2",
+   "title": "Large-scale human predictions of the replicability of published social and behavioural science papers – a multi- study analysis",
+   "url": "https://osf.io/preprints/metaarxiv/vgyed_v2/",
+   "published": "2026-10-15T18:01:00.825731",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 2 sets of columns that we could not name, 1 file with rating columns in no scale.",
+   "findings": []
+  },
+  {
    "id": "t2p56_v5",
    "title": "Applicants as reviewers: A mixed methods evaluation of the risks, benefits, and potential of distributed peer review for grant funding allocations",
    "url": "https://osf.io/preprints/metaarxiv/t2p56_v5/",

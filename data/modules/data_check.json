@@ -23744,7 +23744,7 @@
    "published": "2026-11-02T20:06:23.803515",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  7 files could not be downloaded, so the checks did not see them.\n-  We classified 231 files: 88 data, 77 code, 27 documentation, 4 materials, 1 output, 34 unknown.\n-  We found 8 tabular data files and extracted 74 columns from 8 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, pilot1), plus 4 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 74 columns; 12 columns have at least one potential issue (4 columns with no observed values (entirely empty); 3 columns with inconsistent category casing; 2 columns with numeric values stored as text; 2 columns whose name contains file-illegal characters or is excessively long; 1 column whose values look like personal information). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  7 files could not be downloaded, so the checks did not see them.\n-  We classified 235 files: 89 data, 78 code, 29 documentation, 4 materials, 1 output, 34 unknown.\n-  We found 8 tabular data files and extracted 74 columns from 8 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, pilot1), plus 4 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 74 columns; 12 columns have at least one potential issue (4 columns with no observed values (entirely empty); 3 columns with inconsistent category casing; 2 columns with numeric values stored as text; 2 columns whose name contains file-illegal characters or is excessively long; 1 column whose values look like personal information). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "labels.csv",
@@ -24460,7 +24460,7 @@
    "published": "2026-10-21T18:46:19.484136",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We could not list every file of 8 repositories, so the checks did not see all their files: conceptual/position (could not be listed: invalid or inaccessible GitHub repository); n/a (could not be listed: invalid or inaccessible GitHub repository); benchmark/evaluation (could not be listed: invalid or inaccessible GitHub repository); policy/guidance (could not be listed: invalid or inaccessible GitHub repository); grey/news (could not be listed: invalid or inaccessible GitHub repository); simulation/modelling (could not be listed: invalid or inaccessible GitHub repository); AI/NLP (could not be listed: invalid or inaccessible GitHub repository); ketamine/neuroimagi (could not be listed: invalid or inaccessible GitHub repository).\n-  We classified 187 files: 128 data, 27 code, 32 documentation.\n-  We found 66 tabular data files and extracted 936 columns from 66 of them.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 936 columns; 52 columns have at least one potential issue (30 columns of free text that may contain personal detail; 11 columns with inconsistent category casing; 10 columns with no observed values (entirely empty); 3 columns whose values look like personal information; 1 column with numeric values stored as text).",
+   "summary": "-  We could not list every file of 8 repositories, so the checks did not see all their files: conceptual/position (could not be listed: invalid or inaccessible GitHub repository); n/a (could not be listed: invalid or inaccessible GitHub repository); benchmark/evaluation (could not be listed: invalid or inaccessible GitHub repository); policy/guidance (could not be listed: invalid or inaccessible GitHub repository); grey/news (could not be listed: invalid or inaccessible GitHub repository); simulation/modelling (could not be listed: invalid or inaccessible GitHub repository); AI/NLP (could not be listed: invalid or inaccessible GitHub repository); ketamine/neuroimagi (could not be listed: invalid or inaccessible GitHub repository).\n-  We classified 187 files: 128 data, 27 code, 32 documentation.\n-  We found 66 tabular data files and extracted 606 columns from 51 of them.\n-  15 data files were not read. They belong to a group of many data files of the same kind and similar size in one folder; we read 3 of each group, and as these had the same columns, we took the others to have the same.\n-  We grouped the files into 1 study group (ex1), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 606 columns; 37 columns have at least one potential issue (21 columns of free text that may contain personal detail; 10 columns with no observed values (entirely empty); 5 columns with inconsistent category casing; 3 columns whose values look like personal information; 1 column with numeric values stored as text).",
    "findings": [
     {
      "file": "out-B.csv",
@@ -24475,100 +24475,10 @@
      "detail": "Free-text column (median 174 characters, 100% distinct, 43% written in the first person) may contain names or other personal detail. Review before sharing."
     },
     {
-     "file": "ap2-part1.csv",
-     "column": "quote",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 192 characters, 100% distinct, 25% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "ap2-part1.csv",
-     "column": "fulltext_access",
-     "label": "Case issues",
-     "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
-    },
-    {
-     "file": "ap2-part2.csv",
-     "column": "fulltext_access",
-     "label": "Case issues",
-     "detail": "Categories differing only by case: fulltext-PMC/fulltext-pmc"
-    },
-    {
-     "file": "ap2-part3.csv",
-     "column": "quote",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 152 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "ap2-part3.csv",
-     "column": "fulltext_access",
-     "label": "Case issues",
-     "detail": "Categories differing only by case: fulltext-PMC/fulltext-pmc"
-    },
-    {
-     "file": "ap2-part4.csv",
-     "column": "quote",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 172 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "ap2-part4.csv",
-     "column": "fulltext_access",
-     "label": "Case issues",
-     "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
-    },
-    {
-     "file": "ap2.csv",
-     "column": "quote",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 166 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "ap2.csv",
-     "column": "fulltext_access",
-     "label": "Case issues",
-     "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
-    },
-    {
-     "file": "ap3.csv",
-     "column": "quote",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 178 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "ap3.csv",
-     "column": "fulltext_access",
-     "label": "Case issues",
-     "detail": "Categories differing only by case: fulltext-pmc/fulltext-PMC"
-    },
-    {
-     "file": "ap4.csv",
-     "column": "quote",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 176 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
      "file": "ap5.csv",
      "column": "quote",
      "label": "Free-text (may hold PII)",
      "detail": "Free-text column (median 157 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "ap6.csv",
-     "column": "quote",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 186 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "ap8-partA.csv",
-     "column": "quote",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 192 characters, 100% distinct, 17% written in the first person) may contain names or other personal detail. Review before sharing."
-    },
-    {
-     "file": "ap8.csv",
-     "column": "quote",
-     "label": "Free-text (may hold PII)",
-     "detail": "Free-text column (median 190 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
     },
     {
      "file": "ap9.csv",
@@ -25763,7 +25673,7 @@
    "published": "2026-10-15T18:01:00.825731",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We classified 97 files: 37 data, 6 code, 25 documentation, 29 materials.\n-  We found 35 tabular data files and extracted 794 columns from 33 of them.\n-  We grouped the files into 5 study groups (ex1, ex2, ex3, ex4, ex5), plus 1 collection-level file (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  1 file read as a table but is not a usable rectangular dataset (Exploring Type 1 and Type 2 errors.xlsx: 50% of columns are free text and 75% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Exploring Type 1 and Type 2 errors.xlsx. We ran automated data-quality checks on 794 columns; 98 columns have at least one potential issue (47 columns with inconsistent category casing; 22 columns whose name suggests personal information; 21 columns with leading/trailing whitespace; 17 columns of free text that may contain personal detail; 13 columns whose values look like personal information; 7 columns with numeric values stored as text; 4 columns with no observed values (entirely empty); 4 columns whose name contains file-illegal characters or is excessively long; 1 column whose names become identical when special characters are removed). 4 survey respondents were flagged for possible careless responding. We detected demographic column for Gender. 5 of 7 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "summary": "-  We classified 97 files: 37 data, 6 code, 25 documentation, 29 materials.\n-  We found 35 tabular data files and extracted 794 columns from 33 of them.\n-  We grouped the files into 5 study groups (ex1, ex2, ex3, ex4, ex5), plus 1 collection-level file (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy.\n-  1 file read as a table but is not a usable rectangular dataset (Exploring Type 1 and Type 2 errors.xlsx: 50% of columns are free text and 75% are mostly empty -- this looks like a coding worksheet, not a rectangular dataset). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: Exploring Type 1 and Type 2 errors.xlsx. We ran automated data-quality checks on 794 columns; 98 columns have at least one potential issue (47 columns with inconsistent category casing; 22 columns whose name suggests personal information; 21 columns with leading/trailing whitespace; 17 columns of free text that may contain personal detail; 13 columns whose values look like personal information; 7 columns with numeric values stored as text; 4 columns with no observed values (entirely empty); 4 columns whose name contains file-illegal characters or is excessively long; 1 column whose names become identical when special characters are removed). We detected demographic column for Gender. 5 of 7 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
    "findings": [
     {
      "file": "SCORE_Communication_Psychology_AUTHOR-CONTRIBUTIONS.xlsx",
@@ -26440,13 +26350,13 @@
     {
      "file": "psychometric.csv",
      "column": "hyp_test_2",
-     "label": "Test on hypothesis test q.2",
+     "label": "Colliding column names",
      "detail": "Column name becomes \"hyp_test_2\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
     },
     {
      "file": "psychometric.csv",
      "column": "hyp_test_2",
-     "label": "Test on hypothesis test q.2",
+     "label": "Colliding column names",
      "detail": "Column name becomes \"hyp_test_2\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
     },
     {
@@ -26458,13 +26368,13 @@
     {
      "file": "demographics.csv",
      "column": "fields_interest_text",
-     "label": "Fields of Interest - OTHER",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Biology/biology; ecology/Ecology; Machine Learning/Machine learning; Software engineering/software engineering/Software Engineering; Philosophy/philosophy; Data science/Data Science/data science; computer science/Computer Science/Computer science; Health/health; M…"
     },
     {
      "file": "demographics.csv",
      "column": "fields_interest_text",
-     "label": "Fields of Interest - OTHER",
+     "label": "Whitespace",
      "detail": "3 values with leading/trailing whitespace: \"Literature, history, art \", \"Communications and advocacy, \", \"Working on various problems, usually interdisciplinary to achieve a particular solution (like a product) \""
     },
     {
@@ -26482,43 +26392,43 @@
     {
      "file": "demographics.csv",
      "column": "academic_affiliation",
-     "label": "Academic affiliation",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Stockholm University/Stockholm university; Uppsala University/Uppsala university; University of Cologne/university of cologne; Postdoc/PostDoc; PhD candidate/PhD Candidate; University of Groningen/University of groningen; Research Assistant/Research assistant; PhD…"
     },
     {
      "file": "demographics.csv",
      "column": "academic_affiliation",
-     "label": "Academic affiliation",
+     "label": "Whitespace",
      "detail": "1 value with leading/trailing whitespace: \"National Research University Higher School of Economics, Russian Federation \""
     },
     {
      "file": "demographics.csv",
      "column": "department",
-     "label": "Department",
+     "label": "Case issues",
      "detail": "Categories differing only by case: Economics/economics; Psychology/psychology/PSYCHOLOGY; physics/Physics; Computer Science/Computer science/computer science; applied mathematics/Applied Mathematics; Political science/Political Science/political science; Marketing/marketing; neuroscience/Neuroscien…"
     },
     {
      "file": "demographics.csv",
      "column": "department",
-     "label": "Department",
+     "label": "Whitespace",
      "detail": "5 values with leading/trailing whitespace: \"Continuing Education, Psychology \", \"Psychology, statistics \", \"Master in Science, Technology and Health Communication - COC / Fiocruz \", \"Sociology, Management and Economics \", \"Children, Childhood and Youth studies \""
     },
     {
      "file": "demographics.csv",
      "column": "publications_stat_methods",
-     "label": "Publications on Statistics and methods",
+     "label": "Numeric as text",
      "detail": "Column is 96% numeric but 4 values cannot be parsed: \"4-10\", \"11-20\", \"21-50\", \"51+\""
     },
     {
      "file": "demographics.csv",
      "column": "part_score_text",
-     "label": "SCORE project:  Other role please indicate:",
+     "label": "Case issues",
      "detail": "Categories differing only by case: none/None; N/A/n/a"
     },
     {
      "file": "demographics.csv",
      "column": "part_score_text",
-     "label": "SCORE project:  Other role please indicate:",
+     "label": "Whitespace",
      "detail": "1 value with leading/trailing whitespace: \"Supporting TA1 by connecting team with economics journals, may eventually coordinate computaional reproductions of studies published in economics journals and provide guidance on how to conduct reproductions. \""
     },
     {
@@ -26603,7 +26513,7 @@
      "file": "Exploring Type 1 and Type 2 errors.xlsx",
      "column": null,
      "label": "Sheet1",
-     "detail": "84 cells use fill colour to encode information; colour is lost on CSV export."
+     "detail": "81 cells use fill colour to encode information; colour is lost on CSV export."
     },
     {
      "file": "Exploring Type 1 and Type 2 errors.xlsx",

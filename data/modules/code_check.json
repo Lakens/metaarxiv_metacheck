@@ -432,7 +432,7 @@
    "published": "2026-11-02T20:06:23.803515",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found 0 R, 50 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  7 files could not be downloaded, so the checks did not see them.\n-  10 code files (__init__.py, cli.py, conformance.py, budget.py, http.py, gold.py, results.py, pmc.py, __init__.py, export.py) had no comments.\n-  Libraries/imports were loaded in multiple places in audit.py, citances.py, cli.py, conformance.py, landing.py, export.py, findings.py, gold.py, session.py, silver.py, handler.py, export.py, main.py, build.py, test_audit.py, test_core.py, test_databricks.py, test_gold.py.\n-  A list of Python packages was found (pyproject.toml).",
+   "summary": "-  We found 0 R, 51 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  7 files could not be downloaded, so the checks did not see them.\n-  10 code files (__init__.py, cli.py, conformance.py, budget.py, http.py, gold.py, results.py, pmc.py, __init__.py, export.py) had no comments.\n-  Libraries/imports were loaded in multiple places in audit.py, citances.py, cli.py, conformance.py, landing.py, export.py, findings.py, gold.py, session.py, silver.py, handler.py, export.py, main.py, build.py, build_docx.py, test_audit.py, test_core.py, test_databricks.py, test_gold.py.\n-  A list of Python packages was found (pyproject.toml).",
    "findings": []
   },
   {
@@ -502,7 +502,7 @@
    "published": "2026-10-15T19:33:01.640731",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found 3 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  618 files could not be downloaded, so the checks did not see them.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "summary": "-  We found 3 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  512 files could not be downloaded, so the checks did not see them.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   },
   {

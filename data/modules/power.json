@@ -227,6 +227,21 @@
    ]
   },
   {
+   "id": "6ja2r_v1",
+   "title": "The Ability of Generative Artificial Intelligence to Evaluate the Quality of Scholarly Output",
+   "url": "https://osf.io/preprints/metaarxiv/6ja2r_v1/",
+   "published": "2026-10-15T19:33:01.640731",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "A power analysis was conducted to justify key methodological decisions, including the selection of six predictor variables and the use of 10 abstracts. Our goal was to determine the minimum effect size required for a predictor to achieve 80% power while accounting for the study's structure. We simulated abstract review scores based on the six binary predictors and generated 10 abstracts due to practical constraints and the need for sufficient variation while maintaining a feasible study design. To assess statistical power, we generated synthetic datasets (N = 640 observations per simulation) …",
+     "note": "Not found: the software."
+    }
+   ]
+  },
+  {
    "id": "ruw7p_v4",
    "title": "Preregistration Works: Increased Reporting Quality, Internal Validity, and Protocol Adherence in Animal Studies",
    "url": "https://osf.io/preprints/metaarxiv/ruw7p_v4/",
@@ -248,27 +263,63 @@
    "published": "2026-10-15T18:01:00.825731",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 5 potential power analyses.",
+   "summary": "We detected 14 potential power analyses.",
    "findings": [
     {
      "sentence": "The Center for Open Science coordinated replication studies for 164 papers across both phases of SCORE 30 . For the first set of 3000 claims, a total of 84 new data replications and 51 secondary data replications were completed. Full description of these results, including the statistical power of the replication attempts varied for both replication types, sampling plans, and target sample size determination can be found in ref 30. Where possible, six power analyses were conducted for each replication attempt to calculate the power to detect an effect 50%, 75%, or 100% of the size of the orig…",
-     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+     "note": "Not found: the statistical test, the sample size, the power, the effect size, the software."
+    },
+    {
+     "sentence": "The Center for Open Science coordinated replication studies for 164 papers across both phases of SCORE 30 . For the first set of 3000 claims, a total of 84 new data replications and 51 secondary data replications were completed. Full description of these results, including the statistical power of the replication attempts varied for both replication types, sampling plans, and target sample size determination can be found in ref 30. Where possible, six power analyses were conducted for each replication attempt to calculate the power to detect an effect 50%, 75%, or 100% of the size of the orig…",
+     "note": "Not found: the statistical test, the sample size, the power, the effect size, the software."
     },
     {
      "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05. However, there was considerable variation in the statistical power and type of replication attempts coordinated for SCORE 30 . Therefore, analysis of predictive performance was split by replication type, and for each replication type, a set of validation rules based on statistical power was developed. As noted above, where possible, the Center for Open Science coordinated the calcula…",
-     "note": "Not found: the sample size, the software."
+     "note": "Not found: the statistical test, the sample size, the software."
+    },
+    {
+     "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05. However, there was considerable variation in the statistical power and type of replication attempts coordinated for SCORE 30 . Therefore, analysis of predictive performance was split by replication type, and for each replication type, a set of validation rules based on statistical power was developed. As noted above, where possible, the Center for Open Science coordinated the calcula…",
+     "note": "Not found: the statistical test, the sample size, the software."
+    },
+    {
+     "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05. However, there was considerable variation in the statistical power and type of replication attempts coordinated for SCORE 30 . Therefore, analysis of predictive performance was split by replication type, and for each replication type, a set of validation rules based on statistical power was developed. As noted above, where possible, the Center for Open Science coordinated the calcula…",
+     "note": "Not found: the statistical test, the sample size, the software."
+    },
+    {
+     "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05. However, there was considerable variation in the statistical power and type of replication attempts coordinated for SCORE 30 . Therefore, analysis of predictive performance was split by replication type, and for each replication type, a set of validation rules based on statistical power was developed. As noted above, where possible, the Center for Open Science coordinated the calcula…",
+     "note": "Not found: the statistical test, the sample size, the software."
+    },
+    {
+     "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05. However, there was considerable variation in the statistical power and type of replication attempts coordinated for SCORE 30 . Therefore, analysis of predictive performance was split by replication type, and for each replication type, a set of validation rules based on statistical power was developed. As noted above, where possible, the Center for Open Science coordinated the calcula…",
+     "note": "Not found: the statistical test, the sample size, the software."
+    },
+    {
+     "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05. However, there was considerable variation in the statistical power and type of replication attempts coordinated for SCORE 30 . Therefore, analysis of predictive performance was split by replication type, and for each replication type, a set of validation rules based on statistical power was developed. As noted above, where possible, the Center for Open Science coordinated the calcula…",
+     "note": "Not found: the statistical test, the sample size, the software."
     },
     {
      "sentence": "For these analyses we determined prediction accuracy, measured as mean squared error, based on the high-powered replication outcomes (achieving ≥80% power to detect an effect 50% of the size of the original analysis with an alpha level of 0.05). This power analysis threshold was selected as it matched the definition of \"high-powered replication\" provided to participants during the elicitation process. These analyses model judgement-level accuracy rather than participantlevel accuracy as there is insufficient overlap between participants and replication outcomes to accurately assess participan…",
-     "note": "Not found: the statistical test, the sample size, the effect size, the effect size metric, the software."
+     "note": "Not found: the statistical test, the sample size, the effect size metric, the software."
     },
     {
-     "sentence": "Forecasting studies showed that the replicability of social science research can be predicted, including by non-experts. The DARPA SCORE program tested if the predictive accuracy achieved in these earlier studies could be scaled. Two teams crowdsourced human assessments to forecast the replicability of 3000 social science papers. Replication Markets used incentivized surveys and prediction markets; the repliCATS project used a structured group deliberation protocol, and different mathematical aggregation approaches to generate replication predictions. Predictive accuracy was validated against…",
-     "note": "Not found: the sample size, the alpha level, the power, the effect size, the effect size metric, the software."
+     "sentence": "For secondary data replications (Figure 1B) both teams' predictive performance was notably lower than for new data replications. While median performance values fell generally on the betterperforming side (Table 2, Table 3 and Figure 1), the permutation tests show that only 3.1% of combinations of aggregation method and statistical power threshold perform significantly better than expected under the null hypothesis. No Replication Markets aggregation method performed significantly better than expected for any performance metric at any power threshold. The repliCATS team performed significantl…",
+     "note": "Not found: the statistical test, the sample size, the software."
     },
     {
      "sentence": "Both teams asked participants to evaluate the replicability of the 3000 claims assuming highpowered, new data replications defined as 80% power to detect 50% of the effect size of the original study, at α = 0.05 (see Methods). For the full set of 3000 claims, the arithmetic mean aggregated group prediction was 0.58 for Replication Markets and 0.57 for repliCATS, with a variance of 0.0188 and 0.0183 respectively, showing that participants from both teams forecasted that these claims were more likely to replicate.",
-     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
+     "note": "Not found: the statistical test, the sample size, the software."
+    },
+    {
+     "sentence": "For this set of replication outcomes, the sample size for most domains is too low to make any reliable inference about domain effects. However, we note that for new data replications, the two most prevalent domains -business and psychology -see similar declines in replication rates from ~0.5 to ~0.3 with increasingly stringent power thresholds 30 . We further note a deviation in the selected threshold's statistical power definition from the threshold presented to participants in the question wording -the second strictest threshold: 80% power to detect 50% of the original effect size with α = …",
+     "note": "Not found: the statistical test, the sample size, the software."
+    },
+    {
+     "sentence": "Figure2: A scatterplot comparing the predicted aggregate group estimates by both teams and the corresponding marginal histograms for each team independently. Each point represents a single paper/claim where the y-axis represents the repliCATS' aggregate group estimate as calculated by ArMean (the arithmetic mean) and the x-axis represents the Replication Markets' group estimates as calculated by the aggregate group estimate of the survey method responses. The smaller points represent papers/claims without a corresponding replication study and are semi-transparent to visualise density. The lar…",
+     "note": "Not found: the statistical test, the sample size, the effect size metric, the software."
+    },
+    {
+     "sentence": "For the new data replications, the permutation tests (see Methods) showed that most aggregation methods from both teams performed significantly better than expected under the null hypotheses of no association between forecasts and outcomes (see Supplementary Data). For each power threshold, all aggregation methods for both teams produced statistically significantly better Brier scores and point-biserial correlations than expected under the null hypothesis. For AUC, all aggregation methods performed significantly better than expected under the null hypothesis, except for a single repliCATS agg…",
+     "note": "Not found: the sample size, the alpha level, the power, the effect size, the software."
     }
    ]
   },
