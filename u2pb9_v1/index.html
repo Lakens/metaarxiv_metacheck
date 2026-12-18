@@ -210,7 +210,7 @@ widely used in oncology and cardiology: 211 oncology studies and 137
 cardiology studies (preprint)
 </p>
 <p class="meta">
-2026-12-11 · Metacheck 0.5.2.32 · DOI 10.3390/hematolrep18040058
+2026-12-18 · Metacheck 0.6.0.10 · DOI 10.3390/hematolrep18040058
 </p>
 </header>
 <div class="mc-main">
@@ -219,7 +219,7 @@ cardiology studies (preprint)
 fix</span></a><a class="count improve" href="#improve"><b>2</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
 by
-hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>11</b><span>not
+hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>12</b><span>not
 applicable</span></a>
 </nav>
 <h2 id="fix">To fix <span class="n">(2)</span></h2>
@@ -330,12 +330,12 @@ Psychological Association.</p>
 Show details
 </summary>
 <div class="fold">
-<p>We used the LLM model ‘vllm/qwen3.5:4b’ to check the contents of 4
-paragraphs that contained words suggesting they might contain power
-analyses.</p>
+<p>We used the LLM model ‘ollama/gpt-oss:120b-capped’ to check the
+contents of 4 paragraphs that contained words suggesting they might
+contain power analyses.</p>
 <p>Some essential information could not be detected: sample_size,
 effect_size, effect_size_metric, software</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>power_<wbr>type</th><th>statistical_<wbr>test</th><th class="dt-right">sample_<wbr>size</th><th class="dt-right">alpha_<wbr>level</th><th class="dt-right">power</th><th class="dt-right">effect_<wbr>size</th><th>effect_<wbr>size_<wbr>metric</th><th>software</th></tr></thead><tbody><tr><td>unknown</td><td>other</td><td class="dt-right" data-na="1"></td><td class="dt-right">0.05</td><td class="dt-right">0.8</td><td class="dt-right" data-na="1"></td><td data-na="1"></td><td data-na="1"></td></tr></tbody></table></div>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>power_<wbr>type</th><th>statistical_<wbr>test</th><th class="dt-right">sample_<wbr>size</th><th class="dt-right">alpha_<wbr>level</th><th class="dt-right">power</th><th class="dt-right">effect_<wbr>size</th><th>effect_<wbr>size_<wbr>metric</th><th>software</th></tr></thead><tbody><tr><td>apriori</td><td>other</td><td class="dt-right" data-na="1"></td><td class="dt-right">0.05</td><td class="dt-right">0.8</td><td class="dt-right" data-na="1"></td><td data-na="1"></td><td data-na="1"></td></tr></tbody></table></div>
 <div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>text</th></tr></thead><tbody><tr><td>Neoadjuvant therapy versus upfront surgery for resectable pancreatic cancer: Updated systematic review, individual-patient-data meta-analysis and trial sequential analysis of randomized controlled trials. Tan HL(1), Zhao Y(2), Chua DW(3), Ng KYY(4), Lee SY(4), Lee JJX(4), Tai DW( 4 BACKGROUND: The o…</td></tr></tbody></table></div>
 <p><em>Cells longer than 300 characters are cut (…).</em></p>
 <details>
@@ -401,7 +401,7 @@ that p &gt; 0.05.</p>
 include non-significant p-values are correct, but we recommend manually
 checking the sentences below for possible misinterpreted non-significant
 p values.</p>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>Text</th><th>Sentence</th></tr></thead><tbody><tr><td>P = 0.54</td><td>This was consistent across age subgroups, including ≥ 80 years (RR 1.155, 95% CI 1.057-1.263; P = 0.001) and ≥ 75 years (RR 1.224, 95% CI 1.039-1.441; P = 0.015), with no significant subgroup difference (P = 0.54).</td></tr><tr><td>P = 0.250</td><td>Elderly patients also had higher risks of all-cause mortality (RR 3.978, 95% CI 2.852-5.547; P &lt; 0.001), stroke (RR 2.136, 95% CI 1.336-3.414; P = 0.002), hemopericardium/tamponade (RR 1.610, 95% CI 1.061-2.442; P = 0.025), atrioesophageal fistula (RR 4.398, 95% CI 1.638-11.811; P = 0.003), and pulm…</td></tr><tr><td>P = 0.312</td><td>Elderly patients also had higher risks of all-cause mortality (RR 3.978, 95% CI 2.852-5.547; P &lt; 0.001), stroke (RR 2.136, 95% CI 1.336-3.414; P = 0.002), hemopericardium/tamponade (RR 1.610, 95% CI 1.061-2.442; P = 0.025), atrioesophageal fistula (RR 4.398, 95% CI 1.638-11.811; P = 0.003), and pulm…</td></tr><tr><td>P = 0.059</td><td>Elderly patients also had higher risks of all-cause mortality (RR 3.978, 95% CI 2.852-5.547; P &lt; 0.001), stroke (RR 2.136, 95% CI 1.336-3.414; P = 0.002), hemopericardium/tamponade (RR 1.610, 95% CI 1.061-2.442; P = 0.025), atrioesophageal fistula (RR 4.398, 95% CI 1.638-11.811; P = 0.003), and pulm…</td></tr><tr><td>P=0.94</td><td>In the overall population, neoadjuvant and perioperative immunotherapies demonstrated comparable efficacy, with no significant difference in EFS [hazard ratio (HR) =0.99; 95% confidence interval (CI): 0.72-1.36; P=0.94].</td></tr><tr><td>P=0.87</td><td>Subgroup analysis indicated stage-dependent outcomes: EFS was similar in the stage IIIA cohort (HR =1.04; P=0.87), whereas a nonsignificant advantage for neoadjuvant therapy was observed in the mixed-stage IIIA-IIIB cohort (HR =0.52; 95% CI: 0.27-1.03; P=0.05).</td></tr><tr><td>P=0.92</td><td>In the analysis of OS, which was restricted to the stage IIIA population due to data maturity, no significant difference was found between the two strategies (HR =0.97; 95% CI: 0.58-1.64; P=0.92).</td></tr><tr><td>P=0.69</td><td>The 5-year RMST of OS was 48.51 months for the neoadjuvant group and 47.56 months for the perioperative group (difference =0.95 months; P=0.69).</td></tr><tr><td>p = 0.10</td><td>In contrast, no statistically significant benefit was detected in the recurrent setting (OS: HR = 0.85, 95% CI 0.69-1.03, p = 0.10; PFS: HR = 0.95, 95% CI 0.81-1.12, p = 0.52).</td></tr><tr><td>p = 0.52</td><td>In contrast, no statistically significant benefit was detected in the recurrent setting (OS: HR = 0.85, 95% CI 0.69-1.03, p = 0.10; PFS: HR = 0.95, 95% CI 0.81-1.12, p = 0.52).</td></tr><tr><td>p = 0.94</td><td>For recurrent disease, the RMST for PFS was 2.25 years (95% CI 1.95-2.55) with HIPEC versus 2.27 years (95% CI 1.94-2.60) with CRS alone, yielding a ΔRMST of -0.02 years (95% CI -0.46 to 0.43, p = 0.94).</td></tr><tr><td>p = 0.29</td><td>Grade ≥ 3 adverse events occurred in 45.7% of patients receiving HIPEC compared with 36.4% in the control arm (RR = 1.17, 95% CI 0.87-1.58, p = 0.29).</td></tr><tr><td>p = 0.774</td><td>No significant differences were found for freedom from acute rejection (p = 0.774) or secondary outcomes, including freedom from BOS (p = 0.455), hospital LOS (p = 0.423), and time until extubation (p = 0.186).</td></tr><tr><td>p = 0.455</td><td>No significant differences were found for freedom from acute rejection (p = 0.774) or secondary outcomes, including freedom from BOS (p = 0.455), hospital LOS (p = 0.423), and time until extubation (p = 0.186).</td></tr><tr><td>p = 0.423</td><td>No significant differences were found for freedom from acute rejection (p = 0.774) or secondary outcomes, including freedom from BOS (p = 0.455), hospital LOS (p = 0.423), and time until extubation (p = 0.186).</td></tr><tr><td>p = 0.186</td><td>No significant differences were found for freedom from acute rejection (p = 0.774) or secondary outcomes, including freedom from BOS (p = 0.455), hospital LOS (p = 0.423), and time until extubation (p = 0.186).</td></tr><tr><td>p = 0.96</td><td>Analysis of five studies revealed that adjuvant chemotherapy was associated with significantly improved survival (HR = 0.11, 95% CI: 0.02-0.45), while radiotherapy showed no benefit (p = 0.96).</td></tr><tr><td>p = 0.70</td><td>Based on Reconstructed data, placebo arms showed no significant heterogeneity (likelihood ratio = 0.64; p = 0.70).</td></tr><tr><td>P = 0.1</td><td>RESULTS: Five RCTs (n = 23,524 patients) met inclusion criteria. β-Blockers did not significantly reduce recurrent acute myocardial infarction (AMI) (HR: 0.89 with 95% confidence interval [CI 0.78, 1.02], P = 0.1), HF (HR: 0.92 with 95% CI [0.71, 1.20], P = 0.54), and all-cause mortality (HR: 0.97 w…</td></tr><tr><td>P = 0.54</td><td>RESULTS: Five RCTs (n = 23,524 patients) met inclusion criteria. β-Blockers did not significantly reduce recurrent acute myocardial infarction (AMI) (HR: 0.89 with 95% confidence interval [CI 0.78, 1.02], P = 0.1), HF (HR: 0.92 with 95% CI [0.71, 1.20], P = 0.54), and all-cause mortality (HR: 0.97 w…</td></tr><tr><td>P = 0.63</td><td>RESULTS: Five RCTs (n = 23,524 patients) met inclusion criteria. β-Blockers did not significantly reduce recurrent acute myocardial infarction (AMI) (HR: 0.89 with 95% confidence interval [CI 0.78, 1.02], P = 0.1), HF (HR: 0.92 with 95% CI [0.71, 1.20], P = 0.54), and all-cause mortality (HR: 0.97 w…</td></tr><tr><td>P &gt; 0.05</td><td>Secondary endpoints-including major adverse cardiovascular events (MACE), cardiovascular death, stroke, and revascularization-were neutral (P &gt; 0.05).</td></tr><tr><td>p = 0.07</td><td>In the overall Asian cohort, the 3-year OS was 85.2% with ARSI plus ADT versus 77.6% with placebo plus ADT, representing a 32% reduction in the risk of death (HR = 0.68, 95% CI 0.44-1.03, p = 0.07).</td></tr><tr><td>p = 0.07</td><td>In the Japanese subpopulation, 3-year OS was 77.4% versus 72.4%, with a 45% reduction in death risk (HR = 0.55, 95% CI 0.29-1.04, p = 0.07).</td></tr><tr><td>p = 0.483</td><td>In the overall pooled analysis, PBT showed no statistically significant superiority over photon radiotherapy for OS (HR = 0.91, 95% CI: 0.69-1.19, p = 0.483), PFS (HR = 1.09, 95% CI: 0.81-1.47, p = 0.572), or LPFS (HR = 0.89, 95% CI: 0.47-1.69, p = 0.732).</td></tr><tr><td>p = 0.572</td><td>In the overall pooled analysis, PBT showed no statistically significant superiority over photon radiotherapy for OS (HR = 0.91, 95% CI: 0.69-1.19, p = 0.483), PFS (HR = 1.09, 95% CI: 0.81-1.47, p = 0.572), or LPFS (HR = 0.89, 95% CI: 0.47-1.69, p = 0.732).</td></tr><tr><td>p = 0.732</td><td>In the overall pooled analysis, PBT showed no statistically significant superiority over photon radiotherapy for OS (HR = 0.91, 95% CI: 0.69-1.19, p = 0.483), PFS (HR = 1.09, 95% CI: 0.81-1.47, p = 0.572), or LPFS (HR = 0.89, 95% CI: 0.47-1.69, p = 0.732).</td></tr><tr><td>p = 0.967</td><td>Regarding safety, PBT did not significantly reduce the odds of grade ≥ 2 radiation pneumonitis (OR = 0.98, 95% CI: 0.41-2.33, p = 0.967) or grade ≥ 3 events (OR = 1.40, p = 0.540) compared to photons.</td></tr><tr><td>p = 0.540</td><td>Regarding safety, PBT did not significantly reduce the odds of grade ≥ 2 radiation pneumonitis (OR = 0.98, 95% CI: 0.41-2.33, p = 0.967) or grade ≥ 3 events (OR = 1.40, p = 0.540) compared to photons.</td></tr><tr><td>p = 0.20</td><td>During the initial 18 months, combination therapy showed no survival advantage (RMST difference: -0.36 months, 95% CI, -0.90 to 0.18, p = 0.20) and was associated with increased hazard (HR = 2.14, 95% CI, 1.48-3.10, p &lt; 0.001).</td></tr><tr><td>p = 0.187</td><td>In the first-line setting, patients with TPS &lt;1% (from CheckMate-648 and ESCORT-1st) showed no overall survival (OS) benefit (HR: 0.88, p = 0.187), whereas those with TPS ≥1% from the same trials showed a significant benefit (HR: 0.61, p &lt; 0.001).</td></tr><tr><td>p = 0.117</td><td>CPS &lt;10 (KEYNOTE-590, ORIENT-15, and GEMSTONE-304) also showed benefit (HR: 0.81, p = 0.02), but no survival benefit was seen in CPS 1-9 (ASTRUM-007 and GEMSTONE-304) (HR: 0.82, p = 0.117).</td></tr><tr><td>p = 0.41</td><td>No significant differences were found for PR (RR 0.74; 95% CI 0.37-1.50; p = 0.41) or AE (RR 1.08; 95% CI 0.86-1.36; p = 0.49).</td></tr><tr><td>p = 0.49</td><td>No significant differences were found for PR (RR 0.74; 95% CI 0.37-1.50; p = 0.41) or AE (RR 1.08; 95% CI 0.86-1.36; p = 0.49).</td></tr><tr><td>P = 0.8</td><td>LAAC vs no-LAAC patients were similar in preoperative characteristics including age (66 vs 65 years; P = 0.8), sex (30% vs 29% female,-P = 0.8), and CHA2DS2-VASc scores (2.7 vs 2.6; P = 0.9).</td></tr><tr><td>P = 0.8</td><td>LAAC vs no-LAAC patients were similar in preoperative characteristics including age (66 vs 65 years; P = 0.8), sex (30% vs 29% female,-P = 0.8), and CHA2DS2-VASc scores (2.7 vs 2.6; P = 0.9).</td></tr><tr><td>P = 0.9</td><td>LAAC vs no-LAAC patients were similar in preoperative characteristics including age (66 vs 65 years; P = 0.8), sex (30% vs 29% female,-P = 0.8), and CHA2DS2-VASc scores (2.7 vs 2.6; P = 0.9).</td></tr><tr><td>P = 0.42</td><td>There was no difference in 30-day mortality (1.2% vs 1.1%, relative risk [RR] 1.04, 95% confidence interval [CI] 0.64-1.69; P = 0.42; I² = 0%).</td></tr><tr><td>P = .374</td><td>ATa recurrence occurred less frequently in the PFA group than in the HPSD/VHPSD ablation group (15% in PFA vs 25% in HPSD/VHPSD ablation; odds ratio 0.57; 95% confidence interval [CI] 0.40-0.81; P = .002; I² = 31.4%, P = .374).</td></tr><tr><td>P = .473</td><td>Pulmonary vein reconnection rates were comparable (32% in PFA vs 35% in HPSD/VHPSD ablation; odds ratio 0.84; 95% CI 0.53-1.34; P = .473).</td></tr><tr><td>P = .21</td><td>Nivo+Cabo showed potential superiority over Cabo in PFS (HR = 0.73, 95% CI, 0.44-1.20, P = .21) and OS (HR = 0.64, 95% CI, 0.35-1.16, P = .14), although these differences did not reach statistical significance.</td></tr><tr><td>P = .14</td><td>Nivo+Cabo showed potential superiority over Cabo in PFS (HR = 0.73, 95% CI, 0.44-1.20, P = .21) and OS (HR = 0.64, 95% CI, 0.35-1.16, P = .14), although these differences did not reach statistical significance.</td></tr><tr><td>P = .14</td><td>The subgroup analysis for pRCC demonstrated significantly better PFS with Pem+Len (HR = 0.48, 95% CI, 0.29-0.77, P &lt; .01) compared with Cabo, while the benefit of Nivo+Cabo was not significant (HR = 0.66, 95% CI, 0.37-1.15, P = .14).</td></tr><tr><td>p = 0.95</td><td>Waitlist (HR: 1.021, 95% CI: 0.519-2.009, p = 0.95) and posttransplant survivals (HR: 0.914, 95% CI: 0.805-1.039, p = 0.17) were comparable between ALD and non-ALD patients.</td></tr><tr><td>p = 0.17</td><td>Waitlist (HR: 1.021, 95% CI: 0.519-2.009, p = 0.95) and posttransplant survivals (HR: 0.914, 95% CI: 0.805-1.039, p = 0.17) were comparable between ALD and non-ALD patients.</td></tr><tr><td>P = .73</td><td>RESULTS: Overall, no significant imbalance in censoring between the treatment arms of EV-302 was found on reverse KM analysis when assessing OS (P = .73); however, a significant difference was noted for progressionfree survival (PFS) (P = .002).</td></tr><tr><td>p=0.19</td><td>Patients treated with dual CTLA-4 and PD-L1 or PD-1 blockade had similar median overall survival compared with those treated with single PD-L1 or PD-1 inhibition (16•1 months [95% CI 15•0-17•8] vs 16•9 months [15•5-18•3]; HR 0•95 [95% CI 0•87-1•03], p=0•19).</td></tr><tr><td>P = .54</td><td>Four studies reported major postoperative complications, showing a trend toward reduced incidence with NAT (RR = 0.82, I² = 59%, P = .54), though heterogeneity was high and results were not statistically significant.</td></tr><tr><td>P = .55</td><td>Survival data from 5 studies (median survival or Kaplan-Meier curves) were Reconstructed, revealing no significant difference in median survival time (hazard ratio = 0.91, I² = 47%, P = .55).</td></tr><tr><td>p = 0.6</td><td>Regarding the comparison between radical cystectomy-based treatment and radiotherapy-based treatment, comparable OS was observed between both groups as the reported hazard ratio (HR) was found to be 1.04 (95 % confidence intervals [CI]: 0.90, 1.20, p = 0.6).</td></tr><tr><td>p=0.061</td><td>In subgroup analyses, a nonsignificant trend towards benefit was seen for TB meningitis (HR 0.84, 0.67-1.05; p=0.061, two trials), with unclear effect for pleural (HR 0.90, 0.57-1.41; p=0.643, one trial) and TB pericarditis (HR 0.40, 0.15-1.17; p=0.100, one trial).</td></tr><tr><td>p=0.643</td><td>In subgroup analyses, a nonsignificant trend towards benefit was seen for TB meningitis (HR 0.84, 0.67-1.05; p=0.061, two trials), with unclear effect for pleural (HR 0.90, 0.57-1.41; p=0.643, one trial) and TB pericarditis (HR 0.40, 0.15-1.17; p=0.100, one trial).</td></tr><tr><td>p=0.100</td><td>In subgroup analyses, a nonsignificant trend towards benefit was seen for TB meningitis (HR 0.84, 0.67-1.05; p=0.061, two trials), with unclear effect for pleural (HR 0.90, 0.57-1.41; p=0.643, one trial) and TB pericarditis (HR 0.40, 0.15-1.17; p=0.100, one trial).</td></tr><tr><td>p = 0.586</td><td>RESULTS: No significant difference in EFS was observed between the FLOT-durvalumab and FLOTpembrolizumab arms (HR = 0.907, 95 %-CI: 0.637-1.290, p = 0.586).</td></tr><tr><td>p = 0.18</td><td>For pMMR patients, PFS was improved with HR 0.76, p = 0.002, but no survival benefit with HR at 0.90, p = 0.18.</td></tr><tr><td>P=0.107</td><td>The one-sample log-rank test revealed no significant differences between the observed and simulated curves (P=0.107).</td></tr><tr><td>p = 0.11</td><td>RESULTS: For the favorable risk group, lenvatinib-pembrolizumab had the highest DR and EDR, while ipilimumab-nivolumab had the lowest DR, and cabozantinib-nivolumab had the lowest EDR; there was no difference in long-term OS among the regimens (p = 0.11).</td></tr><tr><td>p = 0.22</td><td>For the intermediate/poor risk group, lenvatinibpembrolizumab also had the highest DR and EDR compared to other regimens with similar DR and EDR; there was also no difference in long-term OS among the regimens (p = 0.22).</td></tr><tr><td>p-value = 0.07</td><td>The benefit of the transcatheter approach increased over time up to 5 years in high-risk patients (RMST difference = 2.39; 95 %CI = -0.23;5.02; p-value = 0.07), while the benefit of the transcatheter approach in intermediate and low-risk patients showed a quadratic association with a smaller increas…</td></tr><tr><td>p-value = 0.42</td><td>11,1.84; p-value 0.09; intermediate = 0.45; 95 %CI = -0.66;1.56; p-value = 0.42).</td></tr><tr><td>P=0.57</td><td>The survival was comparable between both groups [hazard ratio (HR), 1.03; 95% confidence interval (CI): 0.93-1.14; P=0.57].</td></tr><tr><td>p = 0.44</td><td>For mid-term outcomes, there were no significant differences in mortality [hazards ratio; HR (95% CI) = 1.25 (0.71-2.22), p = 0.44], aortic re-intervention rate [HR (95% CI) = 1.10 (0.49-2.47), p = 0.81], or LSA patency rate [HR (95% CI) = 1.24 (0.40-3.89), p = 0.71] between the 2 strategies.</td></tr><tr><td>p = 0.81</td><td>For mid-term outcomes, there were no significant differences in mortality [hazards ratio; HR (95% CI) = 1.25 (0.71-2.22), p = 0.44], aortic re-intervention rate [HR (95% CI) = 1.10 (0.49-2.47), p = 0.81], or LSA patency rate [HR (95% CI) = 1.24 (0.40-3.89), p = 0.71] between the 2 strategies.</td></tr><tr><td>p = 0.71</td><td>For mid-term outcomes, there were no significant differences in mortality [hazards ratio; HR (95% CI) = 1.25 (0.71-2.22), p = 0.44], aortic re-intervention rate [HR (95% CI) = 1.10 (0.49-2.47), p = 0.81], or LSA patency rate [HR (95% CI) = 1.24 (0.40-3.89), p = 0.71] between the 2 strategies.</td></tr><tr><td>p = 0.06</td><td>The follow-up endoleak rate tended to be lower in the surgical revascularization group [HR (95% CI) = 0.50 (0.24-1.03), p = 0.06], with a more pronounced trend in the subgroup analysis of studies exclusively employing the chimney technique [HR (95% CI) = 0.33 (0.10-1.02), p = 0.05], though the diffe…</td></tr><tr><td>p = 0.60</td><td>Reconstructed Kaplan-Meier curves for all-cause mortality indicated no significant difference in mid-term survival between the groups [HR (95% CI) = 0.94 (0.74-1.19), p = 0.60].</td></tr><tr><td>p = 0.35</td><td>In our analysis, these combination regimes showed no OS benefit compared to chemotherapy (HR = 1.066, 95%CI, 0.9311 to 1.221; p = 0.35).</td></tr><tr><td>p = 0.40</td><td>Among the five control arms, cross-trial heterogeneity was remarkably low (likelihood ratio test = 3.76 on 4 df, p = 0.40; Wald test = 3.83 on 4 df, p = 0.40.</td></tr><tr><td>p = 0.40</td><td>Among the five control arms, cross-trial heterogeneity was remarkably low (likelihood ratio test = 3.76 on 4 df, p = 0.40; Wald test = 3.83 on 4 df, p = 0.40.</td></tr><tr><td>p = 0.43</td><td>63.0 months, p = 0.002) in grade 3 tumors but not in WHO grade 2 PMs (p = 0.43).</td></tr><tr><td>P = 0.225</td><td>In the double-arm studies, combination therapy with anti-PD1 and anti-CTLA4 had similar OS and PFS with anti-PD1 alone (OS: HR 0.856 (95% CI: 0.704, 1.04); RMTL ratio 0.932 (95% CI: 0.832, 1.044, P = 0.225); RMST ratio 1.102 (95% CI: 0.948, 1.281, P = 0.204); PFS: HR 0.919 (95% CI: 0.788, 1.07); RMT…</td></tr><tr><td>P = 0.204</td><td>In the double-arm studies, combination therapy with anti-PD1 and anti-CTLA4 had similar OS and PFS with anti-PD1 alone (OS: HR 0.856 (95% CI: 0.704, 1.04); RMTL ratio 0.932 (95% CI: 0.832, 1.044, P = 0.225); RMST ratio 1.102 (95% CI: 0.948, 1.281, P = 0.204); PFS: HR 0.919 (95% CI: 0.788, 1.07); RMT…</td></tr><tr><td>P = 0.100</td><td>In the double-arm studies, combination therapy with anti-PD1 and anti-CTLA4 had similar OS and PFS with anti-PD1 alone (OS: HR 0.856 (95% CI: 0.704, 1.04); RMTL ratio 0.932 (95% CI: 0.832, 1.044, P = 0.225); RMST ratio 1.102 (95% CI: 0.948, 1.281, P = 0.204); PFS: HR 0.919 (95% CI: 0.788, 1.07); RMT…</td></tr><tr><td>P = 0.078</td><td>In the double-arm studies, combination therapy with anti-PD1 and anti-CTLA4 had similar OS and PFS with anti-PD1 alone (OS: HR 0.856 (95% CI: 0.704, 1.04); RMTL ratio 0.932 (95% CI: 0.832, 1.044, P = 0.225); RMST ratio 1.102 (95% CI: 0.948, 1.281, P = 0.204); PFS: HR 0.919 (95% CI: 0.788, 1.07); RMT…</td></tr><tr><td>P = 0.193</td><td>Anti-PD1 therapy with radiotherapy versus anti-PD1 alone showed no significant difference (OS: HR 0.854 (95% CI: 0.567, 1.29); RMTL ratio 0.855 (95% CI: 0.675, 1.083, P = 0.193); RMST ratio 1.194 (95% CI: 0.928, 1.536, P = 0.168; PFS: HR 0.994 (95% CI: 0.710, 1.39); RMTL ratio 1.006 (95% CI: 0.87, 1…</td></tr><tr><td>P = 0.168</td><td>Anti-PD1 therapy with radiotherapy versus anti-PD1 alone showed no significant difference (OS: HR 0.854 (95% CI: 0.567, 1.29); RMTL ratio 0.855 (95% CI: 0.675, 1.083, P = 0.193); RMST ratio 1.194 (95% CI: 0.928, 1.536, P = 0.168; PFS: HR 0.994 (95% CI: 0.710, 1.39); RMTL ratio 1.006 (95% CI: 0.87, 1…</td></tr><tr><td>P = 0.939</td><td>Anti-PD1 therapy with radiotherapy versus anti-PD1 alone showed no significant difference (OS: HR 0.854 (95% CI: 0.567, 1.29); RMTL ratio 0.855 (95% CI: 0.675, 1.083, P = 0.193); RMST ratio 1.194 (95% CI: 0.928, 1.536, P = 0.168; PFS: HR 0.994 (95% CI: 0.710, 1.39); RMTL ratio 1.006 (95% CI: 0.87, 1…</td></tr><tr><td>P = 0.939</td><td>Anti-PD1 therapy with radiotherapy versus anti-PD1 alone showed no significant difference (OS: HR 0.854 (95% CI: 0.567, 1.29); RMTL ratio 0.855 (95% CI: 0.675, 1.083, P = 0.193); RMST ratio 1.194 (95% CI: 0.928, 1.536, P = 0.168; PFS: HR 0.994 (95% CI: 0.710, 1.39); RMTL ratio 1.006 (95% CI: 0.87, 1…</td></tr><tr><td>P=0.86</td><td>The results showed an HR of 1.029 (95%CI, 0.7446 to 1.422; P=0.86) over a follow-up of 36 months.</td></tr><tr><td>P=0.06958</td><td>Compared to the pooled control group, patients treated with TYRX or TauroPace had fewer CIED infections (HR, 0.3892; 95% CI, 0.2042-0.7419; P=0.00414; HR, 0.3313; 95% CI, 0.1005-1.0925; P=0.06958, respectively).</td></tr><tr><td>p = 0.10</td><td>Triplet induction showed longer DFS and OS respect to doublet induction (HR for DFS: 0.67 [95 % CI 0.47 -0.96], p = 0.03; HR for OS: 0.49 [95 % CI 0.31 -0.78], p = 0.003) with a trend for superiority when compared with neoadjuvant CTRT alone (HR for DFS: 0.77 [95 % CI 0.57 -1.05], p = 0.10; HR for O…</td></tr><tr><td>p = 0.06</td><td>Triplet induction showed longer DFS and OS respect to doublet induction (HR for DFS: 0.67 [95 % CI 0.47 -0.96], p = 0.03; HR for OS: 0.49 [95 % CI 0.31 -0.78], p = 0.003) with a trend for superiority when compared with neoadjuvant CTRT alone (HR for DFS: 0.77 [95 % CI 0.57 -1.05], p = 0.10; HR for O…</td></tr><tr><td>p = 0.464</td><td>However, when sublobar resection was further divided into segmentectomy and wedge resection, no significant difference in OS was observed between lobectomy and segmentectomy (HR:0.92, 95 %CI: 0.75-1.14, p = 0.464) whereas lobar resection was associated with better OS compared to wedge resection (HR:…</td></tr><tr><td>p = 0.778</td><td>DFS outcomes were similar between lobectomy and sublobar resection (HR:0.98, 95 %CI: 0.84-1.14, p = 0.778).</td></tr><tr><td>P = 0.058</td><td>In multivariable analysis, non-overall survival endpoints [OR, 2.16 (95% CI, 1.21, 3.87); P = 0.009] were associated with higher odds of PHVs, and immunotherapy comparisons [OR 1.94 (95% CI, 0.98, 3.86); P = 0.058] were weakly suggestive of higher odds of PHVs.</td></tr><tr><td>P=0.24</td><td>Nevertheless, there was no statistically significant difference observed between the two groups in terms of OS (median survival time: 22.54 months versus 22.62 months, HR: 0.89, 95%CI 0.73 to 1.08, P=0.24).</td></tr><tr><td>P = 0.198 </td><td>No significant difference in PFS (hazard ratio [HR]: 0.96, 95% confidence interval [CI]: 0.86-1.06), OS (HR: 0.94, 95% CI: 0.84-1.05), and 12-month and 24-month RMST for OS (P = 0.198 and P = 0.216, respectively) was observed between the PD-L1 group and the PD-1 group.</td></tr><tr><td>P = 0.216</td><td>No significant difference in PFS (hazard ratio [HR]: 0.96, 95% confidence interval [CI]: 0.86-1.06), OS (HR: 0.94, 95% CI: 0.84-1.05), and 12-month and 24-month RMST for OS (P = 0.198 and P = 0.216, respectively) was observed between the PD-L1 group and the PD-1 group.</td></tr><tr><td>p = 0.64</td><td>There was no significant difference seen in risk of early mortality (RR 0.90; 95% CI, 0.57-1.42; p = 0.64; I² = 0%) or early RHF (RR 0.82; 95% CI, 0.66-1.19; p = 0.41; I² = 57) and late outcomes remained comparable between both groups.</td></tr><tr><td>p = 0.41</td><td>There was no significant difference seen in risk of early mortality (RR 0.90; 95% CI, 0.57-1.42; p = 0.64; I² = 0%) or early RHF (RR 0.82; 95% CI, 0.66-1.19; p = 0.41; I² = 57) and late outcomes remained comparable between both groups.</td></tr><tr><td>P=0.41</td><td>There was a time-varying trend showing an increased risk of mortality in the first 2 years after MVR (HR=1.38; 95 % CI, 1.21-1.56; P&lt;0.0001), after which this difference dissipated (HR=0.94; 95 % CI, 0.81-1.09; P=0.41).</td></tr><tr><td>P = .309</td><td>There were no sex-based differences in operative mortality (RR: 1.12, 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (…</td></tr><tr><td>P = .165</td><td>There were no sex-based differences in operative mortality (RR: 1.12, 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (…</td></tr><tr><td>P = .234</td><td>There were no sex-based differences in operative mortality (RR: 1.12, 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (…</td></tr><tr><td>P = .228</td><td>There were no sex-based differences in operative mortality (RR: 1.12, 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (…</td></tr><tr><td>P = .141</td><td>There were no sex-based differences in operative mortality (RR: 1.12, 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (…</td></tr><tr><td>P = .28</td><td>Median PFS was longer in patients treated with NALIRIFOX (7.4 [95% CI, 6.1-7.7] months) or FOLFIRINOX (7.3 [95% CI, 6.5-7.9] months; [HR], 1.21 [95% CI, 0.86-1.70]; P = .28) compared with patients treated with GEM-NABP (5.7 [95% CI, 5.6-6.1] months; HR vs NALIRIFOX, 1.45 [95% CI, 1.22-1.73]; P &lt; .00…</td></tr><tr><td>P = .65</td><td>Similarly, GEM-NABP was associated with poorer OS (10.4 [95% CI, 9.8-10.8]; months) compared with NALIRIFOX (HR, 1.18 [95% CI, 1.00-1.39]; P = .05], while no difference was observed between FOLFIRINOX (11.7 [95% CI, 10.4-13.0] months) and NALIRIFOX (11.1 [95% CI, 10.1-12.3] months; HR, 1.06 [95% CI,…</td></tr><tr><td>p = 0.991</td><td>The respect approach was associated with superior survival compared with the resect approach in the overall sample (hazard ratio [HR] 0.73, 95% confidence interval [CI] 0.56 to 0.96, p = 0.024, n = 3,901 patients) but not in the risk-adjusted sample (HR 1.00, 95% CI 0.55 to 1.82, p = 0.991, n = 620 …</td></tr><tr><td>p = 0.116</td><td>There was no difference between the approaches in the rate of MR recurrence in the overall sample (HR 1.39, 95% CI 0.92 to 2.08, p = 0.116, n = 1,882 patients) or in the risk-adjusted sample (HR 1.62, 95% CI 0.76 to 3.47, p = 0.211, n = 288 patients).</td></tr></tbody></table></div></div>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>Text</th><th>Sentence</th></tr></thead><tbody><tr><td>P = 0.54</td><td>This was consistent across age subgroups, including ≥ 80 years (RR 1.155, 95% CI 1.057-1.263; P = 0.001) and ≥ 75 years (RR 1.224, 95% CI 1.039-1.441; P = 0.015), with no significant subgroup difference (P = 0.54).</td></tr><tr><td>P = 0.250</td><td>…003), and pulmonary vein stenosis (RR 4.022, 95% CI 1.281-12.632; P = 0.017), with no significant differences in pericarditis (RR 1.830, 95% CI 0.653-5.129; P = 0.250), vascular complications (RR 1.183, 95% CI 0.854-1.637; P = 0.312), or phrenic nerve palsy (RR 1.449, 95% CI 0.985-2.130; P = 0.059).</td></tr><tr><td>P = 0.312</td><td>…003), and pulmonary vein stenosis (RR 4.022, 95% CI 1.281-12.632; P = 0.017), with no significant differences in pericarditis (RR 1.830, 95% CI 0.653-5.129; P = 0.250), vascular complications (RR 1.183, 95% CI 0.854-1.637; P = 0.312), or phrenic nerve palsy (RR 1.449, 95% CI 0.985-2.130; P = 0.059).</td></tr><tr><td>P = 0.059</td><td>…003), and pulmonary vein stenosis (RR 4.022, 95% CI 1.281-12.632; P = 0.017), with no significant differences in pericarditis (RR 1.830, 95% CI 0.653-5.129; P = 0.250), vascular complications (RR 1.183, 95% CI 0.854-1.637; P = 0.312), or phrenic nerve palsy (RR 1.449, 95% CI 0.985-2.130; P = 0.059).</td></tr><tr><td>P=0.94</td><td>In the overall population, neoadjuvant and perioperative immunotherapies demonstrated comparable efficacy, with no significant difference in EFS [hazard ratio (HR) =0.99; 95% confidence interval (CI): 0.72-1.36; P=0.94].</td></tr><tr><td>P=0.87</td><td>Subgroup analysis indicated stage-dependent outcomes: EFS was similar in the stage IIIA cohort (HR =1.04; P=0.87), whereas a nonsignificant advantage for neoadjuvant therapy was observed in the mixed-stage IIIA-IIIB cohort (HR =0.52; 95% CI: 0.27-1.03; P=0.05).</td></tr><tr><td>P=0.92</td><td>In the analysis of OS, which was restricted to the stage IIIA population due to data maturity, no significant difference was found between the two strategies (HR =0.97; 95% CI: 0.58-1.64; P=0.92).</td></tr><tr><td>P=0.69</td><td>The 5-year RMST of OS was 48.51 months for the neoadjuvant group and 47.56 months for the perioperative group (difference =0.95 months; P=0.69).</td></tr><tr><td>p = 0.10</td><td>In contrast, no statistically significant benefit was detected in the recurrent setting (OS: HR = 0.85, 95% CI 0.69-1.03, p = 0.10; PFS: HR = 0.95, 95% CI 0.81-1.12, p = 0.52).</td></tr><tr><td>p = 0.52</td><td>In contrast, no statistically significant benefit was detected in the recurrent setting (OS: HR = 0.85, 95% CI 0.69-1.03, p = 0.10; PFS: HR = 0.95, 95% CI 0.81-1.12, p = 0.52).</td></tr><tr><td>p = 0.94</td><td>For recurrent disease, the RMST for PFS was 2.25 years (95% CI 1.95-2.55) with HIPEC versus 2.27 years (95% CI 1.94-2.60) with CRS alone, yielding a ΔRMST of -0.02 years (95% CI -0.46 to 0.43, p = 0.94).</td></tr><tr><td>p = 0.29</td><td>Grade ≥ 3 adverse events occurred in 45.7% of patients receiving HIPEC compared with 36.4% in the control arm (RR = 1.17, 95% CI 0.87-1.58, p = 0.29).</td></tr><tr><td>p = 0.774</td><td>No significant differences were found for freedom from acute rejection (p = 0.774) or secondary outcomes, including freedom from BOS (p = 0.455), hospital LOS (p = 0.423), and time until extubation (p = 0.186).</td></tr><tr><td>p = 0.455</td><td>No significant differences were found for freedom from acute rejection (p = 0.774) or secondary outcomes, including freedom from BOS (p = 0.455), hospital LOS (p = 0.423), and time until extubation (p = 0.186).</td></tr><tr><td>p = 0.423</td><td>No significant differences were found for freedom from acute rejection (p = 0.774) or secondary outcomes, including freedom from BOS (p = 0.455), hospital LOS (p = 0.423), and time until extubation (p = 0.186).</td></tr><tr><td>p = 0.186</td><td>No significant differences were found for freedom from acute rejection (p = 0.774) or secondary outcomes, including freedom from BOS (p = 0.455), hospital LOS (p = 0.423), and time until extubation (p = 0.186).</td></tr><tr><td>p = 0.96</td><td>Analysis of five studies revealed that adjuvant chemotherapy was associated with significantly improved survival (HR = 0.11, 95% CI: 0.02-0.45), while radiotherapy showed no benefit (p = 0.96).</td></tr><tr><td>p = 0.70</td><td>Based on Reconstructed data, placebo arms showed no significant heterogeneity (likelihood ratio = 0.64; p = 0.70).</td></tr><tr><td>P = 0.1</td><td>RESULTS: Five RCTs (n = 23,524 patients) met inclusion criteria. β-Blockers did not significantly reduce recurrent acute myocardial infarction (AMI) (HR: 0.89 with 95% confidence interval [CI 0.78, 1.02], P = 0.1), HF (HR: 0.92 with 95% CI [0.71, 1.20], P = 0.54), and all-cause mortality (HR: 0.97 w…</td></tr><tr><td>P = 0.54</td><td>RESULTS: Five RCTs (n = 23,524 patients) met inclusion criteria. β-Blockers did not significantly reduce recurrent acute myocardial infarction (AMI) (HR: 0.89 with 95% confidence interval [CI 0.78, 1.02], P = 0.1), HF (HR: 0.92 with 95% CI [0.71, 1.20], P = 0.54), and all-cause mortality (HR: 0.97 w…</td></tr><tr><td>P = 0.63</td><td>…ents) met inclusion criteria. β-Blockers did not significantly reduce recurrent acute myocardial infarction (AMI) (HR: 0.89 with 95% confidence interval [CI 0.78, 1.02], P = 0.1), HF (HR: 0.92 with 95% CI [0.71, 1.20], P = 0.54), and all-cause mortality (HR: 0.97 with 95% CI [0.85, 1.10], P = 0.63).</td></tr><tr><td>P &gt; 0.05</td><td>Secondary endpoints-including major adverse cardiovascular events (MACE), cardiovascular death, stroke, and revascularization-were neutral (P &gt; 0.05).</td></tr><tr><td>p = 0.07</td><td>In the overall Asian cohort, the 3-year OS was 85.2% with ARSI plus ADT versus 77.6% with placebo plus ADT, representing a 32% reduction in the risk of death (HR = 0.68, 95% CI 0.44-1.03, p = 0.07).</td></tr><tr><td>p = 0.07</td><td>In the Japanese subpopulation, 3-year OS was 77.4% versus 72.4%, with a 45% reduction in death risk (HR = 0.55, 95% CI 0.29-1.04, p = 0.07).</td></tr><tr><td>p = 0.483</td><td>In the overall pooled analysis, PBT showed no statistically significant superiority over photon radiotherapy for OS (HR = 0.91, 95% CI: 0.69-1.19, p = 0.483), PFS (HR = 1.09, 95% CI: 0.81-1.47, p = 0.572), or LPFS (HR = 0.89, 95% CI: 0.47-1.69, p = 0.732).</td></tr><tr><td>p = 0.572</td><td>In the overall pooled analysis, PBT showed no statistically significant superiority over photon radiotherapy for OS (HR = 0.91, 95% CI: 0.69-1.19, p = 0.483), PFS (HR = 1.09, 95% CI: 0.81-1.47, p = 0.572), or LPFS (HR = 0.89, 95% CI: 0.47-1.69, p = 0.732).</td></tr><tr><td>p = 0.732</td><td>In the overall pooled analysis, PBT showed no statistically significant superiority over photon radiotherapy for OS (HR = 0.91, 95% CI: 0.69-1.19, p = 0.483), PFS (HR = 1.09, 95% CI: 0.81-1.47, p = 0.572), or LPFS (HR = 0.89, 95% CI: 0.47-1.69, p = 0.732).</td></tr><tr><td>p = 0.967</td><td>Regarding safety, PBT did not significantly reduce the odds of grade ≥ 2 radiation pneumonitis (OR = 0.98, 95% CI: 0.41-2.33, p = 0.967) or grade ≥ 3 events (OR = 1.40, p = 0.540) compared to photons.</td></tr><tr><td>p = 0.540</td><td>Regarding safety, PBT did not significantly reduce the odds of grade ≥ 2 radiation pneumonitis (OR = 0.98, 95% CI: 0.41-2.33, p = 0.967) or grade ≥ 3 events (OR = 1.40, p = 0.540) compared to photons.</td></tr><tr><td>p = 0.20</td><td>During the initial 18 months, combination therapy showed no survival advantage (RMST difference: -0.36 months, 95% CI, -0.90 to 0.18, p = 0.20) and was associated with increased hazard (HR = 2.14, 95% CI, 1.48-3.10, p &lt; 0.001).</td></tr><tr><td>p = 0.187</td><td>In the first-line setting, patients with TPS &lt;1% (from CheckMate-648 and ESCORT-1st) showed no overall survival (OS) benefit (HR: 0.88, p = 0.187), whereas those with TPS ≥1% from the same trials showed a significant benefit (HR: 0.61, p &lt; 0.001).</td></tr><tr><td>p = 0.117</td><td>CPS &lt;10 (KEYNOTE-590, ORIENT-15, and GEMSTONE-304) also showed benefit (HR: 0.81, p = 0.02), but no survival benefit was seen in CPS 1-9 (ASTRUM-007 and GEMSTONE-304) (HR: 0.82, p = 0.117).</td></tr><tr><td>p = 0.41</td><td>No significant differences were found for PR (RR 0.74; 95% CI 0.37-1.50; p = 0.41) or AE (RR 1.08; 95% CI 0.86-1.36; p = 0.49).</td></tr><tr><td>p = 0.49</td><td>No significant differences were found for PR (RR 0.74; 95% CI 0.37-1.50; p = 0.41) or AE (RR 1.08; 95% CI 0.86-1.36; p = 0.49).</td></tr><tr><td>P = 0.8</td><td>LAAC vs no-LAAC patients were similar in preoperative characteristics including age (66 vs 65 years; P = 0.8), sex (30% vs 29% female,-P = 0.8), and CHA2DS2-VASc scores (2.7 vs 2.6; P = 0.9).</td></tr><tr><td>P = 0.8</td><td>LAAC vs no-LAAC patients were similar in preoperative characteristics including age (66 vs 65 years; P = 0.8), sex (30% vs 29% female,-P = 0.8), and CHA2DS2-VASc scores (2.7 vs 2.6; P = 0.9).</td></tr><tr><td>P = 0.9</td><td>LAAC vs no-LAAC patients were similar in preoperative characteristics including age (66 vs 65 years; P = 0.8), sex (30% vs 29% female,-P = 0.8), and CHA2DS2-VASc scores (2.7 vs 2.6; P = 0.9).</td></tr><tr><td>P = 0.42</td><td>There was no difference in 30-day mortality (1.2% vs 1.1%, relative risk [RR] 1.04, 95% confidence interval [CI] 0.64-1.69; P = 0.42; I² = 0%).</td></tr><tr><td>P = .374</td><td>ATa recurrence occurred less frequently in the PFA group than in the HPSD/VHPSD ablation group (15% in PFA vs 25% in HPSD/VHPSD ablation; odds ratio 0.57; 95% confidence interval [CI] 0.40-0.81; P = .002; I² = 31.4%, P = .374).</td></tr><tr><td>P = .473</td><td>Pulmonary vein reconnection rates were comparable (32% in PFA vs 35% in HPSD/VHPSD ablation; odds ratio 0.84; 95% CI 0.53-1.34; P = .473).</td></tr><tr><td>P = .21</td><td>Nivo+Cabo showed potential superiority over Cabo in PFS (HR = 0.73, 95% CI, 0.44-1.20, P = .21) and OS (HR = 0.64, 95% CI, 0.35-1.16, P = .14), although these differences did not reach statistical significance.</td></tr><tr><td>P = .14</td><td>Nivo+Cabo showed potential superiority over Cabo in PFS (HR = 0.73, 95% CI, 0.44-1.20, P = .21) and OS (HR = 0.64, 95% CI, 0.35-1.16, P = .14), although these differences did not reach statistical significance.</td></tr><tr><td>P = .14</td><td>The subgroup analysis for pRCC demonstrated significantly better PFS with Pem+Len (HR = 0.48, 95% CI, 0.29-0.77, P &lt; .01) compared with Cabo, while the benefit of Nivo+Cabo was not significant (HR = 0.66, 95% CI, 0.37-1.15, P = .14).</td></tr><tr><td>p = 0.95</td><td>Waitlist (HR: 1.021, 95% CI: 0.519-2.009, p = 0.95) and posttransplant survivals (HR: 0.914, 95% CI: 0.805-1.039, p = 0.17) were comparable between ALD and non-ALD patients.</td></tr><tr><td>p = 0.17</td><td>Waitlist (HR: 1.021, 95% CI: 0.519-2.009, p = 0.95) and posttransplant survivals (HR: 0.914, 95% CI: 0.805-1.039, p = 0.17) were comparable between ALD and non-ALD patients.</td></tr><tr><td>P = .73</td><td>RESULTS: Overall, no significant imbalance in censoring between the treatment arms of EV-302 was found on reverse KM analysis when assessing OS (P = .73); however, a significant difference was noted for progressionfree survival (PFS) (P = .002).</td></tr><tr><td>p=0.19</td><td>Patients treated with dual CTLA-4 and PD-L1 or PD-1 blockade had similar median overall survival compared with those treated with single PD-L1 or PD-1 inhibition (16•1 months [95% CI 15•0-17•8] vs 16•9 months [15•5-18•3]; HR 0•95 [95% CI 0•87-1•03], p=0•19).</td></tr><tr><td>P = .54</td><td>Four studies reported major postoperative complications, showing a trend toward reduced incidence with NAT (RR = 0.82, I² = 59%, P = .54), though heterogeneity was high and results were not statistically significant.</td></tr><tr><td>P = .55</td><td>Survival data from 5 studies (median survival or Kaplan-Meier curves) were Reconstructed, revealing no significant difference in median survival time (hazard ratio = 0.91, I² = 47%, P = .55).</td></tr><tr><td>p = 0.6</td><td>Regarding the comparison between radical cystectomy-based treatment and radiotherapy-based treatment, comparable OS was observed between both groups as the reported hazard ratio (HR) was found to be 1.04 (95 % confidence intervals [CI]: 0.90, 1.20, p = 0.6).</td></tr><tr><td>p=0.061</td><td>In subgroup analyses, a nonsignificant trend towards benefit was seen for TB meningitis (HR 0.84, 0.67-1.05; p=0.061, two trials), with unclear effect for pleural (HR 0.90, 0.57-1.41; p=0.643, one trial) and TB pericarditis (HR 0.40, 0.15-1.17; p=0.100, one trial).</td></tr><tr><td>p=0.643</td><td>In subgroup analyses, a nonsignificant trend towards benefit was seen for TB meningitis (HR 0.84, 0.67-1.05; p=0.061, two trials), with unclear effect for pleural (HR 0.90, 0.57-1.41; p=0.643, one trial) and TB pericarditis (HR 0.40, 0.15-1.17; p=0.100, one trial).</td></tr><tr><td>p=0.100</td><td>In subgroup analyses, a nonsignificant trend towards benefit was seen for TB meningitis (HR 0.84, 0.67-1.05; p=0.061, two trials), with unclear effect for pleural (HR 0.90, 0.57-1.41; p=0.643, one trial) and TB pericarditis (HR 0.40, 0.15-1.17; p=0.100, one trial).</td></tr><tr><td>p = 0.586</td><td>RESULTS: No significant difference in EFS was observed between the FLOT-durvalumab and FLOTpembrolizumab arms (HR = 0.907, 95 %-CI: 0.637-1.290, p = 0.586).</td></tr><tr><td>p = 0.18</td><td>For pMMR patients, PFS was improved with HR 0.76, p = 0.002, but no survival benefit with HR at 0.90, p = 0.18.</td></tr><tr><td>P=0.107</td><td>The one-sample log-rank test revealed no significant differences between the observed and simulated curves (P=0.107).</td></tr><tr><td>p = 0.11</td><td>RESULTS: For the favorable risk group, lenvatinib-pembrolizumab had the highest DR and EDR, while ipilimumab-nivolumab had the lowest DR, and cabozantinib-nivolumab had the lowest EDR; there was no difference in long-term OS among the regimens (p = 0.11).</td></tr><tr><td>p = 0.22</td><td>For the intermediate/poor risk group, lenvatinibpembrolizumab also had the highest DR and EDR compared to other regimens with similar DR and EDR; there was also no difference in long-term OS among the regimens (p = 0.22).</td></tr><tr><td>p-value = 0.07</td><td>The benefit of the transcatheter approach increased over time up to 5 years in high-risk patients (RMST difference = 2.39; 95 %CI = -0.23;5.02; p-value = 0.07), while the benefit of the transcatheter approach in intermediate and low-risk patients showed a quadratic association with a smaller increas…</td></tr><tr><td>p-value = 0.42</td><td>11,1.84; p-value 0.09; intermediate = 0.45; 95 %CI = -0.66;1.56; p-value = 0.42).</td></tr><tr><td>P=0.57</td><td>The survival was comparable between both groups [hazard ratio (HR), 1.03; 95% confidence interval (CI): 0.93-1.14; P=0.57].</td></tr><tr><td>p = 0.44</td><td>For mid-term outcomes, there were no significant differences in mortality [hazards ratio; HR (95% CI) = 1.25 (0.71-2.22), p = 0.44], aortic re-intervention rate [HR (95% CI) = 1.10 (0.49-2.47), p = 0.81], or LSA patency rate [HR (95% CI) = 1.24 (0.40-3.89), p = 0.71] between the 2 strategies.</td></tr><tr><td>p = 0.81</td><td>For mid-term outcomes, there were no significant differences in mortality [hazards ratio; HR (95% CI) = 1.25 (0.71-2.22), p = 0.44], aortic re-intervention rate [HR (95% CI) = 1.10 (0.49-2.47), p = 0.81], or LSA patency rate [HR (95% CI) = 1.24 (0.40-3.89), p = 0.71] between the 2 strategies.</td></tr><tr><td>p = 0.71</td><td>For mid-term outcomes, there were no significant differences in mortality [hazards ratio; HR (95% CI) = 1.25 (0.71-2.22), p = 0.44], aortic re-intervention rate [HR (95% CI) = 1.10 (0.49-2.47), p = 0.81], or LSA patency rate [HR (95% CI) = 1.24 (0.40-3.89), p = 0.71] between the 2 strategies.</td></tr><tr><td>p = 0.06</td><td>The follow-up endoleak rate tended to be lower in the surgical revascularization group [HR (95% CI) = 0.50 (0.24-1.03), p = 0.06], with a more pronounced trend in the subgroup analysis of studies exclusively employing the chimney technique [HR (95% CI) = 0.33 (0.10-1.02), p = 0.05], though the diffe…</td></tr><tr><td>p = 0.60</td><td>Reconstructed Kaplan-Meier curves for all-cause mortality indicated no significant difference in mid-term survival between the groups [HR (95% CI) = 0.94 (0.74-1.19), p = 0.60].</td></tr><tr><td>p = 0.35</td><td>In our analysis, these combination regimes showed no OS benefit compared to chemotherapy (HR = 1.066, 95%CI, 0.9311 to 1.221; p = 0.35).</td></tr><tr><td>p = 0.40</td><td>Among the five control arms, cross-trial heterogeneity was remarkably low (likelihood ratio test = 3.76 on 4 df, p = 0.40; Wald test = 3.83 on 4 df, p = 0.40.</td></tr><tr><td>p = 0.40</td><td>Among the five control arms, cross-trial heterogeneity was remarkably low (likelihood ratio test = 3.76 on 4 df, p = 0.40; Wald test = 3.83 on 4 df, p = 0.40.</td></tr><tr><td>p = 0.43</td><td>63.0 months, p = 0.002) in grade 3 tumors but not in WHO grade 2 PMs (p = 0.43).</td></tr><tr><td>P = 0.225</td><td>In the double-arm studies, combination therapy with anti-PD1 and anti-CTLA4 had similar OS and PFS with anti-PD1 alone (OS: HR 0.856 (95% CI: 0.704, 1.04); RMTL ratio 0.932 (95% CI: 0.832, 1.044, P = 0.225); RMST ratio 1.102 (95% CI: 0.948, 1.281, P = 0.204); PFS: HR 0.919 (95% CI: 0.788, 1.07); RMT…</td></tr><tr><td>P = 0.204</td><td>In the double-arm studies, combination therapy with anti-PD1 and anti-CTLA4 had similar OS and PFS with anti-PD1 alone (OS: HR 0.856 (95% CI: 0.704, 1.04); RMTL ratio 0.932 (95% CI: 0.832, 1.044, P = 0.225); RMST ratio 1.102 (95% CI: 0.948, 1.281, P = 0.204); PFS: HR 0.919 (95% CI: 0.788, 1.07); RMT…</td></tr><tr><td>P = 0.100</td><td>…44, P = 0.225); RMST ratio 1.102 (95% CI: 0.948, 1.281, P = 0.204); PFS: HR 0.919 (95% CI: 0.788, 1.07); RMTL ratio 0.936 (95% CI: 0.866, 1.013, P = 0.100); RMST ratio 1.21 (95% CI: 0.979, 1.496, P = 0.078)), however, anti-PD1 therapy alone had significantly better PFS than anti-CTLA4 alone (HR 0.54…</td></tr><tr><td>P = 0.078</td><td>…281, P = 0.204); PFS: HR 0.919 (95% CI: 0.788, 1.07); RMTL ratio 0.936 (95% CI: 0.866, 1.013, P = 0.100); RMST ratio 1.21 (95% CI: 0.979, 1.496, P = 0.078)), however, anti-PD1 therapy alone had significantly better PFS than anti-CTLA4 alone (HR 0.548 (95% CI: 0.376, 0.799); RMTL ratio 0.715 (95% CI:…</td></tr><tr><td>P = 0.193</td><td>Anti-PD1 therapy with radiotherapy versus anti-PD1 alone showed no significant difference (OS: HR 0.854 (95% CI: 0.567, 1.29); RMTL ratio 0.855 (95% CI: 0.675, 1.083, P = 0.193); RMST ratio 1.194 (95% CI: 0.928, 1.536, P = 0.168; PFS: HR 0.994 (95% CI: 0.710, 1.39); RMTL ratio 1.006 (95% CI: 0.87, 1…</td></tr><tr><td>P = 0.168</td><td>Anti-PD1 therapy with radiotherapy versus anti-PD1 alone showed no significant difference (OS: HR 0.854 (95% CI: 0.567, 1.29); RMTL ratio 0.855 (95% CI: 0.675, 1.083, P = 0.193); RMST ratio 1.194 (95% CI: 0.928, 1.536, P = 0.168; PFS: HR 0.994 (95% CI: 0.710, 1.39); RMTL ratio 1.006 (95% CI: 0.87, 1…</td></tr><tr><td>P = 0.939</td><td>…nificant difference (OS: HR 0.854 (95% CI: 0.567, 1.29); RMTL ratio 0.855 (95% CI: 0.675, 1.083, P = 0.193); RMST ratio 1.194 (95% CI: 0.928, 1.536, P = 0.168; PFS: HR 0.994 (95% CI: 0.710, 1.39); RMTL ratio 1.006 (95% CI: 0.87, 1.162, P = 0.939); RMST ratio 0.984 (95% CI: 0.658, 1.472, P = 0.939)).</td></tr><tr><td>P = 0.939</td><td>…nificant difference (OS: HR 0.854 (95% CI: 0.567, 1.29); RMTL ratio 0.855 (95% CI: 0.675, 1.083, P = 0.193); RMST ratio 1.194 (95% CI: 0.928, 1.536, P = 0.168; PFS: HR 0.994 (95% CI: 0.710, 1.39); RMTL ratio 1.006 (95% CI: 0.87, 1.162, P = 0.939); RMST ratio 0.984 (95% CI: 0.658, 1.472, P = 0.939)).</td></tr><tr><td>P=0.86</td><td>The results showed an HR of 1.029 (95%CI, 0.7446 to 1.422; P=0.86) over a follow-up of 36 months.</td></tr><tr><td>P=0.06958</td><td>Compared to the pooled control group, patients treated with TYRX or TauroPace had fewer CIED infections (HR, 0.3892; 95% CI, 0.2042-0.7419; P=0.00414; HR, 0.3313; 95% CI, 0.1005-1.0925; P=0.06958, respectively).</td></tr><tr><td>p = 0.10</td><td>Triplet induction showed longer DFS and OS respect to doublet induction (HR for DFS: 0.67 [95 % CI 0.47 -0.96], p = 0.03; HR for OS: 0.49 [95 % CI 0.31 -0.78], p = 0.003) with a trend for superiority when compared with neoadjuvant CTRT alone (HR for DFS: 0.77 [95 % CI 0.57 -1.05], p = 0.10; HR for O…</td></tr><tr><td>p = 0.06</td><td>…OS respect to doublet induction (HR for DFS: 0.67 [95 % CI 0.47 -0.96], p = 0.03; HR for OS: 0.49 [95 % CI 0.31 -0.78], p = 0.003) with a trend for superiority when compared with neoadjuvant CTRT alone (HR for DFS: 0.77 [95 % CI 0.57 -1.05], p = 0.10; HR for OS: 0.67 [95 % CI 0.45 -1.01], p = 0.06).</td></tr><tr><td>p = 0.464</td><td>However, when sublobar resection was further divided into segmentectomy and wedge resection, no significant difference in OS was observed between lobectomy and segmentectomy (HR:0.92, 95 %CI: 0.75-1.14, p = 0.464) whereas lobar resection was associated with better OS compared to wedge resection (HR:…</td></tr><tr><td>p = 0.778</td><td>DFS outcomes were similar between lobectomy and sublobar resection (HR:0.98, 95 %CI: 0.84-1.14, p = 0.778).</td></tr><tr><td>P = 0.058</td><td>In multivariable analysis, non-overall survival endpoints [OR, 2.16 (95% CI, 1.21, 3.87); P = 0.009] were associated with higher odds of PHVs, and immunotherapy comparisons [OR 1.94 (95% CI, 0.98, 3.86); P = 0.058] were weakly suggestive of higher odds of PHVs.</td></tr><tr><td>P=0.24</td><td>Nevertheless, there was no statistically significant difference observed between the two groups in terms of OS (median survival time: 22.54 months versus 22.62 months, HR: 0.89, 95%CI 0.73 to 1.08, P=0.24).</td></tr><tr><td>P = 0.198 </td><td>No significant difference in PFS (hazard ratio [HR]: 0.96, 95% confidence interval [CI]: 0.86-1.06), OS (HR: 0.94, 95% CI: 0.84-1.05), and 12-month and 24-month RMST for OS (P = 0.198 and P = 0.216, respectively) was observed between the PD-L1 group and the PD-1 group.</td></tr><tr><td>P = 0.216</td><td>No significant difference in PFS (hazard ratio [HR]: 0.96, 95% confidence interval [CI]: 0.86-1.06), OS (HR: 0.94, 95% CI: 0.84-1.05), and 12-month and 24-month RMST for OS (P = 0.198 and P = 0.216, respectively) was observed between the PD-L1 group and the PD-1 group.</td></tr><tr><td>p = 0.64</td><td>There was no significant difference seen in risk of early mortality (RR 0.90; 95% CI, 0.57-1.42; p = 0.64; I² = 0%) or early RHF (RR 0.82; 95% CI, 0.66-1.19; p = 0.41; I² = 57) and late outcomes remained comparable between both groups.</td></tr><tr><td>p = 0.41</td><td>There was no significant difference seen in risk of early mortality (RR 0.90; 95% CI, 0.57-1.42; p = 0.64; I² = 0%) or early RHF (RR 0.82; 95% CI, 0.66-1.19; p = 0.41; I² = 57) and late outcomes remained comparable between both groups.</td></tr><tr><td>P=0.41</td><td>There was a time-varying trend showing an increased risk of mortality in the first 2 years after MVR (HR=1.38; 95 % CI, 1.21-1.56; P&lt;0.0001), after which this difference dissipated (HR=0.94; 95 % CI, 0.81-1.09; P=0.41).</td></tr><tr><td>P = .309</td><td>There were no sex-based differences in operative mortality (RR: 1.12, 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (…</td></tr><tr><td>P = .165</td><td>There were no sex-based differences in operative mortality (RR: 1.12, 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (…</td></tr><tr><td>P = .234</td><td>There were no sex-based differences in operative mortality (RR: 1.12, 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (…</td></tr><tr><td>P = .228</td><td>There were no sex-based differences in operative mortality (RR: 1.12, 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (…</td></tr><tr><td>P = .141</td><td>… 95% CI: 0.90-1.40; P = .309), stroke (RR: 1.14, 95% CI: 0.95-1.38; P = .165), spinal cord ischemia (RR: 1.33, 95% CI: 0.83-2.14; P = .234), acute kidney injury (RR: 0.78, 95% CI: 0.52-1.17; P = .228), and hospital length of stay (standardized mean difference: 0.09, 95% CI: -0.03 to 0.20; P = .141).</td></tr><tr><td>P = .28</td><td>Median PFS was longer in patients treated with NALIRIFOX (7.4 [95% CI, 6.1-7.7] months) or FOLFIRINOX (7.3 [95% CI, 6.5-7.9] months; [HR], 1.21 [95% CI, 0.86-1.70]; P = .28) compared with patients treated with GEM-NABP (5.7 [95% CI, 5.6-6.1] months; HR vs NALIRIFOX, 1.45 [95% CI, 1.22-1.73]; P &lt; .00…</td></tr><tr><td>P = .65</td><td>…s associated with poorer OS (10.4 [95% CI, 9.8-10.8]; months) compared with NALIRIFOX (HR, 1.18 [95% CI, 1.00-1.39]; P = .05], while no difference was observed between FOLFIRINOX (11.7 [95% CI, 10.4-13.0] months) and NALIRIFOX (11.1 [95% CI, 10.1-12.3] months; HR, 1.06 [95% CI, 0.81-1.39]; P = .65).</td></tr><tr><td>p = 0.991</td><td>The respect approach was associated with superior survival compared with the resect approach in the overall sample (hazard ratio [HR] 0.73, 95% confidence interval [CI] 0.56 to 0.96, p = 0.024, n = 3,901 patients) but not in the risk-adjusted sample (HR 1.00, 95% CI 0.55 to 1.82, p = 0.991, n = 620 …</td></tr><tr><td>p = 0.116</td><td>There was no difference between the approaches in the rate of MR recurrence in the overall sample (HR 1.39, 95% CI 0.92 to 2.08, p = 0.116, n = 1,882 patients) or in the risk-adjusted sample (HR 1.62, 95% CI 0.76 to 3.47, p = 0.211, n = 288 patients).</td></tr></tbody></table></div></div>
 <p><em>Showing the first 100 of 152 rows. Cells longer than 300
 characters are cut (…).</em></p>
 <details>
@@ -435,7 +435,7 @@ Your Statistical Inferences</a>.</p>
 <p><span class="tag fine">Fine</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-10">Repository Check</a></p>
+<p><a href="#detail-12">Repository Check</a></p>
 </div>
 <div class="d">
 <ul>
@@ -448,20 +448,8 @@ data).</li>
 </div>
 </div>
 </div>
-<h2 id="na">Not applicable <span class="n">(11)</span></h2>
+<h2 id="na">Not applicable <span class="n">(12)</span></h2>
 <div class="done">
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-1">Ethics Approval Check</a></p>
-</div>
-<div class="d">
-<p>No papers appeared to report data about people or animals that need
-an ethics statement.</p>
-</div>
-</div>
 <div class="done-row">
 <div class="tagcell">
 <p><span class="tag na">N/A</span></p>
@@ -471,6 +459,40 @@ an ethics statement.</p>
 </div>
 <div class="d">
 <p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-4">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-5">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-6">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
 </div>
 </div>
 <div class="done-row">
@@ -501,10 +523,11 @@ statistics written in APA format.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p>Codebook Check</p>
+<p><a href="#detail-11">Ethics Approval Check</a></p>
 </div>
 <div class="d">
-<p>We found no extracted data columns to check against a codebook.</p>
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
 </div>
 </div>
 <div class="done-row">
@@ -524,7 +547,7 @@ and 0 JASP code files.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-12">Data Check</a></p>
+<p><a href="#detail-14">Data Check</a></p>
 </div>
 <div class="d">
 <ul>
@@ -542,6 +565,29 @@ tabular data files to validate.</li>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
 <p>Reproducibility Check</p>
 </div>
 <div class="d">
@@ -549,40 +595,6 @@ tabular data files to validate.</li>
 <li>We found no R or Python code files to assess for
 reproducibility.</li>
 </ul>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-14">PubPeer Comments</a></p>
-</div>
-<div class="d">
-<p>No references with comments in PubPeer were found.</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-15">RetractionWatch</a></p>
-</div>
-<div class="d">
-<p>No citations to articles in the RetractionWatch database were
-found.</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-16">Replication Check</a></p>
-</div>
-<div class="d">
-<p>No citations to articles in the FLoRA database were found.</p>
 </div>
 </div>
 </div>
@@ -598,7 +610,34 @@ files and empty folders are marked.</p>
 </div>
 <h2 id="more-detail">More detail</h2>
 <div class="more">
-<details id="detail-1">
+<details id="detail-4">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 36 references with DOIs. No references with comments in
+PubPeer were found.</p>
+</div>
+</details>
+<details id="detail-5">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 36 references with DOIs. No citations to articles in the
+RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-6">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 36 references with DOIs. No citations to articles in the
+FLoRA database were found.</p>
+</div>
+</details>
+<details id="detail-11">
 <summary>
 Ethics Approval Check
 </summary>
@@ -625,7 +664,7 @@ event occurred and, if so, when it occurred during follow-up.</p>
 </blockquote>
 </div>
 </details>
-<details id="detail-10">
+<details id="detail-12">
 <summary>
 Repository Check
 </summary>
@@ -663,7 +702,7 @@ See how every file was classified and grouped
 </details>
 </div>
 </details>
-<details id="detail-12">
+<details id="detail-14">
 <summary>
 Data Check
 </summary>
@@ -671,153 +710,6 @@ Data Check
 <p>This module classifies repository files and, for tabular data files
 available locally, extracts each column’s type and summary
 statistics.</p>
-</div>
-</details>
-<details id="detail-14">
-<summary>
-PubPeer Comments
-</summary>
-<div class="fold">
-<p>We checked 36 references with DOIs. No references with comments in
-PubPeer were found.</p>
-</div>
-</details>
-<details id="detail-15">
-<summary>
-RetractionWatch
-</summary>
-<div class="fold">
-<p>We checked 36 references with DOIs. No citations to articles in the
-RetractionWatch database were found.</p>
-</div>
-</details>
-<details id="detail-16">
-<summary>
-Replication Check
-</summary>
-<div class="fold">
-<p>We checked 36 references with DOIs. No citations to articles in the
-FLoRA database were found.</p>
-</div>
-</details>
-<details>
-<summary>
-How Ethics Approval Check works
-</summary>
-<div class="fold">
-<p>This module searches for statements of ethics approval, IRB approval,
-institutional review board approval, and related terms.</p>
-<p>Patterns are designed to capture:</p>
-<p><strong>Human research committee names</strong> -
-<code>Institutional Review Board</code> / IRB (US standard), also
-<code>Internal Review Board</code> -
-<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
-clinical trial term); not <code>IEC</code> followed by a number, which
-is a technical standard - <code>Ethical/Ethics Review Board</code>
-(generic) -
-<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
-in the singular or plural -
-<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
-- <code>Medical Ethics Committee</code>,
-<code>Bioethics Committee/Commission</code>,
-<code>Ethikkommission</code> -
-<code>Ethical Review Authority/Unit/Office/Agency</code> -
-<code>Human Subjects/Research Committee</code> /
-<code>Human Research Ethics (Advisory) Panel</code> -
-<code>Human Research Protection Office/Program</code>,
-<code>Office for Human Subjects Protection</code> -
-<code>Committee for/on the Protection of Human Subjects</code> -
-<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
-<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
-ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
-unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
-abbreviation, <code>DEC</code> as a decision-task label,
-<code>Reb</code> as an author surname), so these four require an
-ethics/approval/committee/board/panel/institutional/ protocol word
-within ~30 characters in the same sentence. IRB and IEC are kept
-unconstrained as they are not observed to collide in practice. - Dutch:
-<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
-<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
-<p><strong>Animal research committee names</strong> -
-<code>Institutional Animal Care and Use Committee</code> / IACUC (US
-standard) - Any sentence containing <code>animal(s)</code> and
-<code>committee</code> (or <code>board</code>/<code>panel</code>) within
-~5 words of each other — catches
-<code>Experimental Animal Care and Use Committee</code>,
-<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
-<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
-<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
-<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
-<code>Instantie voor Dierenwelzijn</code> / IvD - German:
-<code>Tierversuchskommission</code> / TvK (advisory committee under §15
-Tierschutzgesetz) - French:
-<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
-<code>Comité d&#39;éthique animale</code> - Spanish:
-<code>Comité de ética en experimentación animal</code> / CEEA</p>
-<p><strong>Approval phrasing</strong> -
-<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
-- <code>Ethically approved</code> -
-<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
--
-<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
-- <code>Study was ethically approved</code> -
-<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
-- <code>In accordance with ... ethical (guidelines|standards)</code> -
-<code>Ethics protocol</code> -
-<code>Approved under (protocol|reference|number)</code></p>
-<p><strong>Waiver / exemption</strong> -
-<code>Ethics/Ethical (waiver|exemption)</code> -
-<code>IRB (waiver|exemption|exempt)</code> -
-<code>Exempted from (ethics|irb|institutional review)</code> -
-<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
-- <code>Deemed exempt</code> - Ethics review that was not needed:
-<code>Ethics review was not required</code>,
-<code>did not require further ethical review</code>,
-<code>exempt from formal human   research ethics review</code>,
-<code>no new institutional ethics review</code></p>
-<p>A template line the authors have not filled in (“[Add ethics approval
-… here.]”) is not a statement.</p>
-<p><strong>Declaration of Helsinki</strong> -
-<code>Declaration of Helsinki</code> /
-<code>Helsinki Declaration</code></p>
-<p>Patterns are NOT designed to capture: - General ethical
-considerations or ethical dilemmas in study content - Mentions of
-“ethics” in theoretical or philosophical contexts - Author approval of a
-manuscript (e.g. “all authors approved the final version”) - Ethical
-behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
-containing “ethics” in path components</p>
-<p><strong>When a statement is expected</strong></p>
-<p>The module sorts each paper by where its data came from (the internal
-<code>.data_source()</code>; the signs and how the rule was tested are
-described in <code>R/data-source.R</code>): - <code>own</code>: the
-authors collected data from people or animals, for this paper, in an
-earlier study of their own, or (a protocol) will collect them; -
-<code>existing_records</code>: records about individual people that the
-authors obtained for this study, such as hospital records or a cohort; -
-<code>existing_unclear</code>: existing data about people from a source
-the module could not identify; - <code>open_resource</code>: an open
-resource any researcher can use, such as UK Biobank or NHANES; -
-<code>none</code>: no data about people or animals (a review,
-simulation, commentary, theory, tutorial, coding of published papers, or
-figures about groups); - <code>uncertain</code>: the signs were missing
-or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
-<p>A statement is expected for <code>own</code>,
-<code>existing_records</code> and <code>existing_unclear</code>. A paper
-without a statement in these classes, or in <code>uncertain</code>, is
-flagged. The module reads the text, and the results of
-<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
-<code>repo_check</code>, <code>data_check</code> and
-<code>prereg_check</code> when they ran before it (run it after them);
-without <code>stat_p_exact</code>, it finds the p-values in the
-text.</p>
-<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
-fixed, the module decided right whether a statement is needed for 86.9%
-(the earlier live-data search: 83.4%). Its main errors: other people’s
-studies described in the words of a new study, records and specimens
-described only as counts, and open resources the paper does not call
-open.</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
-manual</a>.</p>
 </div>
 </details>
 <details>
@@ -856,6 +748,37 @@ statements, 203 were correctly detected (true positives), 22 were missed
 (false negatives) and 21 were incorrectly detected (false positives).
 Overall, among all instances flagged as power statements, 90.6% were
 correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
 </div>
 </div>
 </details>
@@ -906,33 +829,99 @@ manual</a>.</p>
 </details>
 <details>
 <summary>
-How Marginal Significance works
+How PubPeer Comments works
 </summary>
 <div class="fold">
-<p>List all sentences that describe an effect as ‘marginally
-significant’.</p>
-<p>The marginal module searches for regular expressions that match a
-predefined pattern. The list of terms is a subset of those listed in a
-<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
-post by Matthew Hankins</a>. The module returns all sentences that match
-terms describing ‘marginally significant’ results.</p>
-<p>Some of the terms identified might not be problematic in some
-contexts, and there are ways to describe ‘marginal significance’ that
-are not detected by the module.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: In a sample of 51 papers with 87 statements, this module
-correctly identified 38 statements (true positives) and incorrectly
-flagged 22 statements (false positives). It failed to detect 27
-statements. Thus, among all statements flagged by the module, 63% were
-genuine cases (positive predictive value). However, the module missed
-42% of all true statements (false negative rate). This validation was
-made with an earlier, looser pattern; the pattern now requires
-“significant” or “significance” to follow the trigger word closely
-(#695).</p>
 </div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
 </div>
 </details>
 <details>
@@ -1131,53 +1120,122 @@ sizes, it correctly indicated coherence in 480 (99%)</p>
 </details>
 <details>
 <summary>
-How Codebook Check works
+How Ethics Approval Check works
 </summary>
 <div class="fold">
-<p>This module checks whether the data columns in a repository are
-documented in a codebook or README. It locates codebook/readme files,
-extracts the variable definitions they contain, matches those
-definitions against the data columns extracted by
-<code>data_check</code>, and reports documentation coverage: how many
-data columns are documented, and which documented variables are never
-used.</p>
-<p>The Codebook Check module consumes the columns and file
-classification produced by <code>data_check</code> (and, transitively,
-<code>repo_check</code>). Files classified as <code>codebook</code> or
-<code>readme</code> are parsed with <code>parse_codebook()</code>, which
-reads structured tables (CSV/TSV/Excel with a variable-name column and a
-label column), embedded labels in haven files (SPSS/Stata/SAS), and
-plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
-labels from data files are also harvested directly.</p>
-<p>Each data column is then matched against the parsed variable
-definitions with <code>match_column_labels()</code>, using
-normalised-name matching with experiment-group scoping, haven-label
-priority, and rule-based label-equivalence merging.</p>
-<p>Beyond the variable label, the module harvests the DDI-style
-per-variable properties a source supplies: the <strong>value labels /
-code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
-— from SPSS/Stata value labels and from a codebook “values”/“coding”
-column), the <strong>missing-value scheme</strong> (which codes denote
-missingness, from haven declared missings and labels that read as
-“refused”/“n/a”), and <strong>question text</strong> and columns when
-present. These are carried onto the matched data columns and exported
-into the Psych-DS <code>variableMeasured</code> (as a schema.org code
-list plus namespaced <code>metacheck:</code> fields).</p>
-<p>The module defaults to <strong>rules-only</strong> when
-<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
-optional LLM tiers run: parsing unstructured codebook text that the
-rules could not handle, fuzzy-matching still-unlabelled columns to
-still-unmatched codebook variables, and merging conflicting label
-definitions into a single canonical label.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: This module has not been validated. All checks in the
-codebook_check module have unknown error rates. Carefully evaluate the
-output of this module. You can help improve this module by reporting an
-issue on GitHub.</p>
-</div>
 </div>
 </details>
 <details>
@@ -1466,6 +1524,138 @@ issue on GitHub.</p>
 </details>
 <details>
 <summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a
+score without its items, or a file with five or more rating columns that
+are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
 How Reproducibility Check works
 </summary>
 <div class="fold">
@@ -1677,103 +1867,6 @@ any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
 outputs).</p>
 <p>This module was developed by Daniel Lakens</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How PubPeer Comments works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations that have
-comments on pubpeer (excluding Statcheck comments).</p>
-<p>The PubPeer module uses the PubPeer API to check for each reference
-that has a DOI whether there are comments on the post-publication peer
-review platform. If comments are found, a link to the comments is
-provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How RetractionWatch works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations in the
-RetractionWatch Database.</p>
-<p>The RetractionWatch Check module compares the reference list against
-studies in the RetractionWatch database based on the DOI. If a study in
-the database is found, a reminder is provided that the study was
-retracted, has an expression of concern, or a correction.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>It is possible the authors are already aware that a study was
-retracted, but the module can’t evaluate this.</p>
-<p>The table gives the date of each notice
-(<code>retraction_date</code>, in the order of the notices in
-<code>retractionwatch</code>). For a paper with a publication date
-(<code>published_date</code> in <code>info</code>),
-<code>notice_after_paper</code> says whether every notice of a reference
-is dated after it: the authors could not have known of such a notice
-when they wrote the paper.</p>
-<p>The database can be manually updated with the rw_update function. For
-more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How Replication Check works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations of original
-studies for which replication or reproduction studies exist in the FLoRA
-database.</p>
-<p>The Replication Check module compares the reference list against
-original studies in the FLoRA (FORRT Library of Reproduction and
-Replication Attempts) database based on the DOI. If a study in the
-database is found, a reminder is provided that a replication or
-reproduction of the original study exists, and should be cited.</p>
-<p>No reminder is given when the paper already cites that replication or
-reproduction, or is that replication. A reference matches when it has
-the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
-individual report of a study in a project paper, or that project paper),
-or when its text contains both the replication’s title (of at least 20
-characters, compared as words in lower case) and the surname of its
-first author. The title and surname also find a replication cited
-without a DOI or as another version, and keep apart replications with
-the same title by different authors. The paper itself counts as the
-replication when it has the replication’s DOI or its title.</p>
-<p>No reminder is given either for a replication or reproduction
-published more than a year after the paper, which the authors could not
-have cited: the year in brackets in FLoRA’s reference is compared with
-the year of the paper’s publication date (<code>published_date</code> in
-<code>info</code>). A paper without a publication date, such as a
-manuscript, gets every reminder.</p>
-<p>Original studies are found only by DOI: the DOI in the paper’s
-reference list, or one looked up with <code>add_bib_match()</code>
-before the module runs (see <code>ref_table()</code>). A cited original
-without a DOI is not checked.</p>
-<p>It is possible the original study was cited for other reasons than
-the empirical claim tested, or that the replication/reproduction in the
-FLoRA database is for only one of the studies in the paper, and not the
-study the authors discuss.</p>
-<p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
-<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
-Wallrich</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
 manual</a>.</p>
 </div>
 </details>
