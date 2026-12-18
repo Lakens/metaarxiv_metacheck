@@ -209,136 +209,32 @@ Open Here, There and Everywhere? A Comparative Review of Open Access
 Definitions and Typologies in Monitoring Instruments
 </p>
 <p class="meta">
-2026-12-10 · Metacheck 0.5.2.32 · DOI 10.57745/cki9mx
+2026-12-18 · Metacheck 0.6.0.10 · DOI 10.57745/cki9mx
 </p>
 </header>
 <div class="mc-main">
 <nav class="counts" aria-label="Results">
-<a class="count fix" href="#fix"><b>1</b><span>to
-fix</span></a><a class="count improve" href="#improve"><b>1</b><span>to
+<span class="count fix zero"><b>0</b><span>to
+fix</span></span><a class="count improve" href="#improve"><b>3</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
-by
-hand</span></span><a class="count fine" href="#fine"><b>1</b><span>fine</span></a><a class="count na" href="#na"><b>13</b><span>not
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>14</b><span>not
 applicable</span></a>
 </nav>
-<h2 id="fix">To fix <span class="n">(1)</span></h2>
-<div class="check fix">
-<div class="check-head">
-<p><span class="tag fix">To fix</span> <span class="check-title">Data
-Check</span></p>
-</div>
-<div class="rows">
-<div class="label">
-<p>What we found</p>
-</div>
-<div class="text">
-<ul>
-<li>We classified 4 files: 1 data, 1 documentation, 2 materials.</li>
-<li>We found 1 tabular data file and extracted 52 columns from 1 of
-them.</li>
-<li>We grouped the files into 1 study group (ex1), plus 1
-collection-level file (README/ro-crate metadata). We ran automated
-data-quality checks on 52 columns; 19 columns have at least one
-potential issue (11 columns with numeric values stored as text; 6
-columns whose name contains file-illegal characters or is excessively
-long; 3 columns with leading/trailing whitespace; 2 columns of free text
-that may contain personal detail). 1 of 1 spreadsheet file has at least
-one formatting issue (colour coding, merged cells, empty rows/columns,
-or an offset header).</li>
-</ul>
-</div>
-</div>
-<details>
-<summary>
-Show details
-</summary>
-<div class="fold">
-<p>This module classifies repository files and, for tabular data files
-available locally, extracts each column’s type and summary
-statistics.</p>
-<h4 id="data-files">Data Files</h4>
-<h5 id="supplementary_materials_3.xlsx-dataset-final">Supplementary_Materials_3.xlsx
-[Dataset Final]</h5>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th class="dt-right">#</th><th>Dashboard</th><th>URL</th><th>Methods</th><th>Categories</th><th>Typology</th><th>Colors</th><th>Binary OA rate indicator</th><th>OA definitions</th><th>OpenAlex/Unpaywall</th><th>Countries</th><th>English</th><th>Place_<wbr>of_<wbr>OA</th><th>License</th><th>Publication_<wbr>Version</th><th>Embargo_<wbr>Period</th><th>Conditions_<wbr>of_<wbr>OA</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>The STM Open Access Dashboard</td><td>https://stm-assoc.org/oa-dashboard/oa-dashboard-2024/</td><td>https://stm-assoc.org/oa-dashboard/oa-dashboard-2/methodology-and-notes/</td><td>Gold/Green/Bronze</td><td>Yes</td><td>Yes</td><td>No</td><td>each article, review or conference paper was assigned to a unique OA type (e.g. a gold OA article deposited in an institutional repository is only counted once as gold OA rather than twice as gold OA and green OA). Although this approach introduces an extent of simplification, it was necessary to av…</td><td>Unpaywall (via Scopus)</td><td>global</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class="dt-right">2</td><td>CWTS Leiden Ranking Open Edition</td><td>https://open.leidenranking.com/</td><td>https://open.leidenranking.com/information/indicators#open-access-indicators</td><td>Gold/Hybrid/Bronze/Green/Unknown</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Open access indicators<br><br>The Leiden Ranking Open Edition provides the following indicators of open access publishing:<br><br><br><br>P. Total number of publications of a university.<br><br>P(OA) and PP(OA). The number and the proportion of open access publications of a university.<br><br>P(gold OA) and PP(gold OA). The numb…</td><td>OpenAlex</td><td>global</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="dt-right">3</td><td>COKI Open Access Dashboard</td><td>https://open.coki.ac/</td><td>https://open.coki.ac/open/</td><td>Publisher Open/Both/Other Platform Open/Closed</td><td>Yes</td><td>No</td><td>Yes</td><td>There are broadly two ways in which a research output can be made more accessible and these are categorised based on where the accessible copy is. The publisher may make the final formal version available on their website (or their main hosting platform). Some journals are completely accessible, wit…</td><td>Unpaywall (OA) and OpenAlex (metadata)</td><td>global</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td></tr><tr><td class="dt-right">4</td><td>Open Pharma&#39;s open access dashboard</td><td>https://www.openpharma.blog/open-access-dashboard/</td><td>https://www.openpharma.blog/wp-content/uploads/2023/04/Philippon-et-al_ISMPP-US_2023_OA-benchmarking.pdf</td><td>Gold/Green/Bronze/Hybrid/Unknown</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Gold: &quot;Published in an open-access journal&quot;/Bronze : &quot;Free to read on the publisher page, but without a clearly identifiable creative commons license&quot;/Green &quot;Toll-access on the publisher page, but there is an open copy in an OA repository.&quot;  Hybrid: &quot;Free under an open license in a toll-access journ…</td><td>No (Lens.org)</td><td>global</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="dt-right">5</td><td>EOSC Observatory</td><td>https://eoscobservatory.eosc-portal.eu/home</td><td>https://vocabularies.coar-repositories.org/access_rights/access_rights_for_dspace_en.xml</td><td>OA with licence/OA without licence/Embargo/Restricted/Closed Access</td><td>Yes</td><td>No</td><td>Yes</td><td>Embargoed access refers to a resource that is metadata only access until released for open access on a certain date. Embargoes can be required by publishers and funders policies, or set by the author (e.g such as in the case of theses and dissertations); Open access refers to a resource that is imme…</td><td>Unpaywall (via OpenAireGraph)</td><td>Europe</td><td>Yes</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="dt-right">6</td><td>Open Science Observatory</td><td>https://osobservatory.openaire.eu/home</td><td>https://osobservatory.openaire.eu/methodology#terminology</td><td>Gold OA only/Both Gold &amp; Green OA/Green OA only/neither</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Gold: &quot;A scientific publication with open access provided by the publisher&quot;; Green: &quot;An open access scientific publication deposited in a repository.&quot;</td><td>Unpaywall (via OpenAireGraph)</td><td>Europe</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="dt-right">7</td><td>OpenAIRE Monitor Dashboard: Aurora Universities Network</td><td>https://monitor.openaire.eu/dashboard/aurora</td><td>https://monitor.openaire.eu/support/terminology-and-construction.html</td><td>Open Access/Restricted/Embargo/Closed/Unspecified ET Green/Gold/Hybrid/Bronze</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Green OA: &quot;A version of the scholarly publication, usually the author-accepted manuscript, deposited in a repository and made publicly accessible, either immediately or after an embargo period&quot;/Gold: &quot;A journal that publishes exclusively in Open Access and charges Article Processing Charges (APCs).&quot;…</td><td>Unpaywall (via OpenAireGraph)</td><td>Europe</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class="dt-right">8</td><td>Europe PMC Funders&#39;s Dashboard</td><td>https://europepmc.org/funder-dashboard?funderName=Academy%20of%20Medical%20Sciences&amp;tabName=Open%20Access</td><td>N/A</td><td>N/A</td><td>No</td><td>N/A</td><td>Yes</td><td>N/A</td><td>No</td><td>Europe</td><td>Yes</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td class="dt-right">9</td><td>French Open Science Monitor</td><td>https://frenchopensciencemonitor.esr.gouv.fr/</td><td>https://frenchopensciencemonitor.esr.gouv.fr/about/methodology</td><td>Publisher &amp; open repositories/Publisher/Open Repositories</td><td>Yes</td><td>No</td><td>Yes</td><td>The methodology is detailed in a suite of publications: Jeangirard 2019 (https://hal.science/hal-02141819); L&#39;Hôte &amp; Jeangirard 2021 (https://hal.science/hal-03365806); Bracco et al. 2022 (https://hal.science/hal-03651518); Bassinet et al. 2023 (http://hal.science/hal-04121339); Bracco et al. 2024 (…</td><td>Unpaywall</td><td>FRA</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="dt-right">10</td><td>Open Access Monitor Deutschland</td><td>https://open-access-monitor.de/</td><td>https://jugit.fz-juelich.de/synoa/oam-dokumentation/-/wikis/Open%20Access%20Monitor/OA%20Kategorien</td><td>Closed/Bronze/Green (submitted)/Green (accepted)/Green (published)/Hybrid/Gold/Diamond</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Based on Unpaywall metadata, hierarchical criteria applied. Diamond (8): &quot;Gold (based on Unpaywall) and APC (based on DOAJ ) or Diamond on DOAG&quot;; Gold (7): &quot;Journal_is_oa = true&quot;; Hybrid (6): Host_type = “Publisher” and CC-Lizenz; Green published (5): &quot;Host_type = &quot;Repository&quot; and Version = &quot;publish…</td><td>Unpaywall</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class="dt-right">11</td><td>National Open Access Monitor Ireland</td><td>https://oamonitor.ireland.openaire.eu/national</td><td>https://oamonitor.ireland.openaire.eu/methodology/terminology#inherited-and-inferred-attributes</td><td>Access Rights: Open Access/Restricted/Embargo/Closed/Unspecified; et OA Mediation: &quot;Repository OA/Repository &amp; Publisher OA/Publisher OA (Gold or Hybrid) only.&quot;; Unrealised OA: &quot;Closed Access/Green without licence/Bronze&quot;; OA Routes: &quot;Green OA with licence/Gold OA/ Hybrid OA&quot;; ET ENCORE UNE VARIABLE…</td><td>Yes</td><td>Yes</td><td>No</td><td>Access Rights: The best available (across all instances) access rights of a research product<br><br><br><br>Types (by best available):<br><br><br><br>Open: Open Access<br><br><br><br>w/ Licence: Following the Budapest Open Access Initiative definition, accompanied by a specified licence that outlines how the material can be used, shar…</td><td>Unpaywall (via OpenAireGraph)</td><td>IRL</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class="dt-right">12</td><td>Danish Open Access Indicator</td><td>https://oaindikator.dk/en/</td><td>https://oaindikator.dk/en/data</td><td>Blocked OA/Unused OA/Realised OA; et au sein de realised on a University Repository/External Repository/OA journal w/APC/OA Journal wo/APC</td><td>Yes</td><td>No</td><td>Yes</td><td>See documentation here: chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://oaindikator.dk/oa-docs/overview/Open_Access_Indicator_2016_Overview_en.pdf</td><td>No (Sherpa/Romeo + DOAJ + lists of repositories and embargoed journals)</td><td>DNK</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td></tr><tr><td class="dt-right">13</td><td>Dutch Open Science Dashboard</td><td>https://dans.knaw.nl/en/data-expertise/monitoring-and-analysis/</td><td>N/A</td><td>Open/Restricted/Closed/Embargoed</td><td>Yes</td><td>No</td><td>No</td><td>N/A</td><td>No</td><td>NLD</td><td>Yes</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="dt-right">14</td><td>Open Access Monitor</td><td>https://www.openaccess.nl/en/about-open-access/open-access-monitor</td><td data-na="1"></td><td>Hybrid/Full Gold</td><td>Yes</td><td>Yes</td><td>Yes</td><td>[1] To determine which open access journals are available, we use the Directory of Open Access Journals (DOAJ). This is an online register of open access, peer-reviewed journals.<br><br><br><br>[2] With &quot;Hybrid and non-DOAJ OA&quot; we mean open articles in paid journals and open articles in open journals that are n…</td><td>No</td><td>NLD</td><td>Yes</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="dt-right">15</td><td>Monitoring of open science and research</td><td>https://research.fi/en/science-innovation-policy/open-science-and-research-indicators</td><td>N/A</td><td>Open Acces Journals/Self-Archived/Other Open Access</td><td>Yes</td><td>No</td><td>Yes</td><td>N/A</td><td>No</td><td>FIN</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="dt-right">16</td><td>Open Access Monitor Austria</td><td>https://oamonitor.obvsg.at/</td><td>https://oamonitor.obvsg.at/faq</td><td>Reduced - Gold/Hybrid/Green/Closed (+ Unknown à afficher en optionnel) / Diamond/Gold pure/Hybrid/Green-post/Green-pre/Bronze/Closed</td><td>Yes</td><td>Yes</td><td>No</td><td>Using a set of OA Definitions  Most monitoring approached are not only using one OA definition they are using OA categories like gold, hybrid and green to differentiate. In this case in the “lower” definition has to take into account the higher definitions. Lets say we like to use gold (1,4,1,1,2), …</td><td>Unpaywall</td><td>AUT</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class="dt-right">17</td><td>Swiss Open Access Monitor</td><td>https://oamonitor.ch/</td><td>https://oamonitor.ch/wiki/open-access-typology/</td><td>Diamond/Gold/Hybrid/Green/Closed</td><td>Yes</td><td>Yes</td><td>Yes</td><td>OA category: Definition<br><br>Diamond: Same as the Gold category, Platinum/Diamond content is openly available to readers from the publisher&#39;s site. For Gold, fees have to be paid. For Platinum/Diamond no fees were paid.<br><br>Gold: Resources are OA first publications in journals, as a monograph or a contribu…</td><td>OpenAlex</td><td>CHE</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class="dt-right">18</td><td>OA-barometer for open publishing</td><td>https://www.openscience.no/en/node/3361</td><td>https://www.openscience.no/oa-barometer/metode-beregning-av-apen-tilgang</td><td>Diamond/Gold/Hybrid (ordinary)/Hybrid (with Norwegian read-and-publish agreements/Green/Deposited/Closed)</td><td>Yes</td><td>Yes</td><td>No</td><td>Calculation of status<br><br>The OA barometer determines the OA status of an individual article in a step-by-step process. At each step, it assesses whether the article is eligible for a specific OA status. Once a status has been assigned, the process stops, meaning that subsequent steps are not performed…</td><td>Unpaywall</td><td>NOR</td><td>No</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td class="dt-right">19</td><td>CHORUS Dashboard: CSIRO</td><td>https://dashboard.chorusaccess.org/csiro#/summary</td><td>N/A</td><td>Verified Open Access on publishers site/Unknown</td><td>No</td><td>N/A</td><td>Yes</td><td>Number of DOIs recorded as open access on publishers site (https://www.chorusaccess.org/resources/chorus-for-institutions/chorus-institution-dashboard-service/)</td><td>No</td><td>USA</td><td>Yes</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td class="dt-right">20</td><td>Open Access Monitor</td><td>https://www.oamonitor.uzh.ch/de.html</td><td data-na="1"></td><td>Green/Gold/Hybrid/Closed ET Open/Embargoed/Restricted/Closed</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No methodology available. Publication data comes from the ZORA institutional repository (https://www.zora.uzh.ch/home), which provides OA status drawn from Unpaywall. However, the Bronze category does not appear, which shows that the data has been recategorized, although it is unclear how.</td><td>Unpaywall</td><td>CHE</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class="dt-right">21</td><td>Observatory of open access</td><td>https://bibliotecnica.upc.edu/en/observatori</td><td>https://bibliotecnica.upc.edu/en/observatory#methodology</td><td>Pure/Hybrid/Bronze/Repository/No AO VERSION ENRICHIE Pure/Pure in repositories/Hybrid/Hybrid in repositories/Bronze/Bronze in repositories/Only in repositories/No AO</td><td>Yes</td><td>Yes</td><td>No</td><td>Methodology<br><br>The Observatory shows for each year from 2011, the scientific articles of each university published in open and closed access.<br><br><br><br>Until 2021, the measurement of open access has been calculated from the data extracted from Web of Science and Scopus and using Unpaywall. The dataset with t…</td><td>OpenAlex</td><td>ESP</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td class="dt-right">22</td><td>Charité Dashboard on Responsible Research</td><td>https://quest-dashboard.charite.de/#tabStart</td><td>https://quest-dashboard.charite.de/#tabMethods</td><td>Hybrid/Green/Gold (closed est implicite)</td><td>Yes</td><td>Yes</td><td>Yes</td><td>What it measures:<br><br>The open access metric measures the degree of openness of the publications by Charité and BIH researchers. Open access publications are available to everyone worldwide for free, helping to distribute research results quickly and transparently.<br><br><br><br>How it was calculated:<br><br>The Charit…</td><td>Unpaywall</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td></tr><tr><td class="dt-right">23</td><td>Charité Open Access Dashboard</td><td>https://medbib-charite.github.io/oa-dashboard/</td><td>https://medbib-charite.github.io/oa-dashboard/#about</td><td>Gold/Hybrid/Green/Bronze/Closed/No Result</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Open Access (OA) status or “color”:<br><br>Unpaywall is used to ascertain the open access status of articles via DOI. For the 2021 articles, data was requested via the Unpaywall REST API with full metadata records. The OA-status in the dashboard differs slightly from the status as delivered by Unpaywall. …</td><td>Unpaywall</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="dt-right">24</td><td>Open Science Dashboard for the Department of Earth Sciences, Freie Universität Berlin</td><td>https://quest-open-earthsciences.charite.de/#tabOA</td><td>https://zenodo.org/records/10998219</td><td>Gold/Hybrid/Green/Bronze/Closed</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Gold Open Access<br><br>Gold articles have all the same characteristics as Hybrid articles (inclusive Creative Commons licence),<br><br>but are published in all-open access journals, which are in turn called &quot;Gold journals&quot;, or just &quot;OA<br><br>journals&quot;.<br><br>Green Open Access<br><br>Green articles are published in toll-access…</td><td>Unpaywall</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr><tr><td class="dt-right">25</td><td>Open Access Dashboard</td><td>https://www.resources.osc.lmu.de/bibliography/OA-graph.html</td><td>https://www.resources.osc.lmu.de/bibliography/about.html</td><td>Gold/Hybrid/Bronze/Green</td><td>Yes</td><td>Yes</td><td>Yes</td><td>The only information is that this seems to be drawn from OpenAlex (albeit without the Diamond category): &quot;Bibliometrics analysis of the members of the LMU Open Science Center. These analyses are only possible because of the great work by the OpenAlex team and the openalexR package by Massimo Aria an…</td><td>OpenAlex</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class="dt-right">26</td><td>UNIL Open Access barometer</td><td>https://www.unil.ch/unil/fr/home/menuinst/recherche/open-science/open-access/cadre-strategique-et-institutionnel/barometre-open-access-unil.html</td><td>https://www.unil.ch/unil/en/home/menuinst/recherche/open-science/open-access/cadre-strategique-et-institutionnel/barometre-open-access-unil/methodologie.html</td><td>Gold/Hybride/Green/Green (embargo)/Bronze/Fermé</td><td>Yes</td><td>Yes</td><td>No</td><td>Methodology: Real-time barometer<br><br>OA rate<br><br>Definition of each type of Open Access:<br><br><br><br>Gold: publication immediately available in OA (at the time of publication) in its published version. For articles, this refers to publications in pure Gold OA journals (all articles in the journal are OA).<br><br>Hybrid:…</td><td>Unpaywall</td><td>CHE</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td></tr><tr><td class="dt-right">27</td><td>Portal de la recerca catalunya</td><td>https://portalrecerca.csuc.cat/estadistiques/publicacions/ao#pills-tipologia</td><td>https://portalrecerca.csuc.cat/estadistiques/publicacions/ao#pills-metodologia</td><td>Closed/Repository/Hybrid/Bronze/Diamond/Gold</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Closed  It does not offer open access.<br><br>Repository    Open access in institutional or thematic repositories. It should be noted that embargoes imposed by publishers on articles deposited in repositories are not recorded as open until the embargo period has elapsed (normally 12 or 24 months).<br><br>Hybrid    Ope…</td><td>Open Alex</td><td>ESP</td><td>No</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td></tr><tr><td class="dt-right">28</td><td>Sweden&#39;s Open Access in numbers</td><td>https://www.kb.se/for-bibliotekssektorn/eng/open-science/open-access/open-access-in-numbers.html</td><td data-na="1"></td><td>Gold/Hybrid/Only Green/Locked</td><td>Yes</td><td>Yes</td><td>Yes</td><td>This report reports on the development of openly available peer-reviewed articles, published by Swedish research organizations that supply data to Swepub. Data is retrieved from Swepub and combined with data from Unpaywall.Link to another website., a global service that provides information on open …</td><td>Unpaywall</td><td>SWE</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td></tr><tr><td class="dt-right">29</td><td>Open Access Monitor Korea</td><td>https://www.kesli.or.kr/oamk/kArticle/kArticle.do%3Bjsessionid%3DCA11826A0A29EA072284A4A7FED69004.kesli_oa_right</td><td data-na="1"></td><td>Gold/Hybrid/Bronze/Green/Closed</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Years: 2009-2022<br><br>Analysis target papers: Only papers with DOIs among the data provided by Unpaywall<br><br>   are applied to the results of mapping with the Web of Science SCIE·SSCI·AHCI journal list.<br><br>   ※ 89% of global papers and 95% of domestic papers from 2009 to 2021 are mapped.<br><br>   ※ 94% of global …</td><td>Unpaywall</td><td>KOR</td><td>No</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td></tr><tr><td class="dt-right">30</td><td>Slovenian Open Science Monitor</td><td>https://monitor.openscience.si/</td><td data-na="1"></td><td>Open Access/Free Access/Closed Access</td><td>Yes</td><td>No</td><td>Yes</td><td>Free access<br><br>Access to digital objects whose copyright is protected in the same way as in subscription publications, i.e. reading is free of charge, but further use, modification, and distribution are prohibited without the consent of the copyright owners. Open access<br><br>Free access to the digital obj…</td><td>No (at the moment, the data comes from a Slovenian CRIS but OpenAlex will be integrated : &quot;In future versions of the monitor, we will also include metadata about digital objects, which have not yet been added to the aforementioned sources but can be found in Crossref, Datacite, OpenAlex and OpenAire…</td><td>SVN</td><td>Yes</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td></tr><tr><td class="dt-right" data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td data-na="1"></td><td>24</td><td>22</td><td>12</td><td>20</td><td>14</td></tr></tbody></table></div></div>
-<p><em>Cells longer than 300 characters are cut (…).</em></p>
-<h5 id="supplementary_materials_3.xlsx-enriched-dataset-final">Supplementary_Materials_3.xlsx
-[Enriched Dataset Final]</h5>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th class="dt-right">#</th><th>Dashboard</th><th>URL</th><th>Methods</th><th>Categories</th><th>Typology</th><th>Colors</th><th>Binary OA rate indicator</th><th>OA definitions</th><th>OpenAlex/Unpaywall</th><th>Countries</th><th>English</th><th>Place_<wbr>of_<wbr>OA</th><th>License</th><th>Publication_<wbr>Version</th><th>Embargo_<wbr>Period</th><th>Conditions_<wbr>of_<wbr>OA</th><th>Brief Description of the Initiative and its Goal or Intent</th><th>Operational Scope of Monitoring Coverage</th><th>Lead Organisation(s) Type</th><th>Lead Organisation(s) Name</th><th>Year Monitoring Initiative Started  / ended</th><th>Operational Status</th><th>Open Science Focus / Pillars Monitored</th><th>Data types/sources used for Monitoring</th><th>Monitoring Mechanism / Approach</th><th>Intended Use of Monitoring Results</th><th>Use of Monitoring Results for Compliance or Enforcement</th><th>Time period</th><th>ROR</th><th>Operator type</th><th>Data type</th><th>Dashboard license</th><th>Data license</th><th>Data source</th></tr></thead><tbody><tr><td class="dt-right">1</td><td>The STM Open Access Dashboard</td><td>https://stm-assoc.org/oa-dashboard/oa-dashboard-2024/</td><td>https://stm-assoc.org/oa-dashboard/oa-dashboard-2/methodology-and-notes/</td><td>Gold/Green/Bronze</td><td>Yes</td><td>Yes</td><td>No</td><td>each article, review or conference paper was assigned to a unique OA type (e.g. a gold OA article deposited in an institutional repository is only counted once as gold OA rather than twice as gold OA and green OA). Although this approach introduces an extent of simplification, it was necessary to av…</td><td>Unpaywall (via Scopus)</td><td>global</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>STM supports and represents the publishers who are pursuing a more inclusive research ecosystem and are working to ensure that reliable research reaches those who need it most, whether they are researchers, policymakers or the public.This dashboard focus on Open Access data and publishing industry.</td><td>International</td><td>Nonprofit Organization</td><td>International Association of Scientific, Technical and Medical Publishers (STM)</td><td>2022</td><td>Ongoing</td><td>Open Access, Transformative agreement</td><td>This dashboard is based on analysis of data from Scopus, Elsevier, ESAC initiative and the Directory of Open Access Books (DOAB) and will be updated annually.  The data supplied by Scopus are from a combination of both proprietary data and data from openly available sources, including the Directory …</td><td>Scopus data in the form of two separate datasets (overview by countries/regions and overview by funder) was analysed via Microsoft PowerBI. Input data has been enriched by the means of lookup tables, to enable splits by: <br><br><br><br>Open Access types <br><br>Discipline (STM or SSH) <br><br>Regions (i.e. groups of count…</td><td>Trying to show how publishers are showing new pathways to publish OA, by developing new business models, and by facilitating other collaborations and initiatives that support OS more broadly.</td><td>No, the STM Open Access Dashboard does not have a formal linkage to compliance requirements, sanctions, or funding conditions. It is strictly an informational and strategic monitoring tool managed by a trade association (STM), rather than a regulatory or funding body</td><td>2013–2023</td><td>https://ror.org/04d5w6769</td><td>other</td><td>publications</td><td>CC-BY-NC-4.0</td><td>CC-BY-NC-4.0</td><td>restricted, open</td></tr><tr><td class="dt-right">2</td><td>CWTS Leiden Ranking Open Edition</td><td>https://open.leidenranking.com/</td><td>https://open.leidenranking.com/information/indicators#open-access-indicators</td><td>Gold/Hybrid/Bronze/Green/Unknown</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Open access indicators<br><br>The Leiden Ranking Open Edition provides the following indicators of open access publishing:<br><br><br><br>P. Total number of publications of a university.<br><br>P(OA) and PP(OA). The number and the proportion of open access publications of a university.<br><br>P(gold OA) and PP(gold OA). The numb…</td><td>OpenAlex</td><td>global</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>A global university ranking by the Centre for Science and Technology Studies (CWTS) at Leiden University, providing bibliometric indicators to evaluate the scientific performance of over 1,500 major universities worldwide. The ranking (Traditional Edition) uses Web of Science data and has been relea…</td><td>International</td><td>Academic / Research Consortia, University / Higher Education Institution</td><td>CWTS, Leiden University</td><td>2007</td><td>Ongoing</td><td>Impact, Open Access, Open Collaboration, Gender</td><td>Bibliographic data (Clarivate Web of Science)</td><td>Annual compilation of publication and citation metrics; proprietary data analysis by CWTS (traditional edition).</td><td>Widely used by universities and policymakers for benchmarking research output and impact.</td><td>No, The CWTS Leiden Ranking (Traditional Edition) does not have an internal formal linkage to compliance or sanctions, as it is an independent scientific bibliometric project. However, it is one of the most documented tools used by national governments and university boards to trigger formal evaluat…</td><td>2006–2022</td><td>https://ror.org/027bh9e22</td><td>RPO</td><td>publications</td><td>MIT</td><td>CC0-1.0</td><td>open</td></tr><tr><td class="dt-right">3</td><td>COKI Open Access Dashboard</td><td>https://open.coki.ac/</td><td>https://open.coki.ac/open/</td><td>Publisher Open/Both/Other Platform Open/Closed</td><td>Yes</td><td>No</td><td>Yes</td><td>There are broadly two ways in which a research output can be made more accessible and these are categorised based on where the accessible copy is. The publisher may make the final formal version available on their website (or their main hosting platform). Some journals are completely accessible, wit…</td><td>Unpaywall (OA) and OpenAlex (metadata)</td><td>global</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>0</td><td>0</td><td>An open-source, public dashboard (developed by the Curtin Open Knowledge Initiative) for measuring and visualizing global open access performance. It provides country- and institution-level insights (covering 189 countries and 7,000+ institutions) into the proportion of research outputs that are ope…</td><td>International</td><td>Nonprofit Organization, Academic / Research Consortia</td><td>Curtin Open Knowledge Initiative (Curtin University)</td><td>2022</td><td>Ongoing</td><td>Open Access</td><td>Aggregated publication metadata (e.g. from Crossref, Unpaywall, institutional repositories)</td><td>Interactive web dashboard (Apache-2.0 licensed software) querying a large aggregated dataset (CC-BY-4.0) of publications to compute OA rates and trends.</td><td>Used by researchers and libraries to identify trends in open access adoption globally; supports evidence-based open access policy decisions.</td><td>– (tool itself tracks compliance with OA goals)</td><td>2000–2024</td><td>https://ror.org/02n415q13</td><td>RPO</td><td>publications</td><td>Apache-2.0</td><td>CC-BY-4.0</td><td>open</td></tr><tr><td class="dt-right">4</td><td>Open Pharma&#39;s open access dashboard</td><td>https://www.openpharma.blog/open-access-dashboard/</td><td>https://www.openpharma.blog/wp-content/uploads/2023/04/Philippon-et-al_ISMPP-US_2023_OA-benchmarking.pdf</td><td>Gold/Green/Bronze/Hybrid/Unknown</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Gold: &quot;Published in an open-access journal&quot;/Bronze : &quot;Free to read on the publisher page, but without a clearly identifiable creative commons license&quot;/Green &quot;Toll-access on the publisher page, but there is an open copy in an OA repository.&quot;  Hybrid: &quot;Free under an open license in a toll-access journ…</td><td>No (Lens.org)</td><td>global</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>0</td><td>0</td><td>An interactive dashboard by Open Pharma (a collaboration in the pharmaceutical industry) that benchmarks the percentage of publications (especially in biomedical journals) co-authored by pharma company researchers that are open access. Built on the Lens database, it provides live statistics on open …</td><td>International</td><td>Academic / Research Consortia</td><td>Open Pharma (facilitated by Oxford PharmaGenesis)</td><td>2023</td><td>Ongoing</td><td>Open Access</td><td>Lens.org scholarly database (200M+ records); custom keyword queries for medical research areas</td><td>Large-scale automated querying of Lens metadata for publications by selected pharma companies, with filtering by medical subject area; outputs OA rates, types (gold/green), and license distribution.</td><td>Enables pharma industry stakeholders to monitor their progress in making research outputs open access and to compare with academia; supports policy development for corporate open science.</td><td>Monitors compliance with company/funder OA policies (e.g., how well publications meet open access mandates or commitments).</td><td>2015–2025</td><td>N/A</td><td>other</td><td>publications</td><td>CC-BY-NC-4.0</td><td>N/A</td><td>N/A</td></tr><tr><td class="dt-right">5</td><td>EOSC Observatory</td><td>https://eoscobservatory.eosc-portal.eu/home</td><td>https://vocabularies.coar-repositories.org/access_rights/access_rights_for_dspace_en.xml</td><td>OA with licence/OA without licence/Embargo/Restricted/Closed Access</td><td>Yes</td><td>No</td><td>Yes</td><td>Embargoed access refers to a resource that is metadata only access until released for open access on a certain date. Embargoes can be required by publishers and funders policies, or set by the author (e.g such as in the case of theses and dissertations); Open access refers to a resource that is imme…</td><td>Unpaywall (via OpenAireGraph)</td><td>Europe</td><td>Yes</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>This annual monitoring platform collects data on national contributions to the European Open Science Cloud (EOSC) and broader Open Science policies. Data are provided by EU Member States and Horizon Europe Associated Countries via their delegates or designated national contact points to the EOSC Ste…</td><td>Continental / Cross-national regional</td><td>Government Ministry / Agency, Nonprofit Organization</td><td>OpenAIRE AMKE (Athens, Greece); Under policy oversight of the European Commission (DG RTD) and the EOSC Steering Board</td><td>2022</td><td>Ongoing</td><td>Open Access, Open Research Data, Open Research Software / Code, Open Methods / Protocols, Citizen Science , FAIR Data / FAIR Principles, Societal Impact, Public Engagement</td><td>Hellenic Academic Libraries Link (HEAL-Link) consortium</td><td>The EOSC Monitoring Mechanism follows a structured framework that connects the overall vision of the European Open Science Cloud (EOSC) to measurable objectives and indicators. It applies a logic-model approach, linking strategic goals to specific and operational objectives tracked through defined K…</td><td>The EOSC promotes interoperability, data FAIRness, and open collaboration throughout the European Research Area. Its implementation helps reduce data fragmentation, enhance transparency, and accelerate scientific discovery. For policymakers, EOSC serves as a strategic instrument for aligning nationa…</td><td>Compliance with open science and EOSC-related indicators is tracked through annual surveys and established monitoring structures</td><td>2020–2022</td><td>N/A</td><td>RFO</td><td>publications, data, software, infrastructure, other</td><td>N/A</td><td>CC-BY-4.0</td><td>open</td></tr><tr><td class="dt-right">6</td><td>Open Science Observatory</td><td>https://osobservatory.openaire.eu/home</td><td>https://osobservatory.openaire.eu/methodology#terminology</td><td>Gold OA only/Both Gold &amp; Green OA/Green OA only/neither</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Gold: &quot;A scientific publication with open access provided by the publisher&quot;; Green: &quot;An open access scientific publication deposited in a repository.&quot;</td><td>Unpaywall (via OpenAireGraph)</td><td>Europe</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>The Open Science Observatory is an OpenAIRE platform showcasing a collection of indicators and visualizations on Open Science uptake in Europe. It helps policymakers and research administrators understand the OS landscape across and within countries by presenting metrics on open access publications,…</td><td>Continental / Cross-national regional</td><td>Nonprofit Organization</td><td>OpenAIRE (Open Science Observatory initiative)</td><td>2021</td><td>Ongoing</td><td>Open Access, Open Research Data, Open Research Software / Code, Open Collaboration , Funding</td><td>OpenAIRE Graph (aggregated metadata from repositories, databases)</td><td>Interactive dashboards (CC-BY-4.0) that allow users to explore national and institutional OS indicators (e.g., % publications OA, datasets shared, etc.), updated via OpenAIRE’s comprehensive metadata harvests.</td><td>Assists in monitoring and enhancing open science policy uptake across Europe; used by policymakers to assess impact of initiatives and by institutions to benchmark themselves.</td><td>– (tracks compliance with H2020/Horizon Europe OS mandates indirectly)</td><td>2015–2025</td><td>https://ror.org/019kf3481</td><td>RFO</td><td>publications, data, software, infrastructure</td><td>CC-BY-4.0</td><td>CC-BY-4.0</td><td>open</td></tr><tr><td class="dt-right">7</td><td>OpenAIRE Monitor Dashboard: Aurora Universities Network</td><td>https://monitor.openaire.eu/dashboard/aurora</td><td>https://monitor.openaire.eu/support/terminology-and-construction.html</td><td>Open Access/Restricted/Embargo/Closed/Unspecified ET Green/Gold/Hybrid/Bronze</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Green OA: &quot;A version of the scholarly publication, usually the author-accepted manuscript, deposited in a repository and made publicly accessible, either immediately or after an embargo period&quot;/Gold: &quot;A journal that publishes exclusively in Open Access and charges Article Processing Charges (APCs).&quot;…</td><td>Unpaywall (via OpenAireGraph)</td><td>Europe</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>An OpenAIRE Monitor Dashboard for the Aurora European Universities Alliance. It provides a tailored view of research outputs (publications, datasets, software, etc.) produced by Aurora member universities, tracking the share that are open access or meet open science criteria. Built on the OpenAIRE G…</td><td>Continental / Cross-national regional</td><td>Nonprofit Organization, University / Higher Education Institution</td><td>Aurora European University Alliance</td><td>2022</td><td>Ongoing</td><td>Open Access, Open Research Data, Open Research Software / Code, Open Collaboration , Impact, Funding</td><td>OpenAIRE Graph (metadata filtered for Aurora institutions)</td><td>Customized indicators and visualizations (via OpenAIRE Monitor platform) showing outputs and open science metrics for consortium members; updated regularly with new data.</td><td>Helps Aurora alliance institutions identify strengths and gaps in OS performance, informing collective strategies.</td><td>Not found</td><td>2007–2025</td><td>N/A</td><td>RPO</td><td>publications, data, software, infrastructure, other</td><td>CC-BY-4.0</td><td>CC-BY-4.0</td><td>open</td></tr><tr><td class="dt-right">8</td><td>Europe PMC Funders&#39;s Dashboard</td><td>https://europepmc.org/funder-dashboard?funderName=Academy%20of%20Medical%20Sciences&amp;tabName=Open%20Access</td><td>N/A</td><td>N/A</td><td>No</td><td>N/A</td><td>Yes</td><td>N/A</td><td>No</td><td>Europe</td><td>Yes</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>The Europe PMC Funders’ Dashboard is a tool for research funders (35 agencies across Europe) to monitor the publications arising from their grants and their open access status. It provides interactive graphics showing the number of publications by year, the proportion in compliance with the funder’s…</td><td>International</td><td>Funder</td><td>Europe PMC (EMBL-EBI / funders consortium)</td><td>2020</td><td>Ongoing</td><td>Funding, Open Access, Impact, ORCID ID</td><td>Europe PMC database (metadata &amp; full-text mining for grant IDs)</td><td>Text-mining of grant acknowledgements in publications to attribute them to funders, combined with Europe PMC metadata to visualize open access compliance (open vs closed, license types) and impact (citations, ORCID linkage, preprints).</td><td>Enables funders to monitor how effectively their open access policies are being implemented and demonstrate the reach (via citations) of funded research. Also highlights data sharing by showing which articles have linked datasets.</td><td>Yes – explicitly built to monitor compliance with funder OA mandates (e.g. the dashboard shows if outputs are openly available as required).</td><td>1913–2025</td><td>N/A</td><td>RFO</td><td>publications, data, other</td><td>N/A</td><td>N/A</td><td>open</td></tr><tr><td class="dt-right">9</td><td>French Open Science Monitor</td><td>https://frenchopensciencemonitor.esr.gouv.fr/</td><td>https://frenchopensciencemonitor.esr.gouv.fr/about/methodology</td><td>Publisher &amp; open repositories/Publisher/Open Repositories</td><td>Yes</td><td>No</td><td>Yes</td><td>The methodology is detailed in a suite of publications: Jeangirard 2019 (https://hal.science/hal-02141819); L&#39;Hôte &amp; Jeangirard 2021 (https://hal.science/hal-03365806); Bracco et al. 2022 (https://hal.science/hal-03651518); Bassinet et al. 2023 (http://hal.science/hal-04121339); Bracco et al. 2024 (…</td><td>Unpaywall</td><td>FRA</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>The French Open Science Monitor was designed and implemented by the Data Engineering and Science team at the French Ministry of Higher Education and Research, back in 2018, to monitor and support the Open Science public policy initiated the same year. The barometer is part of the National Plan for O…</td><td>National</td><td>Government Ministry / Agency</td><td>French Ministry of Higher Education, Research and Space (MESRE)</td><td>2019</td><td>Ongoing</td><td>Open Access, Open Research Data, Open Research Software / Code, Results reporting for clinical trials</td><td>the sources are too varied and complex to summarize; refer to the methodology, as well as other documents on the website https://frenchopensciencemonitor.esr.gouv.fr/about/methodology</td><td>https://frenchopensciencemonitor.esr.gouv.fr/about/methodology</td><td>&quot;The Open Science Monitor (BSO) is a tool to support the national open science policy. Its originality lies in its open approach, without recourse to proprietary sources, consistent with the vision of data sharing, the creation of open services and the promotion of the diversity of French scientific…</td><td>the dashboard aligns with the 2nd French National Plan for Open Science 2021-2024; there is no new plan; whether &quot;compliance&quot; is monitored, depends on the definition - in any case, there is no punishment for non-complaince https://www.ouvrirlascience.fr/second-national-plan-for-open-science/</td><td>2013–2024</td><td>https://ror.org/03sjk9a61</td><td>RFO</td><td>publications, data, software, other</td><td>MIT</td><td>etalab-2.0</td><td>open</td></tr><tr><td class="dt-right">10</td><td>Open Access Monitor Deutschland</td><td>https://open-access-monitor.de/</td><td>https://jugit.fz-juelich.de/synoa/oam-dokumentation/-/wikis/Open%20Access%20Monitor/OA%20Kategorien</td><td>Closed/Bronze/Green (submitted)/Green (accepted)/Green (published)/Hybrid/Gold/Diamond</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Based on Unpaywall metadata, hierarchical criteria applied. Diamond (8): &quot;Gold (based on Unpaywall) and APC (based on DOAJ ) or Diamond on DOAG&quot;; Gold (7): &quot;Journal_is_oa = true&quot;; Hybrid (6): Host_type = “Publisher” and CC-Lizenz; Green published (5): &quot;Host_type = &quot;Repository&quot; and Version = &quot;publish…</td><td>Unpaywall</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>The Open Access Monitor Deutschland (OAM) is a national monitoring tool (funded by DFG, developed 2018–2023 by Forschungszentrum Jülich) providing a comprehensive data infrastructure to track open access publishing in Germany. It aggregates publication and citation data from multiple sources (Dimens…</td><td>National</td><td>Government Ministry / Agency</td><td>Forschungszentrum Jülich (Open Access Monitor project team); Federal Ministry of Education and Research (BMBF)</td><td>2018</td><td>Ongoing</td><td>Open Access, &quot;Open Access Cost (subscriptions, transformative agreements, and publisher payments(APC))&quot;, Transformative agreement, Open Access Journals, Impact</td><td>Multiple bibliographic databases (Dimensions, Scopus, WoS, OpenAlex); institutional CRIS data; cost data (APC payments, subscription via LAS:eR)</td><td>Web-based dashboard (authenticated for some features) that consolidates data on publication counts and open access status (Gold/Green), and uniquely, tracks cost metrics (APCs paid and subscription spend) per institution. Weekly data imports and quality checks ensure currency. Interface supports mul…</td><td>Widely used by German universities, libraries, and funding bodies to monitor OA adoption and to inform consortium negotiations (e.g., the tool underpins analysis of the DEAL agreements’ effects on publishers). Also used in policy recommendations by the German Science Council.</td><td>Yes – effectively mandatory for institutions in reporting Open Access publication shares (e.g., for DFG OA publication cost program). It tracks compliance at various levels and alerts if targets are missed.</td><td>2005–2025</td><td>https://ror.org/02nv7yv05</td><td>RPO</td><td>publications</td><td>N/A</td><td>ODbL-1.0</td><td>restricted, open</td></tr><tr><td class="dt-right">11</td><td>National Open Access Monitor Ireland</td><td>https://oamonitor.ireland.openaire.eu/national</td><td>https://oamonitor.ireland.openaire.eu/methodology/terminology#inherited-and-inferred-attributes</td><td>Access Rights: Open Access/Restricted/Embargo/Closed/Unspecified; et OA Mediation: &quot;Repository OA/Repository &amp; Publisher OA/Publisher OA (Gold or Hybrid) only.&quot;; Unrealised OA: &quot;Closed Access/Green without licence/Bronze&quot;; OA Routes: &quot;Green OA with licence/Gold OA/ Hybrid OA&quot;; ET ENCORE UNE VARIABLE…</td><td>Yes</td><td>Yes</td><td>No</td><td>Access Rights: The best available (across all instances) access rights of a research product<br><br><br><br>Types (by best available):<br><br><br><br>Open: Open Access<br><br><br><br>w/ Licence: Following the Budapest Open Access Initiative definition, accompanied by a specified licence that outlines how the material can be used, shar…</td><td>Unpaywall (via OpenAireGraph)</td><td>IRL</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>A national open access monitoring platform for Ireland, launched in March 2024 by the National Open Research Forum (NORF) in partnership with IReL and OpenAIRE. It is a data-driven dashboard designed to track Ireland’s progress toward 100% open access for publicly funded research by 2030. The Monito…</td><td>National</td><td>Research Organization / Institute</td><td>Irish Research eLibrary (IReL) / NORF (with OpenAIRE as contractor)</td><td>2024</td><td>Ongoing</td><td>Open Access, Open Research Data, Open Research Software / Code, FAIR Data / FAIR Principles, Societal Impact, Impact, Open Access Journals, Funding</td><td>OpenAIRE Graph (Ireland-focused); institutional repositories; DOI/OpenAlex data</td><td>Provides visual dashboards and analytics highlighting OA publication rates for Irish research, with the ability to filter by institution, funder, etc. Monthly data dumps from OpenAIRE ensure up-to-date figures. Also tracks infrastructure metrics (repositories compliance) in line with international b…</td><td>Assists Irish stakeholders (universities, funders) in assessing progress and identifying gaps or opportunities in the national open access landscape, guiding strategic initiatives under Ireland’s Open Research plan.</td><td>Monitors national compliance with Ireland’s Open Science targets (e.g., tracks if funded research outputs are OA within required timeframe). The platform directly supports meeting Ireland’s 100% OA by 2030 goal.</td><td>2007–2024</td><td>https://ror.org/05c347015</td><td>RFO</td><td>publications, infrastructure, other</td><td>N/A</td><td>CC-BY-4.0</td><td>open</td></tr><tr><td class="dt-right">12</td><td>Danish Open Access Indicator</td><td>https://oaindikator.dk/en/</td><td>https://oaindikator.dk/en/data</td><td>Blocked OA/Unused OA/Realised OA; et au sein de realised on a University Repository/External Repository/OA journal w/APC/OA Journal wo/APC</td><td>Yes</td><td>No</td><td>Yes</td><td>See documentation here: chrome-extension://efaidnbmnnnibpcajpcglclefindmkaj/https://oaindikator.dk/oa-docs/overview/Open_Access_Indicator_2016_Overview_en.pdf</td><td>No (Sherpa/Romeo + DOAJ + lists of repositories and embargoed journals)</td><td>DNK</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>1</td><td>1</td><td>The Danish Open Access Indicator is an annual national report produced by the Danish Ministry of Higher Education and Science to measure the share of scientific publications from Danish research institutions that are available in open access. Launched in 2016 (covering data from 2015 onward), it use…</td><td>National</td><td>Government Ministry / Agency</td><td>Danish Agency for Higher Education and Science (Ministry)</td><td>2016</td><td>Ongoing</td><td>Open Access</td><td>University CRIS data aggregated nationally; DOAJ and Sherpa/RoMEO for journal/policy info</td><td>Publications from all Danish universities are checked against OA criteria and the results are published as national statistics (e.g., % of outputs that are green/gold OA). The methodology ensures consistent, controlled counts across institutions. Technical documentation is available (incl. a 2016 te…</td><td>Used by Danish authorities and institutions to monitor compliance with the national Open Access Strategy (which aimed for 100% OA by 2025). It highlights trends and areas for improvement in each annual release.</td><td>Yes – measures compliance with Denmark’s national OA policy milestones (e.g., Open Access proportion by certain dates) and helps enforce accountability.</td><td>2015–2025</td><td>https://ror.org/02sptwz63</td><td>RFO</td><td>publications</td><td>N/A</td><td>N/A</td><td>restricted, open</td></tr><tr><td class="dt-right">13</td><td>Dutch Open Science Dashboard</td><td>https://dans.knaw.nl/en/data-expertise/monitoring-and-analysis/</td><td>N/A</td><td>Open/Restricted/Closed/Embargoed</td><td>Yes</td><td>No</td><td>No</td><td>N/A</td><td>No</td><td>NLD</td><td>Yes</td><td>0</td><td>0</td><td>0</td><td>1</td><td>0</td><td>A dashboard created in 2020 by Data Archiving and Networked Services (DANS) to monitor Open Science in the Netherlands. It intended to present indicators across open access publications, research data, infrastructure use, etc., at a national level (2020–2022), but the platform is currently inactive …</td><td>National</td><td>Research Organization / Institute</td><td>DANS (KNAW institute)</td><td>2020–2021</td><td>Discontinued</td><td>Open Access, Open Infrastructure &amp; Tools, PID</td><td>(N/A – unclear; likely sourced from national repositories, CRIS, OpenAIRE)</td><td>(N/A – Dashboard not operational. Was presumably an interactive site consolidating various OS metrics for NL.)</td><td>Limited use due to short operational period; insights from the prototype may have informed subsequent monitoring efforts in the Netherlands, but no live tool exists now.</td><td>Following the FAIR principles</td><td>2020–2022</td><td>https://ror.org/008pnp284</td><td>RFO</td><td>publications, data, infrastructure, other</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td class="dt-right">14</td><td>Open Access Monitor</td><td>https://www.openaccess.nl/en/about-open-access/open-access-monitor</td><td data-na="1"></td><td>Hybrid/Full Gold</td><td>Yes</td><td>Yes</td><td>Yes</td><td>[1] To determine which open access journals are available, we use the Directory of Open Access Journals (DOAJ). This is an online register of open access, peer-reviewed journals.<br><br><br><br>[2] With &quot;Hybrid and non-DOAJ OA&quot; we mean open articles in paid journals and open articles in open journals that are n…</td><td>No</td><td>NLD</td><td>Yes</td><td>0</td><td>1</td><td>0</td><td>1</td><td>0</td><td>An open access monitoring effort in the Netherlands (led by SURF, VSNU, NWO, and UKB) that tracked the percentage of publications by Dutch universities available in Open Access. Active around 2015–2024, it built on university publication data to provide annual figures on OA uptake. This monitor supp…</td><td>National</td><td>Academic / Research Consortia</td><td>SURF; VSNU (Association of Universities in NL); NWO; UKB</td><td>2016</td><td>Ongoing</td><td>Open Access, &quot;Open Access Cost (subscriptions, transformative agreements, and publisher payments(APC))&quot;, Transformative agreement</td><td>University CRIS/repository data aggregated by SURF/VSNU (likely using OpenAIRE or custom aggregation)</td><td>Annual report and web dashboard showing OA percentages per institution and overall. Emphasis on peer-reviewed articles. (The latest info suggests the monitor’s web pages are now static or archived.)</td><td>Provided transparency and accountability for the NL Open Access target (100% OA by 2020 as per national policy), informing negotiations with publishers and institutional repository strategies.</td><td>Yes – tracked compliance with national OA agreements (e.g., VSNU “Big Deal” open access targets). Institutions used it to gauge if they met mandate requirements.</td><td>2015–2024</td><td>https://ror.org/009vhk114, https://ror.org/05wvdt748, https://ror.org/04jsz6e67, N/A</td><td>RFO</td><td>publications</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td class="dt-right">15</td><td>Monitoring of open science and research</td><td>https://research.fi/en/science-innovation-policy/open-science-and-research-indicators</td><td>N/A</td><td>Open Acces Journals/Self-Archived/Other Open Access</td><td>Yes</td><td>No</td><td>Yes</td><td>N/A</td><td>No</td><td>FIN</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td><td>The objective of the monitoring of open science and research is to support the development of open science and research in organisations, support and verify the achievement of the objectives agreed in the Declaration and policies, and form an overall view of the state of openness in Finnish science …</td><td>National</td><td>Nonprofit Organization</td><td>The National Open Science and Research Coordination in the Federation of Finnish Learned Societies, with technical support by CSC – IT Center for Science Ltd.</td><td>2022</td><td>Ongoing</td><td>Open Access, Open Research Data, Open Infrastructure &amp; Tools, Open Educational Resources (OER) / Open Learning, Societal Impact, Public Engagement, Open Collaboration, Citizen Science, Open Access Cost (APC)</td><td>Open access publications via the national VIRTA Publication Information Service, Open Educational Resources (OERs) retrieved from the library of open educational resources aoe.fi.  Open Education and Open Educational Resources (OERs). A biannual survey is sent out to the Finnish universities, univer…</td><td>Finland’s Open Science and Research Indicators combine data retrieved from national research and open education resources data sources (for open access and open educational materials) with survey-based institutional reporting.<br><br>This hybrid approach ensures both quantitative evidence and contextual u…</td><td>Monitoring provides an overview of the current state of progress in the Finnish research community, especially in relation to European benchmarks. National monitoring also provides national information required in various international comparisons for open science and research.<br><br>Organisations can us…</td><td>No information found</td><td>2011–2024</td><td>https://ror.org/02w52zt87</td><td>RFO</td><td>publications, other</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td class="dt-right">16</td><td>Open Access Monitor Austria</td><td>https://oamonitor.obvsg.at/</td><td>https://oamonitor.obvsg.at/faq</td><td>Reduced - Gold/Hybrid/Green/Closed (+ Unknown à afficher en optionnel) / Diamond/Gold pure/Hybrid/Green-post/Green-pre/Bronze/Closed</td><td>Yes</td><td>Yes</td><td>No</td><td>Using a set of OA Definitions  Most monitoring approached are not only using one OA definition they are using OA categories like gold, hybrid and green to differentiate. In this case in the “lower” definition has to take into account the higher definitions. Lets say we like to use gold (1,4,1,1,2), …</td><td>Unpaywall</td><td>AUT</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>The Open Access Monitor Austria (OAMA) gathers publication data from various sources (eg CRIS systems) to enable Austria-wide open access monitoring and to support negotiations with scientific publishers. The monitor is designed to visualize the progress of Open Access in scientific publications in …</td><td>National</td><td>Academic / Research Consortia</td><td>The University of Vienna headed its foundational development (via the AT2OA and AT2OA² projects), while technical and strategic coordination was spearheaded by the Institute of Science and Technology Austria (ISTA) and BOKU University. Its long-term operation is now managed by the Austrian Library N…</td><td>2017</td><td>Ongoing</td><td>Open Access</td><td>The monitor is designed to visualize the progress of Open Access in scientific publications in Austria. The publication data are either imported from the participating institutions&#39; current information systems or provided manually by the institutions themselves.</td><td>Aggregates and visualizes OA publication data from Austrian research institutions. Publication records from CRIS systems are imported and checked for open access status. The platform supports evidence-based negotiations with publishers.</td><td>Supports Austria-wide open access policy and publisher negotiations by providing transparent, up-to-date data on OA publishing rates across institutions.</td><td>Yes,The monitor’s results are formally used by the FWF to verify mandates, enabling sanctions such as withholding final grant payments or blocking future funding for non-compliant researchers. Nationally, the data informs university performance agreements with the Ministry (BMBWF), where OA rates se…</td><td>2014–2025</td><td>https://ror.org/03gng8t46</td><td>RFO</td><td>publications</td><td>MIT</td><td>N/A</td><td>restricted, open</td></tr><tr><td class="dt-right">17</td><td>Swiss Open Access Monitor</td><td>https://oamonitor.ch/</td><td>https://oamonitor.ch/wiki/open-access-typology/</td><td>Diamond/Gold/Hybrid/Green/Closed</td><td>Yes</td><td>Yes</td><td>Yes</td><td>OA category: Definition<br><br>Diamond: Same as the Gold category, Platinum/Diamond content is openly available to readers from the publisher&#39;s site. For Gold, fees have to be paid. For Platinum/Diamond no fees were paid.<br><br>Gold: Resources are OA first publications in journals, as a monograph or a contribu…</td><td>OpenAlex</td><td>CHE</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>The Swiss Open Access Monitor (NOAM) was launched as part of a national project to collect, visualize, and share data on open access in Switzerland. It provides core indicators aligned with the Swiss National Open Access Strategy, such as the percentage of publications from Swiss universities availa…</td><td>National</td><td>Government Ministry / Agency</td><td>Consortium of Swiss Academic Libraries (Project NOAM)</td><td>2022</td><td>Ongoing</td><td>Open Access, Open Access Journals</td><td>Metadata from institutional repositories and databases (national library network), Unpaywall for OA status</td><td>Dashboards at national and institutional level show OA rates and numbers, updated periodically. NOAM provides a centralized platform for Swiss universities to compare and benchmark their open access performance, supporting implementation of open science policies.</td><td>Used in monitoring the mandated targets set by swissuniversities (the rectors’ conference) and informing whether additional measures are needed to reach full OA. Also provides data for annual Open Science reports.</td><td>Yes – provides accountability for the Swiss national OA strategy (it directly shows if institutions are meeting the expected OA percentages each year).</td><td>2020–2025</td><td>https://ror.org/01jmqcy63</td><td>RPO</td><td>publications</td><td>N/A</td><td>N/A</td><td>open</td></tr><tr><td class="dt-right">18</td><td>OA-barometer for open publishing</td><td>https://www.openscience.no/en/node/3361</td><td>https://www.openscience.no/oa-barometer/metode-beregning-av-apen-tilgang</td><td>Diamond/Gold/Hybrid (ordinary)/Hybrid (with Norwegian read-and-publish agreements/Green/Deposited/Closed)</td><td>Yes</td><td>Yes</td><td>No</td><td>Calculation of status<br><br>The OA barometer determines the OA status of an individual article in a step-by-step process. At each step, it assesses whether the article is eligible for a specific OA status. Once a status has been assigned, the process stops, meaning that subsequent steps are not performed…</td><td>Unpaywall</td><td>NOR</td><td>No</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>The Norwegian Open Access Barometer is an initiative by Sikt (Norwegian Agency for Shared Services in Education and Research) to track the growth of open access publishing in Norway. Since 2013, it has measured the percentage of Norwegian scientific publications that are openly accessible. The Barom…</td><td>National</td><td>Funder</td><td>Sikt – Norwegian Agency for Shared Services in Edu. and Research</td><td>Not Found</td><td>Ongoing</td><td>Open Access</td><td>CRIStin (Current Research Info System in Norway) publication data; Unpaywall/DOAJ for OA status</td><td>The OA-barometer presents interactive graphs (via openscience.no) showing the increase in OA outputs in Norway from 2013 to present in absolute numbers and percentages. Methodology (in Norwegian) details how OA status is calculated (accounting for Gold, Hybrid, Green).</td><td>Used by universities and the government to evaluate the effectiveness of agreements with publishers and institutional policies. As of 2023, ~80% of Norway’s research articles were open access, demonstrating significant progress which the Barometer helped document.</td><td>Yes – monitors compliance with national requirements (e.g., Research Council’s Plan S mandate and institutional OA policies) by providing transparency on whether researchers make their work OA.</td><td>2013–2024</td><td>https://ror.org/03zee5r16</td><td>RFO</td><td>publications</td><td>CC-BY-4.0</td><td>N/A</td><td>restricted, open</td></tr><tr><td class="dt-right">19</td><td>CHORUS Dashboard: CSIRO</td><td>https://dashboard.chorusaccess.org/csiro#/summary</td><td>N/A</td><td>Verified Open Access on publishers site/Unknown</td><td>No</td><td>N/A</td><td>Yes</td><td>Number of DOIs recorded as open access on publishers site (https://www.chorusaccess.org/resources/chorus-for-institutions/chorus-institution-dashboard-service/)</td><td>No</td><td>USA</td><td>Yes</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>CHORUS (Clearinghouse for the Open Research of the US) provides a customized dashboard for CSIRO, Australia’s science agency. This dashboard tracks publications resulting from CSIRO funding and shows their public access status (open or under embargo), data availability, and compliance with CSIRO’s o…</td><td>National</td><td>Government Ministry / Agency</td><td>Commonwealth Scientific and Industrial Research Organisation (CSIRO)</td><td>2022</td><td>Ongoing</td><td>Open Access, Open Research Data, ORCID ID</td><td>Crossref FundRef metadata (tagged CSIRO); CHORUS open API and publisher feeds</td><td>CHORUS dashboards display key metrics: total publications identified, % available OA, % with associated data, average embargo duration, etc.. For CSIRO, it continually checks newly published papers with CSIRO grants and whether they are openly accessible (either via journal site or repository).</td><td>Facilitates compliance monitoring for CSIRO’s Open Access mandate (which likely requires OA within 12 months). CSIRO staff can quickly see trends and address non-compliant papers.</td><td>Yes – explicitly monitors compliance (CHORUS will trigger alerts if a paper should be open but isn’t after embargo). This helps ensure funded research is accessible to the public.</td><td>2020–2025</td><td>https://ror.org/03qn8fb07</td><td>RFO</td><td>publications, data</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td class="dt-right">20</td><td>Open Access Monitor</td><td>https://www.oamonitor.uzh.ch/de.html</td><td data-na="1"></td><td>Green/Gold/Hybrid/Closed ET Open/Embargoed/Restricted/Closed</td><td>Yes</td><td>Yes</td><td>Yes</td><td>No methodology available. Publication data comes from the ZORA institutional repository (https://www.zora.uzh.ch/home), which provides OA status drawn from Unpaywall. However, the Bronze category does not appear, which shows that the data has been recategorized, although it is unclear how.</td><td>Unpaywall</td><td>CHE</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>The University of Zurich (UZH) Open Access Monitor is an institutional dashboard (launched ~2022) that visualizes the development of open access at UZH and its associated University Hospitals. It shows the percentage of UZH publications that are OA over time, broken down by faculty or institute. The…</td><td>Institutional</td><td>Research Organization / Institute, University / Higher Education Institution</td><td>University of Zurich &amp; University Hospital Zurich</td><td>2021</td><td>Ongoing</td><td>Open Access, Open Access Journals, &quot;Open Access Cost (subscriptions, transformative agreements, and publisher payments(APC))&quot;</td><td>UZH’s institutional repository (ZORA) metadata; Unpaywall for external OA status</td><td>Data from ZORA (which contains nearly all UZH publications) is analyzed for OA availability. The monitor (CC BY 4.0 licensed) displays interactive graphs and allows filtering by year or faculty. It also provides a license breakdown (via an API called Papago) and other details.</td><td>The UZH monitor has improved awareness within the university, showing steady increases in OA rates and helping target initiatives (e.g., repository deposits or fund support) to reach 100% OA.</td><td>UZH’s open science policy goals are tracked (it likely has internal targets for OA percentage). The monitor thus checks compliance with those institutional goals.</td><td>1897–2026</td><td>https://ror.org/02crff812</td><td>RPO</td><td>publications</td><td>CC-BY-4.0</td><td>CC0-1.0</td><td>open</td></tr><tr><td class="dt-right">21</td><td>Observatory of open access</td><td>https://bibliotecnica.upc.edu/en/observatori</td><td>https://bibliotecnica.upc.edu/en/observatory#methodology</td><td>Pure/Hybrid/Bronze/Repository/No AO VERSION ENRICHIE Pure/Pure in repositories/Hybrid/Hybrid in repositories/Bronze/Bronze in repositories/Only in repositories/No AO</td><td>Yes</td><td>Yes</td><td>No</td><td>Methodology<br><br>The Observatory shows for each year from 2011, the scientific articles of each university published in open and closed access.<br><br><br><br>Until 2021, the measurement of open access has been calculated from the data extracted from Web of Science and Scopus and using Unpaywall. The dataset with t…</td><td>OpenAlex</td><td>ESP</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>This observatory aims to monitor the state of Open Access in Catalan universities. Currently, the source of information used is Openalex.</td><td>Sub-national / Regional</td><td>University / Higher Education Institution</td><td>Universitat Politècnica de Catalunya</td><td>2016</td><td>Ongoing</td><td>Open Access</td><td>Until 2021, the degree of openness has been calculated from data extracted from Web of Science and Scopus and using the Unpaywall. The dataset with the data 2011-2021 is published in CORA-RDR. From 2023, data extracted fromOpenalex from ROR of each university.</td><td>After removing the duplicates, the DOI retrieves the number of items that:<br><br>•        have been published in pure open access journals whether or not an APC has been paid (diamond journals)<br><br>•        have been published in hybrid journals, ie subscription journals that offer authors to publish in ope…</td><td>Provides universities in Catalonia with a monitoring tool to assess the state of open access in their publications, supporting institutional and national open science policies.</td><td>Supports compliance with open access mandates in Spain and the EU</td><td>2011–2024</td><td>https://ror.org/03mb6wj31</td><td>RPO</td><td>publications</td><td>N/A</td><td>N/A</td><td>restricted, open</td></tr><tr><td class="dt-right">22</td><td>Charité Dashboard on Responsible Research</td><td>https://quest-dashboard.charite.de/#tabStart</td><td>https://quest-dashboard.charite.de/#tabMethods</td><td>Hybrid/Green/Gold (closed est implicite)</td><td>Yes</td><td>Yes</td><td>Yes</td><td>What it measures:<br><br>The open access metric measures the degree of openness of the publications by Charité and BIH researchers. Open access publications are available to everyone worldwide for free, helping to distribute research results quickly and transparently.<br><br><br><br>How it was calculated:<br><br>The Charit…</td><td>Unpaywall</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>0</td><td>1</td><td>The Charité Metrics Dashboard on Responsible Research is an institutional open science dashboard covering Charité – Universitätsmedizin Berlin. Developed by the BIH QUEST Center, it provides an overview of various “responsible research” metrics at Charité. These include the percentage of publication…</td><td>Institutional</td><td>Research Organization / Institute</td><td>BIH QUEST Center, Charité – Berlin Institute of Health</td><td>2022</td><td>Ongoing</td><td>Open Access, Open Research Data, Open Research Software / Code, Clinical Trials, &quot;Transparency (founding statements, limitations, Conflict of interests etc.)&quot;, Results reporting for clinical trials</td><td>Internal data (publication database), trial registries (e.g., DRKS/ClinicalTrials.gov), repository links (Zenodo/GitHub)</td><td>The dashboard is interactive and updated regularly. It compiles data from Charité’s systems and external sources to calculate metrics like: % of Charité articles open access, % with an open dataset, % with open code, number of registered clinical trials vs published, etc.. It visualizes progress ove…</td><td>This dashboard is used by Charité’s leadership to identify areas for improvement (e.g., if data sharing is low in certain institutes) and to demonstrate Charité’s advances in open science to funders and the public. It has already shown positive trends, thereby reinforcing policies like open access p…</td><td>Partially – it monitors compliance with Charité’s own policies (e.g., Charité’s open access mandate or DFG guidelines for clinical trials). It’s not an enforcement tool but a monitoring one that can influence internal evaluations and incentives.</td><td>2016–2023</td><td>https://ror.org/0493xsw21, https://ror.org/001w7jn25</td><td>RPO</td><td>publications, data, software, infrastructure, other</td><td>MIT</td><td>N/A</td><td>restricted, open</td></tr><tr><td class="dt-right">23</td><td>Charité Open Access Dashboard</td><td>https://medbib-charite.github.io/oa-dashboard/</td><td>https://medbib-charite.github.io/oa-dashboard/#about</td><td>Gold/Hybrid/Green/Bronze/Closed/No Result</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Open Access (OA) status or “color”:<br><br>Unpaywall is used to ascertain the open access status of articles via DOI. For the 2021 articles, data was requested via the Unpaywall REST API with full metadata records. The OA-status in the dashboard differs slightly from the status as delivered by Unpaywall. …</td><td>Unpaywall</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>A specialized Open Access Dashboard created by the Charité Medical Library to track open access publications by Charité researchers (covering 2017–2023). It provides detailed stats on the number and proportion of publications that are OA, types of open access (gold vs. green), and trends over time. …</td><td>Institutional</td><td>Research Organization / Institute</td><td>Charité Medical Library (Berlin)</td><td>2023</td><td>Ongoing</td><td>Open Access, Open Access Journals</td><td>PubMed/Scopus records for Charité publications; Unpaywall for OA status</td><td>The dashboard (a static GitHub Pages site) includes interactive graphs and an “About” section explaining data sources. It uses library-maintained publication lists and cross-references them with Unpaywall to determine OA availability. Data is updated periodically by library staff.</td><td>It has raised awareness among Charité faculty of the importance of repository deposits and choosing open venues. Over the tracked period, Charité’s OA percentage has grown, partly visible due to this transparency tool.</td><td>Indirectly – monitors adherence to Charité’s OA policies and agreements. Since Charité researchers are encouraged (and funded) to publish OA, the dashboard shows if those efforts meet targets.</td><td>2017–2023</td><td>https://ror.org/001w7jn25</td><td>RPO</td><td>publications</td><td>N/A</td><td>N/A</td><td>restricted, open</td></tr><tr><td class="dt-right">24</td><td>Open Science Dashboard for the Department of Earth Sciences, Freie Universität Berlin</td><td>https://quest-open-earthsciences.charite.de/#tabOA</td><td>https://zenodo.org/records/10998219</td><td>Gold/Hybrid/Green/Bronze/Closed</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Gold Open Access<br><br>Gold articles have all the same characteristics as Hybrid articles (inclusive Creative Commons licence),<br><br>but are published in all-open access journals, which are in turn called &quot;Gold journals&quot;, or just &quot;OA<br><br>journals&quot;.<br><br>Green Open Access<br><br>Green articles are published in toll-access…</td><td>Unpaywall</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>An open science dashboard for the Department of Earth Sciences at Freie Universität Berlin, developed by the BIH QUEST Center. It presents department-specific metrics on open access publications, open research data, and other open science practices. For example, it tracks what portion of Earth Scien…</td><td>Institutional</td><td>Research Organization / Institute</td><td>BIH QUEST Center; FU Berlin Dept. of Earth Sciences</td><td>2021</td><td>Ongoing</td><td>Open Access, Open Access Journals</td><td>Department’s publication list (from FU repository); Data repositories (PANGAEA etc.) for links; OpenAIRE/Unpaywall for status</td><td>The dashboard is similar to Charité’s but scoped to one department. It includes an indicator for open data (particularly important in Earth sciences). It was implemented with community input and open-source code (MIT for code, CC-BY-4.0 for data).</td><td>This granularity allows the department to identify champions and laggards in open science. It also provides evidence when applying for funding or awards (e.g., demonstrating improvement in open practices).</td><td>Not a compliance tool per se, but having these metrics likely encourages compliance with funding requirements (many Earth science grants expect data sharing, etc.).</td><td>2016–2023</td><td>https://ror.org/0493xsw21, https://ror.org/046ak2485</td><td>RPO</td><td>publications</td><td>MIT</td><td>CC-BY-4.0</td><td>open</td></tr><tr><td class="dt-right">25</td><td>Open Access Dashboard</td><td>https://www.resources.osc.lmu.de/bibliography/OA-graph.html</td><td>https://www.resources.osc.lmu.de/bibliography/about.html</td><td>Gold/Hybrid/Bronze/Green</td><td>Yes</td><td>Yes</td><td>Yes</td><td>The only information is that this seems to be drawn from OpenAlex (albeit without the Diamond category): &quot;Bibliometrics analysis of the members of the LMU Open Science Center. These analyses are only possible because of the great work by the OpenAlex team and the openalexR package by Massimo Aria an…</td><td>OpenAlex</td><td>DEU</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>A dashboard by the LMU Open Science Center (Ludwig-Maximilians-Universität München) that visualizes the open access status of LMU’s research publications (covering 1990–2022). It provides a graph (“OA-graph”) showing the growth of open access at LMU, likely including the percentage of publications t…</td><td>Institutional</td><td>Research Organization / Institute</td><td>LMU Munich Open Science Center</td><td>2013</td><td>Ongoing</td><td>Open Access, Open Collaboration</td><td>Open Alex</td><td>The dashboard is a static visualization (perhaps updated manually). It likely draws from bibliometric databases to count LMU outputs and then marks those with OA availability. The results are presented as an interactive or downloadable graphic via the OSC website.</td><td>It provides transparency for LMU’s leadership and library on how their efforts (like institutional repository, agreements) have impacted OA availability. It also highlights LMU’s commitment to open science (LMU is part of the ENABLE network).</td><td>– (informal compliance monitoring; LMU has an OA policy but no strict mandate)</td><td>1990–2022</td><td>https://ror.org/05591te55</td><td>RPO</td><td>publications</td><td>N/A</td><td>N/A</td><td>open</td></tr><tr><td class="dt-right">26</td><td>UNIL Open Access barometer</td><td>https://www.unil.ch/unil/fr/home/menuinst/recherche/open-science/open-access/cadre-strategique-et-institutionnel/barometre-open-access-unil.html</td><td>https://www.unil.ch/unil/en/home/menuinst/recherche/open-science/open-access/cadre-strategique-et-institutionnel/barometre-open-access-unil/methodologie.html</td><td>Gold/Hybride/Green/Green (embargo)/Bronze/Fermé</td><td>Yes</td><td>Yes</td><td>No</td><td>Methodology: Real-time barometer<br><br>OA rate<br><br>Definition of each type of Open Access:<br><br><br><br>Gold: publication immediately available in OA (at the time of publication) in its published version. For articles, this refers to publications in pure Gold OA journals (all articles in the journal are OA).<br><br>Hybrid:…</td><td>Unpaywall</td><td>CHE</td><td>Yes</td><td>1</td><td>1</td><td>1</td><td>1</td><td>0</td><td>The University of Lausanne’s Open Access Barometer (since 2020) tracks the evolution of open access publishing among UNIL researchers. The barometer provides yearly statistics on what percentage of UNIL’s publications are freely accessible (via journals or the institutional repository), helping to a…</td><td>Institutional</td><td>University / Higher Education Institution, Research Organization / Institute</td><td>Université de Lausanne (UNIL)</td><td>2025</td><td>Ongoing</td><td>Open Access</td><td>UNIL’s institutional repository (Serval) data; Unpaywall/Crossref for external OA status</td><td>The barometer is published on UNIL’s site, possibly as an annual report or web dashboard. It shows OA rates and might highlight notable changes (e.g., effects of new mandates or Read&amp;Publish deals). Legal info on the site suggests it adheres to the university’s data policies.</td><td>It serves both as a promotional tool (showcasing UNIL’s commitment to open science) and an internal diagnostic (identifying which disciplines need more support or which OA routes are most used).</td><td>Monitors compliance with UNIL’s internal open access expectations and Swiss national targets. While not enforcing, the visibility can drive compliance (naming and praising top-performing faculties, etc.).</td><td>2020–2024</td><td>https://ror.org/019whta54</td><td>RPO</td><td>publications</td><td>N/A</td><td>N/A</td><td>open</td></tr><tr><td class="dt-right">27</td><td>Portal de la recerca catalunya</td><td>https://portalrecerca.csuc.cat/estadistiques/publicacions/ao#pills-tipologia</td><td>https://portalrecerca.csuc.cat/estadistiques/publicacions/ao#pills-metodologia</td><td>Closed/Repository/Hybrid/Bronze/Diamond/Gold</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Closed    It does not offer open access.<br><br>Repository    Open access in institutional or thematic repositories. It should be noted that embargoes imposed by publishers on articles deposited in repositories are not recorded as open until the embargo period has elapsed (normally 12 or 24 months).<br><br>Hybrid    Ope…</td><td>Open Alex</td><td>ESP</td><td>No</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>N/A (not in original dataset)</td><td>1918–2025</td><td>https://ror.org/007rty190</td><td>RPO</td><td>publications</td><td>N/A</td><td>N/A</td><td>N/A</td></tr><tr><td class="dt-right">28</td><td>Sweden&#39;s Open Access in numbers</td><td>https://www.kb.se/for-bibliotekssektorn/eng/open-science/open-access/open-access-in-numbers.html</td><td data-na="1"></td><td>Gold/Hybrid/Only Green/Locked</td><td>Yes</td><td>Yes</td><td>Yes</td><td>This report reports on the development of openly available peer-reviewed articles, published by Swedish research organizations that supply data to Swepub. Data is retrieved from Swepub and combined with data from Unpaywall.Link to another website., a global service that provides information on open …</td><td>Unpaywall</td><td>SWE</td><td>Yes</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>The initiative is a report of the develpment of openly available peer-reviewed articles published by Swedish research organizations that supply data to Swepub.</td><td>National</td><td>University / Higher Education Institution</td><td>National Library of Sweden</td><td>2018</td><td>Ongoing</td><td>Open Access</td><td>Data is retrieved from Swepub and combined with data from Unpaywall.Link to another website., a global service that provides information on open access for articles.</td><td>KB is tasked with promoting and coordinating the work for open access to scientific publications. The goal is for the publications to be freely available via the internet under an open license, so that everyone can read, reuse and disseminate the research results.</td><td>The statistics show the development of openly accessible scientific articles in Sweden.</td><td>No information found</td><td>2020–2024</td><td>https://ror.org/049bh0z35</td><td>RPO</td><td>publications</td><td>N/A</td><td>N/A</td><td>open</td></tr><tr><td class="dt-right">29</td><td>Open Access Monitor Korea</td><td>https://www.kesli.or.kr/oamk/kArticle/kArticle.do%3Bjsessionid%3DCA11826A0A29EA072284A4A7FED69004.kesli_oa_right</td><td data-na="1"></td><td>Gold/Hybrid/Bronze/Green/Closed</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Years: 2009-2022<br><br>Analysis target papers: Only papers with DOIs among the data provided by Unpaywall<br><br>   are applied to the results of mapping with the Web of Science SCIE·SSCI·AHCI journal list.<br><br>   ※ 89% of global papers and 95% of domestic papers from 2009 to 2021 are mapped.<br><br>   ※ 94% of global …</td><td>Unpaywall</td><td>KOR</td><td>No</td><td>1</td><td>1</td><td>1</td><td>1</td><td>1</td><td>The DataON (Korea Research Data Platform) monitors domestic and international research data production and usage status in Korea. It tracks datasets, software, and research outputs from Korean research institutions, providing statistics on data submissions, access types, and disciplinary distributio…</td><td>National</td><td>Government Ministry / Agency</td><td>Korea Institute of Science and Technology Information</td><td>2024</td><td>Ongoing</td><td>Open Access, Open Research Data, Open Research Software / Code, FAIR Data / FAIR Principles</td><td>The platform aggregates data from Korean research institutions including 31+ domestic providers (e.g., Korean research institutes like KARI, KIGAM, KBSI) and international sources (OpenAIRE with 3.2M+ datasets, FRDR, HARVARD Dataverse, etc.). As of 2025, monitors 3.5M+ datasets (18,724 domestic, 3.5…</td><td>DataON uses an integrated monitoring system that collects metadata from institutional repositories, research information systems (CRIS), and international data platforms. The platform provides: (1) Annual statistics on dataset submissions by year and institution; (2) Subject classification across di…</td><td>Not found - website in Korean - harder to translate</td><td>Not found - website in Korean - harder to translate</td><td>2009–2021</td><td>https://ror.org/01k4yrm29</td><td>RPO</td><td>publications, other</td><td>N/A</td><td>N/A</td><td>restricted, open</td></tr><tr><td class="dt-right">30</td><td>Slovenian Open Science Monitor</td><td>https://monitor.openscience.si/</td><td data-na="1"></td><td>Open Access/Free Access/Closed Access</td><td>Yes</td><td>No</td><td>Yes</td><td>Free access<br><br>Access to digital objects whose copyright is protected in the same way as in subscription publications, i.e. reading is free of charge, but further use, modification, and distribution are prohibited without the consent of the copyright owners. Open access<br><br>Free access to the digital obj…</td><td>No (at the moment, the data comes from a Slovenian CRIS but OpenAlex will be integrated : &quot;In future versions of the monitor, we will also include metadata about digital objects, which have not yet been added to the aforementioned sources but can be found in Crossref, Datacite, OpenAlex and OpenAire…</td><td>SVN</td><td>Yes</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>The Open Science Monitor is a tool that allows the measurement of the openness of scientific research results in Slovenia. The Monitor contains digital objects, of which at least one author is studying or working in Slovenia. The progress of open science in Slovenia is measured with indicators of th…</td><td>National</td><td>Government Ministry / Agency</td><td>Republic of Slovinia: Ministry of Higher Education, Science and Innovation</td><td>2023</td><td>Ongoing</td><td>Open Access, Open Research Data, Open Methods / Protocols, Open Infrastructure &amp; Tools</td><td>The basis for the monitor is metadata from the national bibliographic system COBISS, Slovenian open access infrastructure and the national open data portal.<br><br><br><br>In future versions of the monitor, we will also include metadata about digital objects, which have not yet been added to the aforementioned …</td><td>The Monitor contains digital objects, of which at least one author is studying or working in Slovenia. The progress of open science in Slovenia is measured with indicators of the openness of scientific publications, research data, software, doctoral dissertations, and other digital objects.. The Ope…</td><td>No information found</td><td>No information found</td><td>2010–2025</td><td>https://ror.org/059bp8k51</td><td>RFO</td><td>publications, data, software, other</td><td>N/A</td><td>N/A</td><td>open</td></tr></tbody></table></div></div>
-<p><em>Cells longer than 300 characters are cut (…).</em></p>
-<h4 id="descriptives-overview">Descriptives Overview</h4>
-<p>We found 24 columns with at least one missing value.</p>
-<h5 id="supplementary_materials_3.xlsx-dataset-final-1">Supplementary_Materials_3.xlsx
-[Dataset Final]</h5>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Column</th><th>Representation</th><th>Level</th><th>Concept</th><th>Role</th><th>Unit</th><th class="dt-right">Rows</th><th class="dt-right">% Missing</th><th class="dt-right">N Unique</th><th class="dt-right">Mean</th><th class="dt-right">SD</th><th class="dt-right">Min</th><th class="dt-right">Max</th></tr></thead><tbody><tr><td>Methods</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">19.4</td><td class="dt-right">22</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Conditions_of_OA</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">6.5</td><td class="dt-right">4</td><td class="dt-right">0.966</td><td class="dt-right">2.556</td><td class="dt-right">0</td><td class="dt-right">14</td></tr><tr><td>Embargo_Period</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">6.5</td><td class="dt-right">4</td><td class="dt-right">1.379</td><td class="dt-right">3.61</td><td class="dt-right">0</td><td class="dt-right">20</td></tr><tr><td>License</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">6.5</td><td class="dt-right">4</td><td class="dt-right">1.517</td><td class="dt-right">3.961</td><td class="dt-right">0</td><td class="dt-right">22</td></tr><tr><td>Place_of_OA</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">6.5</td><td class="dt-right">4</td><td class="dt-right">1.655</td><td class="dt-right">4.312</td><td class="dt-right">0</td><td class="dt-right">24</td></tr><tr><td>Publication_Version</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">6.5</td><td class="dt-right">4</td><td class="dt-right">0.828</td><td class="dt-right">2.205</td><td class="dt-right">0</td><td class="dt-right">12</td></tr><tr><td>#</td><td>numeric</td><td>nominal</td><td>id</td><td>identifier</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">30</td><td class="dt-right">15.5</td><td class="dt-right">8.803</td><td class="dt-right">1</td><td class="dt-right">30</td></tr><tr><td>Binary OA rate indicator</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">2</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Categories</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">30</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Colors</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">3</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Countries</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">16</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Dashboard</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">29</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>English</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">2</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>OA definitions</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">28</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>OpenAlex/Unpaywall</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">10</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Typology</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">2</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>URL</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">31</td><td class="dt-right">3.2</td><td class="dt-right">30</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr></tbody></table></div>
-<h5 id="supplementary_materials_3.xlsx-enriched-dataset-final-1">Supplementary_Materials_3.xlsx
-[Enriched Dataset Final]</h5>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:65em;overflow:auto;"><table class="dt-static"><thead><tr><th>Column</th><th>Representation</th><th>Level</th><th>Concept</th><th>Role</th><th>Unit</th><th class="dt-right">Rows</th><th class="dt-right">% Missing</th><th class="dt-right">N Unique</th><th class="dt-right">Mean</th><th class="dt-right">SD</th><th class="dt-right">Min</th><th class="dt-right">Max</th></tr></thead><tbody><tr><td>Methods</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">16.7</td><td class="dt-right">22</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Year Monitoring Initiative Started  / ended</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">10</td><td class="dt-right">15</td><td class="dt-right">2020.037</td><td class="dt-right">3.937</td><td class="dt-right">2007</td><td class="dt-right">2025</td></tr><tr><td>Conditions_of_OA</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">6.7</td><td class="dt-right">3</td><td class="dt-right">0.5</td><td class="dt-right">0.509</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td>Embargo_Period</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">6.7</td><td class="dt-right">3</td><td class="dt-right">0.714</td><td class="dt-right">0.46</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td>License</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">6.7</td><td class="dt-right">3</td><td class="dt-right">0.786</td><td class="dt-right">0.418</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td>Place_of_OA</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">6.7</td><td class="dt-right">3</td><td class="dt-right">0.857</td><td class="dt-right">0.356</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td>Publication_Version</td><td>numeric</td><td>continuous</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">6.7</td><td class="dt-right">3</td><td class="dt-right">0.429</td><td class="dt-right">0.504</td><td class="dt-right">0</td><td class="dt-right">1</td></tr><tr><td>#</td><td>numeric</td><td>nominal</td><td>id</td><td>identifier</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">30</td><td class="dt-right">15.5</td><td class="dt-right">8.803</td><td class="dt-right">1</td><td class="dt-right">30</td></tr><tr><td>Binary OA rate indicator</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">2</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Brief Description of the Initiative and its Goal or Intent</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">30</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Categories</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">30</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Colors</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">3</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Countries</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">16</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Dashboard</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">29</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Dashboard license</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">5</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Data license</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">6</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Data source</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">3</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Data type</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">9</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Data types/sources used for Monitoring</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">30</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>English</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">2</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Intended Use of Monitoring Results</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">30</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Lead Organisation(s) Name</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">30</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Lead Organisation(s) Type</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">13</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Monitoring Mechanism / Approach</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">30</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>OA definitions</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">28</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Open Science Focus / Pillars Monitored</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">21</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>OpenAlex/Unpaywall</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">10</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Operational Scope of Monitoring Coverage</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">6</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Operational Status</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">3</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Operator type</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">3</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>ROR</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">27</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Time period</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">22</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Typology</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">2</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>URL</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">30</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr><tr><td>Use of Monitoring Results for Compliance or Enforcement</td><td>text</td><td>nominal</td><td></td><td>measure</td><td></td><td class="dt-right">30</td><td class="dt-right">0</td><td class="dt-right">28</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td></tr></tbody></table></div></div>
-<p>This module runs automated data-quality checks (empty columns, SPSS
-filter variables, category casing, stray whitespace, numbers stored as
-text, problematic and colliding column names, mixed text encodings,
-personal information, spreadsheet formatting, and careless responding)
-on the extracted data files.</p>
-<p>We examined 52 columns across 2 data files.</p>
-<h4 id="issues-identified">Issues Identified</h4>
-<p>21 file/column combinations have at least one issue.</p>
-<p><strong>About the personal-information flags.</strong> These are
-pattern matches, not confirmed disclosures, and they are tuned to
-over-report rather than miss something. Expect false positives:</p>
-<ul>
-<li><strong>Column names</strong> are matched against identifying words
-in English and other European languages (<code>email</code>,
-<code>telefoonnummer</code>, <code>geboortedatum</code>, …). A column
-called <code>phone_number</code> flags whether or not it holds one, and
-an empty or already-anonymised column flags on its name alone.</li>
-<li><strong>Values</strong> are matched against the shape of an
-identifier. An IP address pattern also matches a version string or a
-dotted numeric code; a card-number pattern requires both a real issuer
-prefix and a checksum, but a long numeric ID can still coincide.</li>
-<li><strong>Free text</strong> is flagged when a column holds long,
-mostly-distinct prose — the shape open-ended answers take. Most such
-columns contain no names at all.</li>
-</ul>
-<p>A flag means <em>look at this column</em>. Where the data is already
-de-identified (an <code>ip</code> column reading
-<code>Anonymized</code>, a <code>name</code> column the authors
-emptied), no action is needed.</p>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:52em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Column</th><th>Issues</th></tr></thead><tbody><tr><td>Supplementary_Materials_3.xlsx</td><td>Dataset Final</td><td><span title="47 cells use fill colour to encode information; colour is lost on CSV export.">🎨 Colour coding — 47 cells use fill colour to encode information</span></td></tr><tr><td>Supplementary_Materials_3.xlsx</td><td>Enriched Dataset Final</td><td><span title="101 cells use fill colour to encode information; colour is lost on CSV export.">🎨 Colour coding — 101 cells use fill colour to encode information</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Dataset Final]</td><td>Conditions_of_OA</td><td><span title="Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Dataset Final]</td><td>Embargo_Period</td><td><span title="Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Dataset Final]</td><td>License</td><td><span title="Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Dataset Final]</td><td>OA definitions</td><td><span title="Free-text column (median 887 characters, 93% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing.">🔒 Personally Identifying Information — Free-text column (median 887 characters, 93% distinct, 33% written ...</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Dataset Final]</td><td>OpenAlex/Unpaywall</td><td><span title="Column name has characters not allowed in file names (&quot;/&quot;). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file&#39;s header was not parsed as intended.">🏷️ Problematic column name — Column…</td></tr><tr><td>Supplementary_Materials_3.xlsx [Dataset Final]</td><td>Place_of_OA</td><td><span title="Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Dataset Final]</td><td>Publication_Version</td><td><span title="Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 94% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>Conditions_of_OA</td><td><span title="Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>Data types/sources used for Monitoring</td><td><span title="Column name has characters not allowed in file names (&quot;/&quot;). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file&#39;s header was not parsed as intended.">🏷️ Problematic column name — Column…</td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>Embargo_Period</td><td><span title="Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>Lead Organisation(s) Name</td><td>&lt;span title=&#39;1 value with leading/trailing whitespace: &quot;The University of Vienna headed its foundational development (via the AT2OA and AT2OA² projects), while technical and strategic coordination was spearheaded by the Institute of Science and Technology Austria (ISTA) and BOKU University. Its long…</td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>License</td><td><span title="Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>Monitoring Mechanism / Approach</td><td><span title="Column name has characters not allowed in file names (&quot;/&quot;). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file&#39;s header was not parsed as intended.">🏷️ Problematic column name — Column…</td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>OA definitions</td><td><span title="Free-text column (median 887 characters, 93% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing.">🔒 Personally Identifying Information — Free-text column (median 887 characters, 93% distinct, 33% written ...</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>Open Science Focus / Pillars Monitored</td><td><span title="Column name has characters not allowed in file names (&quot;/&quot;). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file&#39;s header was not parsed as intended.">🏷️ Problematic column name — Column…</td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>OpenAlex/Unpaywall</td><td><span title="Column name has characters not allowed in file names (&quot;/&quot;). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file&#39;s header was not parsed as intended.">🏷️ Problematic column name — Column…</td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>Place_of_OA</td><td><span title="Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>Publication_Version</td><td><span title="Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;">#️⃣ Numeric as text — Column is 93% numeric but 1 value cannot be parsed: &quot;N/A&quot;</span></td></tr><tr><td>Supplementary_Materials_3.xlsx [Enriched Dataset Final]</td><td>Year Monitoring Initiative Started  / ended</td><td><span title="Column is 90% numeric but 3 values cannot be parsed: &quot;2020–2021&quot;, &quot;Not Found&quot;, &quot;N/A (not in original dataset)&quot;">#️⃣ Numeric as text — Column is 90% numeric but 3 values cannot be parsed: &quot;2020–2021&quot;, &quot;...</span><br>&lt;span title=&#39;Column name has characters not allowed in file names (&quot;/&quot;). Su…</td></tr></tbody></table></div></div>
-<p><em>Cells longer than 300 characters are cut (…).</em></p>
-<h4 id="spreadsheet-formatting">Spreadsheet Formatting</h4>
-<p>We examined 1 spreadsheet file in the repository; 1 has at least one
-formatting issue.</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Sheet</th><th>Issue</th><th>Detail</th></tr></thead><tbody><tr><td>Supplementary_Materials_3.xlsx</td><td>Dataset Final</td><td>Colour coding</td><td>47 cells use fill colour to encode information; colour is lost on CSV export.</td></tr><tr><td>Supplementary_Materials_3.xlsx</td><td>Enriched Dataset Final</td><td>Colour coding</td><td>101 cells use fill colour to encode information; colour is lost on CSV export.</td></tr></tbody></table></div>
-<p>Spreadsheet formatting such as colour, merged cells, and blank
-rows/columns is not preserved when data are read programmatically or
-exported to CSV. Store data as a plain rectangular table (one header
-row, one column per variable, no colour-encoded meaning) so it is
-machine-readable.</p>
-<h4 id="careless-responding">Careless Responding</h4>
-<p>No file could be screened for careless responding.</p>
-<p><strong>What this does not cover.</strong> Only 0 of 2 data files
-could be screened: the rest had no detectable multi-item scale block, or
-too few respondents. Even in a screened file, these checks only look at
-multi-item rating scales — the only place where a repeated or flat
-answer pattern is interpretable. Single questions, open text,
-demographics and any item outside a detected scale block are never
-examined. A respondent can therefore answer most of a survey carelessly
-and still not be flagged here, and finding nothing is not evidence that
-a dataset is free of careless responding.</p>
-</div>
-</details>
-</div>
-<h2 id="improve">To check <span class="n">(1)</span></h2>
+<h2 id="improve">To check <span class="n">(3)</span></h2>
 <div class="check improve">
 <div class="check-head">
-<p><span class="tag improve">To check</span> <span class="check-title">Codebook Check</span></p>
+<p><span class="tag improve">To check</span> <span class="check-title">Repository Check</span></p>
 </div>
 <div class="rows">
 <div class="label">
 <p>What we found</p>
 </div>
 <div class="text">
-<p>We found no codebook or README documentation for the 52 extracted
-data columns.</p>
+<ul>
+<li>We could not check 1 repository: <a href="https://doi.org/10.57745/CKI9MX" class="uri">https://doi.org/10.57745/CKI9MX</a> (unfound).</li>
+<li>We found 0 files in 1 repository.</li>
+<li>We found 0 README files and 0 repositories without READMEs.</li>
+</ul>
 </div>
 </div>
 <details>
@@ -346,56 +242,111 @@ data columns.</p>
 Show details
 </summary>
 <div class="fold">
-<p>This module checks whether each extracted data column is documented
-in a codebook or README, and flags documented variables that never
-appear in the data.</p>
-<p>We examined 1 codebook/README/label source and 52 data columns across
-2 files.</p>
-<p>No codebook or README documentation was found, so no data columns
-could be matched to variable definitions.</p>
+<h4 id="repositories-that-could-not-be-checked">Repositories that could
+not be checked</h4>
+<p>These repositories are linked in the paper, but their contents could
+not be retrieved, so nothing below describes them. When the reason is
+that the platform did not answer, running the check again later may
+work.</p>
+<ul>
+<li><a href="https://doi.org/10.57745/CKI9MX" class="uri">https://doi.org/10.57745/CKI9MX</a>: unfound</li>
+</ul>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.57745/CKI9MX" target="_blank">doi.org/10.57745/CKI9MX</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.21411525" target="_blank">doi.org/10.5281/zenodo.21411525</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.15807481" target="_blank">doi.org/10.5281/zenodo.15807481</a></td><td>reference list</td><td>others&#39; data</td><td>a reference by others</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.1244154" target="_blank">doi.org/10.5281/zenodo.1244154</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.10998219" target="_blank">doi.org/10.5281/zenodo.10998219</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.18838876" target="_blank">doi.org/10.5281/zenodo.18838876</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.4905554" target="_blank">doi.org/10.5281/zenodo.4905554</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="osf.io/7B4AJ" target="_blank">osf.io/7B4AJ</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication: a preprint, an article or a manuscript, not a deposit</td></tr></tbody></table></div>
+<h4 id="repositories">Repositories</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th>Error</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.57745/CKI9MX" target="_blank">doi.org/10.57745/CKI9MX</a></td><td>dataverse</td><td>unfound</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr></tbody></table></div>
+<p>README files were found in all repositories.</p>
 </div>
 </details>
 </div>
-<h2 id="fine">Fine <span class="n">(1)</span></h2>
-<div class="done">
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag fine">Fine</span></p>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Code Check</span></p>
 </div>
-<div class="t">
-<p><a href="#detail-10">Repository Check</a></p>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
 </div>
-<div class="d">
+<div class="text">
 <ul>
-<li>We found 4 files in 1 repository.</li>
-<li>We found 1 README file and 0 repositories without READMEs.</li>
+<li>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</li>
+<li>We could not list every file of 1 repository, so the checks did not
+see all its files: <a href="https://doi.org/10.57745/CKI9MX" class="uri">https://doi.org/10.57745/CKI9MX</a> (could not be listed:
+unfound).</li>
 </ul>
 </div>
 </div>
+<details>
+<summary>
+Show details
+</summary>
+<div id="repositories-not-listed-in-full" class="fold">
+<h4>Repositories not listed in full</h4>
+<p>The checks below did not see every file of this repository, because
+it could not be listed in full:</p>
+<ul>
+<li><a href="https://doi.org/10.57745/CKI9MX" class="uri">https://doi.org/10.57745/CKI9MX</a>: could not be listed
+(unfound), so none of its files were checked.</li>
+</ul>
 </div>
-<h2 id="na">Not applicable <span class="n">(13)</span></h2>
+</details>
+</div>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Data Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<ul>
+<li>We found no files to analyse.</li>
+<li>We could not list every file of 1 repository, so the checks did not
+see all its files: <a href="https://doi.org/10.57745/CKI9MX" class="uri">https://doi.org/10.57745/CKI9MX</a> (could not be listed:
+unfound).</li>
+</ul>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div id="repositories-not-listed-in-full-1" class="fold">
+<h4>Repositories not listed in full</h4>
+<p>The checks below did not see every file of this repository, because
+it could not be listed in full:</p>
+<ul>
+<li><a href="https://doi.org/10.57745/CKI9MX" class="uri">https://doi.org/10.57745/CKI9MX</a>: could not be listed
+(unfound), so none of its files were checked.</li>
+</ul>
+</div>
+</details>
+</div>
+<h2 id="na">Not applicable <span class="n">(14)</span></h2>
 <div class="done">
 <div class="done-row">
 <div class="tagcell">
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-1">Ethics Approval Check</a></p>
-</div>
-<div class="d">
-<p>No papers appeared to report data about people or animals that need
-an ethics statement.</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-2">Power Analysis Check</a></p>
+<p><a href="#detail-1">Power Analysis Check</a></p>
 </div>
 <div class="d">
 <p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
 </div>
 </div>
 <div class="done-row">
@@ -414,11 +365,33 @@ an ethics statement.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p>Marginal Significance</p>
+<p><a href="#detail-4">PubPeer Comments</a></p>
 </div>
 <div class="d">
-<p>No effects were described with terms related to ‘marginally
-significant’.</p>
+<p>No references with comments in PubPeer were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-5">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-6">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
 </div>
 </div>
 <div class="done-row">
@@ -471,11 +444,34 @@ statistics written in APA format.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
-<p>Code Check</p>
+<p><a href="#detail-11">Ethics Approval Check</a></p>
 </div>
 <div class="d">
-<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
-and 0 JASP code files.</p>
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
 </div>
 </div>
 <div class="done-row">
@@ -492,81 +488,10 @@ reproducibility.</li>
 </ul>
 </div>
 </div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-14">PubPeer Comments</a></p>
-</div>
-<div class="d">
-<p>No references with comments in PubPeer were found.</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-15">RetractionWatch</a></p>
-</div>
-<div class="d">
-<p>No citations to articles in the RetractionWatch database were
-found.</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-16">Replication Check</a></p>
-</div>
-<div class="d">
-<p>No citations to articles in the FLoRA database were found.</p>
-</div>
-</div>
-</div>
-<h2 id="files">Files in the repository</h2>
-<p>Where the files sit within each repository. Each file is followed by
-how it was classified, which study it belongs to; junk files, hidden
-files and empty folders are marked.</p>
-<p><strong>Repository: <a href="https://doi.org/10.57745/CKI9MX" class="uri">https://doi.org/10.57745/CKI9MX</a></strong></p>
-<div style="max-height: 40em; overflow: auto;">
-<pre><code>├── README.txt                      📄 readme
-├── Supplementary_Materials_1.docx  📁 materials ex1
-├── Supplementary_Materials_2.docx  📁 materials ex1
-└── Supplementary_Materials_3.xlsx  📊 data      ex1</code></pre>
 </div>
 <h2 id="more-detail">More detail</h2>
 <div class="more">
 <details id="detail-1">
-<summary>
-Ethics Approval Check
-</summary>
-<div class="fold">
-<p>The paper appears to analyse an open resource, which needs no ethics
-statement of its own.</p>
-<p>We based this on:</p>
-<blockquote>
-<p>Unpaywall/OpenAlex occupies a near-hegemonic position as metadata
-provider (77% of monitors), shaping classification choices across the
-landscape.</p>
-</blockquote>
-<blockquote>
-<p>These categories have been popularized by Unpaywall, a browser
-extension and metadata provider which gives access to legal OA versions
-of publications and assigns these publications into OA color categories
-(Else, 2018; Hymers, 2026), and by its parent organization OpenAlex,
-which runs a nonproprietary academic bibliographic database.</p>
-</blockquote>
-<blockquote>
-<p>Firstly, Schneider and Pampel’s (2026) open dataset of Open Science
-dashboards (n=58).</p>
-</blockquote>
-</div>
-</details>
-<details id="detail-2">
 <summary>
 Power Analysis Check
 </summary>
@@ -603,33 +528,7 @@ indicated that with 64 participants in each group, and an alpha level of
 </details>
 </div>
 </details>
-<details id="detail-10">
-<summary>
-Repository Check
-</summary>
-<div class="fold">
-<h4 id="whose-deposits">Whose Deposits</h4>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.57745/CKI9MX" target="_blank">doi.org/10.57745/CKI9MX</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.21411525" target="_blank">doi.org/10.5281/zenodo.21411525</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.15807481" target="_blank">doi.org/10.5281/zenodo.15807481</a></td><td>reference list</td><td>others&#39; data</td><td>a reference by others</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.1244154" target="_blank">doi.org/10.5281/zenodo.1244154</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.10998219" target="_blank">doi.org/10.5281/zenodo.10998219</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.18838876" target="_blank">doi.org/10.5281/zenodo.18838876</a></td><td>reference list</td><td>others&#39; data</td><td>a reference by others</td></tr><tr><td><a href="https://doi.org/10.5281/zenodo.4905554" target="_blank">doi.org/10.5281/zenodo.4905554</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication in a repository (its record says so), without data or code files</td></tr><tr><td><a href="osf.io/7B4AJ" target="_blank">osf.io/7B4AJ</a></td><td>reference list</td><td>a publication, not a deposit</td><td>a publication: a preprint, an article or a manuscript, not a deposit</td></tr></tbody></table></div>
-<h4 id="repositories">Repositories</h4>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.57745/CKI9MX" target="_blank">doi.org/10.57745/CKI9MX</a></td><td>dataverse</td><td class="dt-right">4</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td></tr></tbody></table></div>
-<h4 id="files-1">Files</h4>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://doi.org/10.57745/CKI9MX</td><td><a href="https://entrepot.recherche.data.gouv.fr/api/access/datafile/762921" target="_blank">README.txt</a></td><td>1.1 kB</td><td>readme</td></tr><tr><td>https://doi.org/10.57745/CKI9MX</td><td><a href="https://entrepot.recherche.data.gouv.fr/api/access/datafile/762051" target="_blank">Supplementary_Materials_1.docx</a></td><td>25.4 kB</td><td>text</td></tr><tr><td>https://doi.org/10.57745/CKI9MX</td><td><a href="https://entrepot.recherche.data.gouv.fr/api/access/datafile/762052" target="_blank">Supplementary_Materials_2.docx</a></td><td>17.1 kB</td><td>text</td></tr><tr><td>https://doi.org/10.57745/CKI9MX</td><td><a href="https://entrepot.recherche.data.gouv.fr/api/access/datafile/762050" target="_blank">Supplementary_Materials_3.xlsx</a></td><td>58.3 kB</td><td>data</td></tr></tbody></table></div>
-<p>README files were found in all repositories.</p>
-<h4 id="file-classification">File Classification</h4>
-<details>
-<summary>
-See how every file was classified and grouped
-</summary>
-<p><strong>data</strong> (1 file)</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Supplementary_Materials_3.xlsx</td><td>ex1</td><td>Supplementary_Materials_3.xlsx</td></tr></tbody></table></div>
-<p><strong>documentation</strong> (1 file)</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>README.txt</td><td>—</td><td>README.txt</td></tr></tbody></table></div>
-<p><strong>materials</strong> (2 files)</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Supplementary_Materials_1.docx</td><td>ex1</td><td>Supplementary_Materials_1.docx</td></tr><tr><td>Supplementary_Materials_2.docx</td><td>ex1</td><td>Supplementary_Materials_2.docx</td></tr></tbody></table></div>
-</details>
-</div>
-</details>
-<details id="detail-14">
+<details id="detail-4">
 <summary>
 PubPeer Comments
 </summary>
@@ -638,7 +537,7 @@ PubPeer Comments
 PubPeer were found.</p>
 </div>
 </details>
-<details id="detail-15">
+<details id="detail-5">
 <summary>
 RetractionWatch
 </summary>
@@ -647,7 +546,7 @@ RetractionWatch
 RetractionWatch database were found.</p>
 </div>
 </details>
-<details id="detail-16">
+<details id="detail-6">
 <summary>
 Replication Check
 </summary>
@@ -656,124 +555,30 @@ Replication Check
 FLoRA database were found.</p>
 </div>
 </details>
-<details>
+<details id="detail-11">
 <summary>
-How Ethics Approval Check works
+Ethics Approval Check
 </summary>
 <div class="fold">
-<p>This module searches for statements of ethics approval, IRB approval,
-institutional review board approval, and related terms.</p>
-<p>Patterns are designed to capture:</p>
-<p><strong>Human research committee names</strong> -
-<code>Institutional Review Board</code> / IRB (US standard), also
-<code>Internal Review Board</code> -
-<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
-clinical trial term); not <code>IEC</code> followed by a number, which
-is a technical standard - <code>Ethical/Ethics Review Board</code>
-(generic) -
-<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
-in the singular or plural -
-<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
-- <code>Medical Ethics Committee</code>,
-<code>Bioethics Committee/Commission</code>,
-<code>Ethikkommission</code> -
-<code>Ethical Review Authority/Unit/Office/Agency</code> -
-<code>Human Subjects/Research Committee</code> /
-<code>Human Research Ethics (Advisory) Panel</code> -
-<code>Human Research Protection Office/Program</code>,
-<code>Office for Human Subjects Protection</code> -
-<code>Committee for/on the Protection of Human Subjects</code> -
-<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
-<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
-ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
-unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
-abbreviation, <code>DEC</code> as a decision-task label,
-<code>Reb</code> as an author surname), so these four require an
-ethics/approval/committee/board/panel/institutional/ protocol word
-within ~30 characters in the same sentence. IRB and IEC are kept
-unconstrained as they are not observed to collide in practice. - Dutch:
-<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
-<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
-<p><strong>Animal research committee names</strong> -
-<code>Institutional Animal Care and Use Committee</code> / IACUC (US
-standard) - Any sentence containing <code>animal(s)</code> and
-<code>committee</code> (or <code>board</code>/<code>panel</code>) within
-~5 words of each other — catches
-<code>Experimental Animal Care and Use Committee</code>,
-<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
-<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
-<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
-<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
-<code>Instantie voor Dierenwelzijn</code> / IvD - German:
-<code>Tierversuchskommission</code> / TvK (advisory committee under §15
-Tierschutzgesetz) - French:
-<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
-<code>Comité d&#39;éthique animale</code> - Spanish:
-<code>Comité de ética en experimentación animal</code> / CEEA</p>
-<p><strong>Approval phrasing</strong> -
-<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
-- <code>Ethically approved</code> -
-<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
--
-<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
-- <code>Study was ethically approved</code> -
-<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
-- <code>In accordance with ... ethical (guidelines|standards)</code> -
-<code>Ethics protocol</code> -
-<code>Approved under (protocol|reference|number)</code></p>
-<p><strong>Waiver / exemption</strong> -
-<code>Ethics/Ethical (waiver|exemption)</code> -
-<code>IRB (waiver|exemption|exempt)</code> -
-<code>Exempted from (ethics|irb|institutional review)</code> -
-<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
-- <code>Deemed exempt</code> - Ethics review that was not needed:
-<code>Ethics review was not required</code>,
-<code>did not require further ethical review</code>,
-<code>exempt from formal human   research ethics review</code>,
-<code>no new institutional ethics review</code></p>
-<p>A template line the authors have not filled in (“[Add ethics approval
-… here.]”) is not a statement.</p>
-<p><strong>Declaration of Helsinki</strong> -
-<code>Declaration of Helsinki</code> /
-<code>Helsinki Declaration</code></p>
-<p>Patterns are NOT designed to capture: - General ethical
-considerations or ethical dilemmas in study content - Mentions of
-“ethics” in theoretical or philosophical contexts - Author approval of a
-manuscript (e.g. “all authors approved the final version”) - Ethical
-behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
-containing “ethics” in path components</p>
-<p><strong>When a statement is expected</strong></p>
-<p>The module sorts each paper by where its data came from (the internal
-<code>.data_source()</code>; the signs and how the rule was tested are
-described in <code>R/data-source.R</code>): - <code>own</code>: the
-authors collected data from people or animals, for this paper, in an
-earlier study of their own, or (a protocol) will collect them; -
-<code>existing_records</code>: records about individual people that the
-authors obtained for this study, such as hospital records or a cohort; -
-<code>existing_unclear</code>: existing data about people from a source
-the module could not identify; - <code>open_resource</code>: an open
-resource any researcher can use, such as UK Biobank or NHANES; -
-<code>none</code>: no data about people or animals (a review,
-simulation, commentary, theory, tutorial, coding of published papers, or
-figures about groups); - <code>uncertain</code>: the signs were missing
-or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
-<p>A statement is expected for <code>own</code>,
-<code>existing_records</code> and <code>existing_unclear</code>. A paper
-without a statement in these classes, or in <code>uncertain</code>, is
-flagged. The module reads the text, and the results of
-<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
-<code>repo_check</code>, <code>data_check</code> and
-<code>prereg_check</code> when they ran before it (run it after them);
-without <code>stat_p_exact</code>, it finds the p-values in the
-text.</p>
-<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
-fixed, the module decided right whether a statement is needed for 86.9%
-(the earlier live-data search: 83.4%). Its main errors: other people’s
-studies described in the words of a new study, records and specimens
-described only as counts, and open resources the paper does not call
-open.</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
-manual</a>.</p>
+<p>The paper appears to analyse an open resource, which needs no ethics
+statement of its own.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Unpaywall/OpenAlex occupies a near-hegemonic position as metadata
+provider (77% of monitors), shaping classification choices across the
+landscape.</p>
+</blockquote>
+<blockquote>
+<p>These categories have been popularized by Unpaywall, a browser
+extension and metadata provider which gives access to legal OA versions
+of publications and assigns these publications into OA color categories
+(Else, 2018; Hymers, 2026), and by its parent organization OpenAlex,
+which runs a nonproprietary academic bibliographic database.</p>
+</blockquote>
+<blockquote>
+<p>Firstly, Schneider and Pampel’s (2026) open dataset of Open Science
+dashboards (n=58).</p>
+</blockquote>
 </div>
 </details>
 <details>
@@ -812,6 +617,37 @@ statements, 203 were correctly detected (true positives), 22 were missed
 (false negatives) and 21 were incorrectly detected (false positives).
 Overall, among all instances flagged as power statements, 90.6% were
 correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
 </div>
 </div>
 </details>
@@ -862,33 +698,99 @@ manual</a>.</p>
 </details>
 <details>
 <summary>
-How Marginal Significance works
+How PubPeer Comments works
 </summary>
 <div class="fold">
-<p>List all sentences that describe an effect as ‘marginally
-significant’.</p>
-<p>The marginal module searches for regular expressions that match a
-predefined pattern. The list of terms is a subset of those listed in a
-<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
-post by Matthew Hankins</a>. The module returns all sentences that match
-terms describing ‘marginally significant’ results.</p>
-<p>Some of the terms identified might not be problematic in some
-contexts, and there are ways to describe ‘marginal significance’ that
-are not detected by the module.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: In a sample of 51 papers with 87 statements, this module
-correctly identified 38 statements (true positives) and incorrectly
-flagged 22 statements (false positives). It failed to detect 27
-statements. Thus, among all statements flagged by the module, 63% were
-genuine cases (positive predictive value). However, the module missed
-42% of all true statements (false negative rate). This validation was
-made with an earlier, looser pattern; the pattern now requires
-“significant” or “significance” to follow the trigger word closely
-(#695).</p>
 </div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
 </div>
 </details>
 <details>
@@ -1087,53 +989,122 @@ sizes, it correctly indicated coherence in 480 (99%)</p>
 </details>
 <details>
 <summary>
-How Codebook Check works
+How Ethics Approval Check works
 </summary>
 <div class="fold">
-<p>This module checks whether the data columns in a repository are
-documented in a codebook or README. It locates codebook/readme files,
-extracts the variable definitions they contain, matches those
-definitions against the data columns extracted by
-<code>data_check</code>, and reports documentation coverage: how many
-data columns are documented, and which documented variables are never
-used.</p>
-<p>The Codebook Check module consumes the columns and file
-classification produced by <code>data_check</code> (and, transitively,
-<code>repo_check</code>). Files classified as <code>codebook</code> or
-<code>readme</code> are parsed with <code>parse_codebook()</code>, which
-reads structured tables (CSV/TSV/Excel with a variable-name column and a
-label column), embedded labels in haven files (SPSS/Stata/SAS), and
-plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
-labels from data files are also harvested directly.</p>
-<p>Each data column is then matched against the parsed variable
-definitions with <code>match_column_labels()</code>, using
-normalised-name matching with experiment-group scoping, haven-label
-priority, and rule-based label-equivalence merging.</p>
-<p>Beyond the variable label, the module harvests the DDI-style
-per-variable properties a source supplies: the <strong>value labels /
-code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
-— from SPSS/Stata value labels and from a codebook “values”/“coding”
-column), the <strong>missing-value scheme</strong> (which codes denote
-missingness, from haven declared missings and labels that read as
-“refused”/“n/a”), and <strong>question text</strong> and columns when
-present. These are carried onto the matched data columns and exported
-into the Psych-DS <code>variableMeasured</code> (as a schema.org code
-list plus namespaced <code>metacheck:</code> fields).</p>
-<p>The module defaults to <strong>rules-only</strong> when
-<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
-optional LLM tiers run: parsing unstructured codebook text that the
-rules could not handle, fuzzy-matching still-unlabelled columns to
-still-unmatched codebook variables, and merging conflicting label
-definitions into a single canonical label.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: This module has not been validated. All checks in the
-codebook_check module have unknown error rates. Carefully evaluate the
-output of this module. You can help improve this module by reporting an
-issue on GitHub.</p>
-</div>
 </div>
 </details>
 <details>
@@ -1422,6 +1393,138 @@ issue on GitHub.</p>
 </details>
 <details>
 <summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a
+score without its items, or a file with five or more rating columns that
+are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
 How Reproducibility Check works
 </summary>
 <div class="fold">
@@ -1633,103 +1736,6 @@ any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
 outputs).</p>
 <p>This module was developed by Daniel Lakens</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How PubPeer Comments works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations that have
-comments on pubpeer (excluding Statcheck comments).</p>
-<p>The PubPeer module uses the PubPeer API to check for each reference
-that has a DOI whether there are comments on the post-publication peer
-review platform. If comments are found, a link to the comments is
-provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How RetractionWatch works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations in the
-RetractionWatch Database.</p>
-<p>The RetractionWatch Check module compares the reference list against
-studies in the RetractionWatch database based on the DOI. If a study in
-the database is found, a reminder is provided that the study was
-retracted, has an expression of concern, or a correction.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>It is possible the authors are already aware that a study was
-retracted, but the module can’t evaluate this.</p>
-<p>The table gives the date of each notice
-(<code>retraction_date</code>, in the order of the notices in
-<code>retractionwatch</code>). For a paper with a publication date
-(<code>published_date</code> in <code>info</code>),
-<code>notice_after_paper</code> says whether every notice of a reference
-is dated after it: the authors could not have known of such a notice
-when they wrote the paper.</p>
-<p>The database can be manually updated with the rw_update function. For
-more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How Replication Check works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations of original
-studies for which replication or reproduction studies exist in the FLoRA
-database.</p>
-<p>The Replication Check module compares the reference list against
-original studies in the FLoRA (FORRT Library of Reproduction and
-Replication Attempts) database based on the DOI. If a study in the
-database is found, a reminder is provided that a replication or
-reproduction of the original study exists, and should be cited.</p>
-<p>No reminder is given when the paper already cites that replication or
-reproduction, or is that replication. A reference matches when it has
-the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
-individual report of a study in a project paper, or that project paper),
-or when its text contains both the replication’s title (of at least 20
-characters, compared as words in lower case) and the surname of its
-first author. The title and surname also find a replication cited
-without a DOI or as another version, and keep apart replications with
-the same title by different authors. The paper itself counts as the
-replication when it has the replication’s DOI or its title.</p>
-<p>No reminder is given either for a replication or reproduction
-published more than a year after the paper, which the authors could not
-have cited: the year in brackets in FLoRA’s reference is compared with
-the year of the paper’s publication date (<code>published_date</code> in
-<code>info</code>). A paper without a publication date, such as a
-manuscript, gets every reminder.</p>
-<p>Original studies are found only by DOI: the DOI in the paper’s
-reference list, or one looked up with <code>add_bib_match()</code>
-before the module runs (see <code>ref_table()</code>). A cited original
-without a DOI is not checked.</p>
-<p>It is possible the original study was cited for other reasons than
-the empirical claim tested, or that the replication/reproduction in the
-FLoRA database is for only one of the studies in the paper, and not the
-study the authors discuss.</p>
-<p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
-<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
-Wallrich</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
 manual</a>.</p>
 </div>
 </details>
