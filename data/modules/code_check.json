@@ -336,13 +336,23 @@
    "findings": []
   },
   {
+   "id": "9kwnq_v2",
+   "title": "Planning and Agreement for Collaborative Teams (PACT): Introducing a Tool to Facilitate Research Collaboration",
+   "url": "https://osf.io/preprints/metaarxiv/9kwnq_v2/",
+   "published": "2026-11-24T14:12:18.408216",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/f3brw/overview (could not be listed: API rate limit exhausted: The OSF key in OSF_PAT has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)).",
+   "findings": []
+  },
+  {
    "id": "qf9ze_v1",
    "title": "Lost data, lost insights: A framework for preventing, handling, and reporting missing data in preclinical research",
    "url": "https://osf.io/preprints/metaarxiv/qf9ze_v1/",
    "published": "2026-11-24T14:11:53.368388",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/zukna (could not be listed: private).",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://osf.io/zukna (could not be listed: API rate limit exhausted: The OSF key in OSF_PAT has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)).",
    "findings": []
   },
   {
@@ -442,7 +452,7 @@
    "published": "2026-10-27T20:10:31.198305",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found 0 R, 4 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (create_config_namespace_map.py, test_create_term_vocab_from_gsheet.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (pyproject.toml, uv.lock).",
+   "summary": "-  We found 0 R, 5 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 code files (create_config_namespace_map.py, test_create_term_vocab_from_gsheet.py) had no comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (pyproject.toml, uv.lock).",
    "findings": []
   },
   {
@@ -502,7 +512,7 @@
    "published": "2026-10-15T19:30:07.942257",
    "report_page": true,
    "light": "yellow",
-   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 17 repositories, so the checks did not see all their files: https://doi.org/10.17605/OSF.IO/GMCU7 (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/2w4pq (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/3nmqh (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/f274p (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/h4fgj (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/fx8qu (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/2umd5 (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/ypafq (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/xxxxx (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/ushwv (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/sp2nm (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/58jfn (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/yuvqg (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/yjxcw (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/khtg6 (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/wyg5u (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/8k9vb (could not be listed: API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens).",
+   "summary": "-  We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  We could not list every file of 6 repositories, so the checks did not see all their files: https://doi.org/10.17605/OSF.IO/GMCU7 (could not be listed: API rate limit exhausted: The OSF key in OSF_PAT has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)); https://osf.io/2w4pq (could not be listed: API rate limit exhausted: The OSF key in OSF_PAT has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)); https://osf.io/3nmqh (could not be listed: API rate limit exhausted: The OSF key in OSF_PAT has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)); https://osf.io/xxxxx (could not be listed: not found on the OSF (HTTP 404)); https://osf.io/wyg5u (could not be listed: API rate limit exhausted: The OSF key in OSF_PAT has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)); https://osf.io/8k9vb (could not be listed: API rate limit exhausted: The OSF key in OSF_PAT has reached OSF's limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)).",
    "findings": []
   },
   {

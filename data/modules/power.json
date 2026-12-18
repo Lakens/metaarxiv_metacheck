@@ -180,11 +180,15 @@
    "published": "2026-11-24T14:11:53.368388",
    "report_page": true,
    "light": "yellow",
-   "summary": "We detected 1 potential power analysis.",
+   "summary": "We detected 2 potential power analyses.",
    "findings": [
     {
+     "sentence": "If multiple sources of attrition exist-e.g., 10% during model induction, 15% due to treatment failure, and 10% from technical issues-then the calculation should be performed iteratively. Differences in attrition between groups (e.g., due to model invasiveness) must also be incorporated during planning. Initial imbalance in group sizes may ultimately yield balanced datasets post-attrition. S1 -Examples of typical effect sizes and attrition or dropout rates in preclinical research. Effect sizes are given in Cohen's d, required sample sizes are for 80% power using a t-test for independent groups…",
+     "note": "Not found: the sample size, the effect size, the software."
+    },
+    {
      "sentence": "Figure 3: Power curves for different effect sizes. The left y-axis shows statistical power for an independent two-sample t-test for balanced groups at a two-sided significance level of α = 0.05, and the right y-axis the corresponding type-II error. Effect sizes are reported as standardized mean differences (Cohen's d). Grey arrows illustrate a planned effect size of d = 1.2: With 12 animals per group, power is 80%, but loss of 2 (4) animals per group reduces power to approximately 70% (60%, respectively). Consequently, only larger effects of at least d ≥ 1.3 (d ≥ 1.5, respectively) remain det…",
-     "note": "Not found: the sample size, the power, the effect size, the software."
+     "note": "Not found: the software."
     }
    ]
   },
@@ -233,7 +237,7 @@
    "findings": [
     {
      "sentence": "Prior to the study, we conducted a pilot to estimate the number of papers needed for a statistically sound comparison. In brief, we collected 10 papers with preregistered protocols, and two control groups based on papers published in the same journals or by the same authors. We scored them for reporting compliance the same way we did for phase 1 (see the section 'Scoring of reporting compliance' below). From these data, we ran a power calculation, yielding a minimum sample size of 6 papers per group. A full overview of the pilot, with raw data for each paper, is available in the document link…",
-     "note": "Not found: the alpha level, the power, the effect size, the effect size metric, the software."
+     "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
     }
    ]
   },

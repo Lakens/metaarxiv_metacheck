@@ -3101,6 +3101,13 @@
    "report_page": true,
    "findings": [
     {
+     "file": "create_imaging_vocab_from_bids_schema.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "create_imaging_vocab_from_bids_schema.py: error: the following arguments are required: community_config_dir",
+     "missing_files": null
+    },
+    {
      "file": "create_term_vocab_from_gsheet.py",
      "outcome": "errored",
      "reason": "other",
@@ -3108,7 +3115,7 @@
      "missing_files": null
     }
    ],
-   "scripts": 4
+   "scripts": 5
   },
   {
    "id": "uwqxa_v1",
