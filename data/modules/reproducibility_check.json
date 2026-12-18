@@ -357,8 +357,8 @@
     {
      "file": "Plot_mean_diff_waves_ref_plugin_hf.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "all_var_aq_h1_corrected.csv, ids_linear_models.csv"
     },
     {
@@ -427,36 +427,36 @@
     {
      "file": "Main_paper_descriptive_plots.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "final_data.csv, manypipelines_table_prior_questionnaire_cleaned.csv, analysis questionnaire final sample 168 corrected.csv, categorized_eeg_topics.csv"
     },
     {
      "file": "Agreement_level_all_H.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "log_output.r, all_var_aq_h1_corrected.csv, all_var_aq_h2a_corrected.csv, all_var_aq_h3a_corrected.csv"
     },
     {
      "file": "Distribution_BarPlot_analysis_all_H.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "log_output.r, all_var_aq_h1_corrected.csv, all_var_aq_h2a_corrected.csv, all_var_aq_h3a_corrected.csv"
     },
     {
      "file": "Distribution_BarPlot_preprocessing.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(filename, \"r\", encoding = encoding) : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "log_output.r, all_var_aq_h1_corrected.csv"
     },
     {
      "file": "Plot_confidence_rating.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "manypipelines_table_posterior_questionnaire.csv"
     },
     {
@@ -482,16 +482,16 @@
     },
     {
      "file": "Plot_time_window_3H.R",
-     "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "outcome": "docker_failed",
+     "reason": "environment",
+     "message": "Run 'docker run --help' for more information",
      "missing_files": "results_resubmitted_h1_168.csv, analysis questionnaire final sample 168 corrected.csv, kopie von results_resubmitted_h1_2a_4a_168(h2a).csv, results_overview_h3a_corrected.xlsx"
     },
     {
      "file": "Plot_variability_in_GA_ERP.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "ga_cpz_team_new_2.csv, standard_time.csv, ga_cpz_sbj_new_103_teams.csv"
     },
     {
@@ -504,29 +504,29 @@
     {
      "file": "Diff_waves_and_Lev_dist_3H.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": null
     },
     {
      "file": "Choice_prototypicality_index.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "all_var_aq_h1_corrected.csv, ids_linear_models.csv"
     },
     {
      "file": "Step_order_Levenshtein_distance.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "script_order_168_cor_filt.csv"
     },
     {
      "file": "Transition_probabilites_and_prototypical_pipeline.R",
      "outcome": "errored",
-     "reason": "file",
-     "message": "Error in file(file, \"rt\") : cannot open the connection",
+     "reason": "other",
+     "message": "metacheck-sandbox: refused: image 'metacheck_run_47fccf6c73ef'",
      "missing_files": "script_order_168_cor_filt.csv"
     }
    ],
@@ -1875,653 +1875,590 @@
    "findings": [
     {
      "file": "m707_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "m707_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "99gy_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "99gy_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "6z1o2_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "6z1o2_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "21z56_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "21z56_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "6mz92_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "6mz92_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2kkg2_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2kkg2_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "k17_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "k17_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2g7z2_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2g7z2_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "658m2_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "658m2_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2y2g_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2y2g_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "g941_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "g941_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "69136_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "69136_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "23g12_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "23g12_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "8g91_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "8g91_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2wyw2_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2wyw2_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "234w6_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "6ow46_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "23wwg_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "23wwg_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "24m16_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "24m16_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "6m33m_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "6m33m_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "286_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "286_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "20g_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "20g_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "y496_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "y496_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "288g2_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2kgg2_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2kgg2_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! targets data store _targets not found. Utility functions like tar_read() and tar_load() require a pre-existing targets data store (default: _targets/) created by tar_make(), tar_make_clustermq(), or tar_make_future(). Details: https://books.ropensci.org/targets/data.html",
      "missing_files": null
     },
     {
      "file": "895g_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "895g_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "9kgg_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "9kgg_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "kg9z_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "kg9z_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "7945_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "7945_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "4z88_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "4z88_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "5z36_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "5z36_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "7g66_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "y050_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "y050_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "99kg_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "99kg_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "89z7_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "89z7_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "mkk9_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "mkk9_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "7g95_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "7g95_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2yg_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "2yg_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "g77m_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "g77m_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "m7g7_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "42m8_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "42m8_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "579_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "579_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "mkz7_replication.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "mkz7_original.R",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error: ! could not find file _targets.R. Main functions like tar_make() require a target script file (default: _targets.R) to define the pipeline. Functions tar_edit() and tar_script() can help.",
      "missing_files": null
     },
     {
      "file": "analysis.py",
-     "outcome": "skipped_time_limit",
+     "outcome": "timed_out",
      "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
-     "missing_files": null
-    },
-    {
-     "file": "figures.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
-     "missing_files": null
-    },
-    {
-     "file": "gemini_stated.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
-     "missing_files": null
-    },
-    {
-     "file": "individual_humans.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
-     "missing_files": "p1_ratings.rda"
-    },
-    {
-     "file": "leak_search.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "message": "timed out after 300s",
      "missing_files": null
     },
     {
      "file": "memorization.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
-     "missing_files": null
-    },
-    {
-     "file": "olmo_top_tokens.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
-     "missing_files": null
-    },
-    {
-     "file": "plausibility_demo.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
-     "missing_files": null
-    },
-    {
-     "file": "recall_probe.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "memorization.py: error: the following arguments are required: --server",
      "missing_files": null
     },
     {
      "file": "render_templates.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
-     "missing_files": null
-    },
-    {
-     "file": "score.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
-     "missing_files": null
-    },
-    {
-     "file": "thinking32k.py",
-     "outcome": "skipped_time_limit",
-     "reason": "time",
-     "message": "not started: the time for all scripts together had run out",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Check your internet connection or see how to run the library in offline mode at 'https://huggingface.co/docs/transformers/installation#offline-mode'.",
      "missing_files": null
     }
    ],
