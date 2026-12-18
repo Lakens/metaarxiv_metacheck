@@ -209,7 +209,7 @@ Preregistration in Animal Studies: Higher Reporting Compliance and Lower
 Risk of Bias in Manuscripts, but Variable Consistency with Protocols
 </p>
 <p class="meta">
-2026-12-12 · Metacheck 0.5.2.33
+2026-12-18 · Metacheck 0.6.0.10
 </p>
 </header>
 <div class="mc-main">
@@ -218,7 +218,7 @@ Risk of Bias in Manuscripts, but Variable Consistency with Protocols
 fix</span></span><a class="count improve" href="#improve"><b>5</b><span>to
 check</span></a><span class="count decide zero"><b>0</b><span>to decide
 by
-hand</span></span><a class="count fine" href="#fine"><b>3</b><span>fine</span></a><a class="count na" href="#na"><b>6</b><span>not
+hand</span></span><a class="count fine" href="#fine"><b>3</b><span>fine</span></a><a class="count na" href="#na"><b>7</b><span>not
 applicable</span></a>
 </nav>
 <h2 id="improve">To check <span class="n">(5)</span></h2>
@@ -239,16 +239,12 @@ applicable</span></a>
 Show details
 </summary>
 <div class="fold">
-<p>We used the LLM model ‘vllm/qwen3.5:4b’ to check the contents of 1
-paragraph that contained words suggesting they might contain power
-analyses.</p>
-<p>Some essential information could not be detected: alpha_level, power,
-effect_size, effect_size_metric, software</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>power_<wbr>type</th><th>statistical_<wbr>test</th><th class="dt-right">sample_<wbr>size</th><th class="dt-right">alpha_<wbr>level</th><th class="dt-right">power</th><th class="dt-right">effect_<wbr>size</th><th>effect_<wbr>size_<wbr>metric</th><th>software</th></tr></thead><tbody><tr><td>posthoc</td><td>other</td><td class="dt-right">6</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td data-na="1"></td><td data-na="1"></td></tr></tbody></table></div>
-<p>You reported a power analysis that has been classified as ‘post-hoc’.
-Calculating observed power is <a href="https://lakens.github.io/statistical_inferences/08-samplesizejustification.html#sec-posthocpower">almost
-never useful</a>. If you actually performed a sensitivity power
-analysis, label it as such explicitly.</p>
+<p>We used the LLM model ‘ollama/gpt-oss:120b-capped’ to check the
+contents of 1 paragraph that contained words suggesting they might
+contain power analyses.</p>
+<p>Some essential information could not be detected: statistical_test,
+alpha_level, power, effect_size, effect_size_metric, software</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>power_<wbr>type</th><th>statistical_<wbr>test</th><th class="dt-right">sample_<wbr>size</th><th class="dt-right">alpha_<wbr>level</th><th class="dt-right">power</th><th class="dt-right">effect_<wbr>size</th><th>effect_<wbr>size_<wbr>metric</th><th>software</th></tr></thead><tbody><tr><td>apriori</td><td data-na="1"></td><td class="dt-right">6</td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td class="dt-right" data-na="1"></td><td data-na="1"></td><td data-na="1"></td></tr></tbody></table></div>
 <div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>text</th></tr></thead><tbody><tr><td>Prior to the study, we conducted a pilot to estimate the number of papers needed for a statistically sound comparison. In brief, we collected 10 papers with preregistered protocols, and two control groups based on papers published in the same journals or by the same authors. We scored them for repor…</td></tr></tbody></table></div>
 <p><em>Cells longer than 300 characters are cut (…).</em></p>
 <details>
@@ -349,50 +345,27 @@ Your Statistical Inferences</a>.</p>
 </div>
 <div class="text">
 <ul>
-<li>We could not check 17 repositories: <a href="https://doi.org/10.17605/OSF.IO/GMCU7" class="uri">https://doi.org/10.17605/OSF.IO/GMCU7</a> (API rate limit
-exhausted: Your OSF key has reached OSF’s limit. Check the key, or make
-a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/f274p" class="uri">https://osf.io/f274p</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/h4fgj" class="uri">https://osf.io/h4fgj</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/fx8qu" class="uri">https://osf.io/fx8qu</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a> (API
-rate limit exhausted: Your OSF key has reached OSF’s limit. Check the
-key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>).</li>
-<li>We found 14 files in 31 repositories. The paper cites <a href="https://osf.io/u63mk" class="uri">https://osf.io/u63mk</a>, <a href="https://osf.io/9hb4q" class="uri">https://osf.io/9hb4q</a>, <a href="https://osf.io/9x8ch" class="uri">https://osf.io/9x8ch</a>, <a href="https://osf.io/qdx65" class="uri">https://osf.io/qdx65</a>, <a href="https://osf.io/geza2" class="uri">https://osf.io/geza2</a>, <a href="https://osf.io/fps9j" class="uri">https://osf.io/fps9j</a>, <a href="https://osf.io/h745m" class="uri">https://osf.io/h745m</a>, <a href="https://osf.io/928jn" class="uri">https://osf.io/928jn</a>, <a href="https://osf.io/4f97b" class="uri">https://osf.io/4f97b</a>, <a href="https://osf.io/z39nh" class="uri">https://osf.io/z39nh</a>, <a href="https://osf.io/572db" class="uri">https://osf.io/572db</a>, <a href="https://osf.io/ah8jk" class="uri">https://osf.io/ah8jk</a>, <a href="https://osf.io/b3q4m" class="uri">https://osf.io/b3q4m</a>, <a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a>, <a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a>, <a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a>, <a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a>, <a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a>, <a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a>, <a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a>, <a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a>, <a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a>, <a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a>, <a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a> only in
+<li>We could not check 6 repositories: <a href="https://doi.org/10.17605/OSF.IO/GMCU7" class="uri">https://doi.org/10.17605/OSF.IO/GMCU7</a> (API rate limit
+exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a> (API
+rate limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit.
+Please provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a> (API
+rate limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit.
+Please provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a> (not
+found on the OSF (HTTP 404)); <a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a> (API rate limit exhausted: The OSF
+key in OSF_PAT has reached OSF’s limit. Please provide your own OSF key
+to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a> (API
+rate limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit.
+Please provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)).</li>
+<li>We found 25 files in 31 repositories. The paper cites <a href="https://osf.io/u63mk" class="uri">https://osf.io/u63mk</a>, <a href="https://osf.io/9hb4q" class="uri">https://osf.io/9hb4q</a>, <a href="https://osf.io/9x8ch" class="uri">https://osf.io/9x8ch</a>, <a href="https://osf.io/qdx65" class="uri">https://osf.io/qdx65</a>, <a href="https://osf.io/geza2" class="uri">https://osf.io/geza2</a>, <a href="https://osf.io/fps9j" class="uri">https://osf.io/fps9j</a>, <a href="https://osf.io/h745m" class="uri">https://osf.io/h745m</a>, <a href="https://osf.io/928jn" class="uri">https://osf.io/928jn</a>, <a href="https://osf.io/4f97b" class="uri">https://osf.io/4f97b</a>, <a href="https://osf.io/z39nh" class="uri">https://osf.io/z39nh</a>, <a href="https://osf.io/572db" class="uri">https://osf.io/572db</a>, <a href="https://osf.io/ah8jk" class="uri">https://osf.io/ah8jk</a>, <a href="https://osf.io/b3q4m" class="uri">https://osf.io/b3q4m</a>, <a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a>, <a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a>, <a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a>, <a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a>, <a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a>, <a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a>, <a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a>, <a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a>, <a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a>, <a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a>, <a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a> only in
 its reference list; we checked them as the authors’ deposit for this
 paper. Linking them in the data availability statement as well makes
 them easier to find.</li>
 <li>We did not check 3 linked preregistrations or protocols as a deposit
 of data and code: <a href="https://osf.io/d4fvh" class="uri">https://osf.io/d4fvh</a>; <a href="https://osf.io/jsg4w" class="uri">https://osf.io/jsg4w</a>; <a href="https://osf.io/https" class="uri">https://osf.io/https</a>.</li>
-<li>We found 0 README files and 14 repositories without READMEs.</li>
-<li>We could not classify 5 files.</li>
-<li>We found 16 file naming problems to fix.</li>
+<li>We found 0 README files and 25 repositories without READMEs.</li>
+<li>We could not classify 10 files.</li>
+<li>We found 28 file naming problems to fix.</li>
 </ul>
 </div>
 </div>
@@ -409,40 +382,22 @@ that the platform did not answer, running the check again later may
 work.</p>
 <ul>
 <li><p><a href="https://doi.org/10.17605/OSF.IO/GMCU7" class="uri">https://doi.org/10.17605/OSF.IO/GMCU7</a>: API rate limit
-exhausted: Your OSF key has reached OSF’s limit. Check the key, or make
-a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/f274p" class="uri">https://osf.io/f274p</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/h4fgj" class="uri">https://osf.io/h4fgj</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/fx8qu" class="uri">https://osf.io/fx8qu</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
-<li><p><a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a>: API rate limit exhausted: Your OSF
-key has reached OSF’s limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a></p></li>
+exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)</p></li>
+<li><p><a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a>: API rate limit exhausted: The OSF
+key in OSF_PAT has reached OSF’s limit. Please provide your own OSF key
+to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)</p></li>
+<li><p><a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a>: API rate limit exhausted: The OSF
+key in OSF_PAT has reached OSF’s limit. Please provide your own OSF key
+to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)</p></li>
+<li><p><a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a>: not found on the OSF (HTTP
+404)</p></li>
+<li><p><a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a>: API rate limit exhausted: The OSF
+key in OSF_PAT has reached OSF’s limit. Please provide your own OSF key
+to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)</p></li>
+<li><p><a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a>: API rate limit exhausted: The OSF
+key in OSF_PAT has reached OSF’s limit. Please provide your own OSF key
+to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)</p></li>
 </ul>
 <p>The paper cites <a href="https://osf.io/u63mk" class="uri">https://osf.io/u63mk</a>, <a href="https://osf.io/9hb4q" class="uri">https://osf.io/9hb4q</a>, <a href="https://osf.io/9x8ch" class="uri">https://osf.io/9x8ch</a>, <a href="https://osf.io/qdx65" class="uri">https://osf.io/qdx65</a>, <a href="https://osf.io/geza2" class="uri">https://osf.io/geza2</a>, <a href="https://osf.io/fps9j" class="uri">https://osf.io/fps9j</a>, <a href="https://osf.io/h745m" class="uri">https://osf.io/h745m</a>, <a href="https://osf.io/928jn" class="uri">https://osf.io/928jn</a>, <a href="https://osf.io/4f97b" class="uri">https://osf.io/4f97b</a>, <a href="https://osf.io/z39nh" class="uri">https://osf.io/z39nh</a>, <a href="https://osf.io/572db" class="uri">https://osf.io/572db</a>, <a href="https://osf.io/ah8jk" class="uri">https://osf.io/ah8jk</a>, <a href="https://osf.io/b3q4m" class="uri">https://osf.io/b3q4m</a>, <a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a>, <a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a>, <a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a>, <a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a>, <a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a>, <a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a>, <a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a>, <a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a>, <a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a>, <a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a>, <a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a> only in its reference list; we
 checked them as the authors’ deposit for this paper. Linking them in the
@@ -457,9 +412,9 @@ reason for each). The preregistration check reads preregistrations.</p>
 <h4 id="whose-deposits">Whose Deposits</h4>
 <div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.17605/OSF.IO/GMCU7" target="_blank">doi.org/10.17605/OSF.IO/GMCU7</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://osf.io/2w4pq" target="_blank">osf.io/2w4pq</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://osf.io/3nmqh" target="_blank">osf.io/3nmqh</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://osf.io/f274p" target="_blank">osf.io/f274p</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://osf.io/h4fgj" target="_blank">osf.io/h4fgj</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://osf.io/fx8qu" target="_blank">osf.io/fx8qu</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://osf.io/d6rx5" target="_blank">osf.io/d6rx5</a></td><td>text</td><td>the authors&#39;, for this paper</td><td>a link in the main text, not shown to be anyone else&#39;s</td></tr><tr><td><a href="https://osf.io/d4fvh" target="_blank">osf.io/d4fvh</a></td><td>text</td><td>a preregistration or protocol, not a deposit</td><td>the sentence calls it a preregistration, registration or protocol, and no data or code file was reached through it</td></tr><tr><td><a href="https://osf.io/jsg4w" target="_blank">osf.io/jsg4w</a></td><td>text</td><td>a preregistration or protocol, not a deposit</td><td>the sentence calls it a preregistration, registration or protocol, and no data or code file was reached through it</td></tr><tr><td><a href="https://osf.io/https" target="_blank">osf.io/https</a></td><td>text</td><td>a preregistration or protocol, not a deposit</td><td>the sentence calls it a preregistration, registration or protocol, and no data or code file was reached through it</td></tr><tr><td><a href="https://osf.io/u63mk" target="_blank">osf.io/u63mk</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/9hb4q" target="_blank">osf.io/9hb4q</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/9x8ch" target="_blank">osf.io/9x8ch</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/qdx65" target="_blank">osf.io/qdx65</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/geza2" target="_blank">osf.io/geza2</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/fps9j" target="_blank">osf.io/fps9j</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/h745m" target="_blank">osf.io/h745m</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/928jn" target="_blank">osf.io/928jn</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/4f97b" target="_blank">osf.io/4f97b</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/z39nh" target="_blank">osf.io/z39nh</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/572db" target="_blank">osf.io/572db</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/ah8jk" target="_blank">osf.io/ah8jk</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/b3q4m" target="_blank">osf.io/b3q4m</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/2umd5" target="_blank">osf.io/2umd5</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/ypafq" target="_blank">osf.io/ypafq</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/xxxxx" target="_blank">osf.io/xxxxx</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/ushwv" target="_blank">osf.io/ushwv</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/sp2nm" target="_blank">osf.io/sp2nm</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/58jfn" target="_blank">osf.io/58jfn</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/yuvqg" target="_blank">osf.io/yuvqg</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/yjxcw" target="_blank">osf.io/yjxcw</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/khtg6" target="_blank">osf.io/khtg6</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/wyg5u" target="_blank">osf.io/wyg5u</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr><tr><td><a href="https://osf.io/8k9vb" target="_blank">osf.io/8k9vb</a></td><td>reference list</td><td>the authors&#39;, for this paper</td><td>a reference by the authors, from about the paper&#39;s time</td></tr></tbody></table></div></div>
 <h4 id="repositories">Repositories</h4>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th>Error</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.17605/OSF.IO/GMCU7" target="_blank">doi.org/10.17605/OSF.IO/GMCU7</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/2w4pq" target="_blank">osf.io/2w4pq</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/3nmqh" target="_blank">osf.io/3nmqh</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/f274p" target="_blank">osf.io/f274p</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/h4fgj" target="_blank">osf.io/h4fgj</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/fx8qu" target="_blank">osf.io/fx8qu</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/d6rx5" target="_blank">osf.io/d6rx5</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/u63mk" target="_blank">osf.io/u63mk</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/9hb4q" target="_blank">osf.io/9hb4q</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/9x8ch" target="_blank">osf.io/9x8ch</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/qdx65" target="_blank">osf.io/qdx65</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/geza2" target="_blank">osf.io/geza2</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/fps9j" target="_blank">osf.io/fps9j</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/h745m" target="_blank">osf.io/h745m</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/928jn" target="_blank">osf.io/928jn</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/4f97b" target="_blank">osf.io/4f97b</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/z39nh" target="_blank">osf.io/z39nh</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/572db" target="_blank">osf.io/572db</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/ah8jk" target="_blank">osf.io/ah8jk</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/b3q4m" target="_blank">osf.io/b3q4m</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/2umd5" target="_blank">osf.io/2umd5</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/ypafq" target="_blank">osf.io/ypafq</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/xxxxx" target="_blank">osf.io/xxxxx</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/ushwv" target="_blank">osf.io/ushwv</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/sp2nm" target="_blank">osf.io/sp2nm</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/58jfn" target="_blank">osf.io/58jfn</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/yuvqg" target="_blank">osf.io/yuvqg</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/yjxcw" target="_blank">osf.io/yjxcw</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/khtg6" target="_blank">osf.io/khtg6</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/wyg5u" target="_blank">osf.io/wyg5u</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/8k9vb" target="_blank">osf.io/8k9vb</a></td><td>osf</td><td>API rate limit exhausted: Your OSF key has reached OSF&#39;s limit. Check the key, or make a new one at https://osf.io/settings/tokens</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr></tbody></table></div></div>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>Platform</th><th>Error</th><th class="dt-right">All Files</th><th class="dt-right">Data Files</th><th class="dt-right">Code Files</th><th class="dt-right">READMEs</th><th class="dt-right">Archives</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.17605/OSF.IO/GMCU7" target="_blank">doi.org/10.17605/OSF.IO/GMCU7</a></td><td>osf</td><td>API rate limit exhausted: The OSF key in OSF_PAT has reached OSF&#39;s limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/2w4pq" target="_blank">osf.io/2w4pq</a></td><td>osf</td><td>API rate limit exhausted: The OSF key in OSF_PAT has reached OSF&#39;s limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/3nmqh" target="_blank">osf.io/3nmqh</a></td><td>osf</td><td>API rate limit exhausted: The OSF key in OSF_PAT has reached OSF&#39;s limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/f274p" target="_blank">osf.io/f274p</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/h4fgj" target="_blank">osf.io/h4fgj</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/fx8qu" target="_blank">osf.io/fx8qu</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/d6rx5" target="_blank">osf.io/d6rx5</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/u63mk" target="_blank">osf.io/u63mk</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/9hb4q" target="_blank">osf.io/9hb4q</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/9x8ch" target="_blank">osf.io/9x8ch</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/qdx65" target="_blank">osf.io/qdx65</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/geza2" target="_blank">osf.io/geza2</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/fps9j" target="_blank">osf.io/fps9j</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/h745m" target="_blank">osf.io/h745m</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/928jn" target="_blank">osf.io/928jn</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/4f97b" target="_blank">osf.io/4f97b</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/z39nh" target="_blank">osf.io/z39nh</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/572db" target="_blank">osf.io/572db</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/ah8jk" target="_blank">osf.io/ah8jk</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/b3q4m" target="_blank">osf.io/b3q4m</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/2umd5" target="_blank">osf.io/2umd5</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/ypafq" target="_blank">osf.io/ypafq</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/xxxxx" target="_blank">osf.io/xxxxx</a></td><td>osf</td><td>not found on the OSF (HTTP 404)</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/ushwv" target="_blank">osf.io/ushwv</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/sp2nm" target="_blank">osf.io/sp2nm</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/58jfn" target="_blank">osf.io/58jfn</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/yuvqg" target="_blank">osf.io/yuvqg</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/yjxcw" target="_blank">osf.io/yjxcw</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/khtg6" target="_blank">osf.io/khtg6</a></td><td>osf</td><td data-na="1"></td><td class="dt-right">1</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/wyg5u" target="_blank">osf.io/wyg5u</a></td><td>osf</td><td>API rate limit exhausted: The OSF key in OSF_PAT has reached OSF&#39;s limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr><tr><td><a href="https://osf.io/8k9vb" target="_blank">osf.io/8k9vb</a></td><td>osf</td><td>API rate limit exhausted: The OSF key in OSF_PAT has reached OSF&#39;s limit. Please provide your own OSF key to continue (you can make one at https://osf.io/settings/tokens)</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td><td class="dt-right">0</td></tr></tbody></table></div></div>
 <h4 id="files">Files</h4>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://osf.io/d6rx5</td><td><a href="https://osf.io/download/d6rx5/" target="_blank">Appendix_S14.3.csv - Raw consistency scores per reviewer</a></td><td>6.6 kB</td><td>other</td></tr><tr><td>https://osf.io/u63mk</td><td><a href="https://osf.io/download/u63mk/" target="_blank">Appendix_S0.1.xlsx - Power calculation data</a></td><td>16.6 kB</td><td>other</td></tr><tr><td>https://osf.io/9hb4q</td><td><a href="https://osf.io/download/9hb4q/" target="_blank">Appendix_S0.2.Rmd - Power calculation code</a></td><td>7.9 kB</td><td>other</td></tr><tr><td>https://osf.io/9x8ch</td><td><a href="https://osf.io/download/9x8ch/" target="_blank">Appendix_S9.1.xlsx - Raw reporting data_analysis input</a></td><td>231.3 kB</td><td>other</td></tr><tr><td>https://osf.io/qdx65</td><td><a href="https://osf.io/download/qdx65/" target="_blank">Appendix_S9.2.Rmd - Main analysis code</a></td><td>11.1 kB</td><td>other</td></tr><tr><td>https://osf.io/geza2</td><td><a href="https://osf.io/download/geza2/" target="_blank">Appendix_S9.3.Rmd - item-level analysis code</a></td><td>14.1 kB</td><td>other</td></tr><tr><td>https://osf.io/fps9j</td><td><a href="https://osf.io/download/fps9j/" target="_blank">Appendix_S9.4.pdf - Annotated analysis output</a></td><td>527 kB</td><td>other</td></tr><tr><td>https://osf.io/h745m</td><td><a href="https://osf.io/download/h745m/" target="_blank">Appendix_S10.1.csv - Reporting data per triad</a></td><td>4.7 kB</td><td>other</td></tr><tr><td>https://osf.io/928jn</td><td><a href="https://osf.io/download/928jn/" target="_blank">Appendix_S10.2.csv - Reporting data per paper</a></td><td>3 kB</td><td>other</td></tr><tr><td>https://osf.io/4f97b</td><td><a href="https://osf.io/download/4f97b/" target="_blank">Appendix_S10.3.csv - ARRIVE item-level differences</a></td><td>1.7 kB</td><td>other</td></tr><tr><td>https://osf.io/z39nh</td><td><a href="https://osf.io/download/z39nh/" target="_blank">Appendix_S10.4.R - Figure code</a></td><td>38.2 kB</td><td>other</td></tr><tr><td>https://osf.io/572db</td><td><a href="https://osf.io/download/572db/" target="_blank">Appendix_S11.1.csv - Risk of bias per triad</a></td><td>8.4 kB</td><td>other</td></tr><tr><td>https://osf.io/ah8jk</td><td><a href="https://osf.io/download/ah8jk/" target="_blank">Appendix_S11.2.csv - Risk of bias per paper</a></td><td>7.5 kB</td><td>other</td></tr><tr><td>https://osf.io/b3q4m</td><td><a href="https://osf.io/download/b3q4m/" target="_blank">Appendix_S12.1.csv - Phase 2 protocol–paper pairs</a></td><td>5.2 kB</td><td>other</td></tr></tbody></table></div></div>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>Repository</th><th>File</th><th>Size</th><th>Type</th></tr></thead><tbody><tr><td>https://osf.io/f274p</td><td><a href="https://osf.io/download/f274p/" target="_blank">Appendix S3 - adaptation of the animal search filter.pdf</a></td><td>200.1 kB</td><td>text</td></tr><tr><td>https://osf.io/h4fgj</td><td><a href="https://osf.io/download/h4fgj/" target="_blank">Appendix_S14.1.csv -     Raw reporting scores per reviewer</a></td><td>6.8 kB</td><td>other</td></tr><tr><td>https://osf.io/fx8qu</td><td><a href="https://osf.io/download/fx8qu/" target="_blank">Appendix_S14.4.R - Interrater agreement code</a></td><td>15.2 kB</td><td>other</td></tr><tr><td>https://osf.io/d6rx5</td><td><a href="https://osf.io/download/d6rx5/" target="_blank">Appendix_S14.3.csv - Raw consistency scores per reviewer</a></td><td>6.6 kB</td><td>other</td></tr><tr><td>https://osf.io/u63mk</td><td><a href="https://osf.io/download/u63mk/" target="_blank">Appendix_S0.1.xlsx - Power calculation data</a></td><td>16.6 kB</td><td>other</td></tr><tr><td>https://osf.io/9hb4q</td><td><a href="https://osf.io/download/9hb4q/" target="_blank">Appendix_S0.2.Rmd - Power calculation code</a></td><td>7.9 kB</td><td>other</td></tr><tr><td>https://osf.io/9x8ch</td><td><a href="https://osf.io/download/9x8ch/" target="_blank">Appendix_S9.1.xlsx - Raw reporting data_analysis input</a></td><td>231.3 kB</td><td>other</td></tr><tr><td>https://osf.io/qdx65</td><td><a href="https://osf.io/download/qdx65/" target="_blank">Appendix_S9.2.Rmd - Main analysis code</a></td><td>11.1 kB</td><td>other</td></tr><tr><td>https://osf.io/geza2</td><td><a href="https://osf.io/download/geza2/" target="_blank">Appendix_S9.3.Rmd - item-level analysis code</a></td><td>14.1 kB</td><td>other</td></tr><tr><td>https://osf.io/fps9j</td><td><a href="https://osf.io/download/fps9j/" target="_blank">Appendix_S9.4.pdf - Annotated analysis output</a></td><td>527 kB</td><td>other</td></tr><tr><td>https://osf.io/h745m</td><td><a href="https://osf.io/download/h745m/" target="_blank">Appendix_S10.1.csv - Reporting data per triad</a></td><td>4.7 kB</td><td>other</td></tr><tr><td>https://osf.io/928jn</td><td><a href="https://osf.io/download/928jn/" target="_blank">Appendix_S10.2.csv - Reporting data per paper</a></td><td>3 kB</td><td>other</td></tr><tr><td>https://osf.io/4f97b</td><td><a href="https://osf.io/download/4f97b/" target="_blank">Appendix_S10.3.csv - ARRIVE item-level differences</a></td><td>1.7 kB</td><td>other</td></tr><tr><td>https://osf.io/z39nh</td><td><a href="https://osf.io/download/z39nh/" target="_blank">Appendix_S10.4.R - Figure code</a></td><td>38.2 kB</td><td>other</td></tr><tr><td>https://osf.io/572db</td><td><a href="https://osf.io/download/572db/" target="_blank">Appendix_S11.1.csv - Risk of bias per triad</a></td><td>8.4 kB</td><td>other</td></tr><tr><td>https://osf.io/ah8jk</td><td><a href="https://osf.io/download/ah8jk/" target="_blank">Appendix_S11.2.csv - Risk of bias per paper</a></td><td>7.5 kB</td><td>other</td></tr><tr><td>https://osf.io/b3q4m</td><td><a href="https://osf.io/download/b3q4m/" target="_blank">Appendix_S12.1.csv - Phase 2 protocol–paper pairs</a></td><td>5.2 kB</td><td>other</td></tr><tr><td>https://osf.io/2umd5</td><td><a href="https://osf.io/download/2umd5/" target="_blank">Appendix_S12.2.csv - Consistency scoring</a></td><td>25.7 kB</td><td>other</td></tr><tr><td>https://osf.io/ypafq</td><td><a href="https://osf.io/download/ypafq/" target="_blank">Appendix_S14.2.csv - Raw risk of bias per reviewer</a></td><td>8 kB</td><td>other</td></tr><tr><td>https://osf.io/ushwv</td><td><a href="https://osf.io/download/ushwv/" target="_blank">Appendix S4 - scoring explanation and guidance.pdf</a></td><td>435.6 kB</td><td>text</td></tr><tr><td>https://osf.io/sp2nm</td><td><a href="https://osf.io/download/sp2nm/" target="_blank">Appendix S5 - data collection form reporting.pdf</a></td><td>1.7 MB</td><td>text</td></tr><tr><td>https://osf.io/58jfn</td><td><a href="https://osf.io/download/58jfn/" target="_blank">Appendix S6 - data collection form risk of bias.pdf</a></td><td>952.8 kB</td><td>text</td></tr><tr><td>https://osf.io/yuvqg</td><td><a href="https://osf.io/download/yuvqg/" target="_blank">Appendix S7 - data collection form consistency.pdf</a></td><td>1.2 MB</td><td>text</td></tr><tr><td>https://osf.io/yjxcw</td><td><a href="https://osf.io/download/yjxcw/" target="_blank">Appendix_S8.csv - Preregistered papers and matched controls</a></td><td>41.4 kB</td><td>other</td></tr><tr><td>https://osf.io/khtg6</td><td><a href="https://osf.io/download/khtg6/" target="_blank">Figure S1 - matching flow chart</a></td><td>572.3 kB</td><td>other</td></tr></tbody></table></div></div>
 <h4 id="readme-files">README Files</h4>
 <p>README files are a way to document the contents and structure of a
 folder, helping users locate the information they need. You can use a
@@ -467,31 +422,37 @@ README to document changes to a repository, and explain how files are
 named. Please consider adding a README to each repository or including
 ‘README’ in the name of your overview document.</p>
 <h4 id="unclassified-files">Unclassified Files</h4>
-<p>5 files are of a kind metacheck does not know, so they are not
-counted as data, code or documentation: Appendix_S14.3.csv - Raw
-consistency scores per reviewer, Appendix_S10.3.csv - ARRIVE item-level
-differences, Appendix_S11.1.csv - Risk of bias per triad,
-Appendix_S11.2.csv - Risk of bias per paper, Appendix_S12.1.csv - Phase
-2 protocol–paper pairs. This is no problem in itself.</p>
+<p>10 files are of a kind metacheck does not know, so they are not
+counted as data, code or documentation: Appendix_S14.1.csv - Raw
+reporting scores per reviewer, Appendix_S14.3.csv - Raw consistency
+scores per reviewer, Appendix_S10.3.csv - ARRIVE item-level differences,
+Appendix_S11.1.csv - Risk of bias per triad, Appendix_S11.2.csv - Risk
+of bias per paper, Appendix_S12.1.csv - Phase 2 protocol–paper pairs,
+Appendix_S12.2.csv - Consistency scoring, Appendix_S14.2.csv - Raw risk
+of bias per reviewer, Appendix_S8.csv - Preregistered papers and matched
+controls, Figure S1 - matching flow chart. This is no problem in
+itself.</p>
 <h4 id="file-naming">File Naming</h4>
 <p>File names should be machine-parseable: no spaces or special
 characters, and every file should be classifiable by name or extension.
-We found 16 naming problems that should be fixed, and 2 files with a
+We found 28 naming problems that should be fixed, and 6 files with a
 naming suggestion (not required, but a good habit).</p>
-<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Rule</th><th>Severity</th><th>Detail</th></tr></thead><tbody><tr><td>Appendix_S14.3.csv - Raw consistency scores per reviewer</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S0.1.xlsx - Power calculation data</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S0.2.Rmd - Power calculation code</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S9.1.xlsx - Raw reporting data_analysis input</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S9.2.Rmd - Main analysis code</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S9.3.Rmd - item-level analysis code</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S9.4.pdf - Annotated analysis output</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S10.1.csv - Reporting data per triad</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S10.2.csv - Reporting data per paper</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S10.3.csv - ARRIVE item-level differences</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S10.4.R - Figure code</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S11.1.csv - Risk of bias per triad</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S11.2.csv - Risk of bias per paper</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td><td>special-characters</td><td>Required</td><td>contains a character other than letters, digits, underscore, or dash</td></tr><tr><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td><td>diacritics</td><td>Required</td><td>contains non-ASCII characters (e.g. accented letters)</td></tr><tr><td>Appendix_S14.3.csv - Raw consistency scores per reviewer</td><td>filename-length-50</td><td>Suggestion</td><td>The file name is 56 characters, over the recommended 50</td></tr><tr><td>Appendix_S9.1.xlsx - Raw reporting data_analysis input</td><td>filename-length-50</td><td>Suggestion</td><td>The file name is 54 characters, over the recommended 50</td></tr></tbody></table></div></div>
+<div class="dt-static-wrap"><div class="dt-static-scroll" style="max-height:28em;overflow:auto;"><table class="dt-static"><thead><tr><th>File</th><th>Rule</th><th>Severity</th><th>Detail</th></tr></thead><tbody><tr><td>Appendix S3 - adaptation of the animal search filter.pdf</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S14.1.csv -  Raw reporting scores per reviewer</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S14.1.csv -    Raw reporting scores per reviewer</td><td>special-characters</td><td>Required</td><td>contains a character other than letters, digits, underscore, or dash</td></tr><tr><td>Appendix_S14.4.R - Interrater agreement code</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S14.3.csv - Raw consistency scores per reviewer</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S0.1.xlsx - Power calculation data</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S0.2.Rmd - Power calculation code</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S9.1.xlsx - Raw reporting data_analysis input</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S9.2.Rmd - Main analysis code</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S9.3.Rmd - item-level analysis code</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S9.4.pdf - Annotated analysis output</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S10.1.csv - Reporting data per triad</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S10.2.csv - Reporting data per paper</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S10.3.csv - ARRIVE item-level differences</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S10.4.R - Figure code</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S11.1.csv - Risk of bias per triad</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S11.2.csv - Risk of bias per paper</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td><td>special-characters</td><td>Required</td><td>contains a character other than letters, digits, underscore, or dash</td></tr><tr><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td><td>diacritics</td><td>Required</td><td>contains non-ASCII characters (e.g. accented letters)</td></tr><tr><td>Appendix_S12.2.csv - Consistency scoring</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S14.2.csv - Raw risk of bias per reviewer</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix S4 - scoring explanation and guidance.pdf</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix S5 - data collection form reporting.pdf</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix S6 - data collection form risk of bias.pdf</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix S7 - data collection form consistency.pdf</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix_S8.csv - Preregistered papers and matched controls</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Figure S1 - matching flow chart</td><td>spaces</td><td>Required</td><td>contains a space</td></tr><tr><td>Appendix S3 - adaptation of the animal search filter.pdf</td><td>filename-length-50</td><td>Suggestion</td><td>The file name is 56 characters, over the recommended 50</td></tr><tr><td>Appendix_S14.1.csv -    Raw reporting scores per reviewer</td><td>filename-length-50</td><td>Suggestion</td><td>The file name is 55 characters, over the recommended 50</td></tr><tr><td>Appendix_S14.3.csv - Raw consistency scores per reviewer</td><td>filename-length-50</td><td>Suggestion</td><td>The file name is 56 characters, over the recommended 50</td></tr><tr><td>Appendix_S9.1.xlsx - Raw reporting data_analysis input</td><td>filename-length-50</td><td>Suggestion</td><td>The file name is 54 characters, over the recommended 50</td></tr><tr><td>Appendix S6 - data collection form risk of bias.pdf</td><td>filename-length-50</td><td>Suggestion</td><td>The file name is 51 characters, over the recommended 50</td></tr><tr><td>Appendix_S8.csv - Preregistered papers and matched controls</td><td>filename-length-50</td><td>Suggestion</td><td>The file name is 59 characters, over the recommended 50</td></tr></tbody></table></div></div>
 <h4 id="file-classification">File Classification</h4>
 <details>
 <summary>
 See how every file was classified and grouped
 </summary>
-<p><strong>code</strong> (4 files)</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Appendix_S0.2.Rmd - Power calculation code</td><td>ex3</td><td>Appendix_S0.2.Rmd - Power calculation code</td></tr><tr><td>Appendix_S9.2.Rmd - Main analysis code</td><td>ex5</td><td>Appendix_S9.2.Rmd - Main analysis code</td></tr><tr><td>Appendix_S9.3.Rmd - item-level analysis code</td><td>ex6</td><td>Appendix_S9.3.Rmd - item-level analysis code</td></tr><tr><td>Appendix_S10.4.R - Figure code</td><td>ex11</td><td>Appendix_S10.4.R - Figure code</td></tr></tbody></table></div>
+<p><strong>code</strong> (5 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Appendix_S14.4.R - Interrater agreement code</td><td>ex3</td><td>Appendix_S14.4.R - Interrater agreement code</td></tr><tr><td>Appendix_S0.2.Rmd - Power calculation code</td><td>ex6</td><td>Appendix_S0.2.Rmd - Power calculation code</td></tr><tr><td>Appendix_S9.2.Rmd - Main analysis code</td><td>ex8</td><td>Appendix_S9.2.Rmd - Main analysis code</td></tr><tr><td>Appendix_S9.3.Rmd - item-level analysis code</td><td>ex9</td><td>Appendix_S9.3.Rmd - item-level analysis code</td></tr><tr><td>Appendix_S10.4.R - Figure code</td><td>ex14</td><td>Appendix_S10.4.R - Figure code</td></tr></tbody></table></div>
 <p><strong>data</strong> (4 files)</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Appendix_S0.1.xlsx - Power calculation data</td><td>ex2</td><td>Appendix_S0.1.xlsx - Power calculation data</td></tr><tr><td>Appendix_S9.1.xlsx - Raw reporting data_analysis input</td><td>ex4</td><td>Appendix_S9.1.xlsx - Raw reporting data_analysis input</td></tr><tr><td>Appendix_S10.1.csv - Reporting data per triad</td><td>ex8</td><td>Appendix_S10.1.csv - Reporting data per triad</td></tr><tr><td>Appendix_S10.2.csv - Reporting data per paper</td><td>ex9</td><td>Appendix_S10.2.csv - Reporting data per paper</td></tr></tbody></table></div>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Appendix_S0.1.xlsx - Power calculation data</td><td>ex5</td><td>Appendix_S0.1.xlsx - Power calculation data</td></tr><tr><td>Appendix_S9.1.xlsx - Raw reporting data_analysis input</td><td>ex7</td><td>Appendix_S9.1.xlsx - Raw reporting data_analysis input</td></tr><tr><td>Appendix_S10.1.csv - Reporting data per triad</td><td>ex11</td><td>Appendix_S10.1.csv - Reporting data per triad</td></tr><tr><td>Appendix_S10.2.csv - Reporting data per paper</td><td>ex12</td><td>Appendix_S10.2.csv - Reporting data per paper</td></tr></tbody></table></div>
+<p><strong>documentation</strong> (5 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Appendix S3 - adaptation of the animal search filter.pdf</td><td>ex1</td><td>Appendix S3 - adaptation of the animal search filter.pdf</td></tr><tr><td>Appendix S4 - scoring explanation and guidance.pdf</td><td>ex20</td><td>Appendix S4 - scoring explanation and guidance.pdf</td></tr><tr><td>Appendix S5 - data collection form reporting.pdf</td><td>ex21</td><td>Appendix S5 - data collection form reporting.pdf</td></tr><tr><td>Appendix S6 - data collection form risk of bias.pdf</td><td>ex22</td><td>Appendix S6 - data collection form risk of bias.pdf</td></tr><tr><td>Appendix S7 - data collection form consistency.pdf</td><td>ex23</td><td>Appendix S7 - data collection form consistency.pdf</td></tr></tbody></table></div>
 <p><strong>output</strong> (1 file)</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Appendix_S9.4.pdf - Annotated analysis output</td><td>ex7</td><td>Appendix_S9.4.pdf - Annotated analysis output</td></tr></tbody></table></div>
-<p><strong>unknown</strong> (5 files)</p>
-<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Appendix_S14.3.csv - Raw consistency scores per reviewer</td><td>ex1</td><td>Appendix_S14.3.csv - Raw consistency scores per reviewer</td></tr><tr><td>Appendix_S10.3.csv - ARRIVE item-level differences</td><td>ex10</td><td>Appendix_S10.3.csv - ARRIVE item-level differences</td></tr><tr><td>Appendix_S11.1.csv - Risk of bias per triad</td><td>ex12</td><td>Appendix_S11.1.csv - Risk of bias per triad</td></tr><tr><td>Appendix_S11.2.csv - Risk of bias per paper</td><td>ex13</td><td>Appendix_S11.2.csv - Risk of bias per paper</td></tr><tr><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td><td>ex14</td><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td></tr></tbody></table></div>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Appendix_S9.4.pdf - Annotated analysis output</td><td>ex10</td><td>Appendix_S9.4.pdf - Annotated analysis output</td></tr></tbody></table></div>
+<p><strong>unknown</strong> (10 files)</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>File</th><th>Group</th><th>Path</th></tr></thead><tbody><tr><td>Appendix_S14.1.csv -    Raw reporting scores per reviewer</td><td>ex2</td><td>Appendix_S14.1.csv -  Raw reporting scores per reviewer</td></tr><tr><td>Appendix_S14.3.csv - Raw consistency scores per reviewer</td><td>ex4</td><td>Appendix_S14.3.csv - Raw consistency scores per reviewer</td></tr><tr><td>Appendix_S10.3.csv - ARRIVE item-level differences</td><td>ex13</td><td>Appendix_S10.3.csv - ARRIVE item-level differences</td></tr><tr><td>Appendix_S11.1.csv - Risk of bias per triad</td><td>ex15</td><td>Appendix_S11.1.csv - Risk of bias per triad</td></tr><tr><td>Appendix_S11.2.csv - Risk of bias per paper</td><td>ex16</td><td>Appendix_S11.2.csv - Risk of bias per paper</td></tr><tr><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td><td>ex17</td><td>Appendix_S12.1.csv - Phase 2 protocol–paper pairs</td></tr><tr><td>Appendix_S12.2.csv - Consistency scoring</td><td>ex18</td><td>Appendix_S12.2.csv - Consistency scoring</td></tr><tr><td>Appendix_S14.2.csv - Raw risk of bias per reviewer</td><td>ex19</td><td>Appendix_S14.2.csv - Raw risk of bias per reviewer</td></tr><tr><td>Appendix_S8.csv - Preregistered papers and matched controls</td><td>ex24</td><td>Appendix_S8.csv - Preregistered papers and matched controls</td></tr><tr><td>Figure S1 - matching flow chart</td><td>ex25</td><td>Figure S1 - matching flow chart</td></tr></tbody></table></div>
 </details>
 </div>
 </details>
@@ -508,42 +469,24 @@ See how every file was classified and grouped
 <ul>
 <li>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
 and 0 JASP code files.</li>
-<li>We could not list every file of 17 repositories, so the checks did
+<li>We could not list every file of 6 repositories, so the checks did
 not see all their files: <a href="https://doi.org/10.17605/OSF.IO/GMCU7" class="uri">https://doi.org/10.17605/OSF.IO/GMCU7</a> (could not be
-listed: API rate limit exhausted: Your OSF key has reached OSF’s limit.
-Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/f274p" class="uri">https://osf.io/f274p</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/h4fgj" class="uri">https://osf.io/h4fgj</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/fx8qu" class="uri">https://osf.io/fx8qu</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>).</li>
+listed: API rate limit exhausted: The OSF key in OSF_PAT has reached
+OSF’s limit. Please provide your own OSF key to continue (you can make
+one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a> (could
+not be listed: API rate limit exhausted: The OSF key in OSF_PAT has
+reached OSF’s limit. Please provide your own OSF key to continue (you
+can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a> (could
+not be listed: API rate limit exhausted: The OSF key in OSF_PAT has
+reached OSF’s limit. Please provide your own OSF key to continue (you
+can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a> (could
+not be listed: not found on the OSF (HTTP 404)); <a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a> (could
+not be listed: API rate limit exhausted: The OSF key in OSF_PAT has
+reached OSF’s limit. Please provide your own OSF key to continue (you
+can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a> (could
+not be listed: API rate limit exhausted: The OSF key in OSF_PAT has
+reached OSF’s limit. Please provide your own OSF key to continue (you
+can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)).</li>
 </ul>
 </div>
 </div>
@@ -557,72 +500,27 @@ Show details
 because they could not be listed in full:</p>
 <ul>
 <li><p><a href="https://doi.org/10.17605/OSF.IO/GMCU7" class="uri">https://doi.org/10.17605/OSF.IO/GMCU7</a>: could not be
-listed (API rate limit exhausted: Your OSF key has reached OSF’s limit.
-Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+listed (API rate limit exhausted: The OSF key in OSF_PAT has reached
+OSF’s limit. Please provide your own OSF key to continue (you can make
+one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
 <li><p><a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
 <li><p><a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
-<li><p><a href="https://osf.io/f274p" class="uri">https://osf.io/f274p</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/h4fgj" class="uri">https://osf.io/h4fgj</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/fx8qu" class="uri">https://osf.io/fx8qu</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
+<li><p><a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a>: could not be listed (not found on
+the OSF (HTTP 404)), so none of its files were checked.</p></li>
 <li><p><a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
 <li><p><a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
 </ul>
 </div>
@@ -638,48 +536,32 @@ were checked.</p></li>
 </div>
 <div class="text">
 <ul>
-<li>We could not list every file of 17 repositories, so the checks did
+<li>We could not list every file of 6 repositories, so the checks did
 not see all their files: <a href="https://doi.org/10.17605/OSF.IO/GMCU7" class="uri">https://doi.org/10.17605/OSF.IO/GMCU7</a> (could not be
-listed: API rate limit exhausted: Your OSF key has reached OSF’s limit.
-Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/f274p" class="uri">https://osf.io/f274p</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/h4fgj" class="uri">https://osf.io/h4fgj</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/fx8qu" class="uri">https://osf.io/fx8qu</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>); <a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a> (could
-not be listed: API rate limit exhausted: Your OSF key has reached OSF’s
-limit. Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>).</li>
-<li>We classified 14 files: 4 data, 4 code, 1 output, 5 unknown.</li>
+listed: API rate limit exhausted: The OSF key in OSF_PAT has reached
+OSF’s limit. Please provide your own OSF key to continue (you can make
+one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a> (could
+not be listed: API rate limit exhausted: The OSF key in OSF_PAT has
+reached OSF’s limit. Please provide your own OSF key to continue (you
+can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a> (could
+not be listed: API rate limit exhausted: The OSF key in OSF_PAT has
+reached OSF’s limit. Please provide your own OSF key to continue (you
+can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a> (could
+not be listed: not found on the OSF (HTTP 404)); <a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a> (could
+not be listed: API rate limit exhausted: The OSF key in OSF_PAT has
+reached OSF’s limit. Please provide your own OSF key to continue (you
+can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)); <a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a> (could
+not be listed: API rate limit exhausted: The OSF key in OSF_PAT has
+reached OSF’s limit. Please provide your own OSF key to continue (you
+can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)).</li>
+<li>We classified 25 files: 4 data, 5 code, 5 documentation, 1 output,
+10 unknown.</li>
 <li>We found 0 tabular data files and extracted 0 columns from 0 of
 them.</li>
-<li>We grouped the files into 14 study groups (ex1, ex10, ex11, ex12,
-ex13, ex14, ex2, ex3, ex4, ex5, ex6, ex7, ex8, ex9). We found no
-readable tabular data files to validate.</li>
+<li>We grouped the files into 25 study groups (ex1, ex10, ex11, ex12,
+ex13, ex14, ex15, ex16, ex17, ex18, ex19, ex2, ex20, ex21, ex22, ex23,
+ex24, ex25, ex3, ex4, ex5, ex6, ex7, ex8, ex9). We found no readable
+tabular data files to validate.</li>
 </ul>
 </div>
 </div>
@@ -697,72 +579,27 @@ full</h4>
 because they could not be listed in full:</p>
 <ul>
 <li><p><a href="https://doi.org/10.17605/OSF.IO/GMCU7" class="uri">https://doi.org/10.17605/OSF.IO/GMCU7</a>: could not be
-listed (API rate limit exhausted: Your OSF key has reached OSF’s limit.
-Check the key, or make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+listed (API rate limit exhausted: The OSF key in OSF_PAT has reached
+OSF’s limit. Please provide your own OSF key to continue (you can make
+one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
 <li><p><a href="https://osf.io/2w4pq" class="uri">https://osf.io/2w4pq</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
 <li><p><a href="https://osf.io/3nmqh" class="uri">https://osf.io/3nmqh</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
-<li><p><a href="https://osf.io/f274p" class="uri">https://osf.io/f274p</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/h4fgj" class="uri">https://osf.io/h4fgj</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/fx8qu" class="uri">https://osf.io/fx8qu</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
-<li><p><a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
-were checked.</p></li>
+<li><p><a href="https://osf.io/xxxxx" class="uri">https://osf.io/xxxxx</a>: could not be listed (not found on
+the OSF (HTTP 404)), so none of its files were checked.</p></li>
 <li><p><a href="https://osf.io/wyg5u" class="uri">https://osf.io/wyg5u</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
 <li><p><a href="https://osf.io/8k9vb" class="uri">https://osf.io/8k9vb</a>: could not be listed (API rate
-limit exhausted: Your OSF key has reached OSF’s limit. Check the key, or
-make a new one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>), so none of its files
+limit exhausted: The OSF key in OSF_PAT has reached OSF’s limit. Please
+provide your own OSF key to continue (you can make one at <a href="https://osf.io/settings/tokens" class="uri">https://osf.io/settings/tokens</a>)), so none of its files
 were checked.</p></li>
 </ul>
 </div>
@@ -788,7 +625,7 @@ read.</p>
 <p><span class="tag info">Info</span></p>
 </div>
 <div class="t">
-<p><a href="#detail-14">PubPeer Comments</a></p>
+<p><a href="#detail-4">PubPeer Comments</a></p>
 </div>
 <div class="d">
 <p>You cited 3 references with comments in PubPeer.</p>
@@ -797,18 +634,6 @@ read.</p>
 </div>
 <h2 id="fine">Fine <span class="n">(3)</span></h2>
 <div class="done">
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag fine">Fine</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-1">Ethics Approval Check</a></p>
-</div>
-<div class="d">
-<p>All papers that appeared to report data about people or animals that
-need an ethics statement contained one.</p>
-</div>
-</div>
 <div class="done-row">
 <div class="tagcell">
 <p><span class="tag fine">Fine</span></p>
@@ -832,8 +657,20 @@ need an ethics statement contained one.</p>
 zero or impossible <em>p</em> values out of 7 detected.</p>
 </div>
 </div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag fine">Fine</span></p>
 </div>
-<h2 id="na">Not applicable <span class="n">(6)</span></h2>
+<div class="t">
+<p><a href="#detail-11">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>All papers that appeared to report data about people or animals that
+need an ethics statement contained one.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(7)</span></h2>
 <div class="done">
 <div class="done-row">
 <div class="tagcell">
@@ -845,6 +682,29 @@ zero or impossible <em>p</em> values out of 7 detected.</p>
 <div class="d">
 <p>No effects were described with terms related to ‘marginally
 significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-5">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-6">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
 </div>
 </div>
 <div class="done-row">
@@ -874,6 +734,18 @@ significant’.</p>
 <p><span class="tag na">N/A</span></p>
 </div>
 <div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
 <p>Reproducibility Check</p>
 </div>
 <div class="d">
@@ -883,110 +755,114 @@ reproducibility.</li>
 </ul>
 </div>
 </div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-15">RetractionWatch</a></p>
-</div>
-<div class="d">
-<p>No citations to articles in the RetractionWatch database were
-found.</p>
-</div>
-</div>
-<div class="done-row">
-<div class="tagcell">
-<p><span class="tag na">N/A</span></p>
-</div>
-<div class="t">
-<p><a href="#detail-16">Replication Check</a></p>
-</div>
-<div class="d">
-<p>No citations to articles in the FLoRA database were found.</p>
-</div>
-</div>
 </div>
 <h2 id="files">Files in the repository</h2>
 <p>Where the files sit within each repository. Each file is followed by
 how it was classified, which study it belongs to, and any file-naming
 issue found by repo_check; junk files, hidden files and empty folders
 are marked.</p>
+<p><strong>Repository: <a href="https://osf.io/f274p" class="uri">https://osf.io/f274p</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix S3 - adaptation of the animal search filter.pdf  📖 documentation ex1  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/h4fgj" class="uri">https://osf.io/h4fgj</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix_S14.1.csv -    Raw reporting scores per reviewer ❓ unknown ex2  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/fx8qu" class="uri">https://osf.io/fx8qu</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix_S14.4.R - Interrater agreement code  💻 code ex3  contains a space</code></pre>
+</div>
 <p><strong>Repository: <a href="https://osf.io/d6rx5" class="uri">https://osf.io/d6rx5</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S14.3.csv - Raw consistency scores per reviewer  ❓ unknown ex1  contains a space</code></pre>
+<pre><code>└── Appendix_S14.3.csv - Raw consistency scores per reviewer  ❓ unknown ex4  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/u63mk" class="uri">https://osf.io/u63mk</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S0.1.xlsx - Power calculation data  📊 data ex2  contains a space</code></pre>
+<pre><code>└── Appendix_S0.1.xlsx - Power calculation data  📊 data ex5  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/9hb4q" class="uri">https://osf.io/9hb4q</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S0.2.Rmd - Power calculation code  💻 code ex3  contains a space</code></pre>
+<pre><code>└── Appendix_S0.2.Rmd - Power calculation code  💻 code ex6  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/9x8ch" class="uri">https://osf.io/9x8ch</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S9.1.xlsx - Raw reporting data_analysis input  📊 data ex4  contains a space</code></pre>
+<pre><code>└── Appendix_S9.1.xlsx - Raw reporting data_analysis input  📊 data ex7  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/qdx65" class="uri">https://osf.io/qdx65</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S9.2.Rmd - Main analysis code  💻 code ex5  contains a space</code></pre>
+<pre><code>└── Appendix_S9.2.Rmd - Main analysis code  💻 code ex8  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/geza2" class="uri">https://osf.io/geza2</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S9.3.Rmd - item-level analysis code  💻 code ex6  contains a space</code></pre>
+<pre><code>└── Appendix_S9.3.Rmd - item-level analysis code  💻 code ex9  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/fps9j" class="uri">https://osf.io/fps9j</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S9.4.pdf - Annotated analysis output  📈 output ex7  contains a space</code></pre>
+<pre><code>└── Appendix_S9.4.pdf - Annotated analysis output  📈 output ex10  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/h745m" class="uri">https://osf.io/h745m</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S10.1.csv - Reporting data per triad  📊 data ex8  contains a space</code></pre>
+<pre><code>└── Appendix_S10.1.csv - Reporting data per triad  📊 data ex11  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/928jn" class="uri">https://osf.io/928jn</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S10.2.csv - Reporting data per paper  📊 data ex9  contains a space</code></pre>
+<pre><code>└── Appendix_S10.2.csv - Reporting data per paper  📊 data ex12  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/4f97b" class="uri">https://osf.io/4f97b</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S10.3.csv - ARRIVE item-level differences  ❓ unknown ex10  contains a space</code></pre>
+<pre><code>└── Appendix_S10.3.csv - ARRIVE item-level differences  ❓ unknown ex13  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/z39nh" class="uri">https://osf.io/z39nh</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S10.4.R - Figure code  💻 code ex11  contains a space</code></pre>
+<pre><code>└── Appendix_S10.4.R - Figure code  💻 code ex14  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/572db" class="uri">https://osf.io/572db</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S11.1.csv - Risk of bias per triad  ❓ unknown ex12  contains a space</code></pre>
+<pre><code>└── Appendix_S11.1.csv - Risk of bias per triad  ❓ unknown ex15  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/ah8jk" class="uri">https://osf.io/ah8jk</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S11.2.csv - Risk of bias per paper  ❓ unknown ex13  contains a space</code></pre>
+<pre><code>└── Appendix_S11.2.csv - Risk of bias per paper  ❓ unknown ex16  contains a space</code></pre>
 </div>
 <p><strong>Repository: <a href="https://osf.io/b3q4m" class="uri">https://osf.io/b3q4m</a></strong></p>
 <div style="max-height: 40em; overflow: auto;">
-<pre><code>└── Appendix_S12.1.csv - Phase 2 protocol–paper pairs  ❓ unknown ex14  contains a space</code></pre>
+<pre><code>└── Appendix_S12.1.csv - Phase 2 protocol–paper pairs  ❓ unknown ex17  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/2umd5" class="uri">https://osf.io/2umd5</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix_S12.2.csv - Consistency scoring  ❓ unknown ex18  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/ypafq" class="uri">https://osf.io/ypafq</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix_S14.2.csv - Raw risk of bias per reviewer  ❓ unknown ex19  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/ushwv" class="uri">https://osf.io/ushwv</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix S4 - scoring explanation and guidance.pdf  📖 documentation ex20  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/sp2nm" class="uri">https://osf.io/sp2nm</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix S5 - data collection form reporting.pdf  📖 documentation ex21  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/58jfn" class="uri">https://osf.io/58jfn</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix S6 - data collection form risk of bias.pdf  📖 documentation ex22  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/yuvqg" class="uri">https://osf.io/yuvqg</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix S7 - data collection form consistency.pdf  📖 documentation ex23  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/yjxcw" class="uri">https://osf.io/yjxcw</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Appendix_S8.csv - Preregistered papers and matched controls  ❓ unknown ex24  contains a space</code></pre>
+</div>
+<p><strong>Repository: <a href="https://osf.io/khtg6" class="uri">https://osf.io/khtg6</a></strong></p>
+<div style="max-height: 40em; overflow: auto;">
+<pre><code>└── Figure S1 - matching flow chart  ❓ unknown ex25  contains a space</code></pre>
 </div>
 <h2 id="more-detail">More detail</h2>
 <div class="more">
-<details id="detail-1">
-<summary>
-Ethics Approval Check
-</summary>
-<div class="fold">
-<p>We could not tell whether this paper reports data about people or
-animals, but it has an ethics statement.</p>
-<p>We based this on: a literature search.</p>
-<p>Ethics statement:</p>
-<blockquote>
-<p>Scoring for reporting compliance encompassed both the ARRIVE
-essential 10 (39) and four transparency statements: conflict of
-interest, ethical approval, source of funding, and data accessibility
-present in the extended ARRIVE.</p>
-</blockquote>
-</div>
-</details>
 <details id="detail-3">
 <summary>
 Preregistration Check
@@ -1036,7 +912,7 @@ Preregistration.” <em>Collabra: Psychology</em>, <b>10</b>(1), 117094.
 </details>
 </div>
 </details>
-<details id="detail-14">
+<details id="detail-4">
 <summary>
 PubPeer Comments
 </summary>
@@ -1049,7 +925,7 @@ comments by visiting the URLs below:</p>
 <div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Freedman LP, Cockburn IM, Simcoe TS. The Economics of Reproducibility in Preclinical Research. PLOS Biology. 2015;13(6):e1002165 doi: 10.1371/journal.pbio.1002165.</td><td class="dt-right">1</td><td>Ana Paula Wasilewska-Sampaio</td><td><a href="https://pubpeer.com/publications/EC5A97B53B28A84F776A8224B6F931" target="_blank">link</a></td></tr><tr><td>Nosek BA, Ebersole CR, DeHaven AC, Mellor DT. The preregistration revolution. Proc Natl Acad Sci U S A. 2018;115(11):2600-6 doi: 10.1073/pnas.1708274114.</td><td class="dt-right">1</td><td>Jose D. Perezgonzalez</td><td><a href="https://pubpeer.com/publications/E96C39735908C94D88D0481220182A" target="_blank">link</a></td></tr><tr><td>Clarke B, Alley LJ, Ghai S, Flake JK, Rohrer JM, Simmons JP, et al. Looking our limitations in the eye: A call for more thorough and honest reporting of study limitations. Social and Personality Psychology Compass. 2024;18(7):e12979 doi: https://doi.org/10.1111/spc3.12979.</td><td class="dt-right">4</td><td>Baikalospongia recta, Osbeckia nepalensis, Depressaria chaerophylli, Myron L Pulier</td><td><a href="https://pubpeer.com/publications/B33F624CA5D725997CE7CFA8D08073" target="_blank">link</a></td></tr></tbody></table></div>
 </div>
 </details>
-<details id="detail-15">
+<details id="detail-5">
 <summary>
 RetractionWatch
 </summary>
@@ -1058,7 +934,7 @@ RetractionWatch
 RetractionWatch database were found.</p>
 </div>
 </details>
-<details id="detail-16">
+<details id="detail-6">
 <summary>
 Replication Check
 </summary>
@@ -1067,124 +943,21 @@ Replication Check
 FLoRA database were found.</p>
 </div>
 </details>
-<details>
+<details id="detail-11">
 <summary>
-How Ethics Approval Check works
+Ethics Approval Check
 </summary>
 <div class="fold">
-<p>This module searches for statements of ethics approval, IRB approval,
-institutional review board approval, and related terms.</p>
-<p>Patterns are designed to capture:</p>
-<p><strong>Human research committee names</strong> -
-<code>Institutional Review Board</code> / IRB (US standard), also
-<code>Internal Review Board</code> -
-<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
-clinical trial term); not <code>IEC</code> followed by a number, which
-is a technical standard - <code>Ethical/Ethics Review Board</code>
-(generic) -
-<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
-in the singular or plural -
-<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
-- <code>Medical Ethics Committee</code>,
-<code>Bioethics Committee/Commission</code>,
-<code>Ethikkommission</code> -
-<code>Ethical Review Authority/Unit/Office/Agency</code> -
-<code>Human Subjects/Research Committee</code> /
-<code>Human Research Ethics (Advisory) Panel</code> -
-<code>Human Research Protection Office/Program</code>,
-<code>Office for Human Subjects Protection</code> -
-<code>Committee for/on the Protection of Human Subjects</code> -
-<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
-<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
-ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
-unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
-abbreviation, <code>DEC</code> as a decision-task label,
-<code>Reb</code> as an author surname), so these four require an
-ethics/approval/committee/board/panel/institutional/ protocol word
-within ~30 characters in the same sentence. IRB and IEC are kept
-unconstrained as they are not observed to collide in practice. - Dutch:
-<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
-<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
-<p><strong>Animal research committee names</strong> -
-<code>Institutional Animal Care and Use Committee</code> / IACUC (US
-standard) - Any sentence containing <code>animal(s)</code> and
-<code>committee</code> (or <code>board</code>/<code>panel</code>) within
-~5 words of each other — catches
-<code>Experimental Animal Care and Use Committee</code>,
-<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
-<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
-<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
-<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
-<code>Instantie voor Dierenwelzijn</code> / IvD - German:
-<code>Tierversuchskommission</code> / TvK (advisory committee under §15
-Tierschutzgesetz) - French:
-<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
-<code>Comité d&#39;éthique animale</code> - Spanish:
-<code>Comité de ética en experimentación animal</code> / CEEA</p>
-<p><strong>Approval phrasing</strong> -
-<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
-- <code>Ethically approved</code> -
-<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
--
-<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
-- <code>Study was ethically approved</code> -
-<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
-- <code>In accordance with ... ethical (guidelines|standards)</code> -
-<code>Ethics protocol</code> -
-<code>Approved under (protocol|reference|number)</code></p>
-<p><strong>Waiver / exemption</strong> -
-<code>Ethics/Ethical (waiver|exemption)</code> -
-<code>IRB (waiver|exemption|exempt)</code> -
-<code>Exempted from (ethics|irb|institutional review)</code> -
-<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
-- <code>Deemed exempt</code> - Ethics review that was not needed:
-<code>Ethics review was not required</code>,
-<code>did not require further ethical review</code>,
-<code>exempt from formal human   research ethics review</code>,
-<code>no new institutional ethics review</code></p>
-<p>A template line the authors have not filled in (“[Add ethics approval
-… here.]”) is not a statement.</p>
-<p><strong>Declaration of Helsinki</strong> -
-<code>Declaration of Helsinki</code> /
-<code>Helsinki Declaration</code></p>
-<p>Patterns are NOT designed to capture: - General ethical
-considerations or ethical dilemmas in study content - Mentions of
-“ethics” in theoretical or philosophical contexts - Author approval of a
-manuscript (e.g. “all authors approved the final version”) - Ethical
-behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
-containing “ethics” in path components</p>
-<p><strong>When a statement is expected</strong></p>
-<p>The module sorts each paper by where its data came from (the internal
-<code>.data_source()</code>; the signs and how the rule was tested are
-described in <code>R/data-source.R</code>): - <code>own</code>: the
-authors collected data from people or animals, for this paper, in an
-earlier study of their own, or (a protocol) will collect them; -
-<code>existing_records</code>: records about individual people that the
-authors obtained for this study, such as hospital records or a cohort; -
-<code>existing_unclear</code>: existing data about people from a source
-the module could not identify; - <code>open_resource</code>: an open
-resource any researcher can use, such as UK Biobank or NHANES; -
-<code>none</code>: no data about people or animals (a review,
-simulation, commentary, theory, tutorial, coding of published papers, or
-figures about groups); - <code>uncertain</code>: the signs were missing
-or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
-<p>A statement is expected for <code>own</code>,
-<code>existing_records</code> and <code>existing_unclear</code>. A paper
-without a statement in these classes, or in <code>uncertain</code>, is
-flagged. The module reads the text, and the results of
-<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
-<code>repo_check</code>, <code>data_check</code> and
-<code>prereg_check</code> when they ran before it (run it after them);
-without <code>stat_p_exact</code>, it finds the p-values in the
-text.</p>
-<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
-fixed, the module decided right whether a statement is needed for 86.9%
-(the earlier live-data search: 83.4%). Its main errors: other people’s
-studies described in the words of a new study, records and specimens
-described only as counts, and open resources the paper does not call
-open.</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
-manual</a>.</p>
+<p>We could not tell whether this paper reports data about people or
+animals, but it has an ethics statement.</p>
+<p>We based this on: a literature search.</p>
+<p>Ethics statement:</p>
+<blockquote>
+<p>Scoring for reporting compliance encompassed both the ARRIVE
+essential 10 (39) and four transparency statements: conflict of
+interest, ethical approval, source of funding, and data accessibility
+present in the extended ARRIVE.</p>
+</blockquote>
 </div>
 </details>
 <details>
@@ -1223,6 +996,37 @@ statements, 203 were correctly detected (true positives), 22 were missed
 (false negatives) and 21 were incorrectly detected (false positives).
 Overall, among all instances flagged as power statements, 90.6% were
 correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
 </div>
 </div>
 </details>
@@ -1273,33 +1077,99 @@ manual</a>.</p>
 </details>
 <details>
 <summary>
-How Marginal Significance works
+How PubPeer Comments works
 </summary>
 <div class="fold">
-<p>List all sentences that describe an effect as ‘marginally
-significant’.</p>
-<p>The marginal module searches for regular expressions that match a
-predefined pattern. The list of terms is a subset of those listed in a
-<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
-post by Matthew Hankins</a>. The module returns all sentences that match
-terms describing ‘marginally significant’ results.</p>
-<p>Some of the terms identified might not be problematic in some
-contexts, and there are ways to describe ‘marginal significance’ that
-are not detected by the module.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: In a sample of 51 papers with 87 statements, this module
-correctly identified 38 statements (true positives) and incorrectly
-flagged 22 statements (false positives). It failed to detect 27
-statements. Thus, among all statements flagged by the module, 63% were
-genuine cases (positive predictive value). However, the module missed
-42% of all true statements (false negative rate). This validation was
-made with an earlier, looser pattern; the pattern now requires
-“significant” or “significance” to follow the trigger word closely
-(#695).</p>
 </div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>The database can be manually updated with the
+<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
 </div>
 </details>
 <details>
@@ -1498,53 +1368,122 @@ sizes, it correctly indicated coherence in 480 (99%)</p>
 </details>
 <details>
 <summary>
-How Codebook Check works
+How Ethics Approval Check works
 </summary>
 <div class="fold">
-<p>This module checks whether the data columns in a repository are
-documented in a codebook or README. It locates codebook/readme files,
-extracts the variable definitions they contain, matches those
-definitions against the data columns extracted by
-<code>data_check</code>, and reports documentation coverage: how many
-data columns are documented, and which documented variables are never
-used.</p>
-<p>The Codebook Check module consumes the columns and file
-classification produced by <code>data_check</code> (and, transitively,
-<code>repo_check</code>). Files classified as <code>codebook</code> or
-<code>readme</code> are parsed with <code>parse_codebook()</code>, which
-reads structured tables (CSV/TSV/Excel with a variable-name column and a
-label column), embedded labels in haven files (SPSS/Stata/SAS), and
-plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
-labels from data files are also harvested directly.</p>
-<p>Each data column is then matched against the parsed variable
-definitions with <code>match_column_labels()</code>, using
-normalised-name matching with experiment-group scoping, haven-label
-priority, and rule-based label-equivalence merging.</p>
-<p>Beyond the variable label, the module harvests the DDI-style
-per-variable properties a source supplies: the <strong>value labels /
-code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
-— from SPSS/Stata value labels and from a codebook “values”/“coding”
-column), the <strong>missing-value scheme</strong> (which codes denote
-missingness, from haven declared missings and labels that read as
-“refused”/“n/a”), and <strong>question text</strong> and columns when
-present. These are carried onto the matched data columns and exported
-into the Psych-DS <code>variableMeasured</code> (as a schema.org code
-list plus namespaced <code>metacheck:</code> fields).</p>
-<p>The module defaults to <strong>rules-only</strong> when
-<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
-optional LLM tiers run: parsing unstructured codebook text that the
-rules could not handle, fuzzy-matching still-unlabelled columns to
-still-unmatched codebook variables, and merging conflicting label
-definitions into a single canonical label.</p>
-<p>This module was developed by Daniel Lakens</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
 manual</a>.</p>
-<div class="validation">
-<p>Validation: This module has not been validated. All checks in the
-codebook_check module have unknown error rates. Carefully evaluate the
-output of this module. You can help improve this module by reporting an
-issue on GitHub.</p>
-</div>
 </div>
 </details>
 <details>
@@ -1833,6 +1772,138 @@ issue on GitHub.</p>
 </details>
 <details>
 <summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. It says nothing when the data hold no columns that could be
+a scale.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale, green
+when every scale found was matched with high confidence to a named
+instrument and no file has rating columns left over, and yellow when
+something could be a scale but was not recognised as one: a set of
+columns without a name or with a name of medium or low confidence, a
+score without its items, or a file with five or more rating columns that
+are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
 How Reproducibility Check works
 </summary>
 <div class="fold">
@@ -2044,103 +2115,6 @@ any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
 outputs).</p>
 <p>This module was developed by Daniel Lakens</p>
 <p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How PubPeer Comments works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations that have
-comments on pubpeer (excluding Statcheck comments).</p>
-<p>The PubPeer module uses the PubPeer API to check for each reference
-that has a DOI whether there are comments on the post-publication peer
-review platform. If comments are found, a link to the comments is
-provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How RetractionWatch works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations in the
-RetractionWatch Database.</p>
-<p>The RetractionWatch Check module compares the reference list against
-studies in the RetractionWatch database based on the DOI. If a study in
-the database is found, a reminder is provided that the study was
-retracted, has an expression of concern, or a correction.</p>
-<p>The module requires that the reference has a DOI: the DOI in the
-paper’s reference list, or one looked up with
-<code>add_bib_match()</code> before the module runs (see
-<code>ref_table()</code>). References without a DOI are not checked.</p>
-<p>It is possible the authors are already aware that a study was
-retracted, but the module can’t evaluate this.</p>
-<p>The table gives the date of each notice
-(<code>retraction_date</code>, in the order of the notices in
-<code>retractionwatch</code>). For a paper with a publication date
-(<code>published_date</code> in <code>info</code>),
-<code>notice_after_paper</code> says whether every notice of a reference
-is dated after it: the authors could not have known of such a notice
-when they wrote the paper.</p>
-<p>The database can be manually updated with the rw_update function. For
-more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
-<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
-manual</a>.</p>
-</div>
-</details>
-<details>
-<summary>
-How Replication Check works
-</summary>
-<div class="fold">
-<p>This module checks references and warns for citations of original
-studies for which replication or reproduction studies exist in the FLoRA
-database.</p>
-<p>The Replication Check module compares the reference list against
-original studies in the FLoRA (FORRT Library of Reproduction and
-Replication Attempts) database based on the DOI. If a study in the
-database is found, a reminder is provided that a replication or
-reproduction of the original study exists, and should be cited.</p>
-<p>No reminder is given when the paper already cites that replication or
-reproduction, or is that replication. A reference matches when it has
-the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
-individual report of a study in a project paper, or that project paper),
-or when its text contains both the replication’s title (of at least 20
-characters, compared as words in lower case) and the surname of its
-first author. The title and surname also find a replication cited
-without a DOI or as another version, and keep apart replications with
-the same title by different authors. The paper itself counts as the
-replication when it has the replication’s DOI or its title.</p>
-<p>No reminder is given either for a replication or reproduction
-published more than a year after the paper, which the authors could not
-have cited: the year in brackets in FLoRA’s reference is compared with
-the year of the paper’s publication date (<code>published_date</code> in
-<code>info</code>). A paper without a publication date, such as a
-manuscript, gets every reminder.</p>
-<p>Original studies are found only by DOI: the DOI in the paper’s
-reference list, or one looked up with <code>add_bib_match()</code>
-before the module runs (see <code>ref_table()</code>). A cited original
-without a DOI is not checked.</p>
-<p>It is possible the original study was cited for other reasons than
-the empirical claim tested, or that the replication/reproduction in the
-FLoRA database is for only one of the studies in the paper, and not the
-study the authors discuss.</p>
-<p>The database can be manually updated with the
-<code>FLoRA_update()</code> function. For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
-<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
-Wallrich</p>
-<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
 manual</a>.</p>
 </div>
 </details>
