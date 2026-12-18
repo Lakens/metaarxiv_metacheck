@@ -59206,13 +59206,13 @@
     {
      "file": "manually_extracted_stats.csv",
      "column": "coder_initials",
-     "label": "initials of the coder who extracted the result from text (ME: Manon Entink; MN: Michele Nuijten; MS: Martijn Schoenmaker)",
+     "label": "Personal info (column name)",
      "detail": "Column name suggests personal information (matched: initials). Review before sharing."
     },
     {
      "file": "manually_extracted_stats.csv",
      "column": "raw_result",
-     "label": "the raw tekst snippet containing the nhst result",
+     "label": "Whitespace",
      "detail": "2 values with leading/trailing whitespace: \"B =\u0001 0.15, t(187.65) \u0001= 2.54, p = .012 \", \"BF(2, Behav Res (2016) 48:1205-1226 70) = 4.48, MSE = 6.61, p <.02^) \""
     },
     {
