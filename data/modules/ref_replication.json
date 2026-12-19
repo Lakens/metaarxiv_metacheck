@@ -52,6 +52,7 @@
   "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
+  "d7sqr_v3",
   "d8gcu_v5",
   "dbxak_v1",
   "deg87_v1",
@@ -228,6 +229,52 @@
      "reference": "C. F. Camerer et al. \"Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015\". In: Nature Human Behaviour 2.9 (2018). Number: 9, pp. 637-644. doi: 10.1038/s41562-018-0399-z.",
      "link": "https://doi.org/10.1073/pnas.2103313118",
      "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
+    }
+   ]
+  },
+  {
+   "id": "d7sqr_v3",
+   "title": "The Need for Equivalence Testing in Economics",
+   "url": "https://osf.io/preprints/metaarxiv/d7sqr_v3/",
+   "published": "2026-11-02T20:03:15.561498",
+   "report_page": false,
+   "light": "info",
+   "summary": "We found 1 replication and 6 reproductions for 7 originals you cited.",
+   "findings": [
+    {
+     "reference": "Camerer, Colin F., Anna Dreber, Felix Holzmeister, et al. (2018). \"Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015\". Nature Human Behaviour 2.9, pp. 637-644. doi: 10.1038/s41562-018-0399-z.",
+     "link": "https://doi.org/10.1073/pnas.2103313118",
+     "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
+    },
+    {
+     "reference": "-(2022). \"War, socialism, and the rise of fascism: An empirical exploration\". The Quarterly Journal of Economics 137.2, pp. 1233-1296. doi: 10.1093/qje/qjac001.",
+     "link": "https://osf.io/a672c/",
+     "note": "Reproduction, outcome: computationally reproducible, robust. Brodeur, A. (2024, July 22). Reproduction of \"War, Socialism, and the Rise of Fascism: an Empirical Exploration\". Retrieved from osf.io/a672c"
+    },
+    {
+     "reference": "-(2023). \"Immigration and redistribution\". The Review of Economic Studies 90.1, pp. 1-39. doi: 10.1093/restud/rdac011.",
+     "link": "https://EconPapers.repec.org/RePEc:zbw:i4rdps:40",
+     "note": "Reproduction, outcome: computationally reproducible, robust. Albrecht, S., Collins, J., Gauriot, R., & Wu, F. (2023). A comment on Alesina, Miano and Stancheva (2023) (I4R Discussion Paper Series No. 40). The Institute for Replication (I4R)."
+    },
+    {
+     "reference": "Carrera, Mariana, Heather Royer, Mark Stehr, Justin Sydnor, and Dmitry Taubin- sky (2021). \"Who chooses commitment? Evidence and welfare implications\". The Review of Economic Studies 89.3, pp. 1205-1244. doi: 10.1093/restud/rdab056.",
+     "link": "https://osf.io/8rb5k",
+     "note": "Reproduction, outcome: computationally reproducible, robust. Brodeur, A. (2024). Reproduction of \"Who Chooses Commitment? Evidence and Welfare Implications\"."
+    },
+    {
+     "reference": "-(2023). \"Inflammatory political campaigns and racial bias in policing\". The Quar- terly Journal of Economics 138.1, pp. 413-463. doi: 10.1093/qje/qjac037.",
+     "link": "https://osf.io/xadb6/",
+     "note": "Reproduction, outcome: computationally reproducible, robustness challenges. Brodeur, A. (2024, July 18). Replication and Response: \"Inflammatory Political Campaigns and Racial Bias in Policing\". Retrieved from osf.io/xadb6"
+    },
+    {
+     "reference": "Mayshar, Joram, Omer Moav, and Luigi Pascali (2022). \"The origin of the state: Land productivity or appropriability?\" Journal of Political Economy 130.4, pp. 1091- 1144. doi: 10.1086/718372.",
+     "link": "https://hdl.handle.net/10419/280434",
+     "note": "Reproduction, outcome: computationally reproducible, robustness challenges. Cook, N., Duprey, T., Heyes, A., & Pelli, M. (2023). The origin of the state: Land productivity or appropriability?: Replication (I4R Discussion Paper Series No. 82). Institute for Replication (I4R)."
+    },
+    {
+     "reference": "-(2023). \"Does directed innovation mitigate climate damage? Evidence from U.S. agriculture\". The Quarterly Journal of Economics 138.2, pp. 637-701. doi: 10.1093/qje/qjac039.",
+     "link": "https://hdl.handle.net/10419/303190",
+     "note": "Reproduction, outcome: computational issues, robustness challenges. Fitzgerald, J. (2024). The problem with poor proxies: Does innovation mitigate agricultural damage from climate change? (I4R Discussion Paper Series No. 158). Institute for Replication (I4R)."
     }
    ]
   },

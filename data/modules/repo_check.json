@@ -52,6 +52,7 @@
   "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
+  "d7sqr_v3",
   "d8gcu_v5",
   "dbxak_v1",
   "deg87_v1",
@@ -383,6 +384,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 233 files in 2 repositories.\n-  We found 4 README files and 0 repositories without READMEs.\n-  We found 2 archive files.\n-  We could not classify 28 files.",
+   "findings": []
+  },
+  {
+   "id": "d7sqr_v3",
+   "title": "The Need for Equivalence Testing in Economics",
+   "url": "https://osf.io/preprints/metaarxiv/d7sqr_v3/",
+   "published": "2026-11-02T20:03:15.561498",
+   "report_page": false,
+   "light": "red",
+   "summary": "-  We found 7246 files in 18 repositories. The paper cites https://doi.org/10.5281/zenodo.5997521, https://doi.org/10.5281/zenodo.5173081, https://doi.org/10.5281/zenodo.4788227, https://doi.org/10.5281/zenodo.7594227, https://doi.org/10.7910/dvn/cljtsc, https://doi.org/10.7910/dvn/ije4rj, https://doi.org/10.7910/dvn/krhawj, https://doi.org/10.7910/dvn/mhns1s, https://doi.org/10.7910/dvn/yswkhy, https://doi.org/10.7910/dvn/ksovse, https://doi.org/10.7910/dvn/a3b9he, https://doi.org/10.7910/dvn/b3ljgq, https://doi.org/10.7910/dvn/lvs8vx, https://doi.org/10.7910/dvn/hlo4xc, https://doi.org/10.7910/dvn/xmdfqo, https://doi.org/10.7910/dvn/5elepa, https://doi.org/10.7910/dvn/oahuip, https://doi.org/10.17632/nmsxzyjfkk.1 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  The paper's replication packages are at ICPSR (10.3886/E112899V1, 10.3886/E120246V1); we list them but cannot check their files.\n-  We did not check 7 linked deposits that are not this paper's own: 10.7910/DVN/OJQWO2 (others' data); 10.7910/DVN/GCOVGX (others' data); 10.7910/DVN/GJ9QPC (others' data); https://doi.org/10.3886/E115202V1 (others' data); https://doi.org/10.3886/E119743V1 (others' data); https://doi.org/10.3886/E147561V1 (others' data); https://doi.org/10.3886/E166661V1 (others' data).\n-  We found 23 README files and 3 repositories without READMEs.\n-  We found 12 archive files.\n-  We could not classify 4 files.\n-  We found 4 file naming problems to fix.\n-  We left out 90 files that do not belong in a repository: Jupyter checkpoints (6), open-document lock files (1), operating system (82), R history (1). Remove them from the repository.",
    "findings": []
   },
   {

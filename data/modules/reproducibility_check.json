@@ -52,6 +52,7 @@
   "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
+  "d7sqr_v3",
   "d8gcu_v5",
   "dbxak_v1",
   "deg87_v1",
@@ -3012,6 +3013,212 @@
     }
    ],
    "scripts": 51
+  },
+  {
+   "id": "d7sqr_v3",
+   "title": "The Need for Equivalence Testing in Economics",
+   "url": "https://osf.io/preprints/metaarxiv/d7sqr_v3/",
+   "published": "2026-11-02T20:03:15.561498",
+   "report_page": false,
+   "findings": [
+    {
+     "file": "TabA13FWER.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "unadj_pv_sp146_fls_nt13nt19.csv"
+    },
+    {
+     "file": "Tab_A14.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "GeoEPR_CRSV.qmd",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "MDI_map.qmd",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "World_countries.qmd",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "deconvolve_bs.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "deconvolve.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": "federal_contractors.csv"
+    },
+    {
+     "file": "figure12.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "figureA12.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "figureA13.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "figureA3-A4.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "figureE1-E2.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "figureE3.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "figureE4-E6.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "figureE7-E8.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "table7b.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "table8prep.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "table8.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "Fig2to7.Rmd",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "Fig9.Rmd",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "Figure4.R",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "do_counterfactuals_bootstrap.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "do_counterfactuals_future.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "do_counterfactuals_insample.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "make_county_shocks.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "make_crop_shocks.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "plot_counterfactuals.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    },
+    {
+     "file": "plot_pathway_comparison.py",
+     "outcome": "skipped_time_limit",
+     "reason": "time",
+     "message": "not started: the time for all scripts together had run out",
+     "missing_files": null
+    }
+   ],
+   "scripts": 28
   },
   {
    "id": "jz6tv_v1",

@@ -52,6 +52,7 @@
   "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
+  "d7sqr_v3",
   "d8gcu_v5",
   "dbxak_v1",
   "deg87_v1",
@@ -433,6 +434,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 51 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  7 files could not be downloaded, so the checks did not see them.\n-  10 code files (__init__.py, cli.py, conformance.py, budget.py, http.py, gold.py, results.py, pmc.py, __init__.py, export.py) had no comments.\n-  Libraries/imports were loaded in multiple places in audit.py, citances.py, cli.py, conformance.py, landing.py, export.py, findings.py, gold.py, session.py, silver.py, handler.py, export.py, main.py, build.py, build_docx.py, test_audit.py, test_core.py, test_databricks.py, test_gold.py.\n-  A list of Python packages was found (pyproject.toml).",
+   "findings": []
+  },
+  {
+   "id": "d7sqr_v3",
+   "title": "The Need for Equivalence Testing in Economics",
+   "url": "https://osf.io/preprints/metaarxiv/d7sqr_v3/",
+   "published": "2026-11-02T20:03:15.561498",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "-  We found 21 R, 7 Python, 0 SAS, 0 SPSS, 230 Stata, 0 Mplus, 116 MATLAB, and 0 JASP code files. Repository https://doi.org/10.7910/dvn/xmdfqo exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 61 members omitted. Raise `max_download_size` to include more. Repository https://doi.org/10.7910/dvn/5elepa exceeds the 500 MB per-repository budget: fetched the smallest archive members up to the cap, 2542 members omitted. Raise `max_download_size` to include more. Repository https://doi.org/10.7910/dvn/5elepa exceeds the 500 MB per-repository budget: downloaded the smallest files up to the cap, 20 files omitted. Raise `max_download_size` to include more.\n-  2 files could not be downloaded, so the checks did not see them.\n-  14 code files (Tab_A1.do, Tab_A22.do, bounds_variance_person_effects_stayers.m, col_pfun.m, col_pfun.m, inv_permutation.m, inv_permutation.m, laplacian_cmg.m, laplacian_cmg.m, laplacian.m, laplacian.m, MakeCMG.m, MakeCMG.m, clean_param.m) had no comments.\n-  setwd() calls were found.\n-  Libraries/imports were loaded in multiple places in fig1_maps.do, _masterfile_figures.do, Guarnieri_Tur-Prats_QJE_Analysis.do, MakeCMG.m, MakeCMG.m, Tab4to6.do, Tab2_3.do, Fig2to7_9_data.do, Fig10.do, master_do_file_for_analysis.do, Figures.do, Main.do, afig_04_event.do, fig_03_x_event.do, fig_02_m_event.do, rtp_replicate.do, preparation_surveys.do, preparation_surveys_cces.do, preparation_surveys_precampaign.do, Figure4.do, Preparing_data_estate.do, Preparing_data_income.do, Figure6_PanelB.do, Figure6_PanelC.do, Figure6_PanelA.do.\n-  A pinned R/package environment was found (sessionInfo).\n-  No list of Python package versions (requirements.txt or similar) was found. Consider adding one to improve computational reproducibility.",
    "findings": []
   },
   {

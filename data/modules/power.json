@@ -52,6 +52,7 @@
   "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
+  "d7sqr_v3",
   "d8gcu_v5",
   "dbxak_v1",
   "deg87_v1",
@@ -250,6 +251,21 @@
     {
      "sentence": "Testing whether the effect exceeds zero tests exact equality of response distributions across all applications, a condition that will almost never hold in practice. With 1,026 applications, the test has high power; statistical significance alone is therefore not informative. Practical importance depends on effect size and the precision of its estimate. Effects below 0.01, corresponding to a shift in response probability below 0.1, are treated as practically negligible regardless of statistical significance.",
      "note": "Not found: the statistical test, the alpha level, the power, the effect size, the effect size metric, the software."
+    }
+   ]
+  },
+  {
+   "id": "d7sqr_v3",
+   "title": "The Need for Equivalence Testing in Economics",
+   "url": "https://osf.io/preprints/metaarxiv/d7sqr_v3/",
+   "published": "2026-11-02T20:03:15.561498",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "We detected 1 potential power analysis.",
+   "findings": [
+    {
+     "sentence": "Let the standard error (SE) of ε be written as SE ε, and let ς be the minimum detectable e! ect size of ε with 80% power at a 5% significance level, implying that ς ↗ 2.801 ≃ SE ε (Bloom 1985). Under TOST, as df ⇒ ⇑, ε is significantly bounded beneath ς if and only if ε ↘ (2.801→1.645)≃SE ε = 1.156≃SE ε . The estimate will not be statistically significantly di! erent from zero if ε < 1.96. Thus in this scenario, if ε ↓ 1.156 ≃ SE ε, 1.96 ≃ SE ε, then ε will be statistically insignificant with 80% power to detect an e! ect size of ς, but will not be able to be significantly bounded beneath ς u…",
+     "note": "Not found: the sample size, the effect size, the effect size metric, the software."
     }
    ]
   },

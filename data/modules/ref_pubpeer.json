@@ -52,6 +52,7 @@
   "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
+  "d7sqr_v3",
   "d8gcu_v5",
   "dbxak_v1",
   "deg87_v1",
@@ -863,6 +864,32 @@
      "reference": "Moher, David, Lex Bouter, Sabine Kleinert, Paul Glasziou, Mai Har Sham, Virginia Barbour, Anne- Marie Coriat, Nicole Foeger, and Ulrich Dirnagl. 2020. \"The Hong Kong Principles for assessing researchers: Fostering research integrity.\" PLoS biology 18 (7): e3000737.",
      "link": "https://pubpeer.com/publications/C42BAC526414A0C5F4F5DFC02A5B26",
      "note": "2 comments on PubPeer (by Sinskea flammea, David Moher)"
+    }
+   ]
+  },
+  {
+   "id": "d7sqr_v3",
+   "title": "The Need for Equivalence Testing in Economics",
+   "url": "https://osf.io/preprints/metaarxiv/d7sqr_v3/",
+   "published": "2026-11-02T20:03:15.561498",
+   "report_page": false,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Camerer, Colin F., Anna Dreber, Felix Holzmeister, et al. (2018). \"Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015\". Nature Human Behaviour 2.9, pp. 637-644. doi: 10.1038/s41562-018-0399-z.",
+     "link": "https://pubpeer.com/publications/897A318DA219E2FBB083E2CEF9B334",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Lydia M. Maniatis)"
+    },
+    {
+     "reference": "Open Science Collaboration, The (2015). \"Estimating the reproducibility of psycho- logical science\". Science 349.6251. doi: 10.1126/science.aac4716.",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro, Heterorhabditis megidis)"
+    },
+    {
+     "reference": "-(2022b). \"Systemic discrimination among large U.S. employers\". The Quarterly Journal of Economics 137.4, pp. 1963-2036. doi: 10.1093/qje/qjac024.",
+     "link": "https://pubpeer.com/publications/05934C550B7750A1A3250364A7E38E",
+     "note": "3 comments on PubPeer (by Psathyrella uskensis, Ara glaucogularis, Chalcides boulengeri)"
     }
    ]
   },

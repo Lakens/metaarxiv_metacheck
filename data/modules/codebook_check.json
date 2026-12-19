@@ -52,6 +52,7 @@
   "cyu3m_v1",
   "cz2tr_v1",
   "d5hsu_v1",
+  "d7sqr_v3",
   "d8gcu_v5",
   "dbxak_v1",
   "deg87_v1",
@@ -403,6 +404,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 74 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "d7sqr_v3",
+   "title": "The Need for Equivalence Testing in Economics",
+   "url": "https://osf.io/preprints/metaarxiv/d7sqr_v3/",
+   "published": "2026-11-02T20:03:15.561498",
+   "report_page": false,
+   "light": "yellow",
+   "summary": "-  We parsed 19312 variable definitions from codebook/README files.\n-  24670 of 81437 data columns (30%) are documented in a codebook; 56767 are not.\n-  126 matched columns have a conflicting or ambiguous label that needs resolution.",
    "findings": []
   },
   {
