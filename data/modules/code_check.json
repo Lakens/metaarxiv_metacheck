@@ -29,6 +29,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "7fh5y_v1",
+  "7judp_v2",
   "7rgsw_v1",
   "7rgsw_v2",
   "7vsbw_v1",
@@ -774,6 +775,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code file.\n-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.17605/OSF.IO/WEX5Zhttps:/doi.org/10 (could not be listed: not a valid OSF link).\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "7judp_v2",
+   "title": "Where Reproducibility Policy Actually Lives: A Stratified Audit of 150 Clinical Journals and the Limits of Automated Policy Retrieval",
+   "url": "https://osf.io/preprints/metaarxiv/7judp_v2/",
+   "published": "2026-08-12T13:53:53.246749",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 12 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt, requirements.txt).",
    "findings": []
   }
  ]

@@ -29,6 +29,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "7fh5y_v1",
+  "7judp_v2",
   "7rgsw_v1",
   "7rgsw_v2",
   "7vsbw_v1",
@@ -234,6 +235,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 3 sets of columns that we could not name.",
+   "findings": []
+  },
+  {
+   "id": "7judp_v2",
+   "title": "Where Reproducibility Policy Actually Lives: A Stratified Audit of 150 Clinical Journals and the Limits of Automated Policy Retrieval",
+   "url": "https://osf.io/preprints/metaarxiv/7judp_v2/",
+   "published": "2026-08-12T13:53:53.246749",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
    "findings": []
   }
  ]

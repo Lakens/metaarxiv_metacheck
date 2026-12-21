@@ -4774,6 +4774,39 @@
     "scale_check": "na",
     "reproducibility_check": "na"
    }
+  },
+  {
+   "id": "7judp_v2",
+   "base_id": "7judp",
+   "version": 2,
+   "title": "Where Reproducibility Policy Actually Lives: A Stratified Audit of 150 Clinical Journals and the Limits of Automated Policy Retrieval",
+   "authors": [
+    "Adrian C Demidont",
+    "Andrea J. Farina, EdD"
+   ],
+   "published": "2026-08-12T13:53:53.246749",
+   "url": "https://osf.io/preprints/metaarxiv/7judp_v2/",
+   "checked": "2026-12-21T23:29:06+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "yellow",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "na",
+    "repo_check": "green",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "info",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

@@ -29,6 +29,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "7fh5y_v1",
+  "7judp_v2",
   "7rgsw_v1",
   "7rgsw_v2",
   "7vsbw_v1",
@@ -98212,6 +98213,53 @@
    "light": "yellow",
    "summary": "-  We could not list every file of 1 repository, so the checks did not see all its files: https://doi.org/10.17605/OSF.IO/WEX5Zhttps:/doi.org/10 (could not be listed: not a valid OSF link).\n-  We classified 2 files: 1 code, 1 documentation.\n-  We found 0 tabular data files and extracted 0 columns from 0 of them.\n-  We grouped the files into 1 study group (ex1). We found no readable tabular data files to validate.",
    "findings": []
+  },
+  {
+   "id": "7judp_v2",
+   "title": "Where Reproducibility Policy Actually Lives: A Stratified Audit of 150 Clinical Journals and the Limits of Automated Policy Retrieval",
+   "url": "https://osf.io/preprints/metaarxiv/7judp_v2/",
+   "published": "2026-08-12T13:53:53.246749",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 53 files: 22 data, 15 code, 12 documentation, 2 materials, 2 unknown.\n-  We found 20 tabular data files and extracted 148 columns from 20 of them.\n-  We grouped the files into 1 study group (ex1), plus 4 collection-level files (README/ro-crate metadata). We ran automated data-quality checks on 148 columns; 6 columns have at least one potential issue (6 columns with numeric values stored as text).",
+   "findings": [
+    {
+     "file": "data/board_crosscheck.csv",
+     "column": "human_code_final",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "data/census_coded_indicators.csv",
+     "column": "human_code",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "data/second_coder_reliability.csv",
+     "column": "second_coder_code",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "Nyx-Dynamics/journal-reproduction-capacity-v1.0.0.zip/Nyx-Dynamics-journal-reproduction-capacity-c791da0/data/board_crosscheck.csv",
+     "column": "human_code_final",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "Nyx-Dynamics/journal-reproduction-capacity-v1.0.0.zip/Nyx-Dynamics-journal-reproduction-capacity-c791da0/data/census_coded_indicators.csv",
+     "column": "human_code",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"X\""
+    },
+    {
+     "file": "Nyx-Dynamics/journal-reproduction-capacity-v1.0.0.zip/Nyx-Dynamics-journal-reproduction-capacity-c791da0/data/second_coder_reliability.csv",
+     "column": "second_coder_code",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"X\""
+    }
+   ]
   }
  ]
 }

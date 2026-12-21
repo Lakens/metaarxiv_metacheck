@@ -29,6 +29,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "7fh5y_v1",
+  "7judp_v2",
   "7rgsw_v1",
   "7rgsw_v2",
   "7vsbw_v1",
@@ -1894,6 +1895,22 @@
      "reference": "Wu, L., Wang, D., & Evans, J. A. (2019). Large teams develop and small teams disrupt science and technology. Nature, 566(7744), 378-382. https://doi.org/10.1038/s41586- 019-0941-9",
      "link": "https://pubpeer.com/publications/B73B0547861C5249A919F7EC826BAE",
      "note": "1 comment on PubPeer (by Jeremy Leipzig)"
+    }
+   ]
+  },
+  {
+   "id": "7judp_v2",
+   "title": "Where Reproducibility Policy Actually Lives: A Stratified Audit of 150 Clinical Journals and the Limits of Automated Policy Retrieval",
+   "url": "https://osf.io/preprints/metaarxiv/7judp_v2/",
+   "published": "2026-08-12T13:53:53.246749",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Kidwell, M. C., Lazarević, L. B., Baranski, E., et al. (2016). Badges to acknowledge open practices: A simple, low-cost, effective method for increasing transparency. PLOS Biology, 14(5), e1002456. https://doi.org/10.1371/journal.pbio.1002456",
+     "link": "https://pubpeer.com/publications/077F99ECB8E095A704A3D2428A6475",
+     "note": "3 comments on PubPeer (by Jason M. T. Roos, Unregistered Submission, Trachelus iudaicus)"
     }
    ]
   }

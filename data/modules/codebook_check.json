@@ -29,6 +29,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "7fh5y_v1",
+  "7judp_v2",
   "7rgsw_v1",
   "7rgsw_v2",
   "7vsbw_v1",
@@ -684,6 +685,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 279 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "7judp_v2",
+   "title": "Where Reproducibility Policy Actually Lives: A Stratified Audit of 150 Clinical Journals and the Limits of Automated Policy Retrieval",
+   "url": "https://osf.io/preprints/metaarxiv/7judp_v2/",
+   "published": "2026-08-12T13:53:53.246749",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 148 extracted data columns.",
    "findings": []
   }
  ]

@@ -29,6 +29,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "7fh5y_v1",
+  "7judp_v2",
   "7rgsw_v1",
   "7rgsw_v2",
   "7vsbw_v1",
@@ -5527,6 +5528,37 @@
     }
    ],
    "scripts": 1
+  },
+  {
+   "id": "7judp_v2",
+   "title": "Where Reproducibility Policy Actually Lives: A Stratified Audit of 150 Clinical Journals and the Limits of Automated Policy Retrieval",
+   "url": "https://osf.io/preprints/metaarxiv/7judp_v2/",
+   "published": "2026-08-12T13:53:53.246749",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "access_probe.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/scripts/worksheet.csv'",
+     "missing_files": "worksheet.csv"
+    },
+    {
+     "file": "census_coder.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/scripts/worksheet.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "census_score.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: '/sandbox/scripts/worksheet.csv'",
+     "missing_files": "worksheet.csv, machine_key.csv"
+    }
+   ],
+   "scripts": 6
   }
  ]
 }
