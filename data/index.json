@@ -4872,6 +4872,44 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "ydnt7_v1",
+   "base_id": "ydnt7",
+   "version": 1,
+   "title": "The PRISMA family of reporting guidelines for systematic reviews: initiatives to better support development and implementation, and future challenges and opportunities",
+   "authors": [
+    "Joanne McKenzie",
+    "Evan Mayo-Wilson",
+    "Sue E Brennan",
+    "Dan Hamilton",
+    "Yemisi Takwoingi",
+    "David Moher",
+    "Matthew James Page"
+   ],
+   "published": "2026-08-10T12:36:15.792477",
+   "url": "https://osf.io/preprints/metaarxiv/ydnt7_v1/",
+   "checked": "2026-12-22T03:12:08+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

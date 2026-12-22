@@ -129,6 +129,7 @@
   "x7n9h_v1",
   "xr6ds_v1",
   "xs64q_v1",
+  "ydnt7_v1",
   "yqxmf_v1",
   "z2uxb_v1",
   "z5v2s_v5",
@@ -1955,6 +1956,22 @@
      "reference": "Simonsohn, Uri, Joseph P. Simmons, and Leif D. Nelson. 2020. \"Specification Curve Analysis.\" Nature Human Behaviour 4 (11): 11. https://doi.org/10.1038/s41562-020-0912-z.",
      "link": "https://pubpeer.com/publications/AE9D07D2DB42CDDECCF0A66A0A882B",
      "note": "1 comment on PubPeer (by Anemia elaphoglossoides)"
+    }
+   ]
+  },
+  {
+   "id": "ydnt7_v1",
+   "title": "The PRISMA family of reporting guidelines for systematic reviews: initiatives to better support development and implementation, and future challenges and opportunities",
+   "url": "https://osf.io/preprints/metaarxiv/ydnt7_v1/",
+   "published": "2026-08-10T12:36:15.792477",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Hopewell S, Chan AW, Collins GS, Hrobjartsson A, et al. CONSORT 2025 explanation and elaboration: updated guideline for reporting randomised trials. BMJ. 2025;389:e081124.",
+     "link": "https://pubpeer.com/publications/A30365B99725BA069E4F9A6BE92AC4",
+     "note": "1 comment on PubPeer (by Harri Hemilä)"
     }
    ]
   }
