@@ -38,6 +38,7 @@
   "7vsbw_v1",
   "8cws4_v1",
   "8g7ja_v1",
+  "8y4pn_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -815,6 +816,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 21 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  7 code files (__init__.py, github_client.py, github_repo.py, utils.py, writer.py, test_code_parser.py, test_github_client.py) had no comments.\n-  Libraries/imports were loaded in multiple places in CodeBot_flow.ipynb, runner.py, text_parser.py.\n-  A list of Python packages was found (requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "8y4pn_v1",
+   "title": "How reproducible are preclinical systematic reviews? Evidence from a multi-team challenge",
+   "url": "https://osf.io/preprints/metaarxiv/8y4pn_v1/",
+   "published": "2026-07-30T21:22:19.707787",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 46 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 files could not be downloaded, so the checks did not see them.\n-  1 code file was not checked; the report names it and says why.\n-  2 code files (meta_analyses_main_report.Rmd, risk_of_bias_report.Rmd) had no comments.\n-  setwd() calls were found.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in study_retrieval_plots.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

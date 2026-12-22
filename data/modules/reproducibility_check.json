@@ -38,6 +38,7 @@
   "7vsbw_v1",
   "8cws4_v1",
   "8g7ja_v1",
+  "8y4pn_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -5701,6 +5702,100 @@
     }
    ],
    "scripts": 21
+  },
+  {
+   "id": "8y4pn_v1",
+   "title": "How reproducible are preclinical systematic reviews? Evidence from a multi-team challenge",
+   "url": "https://osf.io/preprints/metaarxiv/8y4pn_v1/",
+   "published": "2026-07-30T21:22:19.707787",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "analysis_scripts/clean_up_Maria.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in UseMethod(\"group_by\") : no applicable method for 'group_by' applied to an object of class \"function\"",
+     "missing_files": null
+    },
+    {
+     "file": "analysis_scripts/RoB.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in rob_traffic_light(rob_data, tool = \"Generic\", overall = FALSE, : unused argument (overall = FALSE)",
+     "missing_files": null
+    },
+    {
+     "file": "03_match_rep_searches.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(soles) : there is no package called ‘soles’",
+     "missing_files": null
+    },
+    {
+     "file": "04_data_processing.Rmd",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error: RStudio not running",
+     "missing_files": null
+    },
+    {
+     "file": "05_cleaning_script.Rmd",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error: RStudio not running",
+     "missing_files": null
+    },
+    {
+     "file": "09_results_aligned_mwm_meta_analysis.Rmd",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "Error: RStudio not running",
+     "missing_files": null
+    },
+    {
+     "file": "Report.Rmd",
+     "outcome": "not_read",
+     "reason": "other",
+     "message": "metacheck could not read the file: cannot open the connection.",
+     "missing_files": null
+    },
+    {
+     "file": "01_Preprocessing.R",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(dmetar) : there is no package called ‘dmetar’",
+     "missing_files": null
+    },
+    {
+     "file": "02_Analysis.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eggers.test(ma_results_main) : could not find function \"eggers.test\"",
+     "missing_files": null
+    },
+    {
+     "file": "03_Small_data.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in readChar(con, 5L, useBytes = TRUE) : cannot open the connection",
+     "missing_files": null
+    },
+    {
+     "file": "Data/Provided/Vojvodic/RoB.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in rob_traffic_light(rob_data, tool = \"Generic\", overall = FALSE, : unused argument (overall = FALSE)",
+     "missing_files": null
+    },
+    {
+     "file": "Data/Provided/Vojvodic/clean_up_Maria.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in UseMethod(\"group_by\") : no applicable method for 'group_by' applied to an object of class \"function\"",
+     "missing_files": null
+    }
+   ],
+   "scripts": 38
   }
  ]
 }

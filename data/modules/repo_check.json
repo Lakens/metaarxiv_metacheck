@@ -38,6 +38,7 @@
   "7vsbw_v1",
   "8cws4_v1",
   "8g7ja_v1",
+  "8y4pn_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -775,6 +776,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 49 files in 1 repository.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We found 1 file naming problem to fix.\n-  We left out 4 files that do not belong in a repository: operating system (4). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "8y4pn_v1",
+   "title": "How reproducible are preclinical systematic reviews? Evidence from a multi-team challenge",
+   "url": "https://osf.io/preprints/metaarxiv/8y4pn_v1/",
+   "published": "2026-07-30T21:22:19.707787",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 300 files in 8 repositories. The paper cites osf.io/ZV6HM, osf.io/Q7UYF, osf.io/26EKU, osf.io/RYJUE, OSF.IO/3JP58 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We found 8 README files and 3 repositories without READMEs.\n-  We found 43 file naming problems to fix.\n-  We left out 3 files that do not belong in a repository: operating system (3). Remove them from the repository.",
    "findings": []
   }
  ]

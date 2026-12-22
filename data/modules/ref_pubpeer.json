@@ -38,6 +38,7 @@
   "7vsbw_v1",
   "8cws4_v1",
   "8g7ja_v1",
+  "8y4pn_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -2088,6 +2089,22 @@
      "reference": "Reinhart, C. M., & Rogoff, K. S. (2010). Growth in a Time of Debt. American Economic Review, 100(2), 573-578. https://doi.org/10.1257/aer.100.2.573",
      "link": "https://pubpeer.com/publications/F2CE103997226362B302431A1B53D5",
      "note": "2 comments on PubPeer (by Guillaume Cabanac, Unregistered Submission)"
+    }
+   ]
+  },
+  {
+   "id": "8y4pn_v1",
+   "title": "How reproducible are preclinical systematic reviews? Evidence from a multi-team challenge",
+   "url": "https://osf.io/preprints/metaarxiv/8y4pn_v1/",
+   "published": "2026-07-30T21:22:19.707787",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Aquarius R, Van De Voort M, Boogaarts HD, Reesink PM, Wever KE. High prevalence of articles with image-related problems in animal studies of subarachnoid hemorrhage and low rates of correction by publishers. Munafò M, editor. PLoS Biol. 2025 Oct 30;23(10):e3003438. doi:10.1371/journal.pbio.3003438",
+     "link": "https://pubpeer.com/publications/5FC5E3B940E528ACD753D7933912CA",
+     "note": "1 comment on PubPeer (by Matthias Wjst)"
     }
    ]
   }
