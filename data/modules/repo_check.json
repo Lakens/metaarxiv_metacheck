@@ -14,6 +14,7 @@
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
+  "5439n_v1",
   "58yda_v2",
   "5fjuh_v1",
   "5hk96_v1",
@@ -764,6 +765,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 2 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 2 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "5439n_v1",
+   "title": "Descriptive Reproducibility",
+   "url": "https://osf.io/preprints/metaarxiv/5439n_v1/",
+   "published": "2026-07-30T21:29:12.990439",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We found 49 files in 1 repository.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We found 1 file naming problem to fix.\n-  We left out 4 files that do not belong in a repository: operating system (4). Remove them from the repository.",
    "findings": []
   }
  ]

@@ -14,6 +14,7 @@
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
+  "5439n_v1",
   "58yda_v2",
   "5fjuh_v1",
   "5hk96_v1",
@@ -464,6 +465,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "For 1 of 1 paper we could not tell whether it reports data about people or animals, and found no ethics statement.",
+   "findings": []
+  },
+  {
+   "id": "5439n_v1",
+   "title": "Descriptive Reproducibility",
+   "url": "https://osf.io/preprints/metaarxiv/5439n_v1/",
+   "published": "2026-07-30T21:29:12.990439",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "1 of 1 paper appeared to report data about people or animals that need an ethics statement, and lacked one.",
    "findings": []
   }
  ]

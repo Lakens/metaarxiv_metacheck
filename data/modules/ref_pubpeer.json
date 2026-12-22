@@ -14,6 +14,7 @@
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
+  "5439n_v1",
   "58yda_v2",
   "5fjuh_v1",
   "5hk96_v1",
@@ -2071,6 +2072,22 @@
      "reference": "Munafò MR, Nosek BA, Bishop DVM, Button KS, Chambers CD, Percie du Sert N, et al. A manifesto for reproducible science. Nat Hum Behav. 2017;1:0021. https://doi.org/10.1038/s41562-016-0021.",
      "link": "https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320",
      "note": "3 comments on PubPeer (by Saara asmussi, Peer 1)"
+    }
+   ]
+  },
+  {
+   "id": "5439n_v1",
+   "title": "Descriptive Reproducibility",
+   "url": "https://osf.io/preprints/metaarxiv/5439n_v1/",
+   "published": "2026-07-30T21:29:12.990439",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Reinhart, C. M., & Rogoff, K. S. (2010). Growth in a Time of Debt. American Economic Review, 100(2), 573-578. https://doi.org/10.1257/aer.100.2.573",
+     "link": "https://pubpeer.com/publications/F2CE103997226362B302431A1B53D5",
+     "note": "2 comments on PubPeer (by Guillaume Cabanac, Unregistered Submission)"
     }
    ]
   }

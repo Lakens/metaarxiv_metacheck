@@ -14,6 +14,7 @@
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
+  "5439n_v1",
   "58yda_v2",
   "5fjuh_v1",
   "5hk96_v1",
@@ -5662,6 +5663,44 @@
     }
    ],
    "scripts": 18
+  },
+  {
+   "id": "5439n_v1",
+   "title": "Descriptive Reproducibility",
+   "url": "https://osf.io/preprints/metaarxiv/5439n_v1/",
+   "published": "2026-07-30T21:29:12.990439",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "CodeBot_flow.ipynb",
+     "outcome": "errored",
+     "reason": "syntax",
+     "message": "SyntaxError: 'await' outside function",
+     "missing_files": null
+    },
+    {
+     "file": "cli.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "code_parser.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    },
+    {
+     "file": "github_repo.py",
+     "outcome": "errored",
+     "reason": "how_to_run",
+     "message": "ImportError: attempted relative import with no known parent package",
+     "missing_files": null
+    }
+   ],
+   "scripts": 21
   }
  ]
 }
