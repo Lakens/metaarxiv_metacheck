@@ -100,6 +100,7 @@
   "qg5x6_v5",
   "qhy74_v2",
   "re49n_v1",
+  "rhvqk_v3",
   "rk2up_v1",
   "ruw7p_v4",
   "rywc9_v1",
@@ -5560,6 +5561,100 @@
     }
    ],
    "scripts": 6
+  },
+  {
+   "id": "rhvqk_v3",
+   "title": "A Lack of Robustness in Robustness Checking from Auspurg and Brüderl",
+   "url": "https://osf.io/preprints/metaarxiv/rhvqk_v3/",
+   "published": "2026-08-11T19:49:39.151385",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "06_Spec_Curve.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘/sandbox/code/Stata Main Results/ideology_results.xlsx’",
+     "missing_files": "ideology_results.xlsx, ideology_resultsd.xlsx"
+    },
+    {
+     "file": "07_Response.Rmd",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in `summarise()`: ℹ In argument: `u_teamid = unique(u_teamid)`. ℹ In group 4: `mdegree = 3`. Caused by error: ! `u_teamid` must be size 1, not 29. ℹ To return more or less than 1 row per group, use `reframe()`.",
+     "missing_files": null
+    },
+    {
+     "file": "AB_response_multi.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in `mutate()`: ℹ In argument: `raw_effect = case_when(...)`. Caused by error in `case_when()`: ! Failed to evaluate the right-hand side of formula 1. Caused by error: ! object 'coef_proindex' not found",
+     "missing_files": null
+    },
+    {
+     "file": "AB_response_spec.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'df_dyadx' not found",
+     "missing_files": null
+    },
+    {
+     "file": "t2_fit.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in model.frame.default(formula = AME ~ group3 + stats_brw + topic_brw + : 'data' must be a data.frame, environment, or list",
+     "missing_files": null
+    },
+    {
+     "file": "t3_fit.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(mf, parent.frame()) : object 'df_dyad' not found",
+     "missing_files": null
+    },
+    {
+     "file": "t4_fit.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in model.frame.default(formula = neg10s ~ group3 + stats_brw + topic_brw + : 'data' must be a data.frame, environment, or list",
+     "missing_files": null
+    },
+    {
+     "file": "t5_fit.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(mf, parent.frame()) : object 'df_dyad' not found",
+     "missing_files": null
+    },
+    {
+     "file": "t6_fit.R",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "Error in model.frame.default(formula = pos10s ~ group1 + stats_brw + topic_brw + : 'data' must be a data.frame, environment, or list",
+     "missing_files": null
+    },
+    {
+     "file": "t7_fit.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(mf, parent.frame()) : object 'df_dyad' not found",
+     "missing_files": null
+    },
+    {
+     "file": "001_subjective_voting_prep.R",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in here(\"data\", \"data_prep\", \"W4_export.sav\") : could not find function \"here\"",
+     "missing_files": "w4_export.sav"
+    },
+    {
+     "file": "002_subjective_voting_indiv_model_dyads.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `read_sav()`: ! '/sandbox/data/data_prep/W4_export.sav' does not exist.",
+     "missing_files": "w4_export.sav"
+    }
+   ],
+   "scripts": 18
   }
  ]
 }

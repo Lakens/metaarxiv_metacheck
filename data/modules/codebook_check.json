@@ -100,6 +100,7 @@
   "qg5x6_v5",
   "qhy74_v2",
   "re49n_v1",
+  "rhvqk_v3",
   "rk2up_v1",
   "ruw7p_v4",
   "rywc9_v1",
@@ -696,6 +697,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 148 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "rhvqk_v3",
+   "title": "A Lack of Robustness in Robustness Checking from Auspurg and Brüderl",
+   "url": "https://osf.io/preprints/metaarxiv/rhvqk_v3/",
+   "published": "2026-08-11T19:49:39.151385",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We parsed 735 variable definitions from codebook/README files.\n-  5941 of 6455 data columns (92%) are documented in a codebook; 514 are not.",
    "findings": []
   }
  ]

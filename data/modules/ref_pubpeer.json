@@ -100,6 +100,7 @@
   "qg5x6_v5",
   "qhy74_v2",
   "re49n_v1",
+  "rhvqk_v3",
   "rk2up_v1",
   "ruw7p_v4",
   "rywc9_v1",
@@ -1933,6 +1934,27 @@
      "reference": "Gelman, A. & Loken, E. The Statistical Crisis in Science. American Scientist 102, 460 (2014).",
      "link": "https://pubpeer.com/publications/675F7FA05CCEA5E476322986A9B932",
      "note": "1 comment on PubPeer (by Kleber Neves)"
+    }
+   ]
+  },
+  {
+   "id": "rhvqk_v3",
+   "title": "A Lack of Robustness in Robustness Checking from Auspurg and Brüderl",
+   "url": "https://osf.io/preprints/metaarxiv/rhvqk_v3/",
+   "published": "2026-08-11T19:49:39.151385",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Aczel, Balazs, Barnabas Szaszi, Harry T. Clelland, et al. 2026. \"Investigating the Analytical Robustness of the Social and Behavioural Sciences.\" Nature 652 (8108): 135-42. https://doi.org/10.1038/s41586-025-09844-9.",
+     "link": "https://pubpeer.com/publications/ADDAE4607AA786192D783B14B63CBC",
+     "note": "1 comment on PubPeer (by Pleurotaenium ovatum)"
+    },
+    {
+     "reference": "Simonsohn, Uri, Joseph P. Simmons, and Leif D. Nelson. 2020. \"Specification Curve Analysis.\" Nature Human Behaviour 4 (11): 11. https://doi.org/10.1038/s41562-020-0912-z.",
+     "link": "https://pubpeer.com/publications/AE9D07D2DB42CDDECCF0A66A0A882B",
+     "note": "1 comment on PubPeer (by Anemia elaphoglossoides)"
     }
    ]
   }

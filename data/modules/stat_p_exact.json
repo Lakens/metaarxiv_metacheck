@@ -100,6 +100,7 @@
   "qg5x6_v5",
   "qhy74_v2",
   "re49n_v1",
+  "rhvqk_v3",
   "rk2up_v1",
   "ruw7p_v4",
   "rywc9_v1",
@@ -741,6 +742,52 @@
     {
      "sentence": "Dark bars indicate p < .05; error bars are 95% confidence intervals.",
      "mark": "p < .05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "rhvqk_v3",
+   "title": "A Lack of Robustness in Robustness Checking from Auspurg and Brüderl",
+   "url": "https://osf.io/preprints/metaarxiv/rhvqk_v3/",
+   "published": "2026-08-11T19:49:39.151385",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 7 imprecise *p* values out of 10 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Both correlate significantly respectively at the p < 0.20 and p < 0.05 levels.",
+     "mark": "p < 0.20",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Both correlate significantly respectively at the p < 0.20 and p < 0.05 levels.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "With only 71 cases, we find it fair to say that p < 0.20 is suggestive of something -in this case something that sharpens as we more correctly specify our models.",
+     "mark": "p < 0.20",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Even more telling is that every correlation of the five different ways we measured ideology is significant (p < 0.05) in combination with the neg10s outcome, which is the 10 th percentile of the distribution (the most negative results) that are statistically significant in the team's original AME's.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Correlations of AME's and their 90 th and 10 th Percentiles with Ideology Variable AME pos10s neg10s AME -reported average marginal effect 1 pos10s -top 10% AME, p < 0.05 0.35*** 1 neg10s -bottom 10% AME, p < 0.05 -0.31*** -0.06*** 1 group1 -majority anti-immigration -0.04* -0.02 0.07*** group3 -majority pro-immigration 0.06*** 0.03 -0.13*** p12 -% anti -0.02 -0.01 0.07*** p56 -% pro 0.03 0.00 -0.13*** proindex -average across team members 0.01 0.01 -0.09*** NOTE: * p < 0.20, ** p < 0.10, *** p < 0.05.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Correlations of AME's and their 90 th and 10 th Percentiles with Ideology Variable AME pos10s neg10s AME -reported average marginal effect 1 pos10s -top 10% AME, p < 0.05 0.35*** 1 neg10s -bottom 10% AME, p < 0.05 -0.31*** -0.06*** 1 group1 -majority anti-immigration -0.04* -0.02 0.07*** group3 -majority pro-immigration 0.06*** 0.03 -0.13*** p12 -% anti -0.02 -0.01 0.07*** p56 -% pro 0.03 0.00 -0.13*** proindex -average across team members 0.01 0.01 -0.09*** NOTE: * p < 0.20, ** p < 0.10, *** p < 0.05.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "AME is average marginal effect as reported by the teams in the original study, pos10s and neg10s are dichotomous variables that indicate if a team's AME were in the top 10 or bottom 10 th percentile of the distribution and statistically significant at p < 0.05. group1/3 are majority anti-or pro-immigration in team, p12/56 are percentage of team that are anti-(answered 1 or 2 to the survey question) or pro-immigration (answered 5 or 6 to the question) and proindex is the mean of the team's individual immigration ideologies.",
+     "mark": "p < 0.05",
      "note": "imprecise"
     }
    ]

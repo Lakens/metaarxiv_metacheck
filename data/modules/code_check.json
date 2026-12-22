@@ -100,6 +100,7 @@
   "qg5x6_v5",
   "qhy74_v2",
   "re49n_v1",
+  "rhvqk_v3",
   "rk2up_v1",
   "ruw7p_v4",
   "rywc9_v1",
@@ -786,6 +787,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 0 R, 12 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  A list of Python packages was found (requirements.txt, requirements.txt).",
+   "findings": []
+  },
+  {
+   "id": "rhvqk_v3",
+   "title": "A Lack of Robustness in Robustness Checking from Auspurg and Brüderl",
+   "url": "https://osf.io/preprints/metaarxiv/rhvqk_v3/",
+   "published": "2026-08-11T19:49:39.151385",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 18 R, 0 Python, 0 SAS, 0 SPSS, 7 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  6 code files (t2_fit.R, t3_fit.R, t4_fit.R, t5_fit.R, t6_fit.R, t7_fit.R) had no comments.\n-  Libraries/imports were loaded in multiple places in AB_response_multi.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

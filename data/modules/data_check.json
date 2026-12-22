@@ -100,6 +100,7 @@
   "qg5x6_v5",
   "qhy74_v2",
   "re49n_v1",
+  "rhvqk_v3",
   "rk2up_v1",
   "ruw7p_v4",
   "rywc9_v1",
@@ -98259,6 +98260,5195 @@
      "column": "second_coder_code",
      "label": "Numeric as text",
      "detail": "Column is 94% numeric but 1 value cannot be parsed: \"X\""
+    }
+   ]
+  },
+  {
+   "id": "rhvqk_v3",
+   "title": "A Lack of Robustness in Robustness Checking from Auspurg and Brüderl",
+   "url": "https://osf.io/preprints/metaarxiv/rhvqk_v3/",
+   "published": "2026-08-11T19:49:39.151385",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 100 files: 42 data, 32 code, 12 documentation, 1 materials, 13 output.\n-  We found 42 tabular data files and extracted 6455 columns from 33 of them.\n-  We grouped the files into 1 study group (ex1), plus 2 collection-level files (README/ro-crate metadata).\n-  9 files read as a table but are not a usable rectangular dataset (01_Claim_weighted_correlations.csv: 100% of columns are free text, not variables; Model_Paragraphs_For_Merge.csv: 100% of columns are free text, not variables; TableS11.csv: 100% of columns are free text, not variables; TableS12.csv: 100% of columns are free text, not variables; TableS4.csv: 75% of columns are free text, not variables; TableS5.csv: 75% of columns are free text, not variables; TableS6.csv: 75% of columns are free text, not variables; TableS7.csv: 75% of columns are free text, not variables; TableS8.csv: 75% of columns are free text, not variables). No columns were extracted and they were not sent to the LLM. Share the underlying data as a plain rectangular table (one header row, one column per variable) with a codebook: 01_Claim_weighted_correlations.csv, Model_Paragraphs_For_Merge.csv, TableS11.csv, TableS12.csv, TableS4.csv, TableS5.csv, TableS6.csv, TableS7.csv, TableS8.csv. We ran automated data-quality checks on 6455 columns; 854 columns have at least one potential issue (836 columns with numeric values stored as text; 10 columns with inconsistent category casing; 8 columns with leading/trailing whitespace; 5 columns with values in a legacy (non-UTF-8) encoding; 3 columns of free text that may contain personal detail). We detected demographic columns for Age, Gender. 1 R file holds an R object, not a table, so metacheck read a table it found inside it; share the data as CSV: reg_results.Rdata.",
+   "findings": [
+    {
+     "file": "cri.csv",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "cri.csv",
+     "column": "additionalinfo",
+     "label": "Whitespace",
+     "detail": "43 values with leading/trailing whitespace: \"PI recoded Netmig*10 & 5-year model AME*5 for effect comparability across models. Figure 4 indicates their preferred models \", \"PI recoded refugee 3-year flow AME*3 to make it similar to all other immigration measures (on a year scale). Source of refugee…"
+    },
+    {
+     "file": "cri.csv",
+     "column": "additionalinfo",
+     "label": "Mixed encoding",
+     "detail": "21 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "cri.csv",
+     "column": "additionalinfo",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 300 characters, 94% distinct, 43% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "cri.csv",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\", \"Education\""
+    },
+    {
+     "file": "cri.csv",
+     "column": "backgr_degree_other2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Statistics\""
+    },
+    {
+     "file": "cri.csv",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 4 values cannot be parsed: \"Social Sciences\", \"Demography\", \"Public Policy\", \"Education\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "backgr_degree",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_17",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_18",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_19",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_20",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_21",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "backgr_exp_teach_stat",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "backgr_exp_famil_mlm",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_H1_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_agecare_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_unempl_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_income_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_housing_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_labour_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_health_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_certainty_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "attitude_immigration_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "attitude_importance_1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "participant_continent",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_33",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_34",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_35",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_36",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_37",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_38",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_39",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_40",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_41",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_43",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_H1_2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_agecare_2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_unempl_2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_income_2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_housing_2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_labour_2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_health_2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_certainty_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "delib_success",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "delib_changemind",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "delib_learn",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "delib_gooddifficulty",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "delib_enjoy",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "delib_notcontrolling",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_78",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_79",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_H1_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_agecare_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_unempl_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_income_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_housing_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_labour_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_health_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "belief_certainty_3",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_88",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_89",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_90",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_91",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_93",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_94",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_95",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_96",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_98",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_99",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_100",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_101",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_102",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "v_110",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "additionalinfo",
+     "label": "Whitespace",
+     "detail": "43 values with leading/trailing whitespace: \"PI recoded Netmig*10 & 5-year model AME*5 for effect comparability across models. Figure 4 indicates their preferred models \", \"PI recoded refugee 3-year flow AME*3 to make it similar to all other immigration measures (on a year scale). Source of refugee…"
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "additionalinfo",
+     "label": "Mixed encoding",
+     "detail": "49 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\", \"Education\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "backgr_degree_other2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Statistics\""
+    },
+    {
+     "file": "cri_long_participant_ame_dyad.csv",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 4 values cannot be parsed: \"Social Sciences\", \"Demography\", \"Public Policy\", \"Education\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "backgr_degree",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_17",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_18",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_19",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_20",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_21",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "backgr_exp_teach_stat",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "backgr_exp_famil_mlm",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_H1_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_agecare_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_unempl_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_income_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_housing_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_labour_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_health_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_certainty_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "attitude_immigration_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "attitude_importance_1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "participant_continent",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_33",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_34",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_35",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_36",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_37",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_38",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_39",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_40",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_41",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_43",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_H1_2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_agecare_2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_unempl_2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_income_2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_housing_2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_labour_2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_health_2",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_certainty_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "delib_success",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "delib_changemind",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "delib_learn",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "delib_gooddifficulty",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "delib_enjoy",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "delib_notcontrolling",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_78",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_79",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_H1_3",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_agecare_3",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_unempl_3",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_income_3",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_housing_3",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_labour_3",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_health_3",
+     "label": "Numeric as text",
+     "detail": "Column is 82% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "belief_certainty_3",
+     "label": "Numeric as text",
+     "detail": "Column is 80% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_88",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_89",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_90",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_91",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_93",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_94",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_95",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_96",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_98",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_99",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_100",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_101",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_102",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "cri_survey_long_public_nolabs.csv",
+     "column": "v_110",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df.csv",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "df.csv",
+     "column": "additionalinfo",
+     "label": "Whitespace",
+     "detail": "43 values with leading/trailing whitespace: \"PI recoded Netmig*10 & 5-year model AME*5 for effect comparability across models. Figure 4 indicates their preferred models \", \"PI recoded refugee 3-year flow AME*3 to make it similar to all other immigration measures (on a year scale). Source of refugee…"
+    },
+    {
+     "file": "df.csv",
+     "column": "additionalinfo",
+     "label": "Mixed encoding",
+     "detail": "21 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "df.csv",
+     "column": "additionalinfo",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 300 characters, 94% distinct, 42% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "df.csv",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\", \"Education\""
+    },
+    {
+     "file": "df.csv",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 3 values cannot be parsed: \"Demography\", \"Public Policy\", \"Education\""
+    },
+    {
+     "file": "df.dta",
+     "column": "lower",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "upper",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "error",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "p",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "df.dta",
+     "column": "additionalinfo",
+     "label": "Whitespace",
+     "detail": "43 values with leading/trailing whitespace: \"PI recoded Netmig*10 & 5-year model AME*5 for effect comparability across models. Figure 4 indicates their preferred models \", \"PI recoded refugee 3-year flow AME*3 to make it similar to all other immigration measures (on a year scale). Source of refugee…"
+    },
+    {
+     "file": "df.dta",
+     "column": "lower_z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "upper_z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "ame_sup_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "ame_sup_p10",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "ame_ns_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "backgr_degree1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\", \"Education\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_171",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_181",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_191",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_201",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_211",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "backgr_exp_teach_stat1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "backgr_exp_famil_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_agecare_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_unempl_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_income_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_housing_11",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_labour_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_health_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_certainty_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "attitude_immigration_11",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "attitude_importance_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_331",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_341",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_351",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_361",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_371",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_381",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_391",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_401",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_411",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_431",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_h1_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_agecare_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_unempl_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_income_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_housing_21",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_labour_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_health_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_certainty_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "delib_success1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "delib_changemind1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "delib_learn1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "delib_gooddifficulty1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "delib_enjoy1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "delib_notcontrolling1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_h1_31",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_agecare_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_unempl_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_income_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_housing_31",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_labour_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_health_31",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "belief_certainty_31",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_881",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_891",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_901",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_911",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_931",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_941",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_951",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_961",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_981",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_991",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_1001",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_1011",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_1021",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "v_1101",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "backgr_pub_immigration1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "backgr_pub_statistics1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "backgr_pub_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "model_eval1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 3 values cannot be parsed: \"Demography\", \"Public Policy\", \"Education\""
+    },
+    {
+     "file": "df.dta",
+     "column": "topic4",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "changemind_delib",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "topic_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "pub_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "score_waves",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.dta",
+     "column": "score_mlm",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "df.rds",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "df.rds",
+     "column": "additionalinfo",
+     "label": "Whitespace",
+     "detail": "43 values with leading/trailing whitespace: \"PI recoded Netmig*10 & 5-year model AME*5 for effect comparability across models. Figure 4 indicates their preferred models \", \"PI recoded refugee 3-year flow AME*3 to make it similar to all other immigration measures (on a year scale). Source of refugee…"
+    },
+    {
+     "file": "df.rds",
+     "column": "additionalinfo",
+     "label": "Mixed encoding",
+     "detail": "21 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "df.rds",
+     "column": "additionalinfo",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 300 characters, 94% distinct, 42% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "df.rds",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\", \"Education\""
+    },
+    {
+     "file": "df.rds",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 3 values cannot be parsed: \"Demography\", \"Public Policy\", \"Education\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_33",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_34",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_35",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_36",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_37",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_38",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_39",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_40",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_41",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_43",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_H1_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_agecare_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_unempl_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_income_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_housing_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_labour_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_health_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_certainty_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "delib_success",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "delib_changemind",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "delib_learn",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "delib_gooddifficulty",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "delib_enjoy",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "delib_notcontrolling",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_78",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_79",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_H1_3",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_agecare_3",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_unempl_3",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_income_3",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_housing_3",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_labour_3",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_health_3",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "belief_certainty_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_88",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_89",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_90",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_91",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_93",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_94",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_95",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_96",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_98",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_99",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_100",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_101",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_102",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "v_110",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "additionalinfo",
+     "label": "Whitespace",
+     "detail": "43 values with leading/trailing whitespace: \"PI recoded Netmig*10 & 5-year model AME*5 for effect comparability across models. Figure 4 indicates their preferred models \", \"PI recoded refugee 3-year flow AME*3 to make it similar to all other immigration measures (on a year scale). Source of refugee…"
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "additionalinfo",
+     "label": "Mixed encoding",
+     "detail": "48 values are not valid UTF-8 (bytes from a legacy encoding such as Latin-1/Windows-1252, e.g. a mis-encoded accent or apostrophe); metacheck re-interpreted them as Latin-1 to continue. Such characters corrupt silently when the file is opened on another system. Re-save the file with UTF-8 encoding:…"
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\", \"Education\""
+    },
+    {
+     "file": "df_dyad.csv",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 3 values cannot be parsed: \"Demography\", \"Public Policy\", \"Education\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_18",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_19",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_20",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_21",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_33",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_34",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_35",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_36",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_37",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_38",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_39",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_40",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_41",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_43",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_H1_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_agecare_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_unempl_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_income_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_housing_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_labour_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_health_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_certainty_2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_success",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_changemind",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_learn",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_gooddifficulty",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_enjoy",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_notcontrolling",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_78",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_79",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_H1_3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_agecare_3",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_unempl_3",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_income_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_housing_3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_labour_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_health_3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_certainty_3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "u_delibtreatmentgroup_w3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_88",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_89",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_90",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_91",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_93",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_94",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_95",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_96",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_98",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_99",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_100",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_101",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_102",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_110",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_pub_statistics",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_pub_mlm",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "self_rep_compliance_all",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "lower",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "upper",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "error",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "p",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "individual.dta",
+     "column": "lower_Z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "upper_Z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "AME_sup_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "AME_sup_p10",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "AME_ns_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_degree1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Education\", \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_171y",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_181y",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_191",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_201",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_211",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_exp_teach_stat1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_exp_famil_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_H1_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_agecare_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_unempl_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_income_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_housing_11",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_labour_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_health_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_certainty_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "attitude_immigration_11",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "attitude_importance_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_331",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_341",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_351",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_361",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_371",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_381",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_391",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_401",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_411",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_431",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_H1_21",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_agecare_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_unempl_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_income_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_housing_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_labour_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_health_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_certainty_21",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_success1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_changemind1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_learn1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_gooddifficulty1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_enjoy1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_notcontrolling1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_H1_31",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_agecare_31",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_unempl_31",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_income_31",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_housing_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_labour_31",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_health_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_certainty_31",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_881",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_891",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_901",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_911",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_931",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_941",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_951",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_961",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_981",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_991",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_1001",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_1011",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_1021",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_1101",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_pub_immigration1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_pub_statistics1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_pub_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "model_eval1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "u_expgroup3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_degree3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 4 values cannot be parsed: \"Education\", \"NA\", \"Demography\", \"Public Policy\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_173y",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_183y",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_193",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_203",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_213",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_exp_teach_stat3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_exp_famil_mlm3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_H1_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_agecare_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_unempl_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_income_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_housing_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_labour_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_health_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_certainty_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "attitude_immigration_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "attitude_importance_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_333",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_343",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_353",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_363",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_373",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_383",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_393",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_403",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_413",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_433",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_H1_23",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_agecare_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_unempl_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_income_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_housing_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_labour_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_health_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "belief_certainty_23",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_success3",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_changemind3",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "delib_learn3",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_883",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_893",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_903",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_913",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_933",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_943",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_953",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_963",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_983",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_993",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_1003",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_1013",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_1023",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "v_1103",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_pub_immigration3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_pub_statistics3",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "backgr_pub_mlm3",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "model_eval3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "topic4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "changemind_delib",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "topic_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "pub_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "score_waves",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "individual.dta",
+     "column": "score_mlm",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "lower",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "upper",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "error",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "p",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "model.dta",
+     "column": "lower_Z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "upper_Z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "AME_sup_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "AME_sup_p10",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "AME_ns_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "backgr_degree1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Education\", \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_171",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_181",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_191",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_201",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_211",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "backgr_exp_teach_stat1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "backgr_exp_famil_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_agecare_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_unempl_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_income_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_housing_11",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_labour_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_health_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_certainty_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "attitude_immigration_11",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "attitude_importance_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_331",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_341",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_351",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_361",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_371",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_381",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_391",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_401",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_411",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_431",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_H1_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_agecare_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_unempl_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_income_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_housing_21",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_labour_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_health_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_certainty_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "delib_success1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "delib_changemind1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "delib_learn1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "delib_gooddifficulty1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "delib_enjoy1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "delib_notcontrolling1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_H1_31",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_agecare_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_unempl_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_income_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_housing_31",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_labour_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_health_31",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "belief_certainty_31",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_881",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_891",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_901",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_911",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_931",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_941",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_951",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_961",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_981",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_991",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_1001",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_1011",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_1021",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "v_1101",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "backgr_pub_immigration1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "backgr_pub_statistics1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "backgr_pub_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "model_eval1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 3 values cannot be parsed: \"Education\", \"Demography\", \"Public Policy\""
+    },
+    {
+     "file": "model.dta",
+     "column": "topic4",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "changemind_delib",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "topic_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "pub_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "score_waves",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "model.dta",
+     "column": "score_mlm",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "lower",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "upper",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "error",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "p",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "additionalinfo",
+     "label": "Whitespace",
+     "detail": "43 values with leading/trailing whitespace: \"PI recoded Netmig*10 & 5-year model AME*5 for effect comparability across models. Figure 4 indicates their preferred models \", \"PI recoded refugee 3-year flow AME*3 to make it similar to all other immigration measures (on a year scale). Source of refugee…"
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "lower_z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "upper_z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "ame_sup_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "ame_sup_p10",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "ame_ns_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "backgr_degree1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\", \"Education\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_171",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_181",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_191",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_201",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_211",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "backgr_exp_teach_stat1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "backgr_exp_famil_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_agecare_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_unempl_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_income_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_housing_11",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_labour_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_health_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_certainty_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "attitude_immigration_11",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "attitude_importance_11",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_331",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_341",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_351",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_361",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_371",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_381",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_391",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_401",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_411",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_431",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_h1_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_agecare_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_unempl_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_income_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_housing_21",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_labour_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_health_21",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_certainty_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "delib_success1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "delib_changemind1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "delib_learn1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "delib_gooddifficulty1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "delib_enjoy1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "delib_notcontrolling1",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_h1_31",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_agecare_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_unempl_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_income_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_housing_31",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_labour_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_health_31",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "belief_certainty_31",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_881",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_891",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_901",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_911",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_931",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_941",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_951",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_961",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_981",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_991",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_1001",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_1011",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_1021",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "v_1101",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "backgr_pub_immigration1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "backgr_pub_statistics1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "backgr_pub_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "model_eval1",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 3 values cannot be parsed: \"Demography\", \"Public Policy\", \"Education\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "topic4",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "changemind_delib",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "topic_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "pub_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "score_waves",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel.dta",
+     "column": "score_mlm",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_18",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_19",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_20",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_21",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_43",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_h1_2",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_agecare_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_unempl_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_income_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_housing_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_labour_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_health_2",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_certainty_2",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_success",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_changemind",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_learn",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_gooddifficulty",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_enjoy",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_notcontrolling",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_78",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_79",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_h1_3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_agecare_3",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_unempl_3",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_income_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_housing_3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_labour_3",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_health_3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_certainty_3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 2 values cannot be parsed: \"NA\", \".a\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "u_delibtreatmentgroup_w3",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_88",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_89",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_90",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_91",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_93",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_94",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_95",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_96",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_98",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_99",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_100",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_101",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_102",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_110",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 2 values cannot be parsed: \".a\", \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_pub_statistics",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_pub_mlm",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "self_rep_compliance_all",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "lower",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "upper",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "error",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "p",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "package",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Mlwin/mlwin"
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "additionalinfo",
+     "label": "Whitespace",
+     "detail": "43 values with leading/trailing whitespace: \"PI recoded the Flow AME*10 to give it a 1 out of 100 per year scale that is comparable to other teams. Missings were still present for gr_health and gr_house, PI recoded: recode gr_health gr_house (8 9=.) \", \"PI recoded the variable netmig/10 to place it…"
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "lower_z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "upper_z",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "ame_sup_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "ame_sup_p10",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "ame_ns_p05",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_degree1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_degree_other1",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 4 values cannot be parsed: \"Education\", \"Social Sciences\", \"Computer Science\", \"Social Psychology and Sociology\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_171y",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_181y",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_191",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_201",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_211",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_exp_teach_stat1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_exp_famil_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_h1_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_agecare_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_unempl_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_income_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_housing_11",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_labour_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_health_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_certainty_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "attitude_immigration_11",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "attitude_importance_11",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_331",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_341",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_351",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_361",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_371",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_381",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_391",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_401",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_411",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_431",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_h1_21",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_agecare_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_unempl_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_income_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_housing_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_labour_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_health_21",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_certainty_21",
+     "label": "Numeric as text",
+     "detail": "Column is 95% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_success1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_changemind1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_learn1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_gooddifficulty1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_enjoy1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_notcontrolling1",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_h1_31",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_agecare_31",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_unempl_31",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_income_31",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_housing_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_labour_31",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_health_31",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_certainty_31",
+     "label": "Numeric as text",
+     "detail": "Column is 87% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_881",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_891",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_901",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_911",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_931",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_941",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_951",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_961",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_981",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_991",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_1001",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_1011",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_1021",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_1101",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_pub_immigration1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_pub_statistics1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_pub_mlm1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "model_eval1",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "u_expgroup3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_degree3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_degree_other3",
+     "label": "Numeric as text",
+     "detail": "Column is 84% numeric but 4 values cannot be parsed: \"Education\", \"NA\", \"Demography\", \"Public Policy\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_173y",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_183y",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_193",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_203",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_213",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_exp_teach_stat3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_exp_famil_mlm3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_h1_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_agecare_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_unempl_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_income_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_housing_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_labour_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_health_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_certainty_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "attitude_immigration_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "attitude_importance_13",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_333",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_343",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_353",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_363",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_373",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_383",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_393",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_403",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_413",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_433",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_h1_23",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_agecare_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_unempl_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_income_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_housing_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_labour_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_health_23",
+     "label": "Numeric as text",
+     "detail": "Column is 83% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "belief_certainty_23",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_success3",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_changemind3",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "delib_learn3",
+     "label": "Numeric as text",
+     "detail": "Column is 81% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_883",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_893",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_903",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_913",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_933",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_943",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_953",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_963",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_983",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_993",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_1003",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_1013",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_1023",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "v_1103",
+     "label": "Numeric as text",
+     "detail": "Column is 88% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_pub_immigration3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_pub_statistics3",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "backgr_pub_mlm3",
+     "label": "Numeric as text",
+     "detail": "Column is 86% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "model_eval3",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "topic4",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "changemind_delib",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "topic_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "pub_interest",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "score_waves",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "newmodel_d.dta",
+     "column": "score_mlm",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "reg_results.Rdata",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R workspace. metacheck read the table at `m_3$vcov` (one of 16 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
     }
    ]
   }
