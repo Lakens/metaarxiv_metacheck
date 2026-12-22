@@ -5279,6 +5279,43 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "ntj6q_v1",
+   "base_id": "ntj6q",
+   "version": 1,
+   "title": "Impact of clinical trials conducted at German University medical centers between 2009 and 2017 on the body of evidence and results in Cochrane Reviews: a bibliometric meta-research study",
+   "authors": [
+    "Merle-Marie Pittelkow",
+    "Vladislav Nachev",
+    "Julian Hirt",
+    "Lars G. Hemkens",
+    "Daniel Strech",
+    "Susanne Gabriele  Schorr"
+   ],
+   "published": "2026-07-20T17:43:36.781475",
+   "url": "https://osf.io/preprints/metaarxiv/ntj6q_v1/",
+   "checked": "2026-12-22T19:30:44+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "info",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

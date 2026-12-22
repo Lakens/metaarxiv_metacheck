@@ -95,6 +95,7 @@
   "my9es_v1",
   "njb39_v1",
   "np297_v1",
+  "ntj6q_v1",
   "nyj2p_v1",
   "nzyx4_v1",
   "pguh7_v1",
@@ -798,6 +799,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 300 files in 8 repositories. The paper cites osf.io/ZV6HM, osf.io/Q7UYF, osf.io/26EKU, osf.io/RYJUE, OSF.IO/3JP58 only in its reference list; we checked them as the authors' deposit for this paper. Linking them in the data availability statement as well makes them easier to find.\n-  We found 8 README files and 3 repositories without READMEs.\n-  We found 43 file naming problems to fix.\n-  We left out 3 files that do not belong in a repository: operating system (3). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "ntj6q_v1",
+   "title": "Impact of clinical trials conducted at German University medical centers between 2009 and 2017 on the body of evidence and results in Cochrane Reviews: a bibliometric meta-research study",
+   "url": "https://osf.io/preprints/metaarxiv/ntj6q_v1/",
+   "published": "2026-07-20T17:43:36.781475",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 54 files in 3 repositories.\n-  We found 1 README file and 2 repositories without READMEs.\n-  We found 2 file naming problems to fix.",
    "findings": []
   }
  ]

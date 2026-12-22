@@ -95,6 +95,7 @@
   "my9es_v1",
   "njb39_v1",
   "np297_v1",
+  "ntj6q_v1",
   "nyj2p_v1",
   "nzyx4_v1",
   "pguh7_v1",
@@ -110367,6 +110368,1121 @@
      "column": null,
      "label": "in",
      "detail": "178 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
+  },
+  {
+   "id": "ntj6q_v1",
+   "title": "Impact of clinical trials conducted at German University medical centers between 2009 and 2017 on the body of evidence and results in Cochrane Reviews: a bibliometric meta-research study",
+   "url": "https://osf.io/preprints/metaarxiv/ntj6q_v1/",
+   "published": "2026-07-20T17:43:36.781475",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 54 files: 38 data, 8 code, 4 documentation, 4 materials.\n-  We found 34 tabular data files and extracted 1243 columns from 33 of them.\n-  We grouped the files into 3 study groups (ex1, ex2, ex3), plus 1 collection-level file (README/ro-crate metadata).\n-  1 tabular data file could not be read because it was not downloaded. This can happen for private repositories or failed downloads; you can also pass `local_path` to point at a local copy. We ran automated data-quality checks on 1243 columns; 170 columns have at least one potential issue (80 columns with no observed values (entirely empty); 71 columns with inconsistent category casing; 9 columns with numeric values stored as text; 7 columns with leading/trailing whitespace; 4 columns of free text that may contain personal detail; 2 columns whose name contains file-illegal characters or is excessively long). 4 of 4 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header). 1 R file holds an R object, not a table, so metacheck read a table it found inside it; share the data as CSV: buffered_pmid_ffcs.rds.",
+   "findings": [
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "Pubmed ID cochrane review citing the clinical trial results publication",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 71 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "percent_pp",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"#DIV/0!\""
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "ctrp_exp",
+     "label": "Whitespace",
+     "detail": "7 values with leading/trailing whitespace: \"Arm 1: induction therapy based on IDA Arm 2: liposomal formulation of DNR (L-DNR) \", \"Arm 1: Treatment as usual + up to 30 mL of hydrogel Arm 2: Treatment as usual \", \"Arm 1: radiotherapy Arm 2: Radiotherapy + APG101 \", \"Arm 1: 5 mg desloratadine Arm 2: 2…"
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "ctrp_exp",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 108 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "cr_exp",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Arm 1: induction therapy based on IDA Arm 2: induction therapy based on other anthracyclines, e.g. DNR, DOX, ACR and MIT \", \"Arm 1: hydroflotation agents (including dextran, 4% icodextrin solution), gel agents (including hyaluronic acid-based gels, polyet…"
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "cr_out1",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"OS QoL \", \"Proportion of PP with complete suppression of urticaria Proportion of PP with 'good' or 'excellent' response to H1-antihistamines Proportion of PP with 50% or greater improvement in QoL \", \"children's fruit and vegetable intake including measur…"
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "ctrp_out2",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"objective RRs OS PFS QoL \", \"area size of wheals as assessed by digital time-lapse photography number of wheals wheal volume of selected wheals \""
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "cr_out2",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"PFS AEs \""
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "cr_out2",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 140 characters, 90% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "percent_meta",
+     "label": "Numeric as text",
+     "detail": "Column is 91% numeric but 1 value cannot be parsed: \"#DIV/0!\""
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "ctrp_meta",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Mean adhesion score at SLL (Gel agents vs no gel agents (or placebo); Mean change in adhesion score at SLL (Gel agents vs no gel agents (or placebo) \""
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "comment",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"only five trials included in total, so a lot of impact from each one is to be expected. \""
+    },
+    {
+     "file": "20260109_exploration_impact.csv",
+     "column": "comment",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 165 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Data_v1/ct-dashboard-intovalue-all.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Clinical Examination of Metal Free Interdental Brushes/Clinical examination of metal free interdental brushes"
+    },
+    {
+     "file": "Data_v1/ct-dashboard-intovalue-all.csv",
+     "column": "journal_unpaywall",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PLoS ONE/PLOS ONE; Antiviral Therapy/Antiviral therapy"
+    },
+    {
+     "file": "Data_v1/iv_data_lookup_registries.csv",
+     "column": "level_registry",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Single Blind/Single blind"
+    },
+    {
+     "file": "Data_v1/ct-dashboard-intovalue-umc.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Clinical Examination of Metal Free Interdental Brushes/Clinical examination of metal free interdental brushes"
+    },
+    {
+     "file": "Data_v1/ct-dashboard-intovalue-umc.csv",
+     "column": "journal_unpaywall",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PLoS ONE/PLOS ONE; Antiviral Therapy/Antiviral therapy"
+    },
+    {
+     "file": "Data_v2/iv_data_lookup_registries.csv",
+     "column": "level_registry",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Single Blind/Single blind"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-all.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Clinical Examination of Metal Free Interdental Brushes/Clinical examination of metal free interdental brushes"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-all.csv",
+     "column": "main_sponsor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: OTHER/Other; INDUSTRY/Industry"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-all.csv",
+     "column": "journal_unpaywall",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PLoS ONE/PLOS ONE; Antiviral Therapy/Antiviral therapy"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-all.csv",
+     "column": "archiving_locations",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ['Institutional Repository']/['institutional repository']"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-all.csv",
+     "column": "licenses_required",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: [{'type': 'Other (non-commercial)'}]/[{'type': 'other (non-commercial)'}]; [{'type': 'cc-by'}]/[{'type': 'CC-BY'}]"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-all.csv",
+     "column": "permission_issuer",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: journal/Journal"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-umc.csv",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Clinical Examination of Metal Free Interdental Brushes/Clinical examination of metal free interdental brushes"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-umc.csv",
+     "column": "main_sponsor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: OTHER/Other; INDUSTRY/Industry"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-umc.csv",
+     "column": "journal_unpaywall",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PLoS ONE/PLOS ONE; Antiviral Therapy/Antiviral therapy"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-umc.csv",
+     "column": "archiving_locations",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ['Institutional Repository']/['institutional repository']"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-umc.csv",
+     "column": "licenses_required",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: [{'type': 'Other (non-commercial)'}]/[{'type': 'other (non-commercial)'}]; [{'type': 'cc-by'}]/[{'type': 'CC-BY'}]"
+    },
+    {
+     "file": "Data_v2/ct-dashboard-intovalue-umc.csv",
+     "column": "permission_issuer",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: journal/Journal"
+    },
+    {
+     "file": "analyse_citation_impact_20260107.xlsx",
+     "column": "cited_work_pmid",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "analyse_citation_impact_20260107.xlsx",
+     "column": "cited_work_id",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"10.4236/ojts.2012.23014\""
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_resolved",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_dupe",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "iv_completion",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "iv_status",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "iv_interventional",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_german_umc_lead",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Clinical Examination of Metal Free Interdental Brushes/Clinical examination of metal free interdental brushes"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "main_sponsor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: INDUSTRY/Industry; OTHER/Other"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_randomized",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_multicentric",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_prospective",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_summary_results",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_pubmed",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_ft",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_iv_trn_abstract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_iv_trn_secondary_id",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_iv_trn_ft",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_reg_pub_link",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "pmid_link",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "doi_link",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "reference_derived",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_crossreg_clinicaltrials.gov",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_crossreg_isrctn",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_crossreg_eudract",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_crossreg_drks",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_crossreg_anzctr",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_crossreg_ntr",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_followup_2y_pub",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_followup_2y_sumres",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_followup_5y_pub",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "has_followup_5y_sumres",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_summary_results_1y",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_summary_results_2y",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_summary_results_5y",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_publication_2y",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_publication_5y",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "journal_unpaywall",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: PLoS ONE/PLOS ONE; Antiviral Therapy/Antiviral therapy"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "can_archive",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "archiving_locations",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: ['Institutional Repository']/['institutional repository']"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "inst_repository",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "submitted_version",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "accepted_version",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "published_version",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "licenses_required",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: [{'type': 'Other (non-commercial)'}]/[{'type': 'other (non-commercial)'}]; [{'type': 'cc-by'}]/[{'type': 'CC-BY'}]"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "permission_issuer",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: journal/Journal"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_embargo_elapsed",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "permission_accepted",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "permission_published",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: false/FALSE; true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_oa",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE; false/FALSE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_archivable",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Sheet1]",
+     "column": "is_closed_archivable",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: true/TRUE"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "main_sponsor",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: INDUSTRY/Industry; OTHER/Other"
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "days_cd_to_publication",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "days_pcd_to_publication",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "days_reg_to_publication",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "doi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "doi_new_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "pmid",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "pmid_new_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "url",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "url_new_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "publication_date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "publication_type",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "has_pubmed",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "has_ft",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "ft_source",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "pub_title",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "journal_pubmed",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "ppub_date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "epub_date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "citation",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "has_iv_trn_abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "has_iv_trn_secondary_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "has_iv_trn_ft",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "has_reg_pub_link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "pmid_link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "doi_link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "reference_derived",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "n_crossreg_secondary_id",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "n_crossreg_abstract",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "n_crossreg_ft",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "is_publication_2y",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "is_publication_5y",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "color_green_only",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "color",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "issn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "journal_unpaywall",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "publisher",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "publication_date_unpaywall",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "syp_response",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "can_archive",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "archiving_locations",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "inst_repository",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "versions",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "submitted_version",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "accepted_version",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "published_version",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "licenses_required",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "permission_issuer",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "embargo",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "date_embargo_elapsed",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "is_embargo_elapsed",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "permission_accepted",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "permission_published",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "is_oa",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "is_archivable",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "is_closed_archivable",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "city",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "exclude_include_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "reason_exclusion_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "comment_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Additional trials without pubs]",
+     "column": "validated_mmp",
+     "label": "Empty column",
+     "detail": "Column is empty: all 826 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "summary_results_date",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "days_cd_to_summary",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "days_pcd_to_summary",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "doi_new_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "pmid_new_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "url_new_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "reference_derived",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "is_summary_results_1y",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "is_summary_results_2y",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "is_summary_results_5y",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "exclude_include_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "reason_exclusion_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "comment_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx [Detail1]",
+     "column": "validated_mmp",
+     "label": "Empty column",
+     "detail": "Column is empty: all 2 values are missing."
+    },
+    {
+     "file": "dupe_pubs_2025-09-03.xlsx [SGS]",
+     "column": "Spalte2",
+     "label": "Empty column",
+     "detail": "Column is empty: all 66 values are missing."
+    },
+    {
+     "file": "dupe_pubs_2025-09-03.xlsx [SGS]",
+     "column": "Spalte3",
+     "label": "Empty column",
+     "detail": "Column is empty: all 66 values are missing."
+    },
+    {
+     "file": "dupe_pubs_2025-09-03.xlsx [SGS]",
+     "column": "...8",
+     "label": "Empty column",
+     "detail": "Column is empty: all 66 values are missing."
+    },
+    {
+     "file": "dupe_pubs_2025-09-03.xlsx [SGS]",
+     "column": "...10",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Anzahl von doi\""
+    },
+    {
+     "file": "dupe_pubs_2025-09-03.xlsx [MMP]",
+     "column": "...9",
+     "label": "Empty column",
+     "detail": "Column is empty: all 66 values are missing."
+    },
+    {
+     "file": "buffered_pmid_ffcs.rds",
+     "column": "cited_work_doi",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1363 values are missing."
+    },
+    {
+     "file": "cochrane_citation_types.csv",
+     "column": "cited_work_id",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"10.4236/ojts.2012.23014\""
+    },
+    {
+     "file": "cochrane_pmids.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 5445 characters, 99% distinct, 97% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "cochrane_reviews_types.csv",
+     "column": "cited_work_id",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"10.4236/ojts.2012.23014\""
+    },
+    {
+     "file": "cttd_filtered.csv",
+     "column": "reason_exclusion_sgs",
+     "label": "Empty column",
+     "detail": "Column is empty: all 1938 values are missing."
+    },
+    {
+     "file": "qa_cochrane_reference_types.csv",
+     "column": "cited_work_id",
+     "label": "Numeric as text",
+     "detail": "Column is 100% numeric but 1 value cannot be parsed: \"10.4236/ojts.2012.23014\""
+    },
+    {
+     "file": "tbl-examples.xlsx",
+     "column": "Total Participants in Review",
+     "label": "Numeric as text",
+     "detail": "Column is 90% numeric but 1 value cannot be parsed: \"NA; 3335*\""
+    },
+    {
+     "file": "tbl-examples.xlsx",
+     "column": "CTRP Included in Primary Outcome Meta-analysis (Yes/No)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "trial_characteristics.csv",
+     "column": "overall_status",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: COMPLETED/Completed"
+    },
+    {
+     "file": "analyse_citation_impact_20260107.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "11 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx",
+     "column": null,
+     "label": "Additional trials without pubs",
+     "detail": "60 columns are empty or have a blank header."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx",
+     "column": null,
+     "label": "Detail1",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx",
+     "column": null,
+     "label": "Detail1",
+     "detail": "121 columns are empty or have a blank header."
+    },
+    {
+     "file": "combined_dataset_dashboard.xlsx",
+     "column": null,
+     "label": "Tabelle1",
+     "detail": "204 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "dupe_pubs_2025-09-03.xlsx",
+     "column": null,
+     "label": "SGS",
+     "detail": "141 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "dupe_pubs_2025-09-03.xlsx",
+     "column": null,
+     "label": "SGS",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "dupe_pubs_2025-09-03.xlsx",
+     "column": null,
+     "label": "MMP",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "dupe_pubs_2025-09-03.xlsx",
+     "column": null,
+     "label": "Comparison",
+     "detail": "145 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "tbl-examples.xlsx",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "100 merged ranges (H2:H4, I2:I4, J2:J4, K2:K4, A5:A7) break the rectangular grid."
+    },
+    {
+     "file": "buffered_pmid_ffcs.rds",
+     "column": null,
+     "label": "Table inside an R object",
+     "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `[[1199]]` (one of 1896 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
     }
    ]
   }

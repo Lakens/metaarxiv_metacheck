@@ -95,6 +95,7 @@
   "my9es_v1",
   "njb39_v1",
   "np297_v1",
+  "ntj6q_v1",
   "nyj2p_v1",
   "nzyx4_v1",
   "pguh7_v1",
@@ -5829,6 +5830,37 @@
     }
    ],
    "scripts": 38
+  },
+  {
+   "id": "ntj6q_v1",
+   "title": "Impact of clinical trials conducted at German University medical centers between 2009 and 2017 on the body of evidence and results in Cochrane Reviews: a bibliometric meta-research study",
+   "url": "https://osf.io/preprints/metaarxiv/ntj6q_v1/",
+   "published": "2026-07-20T17:43:36.781475",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "discovRic.R",
+     "outcome": "not_parsed",
+     "reason": "syntax",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "trial_characteristics.R",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error in `map()`: ℹ In index: 1. Caused by error: ! 'C:/my_programs/ctt-umc-update/data/raw/AACT/AACT_dataset_250513/studies.txt' does not exist.",
+     "missing_files": "drks_search_20250513.json, dupe_pubs_20250903.xlsx"
+    },
+    {
+     "file": "Sankey_plots.qmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(sankeyD3plus) : there is no package called ‘sankeyD3plus’",
+     "missing_files": null
+    }
+   ],
+   "scripts": 4
   }
  ]
 }

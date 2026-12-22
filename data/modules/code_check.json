@@ -95,6 +95,7 @@
   "my9es_v1",
   "njb39_v1",
   "np297_v1",
+  "ntj6q_v1",
   "nyj2p_v1",
   "nzyx4_v1",
   "pguh7_v1",
@@ -838,6 +839,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 46 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  2 files could not be downloaded, so the checks did not see them.\n-  1 code file was not checked; the report names it and says why.\n-  2 code files (meta_analyses_main_report.Rmd, risk_of_bias_report.Rmd) had no comments.\n-  setwd() calls were found.\n-  install.packages() calls were found.\n-  Libraries/imports were loaded in multiple places in study_retrieval_plots.R.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "ntj6q_v1",
+   "title": "Impact of clinical trials conducted at German University medical centers between 2009 and 2017 on the body of evidence and results in Cochrane Reviews: a bibliometric meta-research study",
+   "url": "https://osf.io/preprints/metaarxiv/ntj6q_v1/",
+   "published": "2026-07-20T17:43:36.781475",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 4 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]

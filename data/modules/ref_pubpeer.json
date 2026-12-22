@@ -95,6 +95,7 @@
   "my9es_v1",
   "njb39_v1",
   "np297_v1",
+  "ntj6q_v1",
   "nyj2p_v1",
   "nzyx4_v1",
   "pguh7_v1",
@@ -2169,6 +2170,22 @@
      "reference": "Simonsohn, U., Simmons, J. P., and Nelson, L. D. (2020). Specification Curve Analysis. Nature Human Behaviour, 4(11):1208-1214.",
      "link": "https://pubpeer.com/publications/AE9D07D2DB42CDDECCF0A66A0A882B",
      "note": "1 comment on PubPeer (by Anemia elaphoglossoides)"
+    }
+   ]
+  },
+  {
+   "id": "ntj6q_v1",
+   "title": "Impact of clinical trials conducted at German University medical centers between 2009 and 2017 on the body of evidence and results in Cochrane Reviews: a bibliometric meta-research study",
+   "url": "https://osf.io/preprints/metaarxiv/ntj6q_v1/",
+   "published": "2026-07-20T17:43:36.781475",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Avenell A, Stewart F, Grey A, et al. An investigation into the impact and implications of published papers from retracted research: systematic search of affected literature. BMJ Open. 2019;9:e031909. doi: 10.1136/bmjopen-2019-031909",
+     "link": "https://pubpeer.com/publications/FA7235C0591D5DACC96525BFDEEE0C",
+     "note": "1 comment on PubPeer (by Isothrix sinnamariensis)"
     }
    ]
   }
