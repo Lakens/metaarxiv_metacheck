@@ -91,6 +91,7 @@
   "my9es_v1",
   "njb39_v1",
   "np297_v1",
+  "nyj2p_v1",
   "nzyx4_v1",
   "pguh7_v1",
   "praxg_v3",
@@ -722,6 +723,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 19 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "nyj2p_v1",
+   "title": "How and why do we study research methods? The TYPE-ME typology of methods research",
+   "url": "https://osf.io/preprints/metaarxiv/nyj2p_v1/",
+   "published": "2026-07-30T21:57:29.806874",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 9 extracted data columns.",
    "findings": []
   }
  ]

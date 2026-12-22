@@ -91,6 +91,7 @@
   "my9es_v1",
   "njb39_v1",
   "np297_v1",
+  "nyj2p_v1",
   "nzyx4_v1",
   "pguh7_v1",
   "praxg_v3",
@@ -103501,6 +103502,65 @@
      "column": "best_doaj_url",
      "label": "Personal info (values)",
      "detail": "Values look like personal information: ip_address (2 values, 0%). Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "nyj2p_v1",
+   "title": "How and why do we study research methods? The TYPE-ME typology of methods research",
+   "url": "https://osf.io/preprints/metaarxiv/nyj2p_v1/",
+   "published": "2026-07-30T21:57:29.806874",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 9 files: 1 data, 8 documentation.\n-  We found 1 tabular data file and extracted 9 columns from 1 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 9 columns; 5 columns have at least one potential issue (3 columns of free text that may contain personal detail; 3 columns with leading/trailing whitespace; 2 columns whose name contains file-illegal characters or is excessively long).",
+   "findings": [
+    {
+     "file": "Data typology testing.csv",
+     "column": "Austin and van Buuren 2025 - Imputation of incomplete ordinal and nominal data by predictive mean matching",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"Moons et al. 2025 - PROBAST+AI - an updated quality, risk of bias, and a ... prediction models using regression or artificial intelligence methods \""
+    },
+    {
+     "file": "Data typology testing.csv",
+     "column": "Austin and van Buuren 2025 - Imputation of incomplete ordinal and nominal data by predictive mean matching",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 106 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Data typology testing.csv",
+     "column": "Is it MR according to our definition?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Data typology testing.csv",
+     "column": "Comment definition",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 119 characters, 97% distinct, 27% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Data typology testing.csv",
+     "column": "Comment approach(es)",
+     "label": "Whitespace",
+     "detail": "7 values with leading/trailing whitespace: \"A2. Simulation studies: The core of the article consists of extensive Monte Carlo simulations comparing performance metrics (bias, coverage, MSE, precision, computation time) across multiple scenarios. This would fits the TYPE-ME definition of simulation …"
+    },
+    {
+     "file": "Data typology testing.csv",
+     "column": "Comment approach(es)",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 90 characters, 97% distinct, 30% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Data typology testing.csv",
+     "column": "Comment purpos(es)",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"P8 (Compare two or more methods): The central objective is explicit comparison of PMM vs multinomial/ordinal logistic regression regarding inferential quality and computational efficiency. This would fits P8: “Compare two or more methods; benchmarking stud…"
+    },
+    {
+     "file": "Data typology testing.csv",
+     "column": "Comment purpos(es)",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 110 characters, 98% distinct, 35% written in the first person) may contain names or other personal detail. Review before sharing."
     }
    ]
   }
