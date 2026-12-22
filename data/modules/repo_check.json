@@ -28,6 +28,7 @@
   "6sa5k_v1",
   "6wj82_v3",
   "6xuhr_v1",
+  "72hjr_v1",
   "7fh5y_v1",
   "7judp_v2",
   "7rcn2_v1",
@@ -728,6 +729,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 100 files in 1 repository.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We found 1 file naming problem to fix.",
+   "findings": []
+  },
+  {
+   "id": "72hjr_v1",
+   "title": "Who Owns, Publishes, and Governs Diamond Open Access? Institutional Arrangements Among Journals Using Open Journal Systems",
+   "url": "https://osf.io/preprints/metaarxiv/72hjr_v1/",
+   "published": "2026-08-10T12:35:50.605752",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 3 files in 1 repository. The paper cites https://doi.org/10.7910/DVN/OCZNVY only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 4 file naming problems to fix.",
    "findings": []
   }
  ]
