@@ -70,6 +70,7 @@
   "fjnd5_v1",
   "fqezp_v2",
   "fztqn_v1",
+  "g57pk_v1",
   "g95t8_v1",
   "gdx9b_v1",
   "gfe8s_v1",
@@ -733,6 +734,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 9 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "g57pk_v1",
+   "title": "Making research more reproducible: eleven paths forward",
+   "url": "https://osf.io/preprints/metaarxiv/g57pk_v1/",
+   "published": "2026-07-30T21:48:56.979982",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 42 extracted data columns.",
    "findings": []
   }
  ]

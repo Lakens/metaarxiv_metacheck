@@ -70,6 +70,7 @@
   "fjnd5_v1",
   "fqezp_v2",
   "fztqn_v1",
+  "g57pk_v1",
   "g95t8_v1",
   "gdx9b_v1",
   "gfe8s_v1",
@@ -2014,6 +2015,62 @@
      "reference": "Smaldino, P. E., & McElreath, R. (2016). The natural selection of bad science. Royal Society Open Science, 3(9), Article 160384. https://doi.org/10.1098/rsos.160384",
      "link": "https://pubpeer.com/publications/75CF8A1B2CE4E6B4BE2C97436CFD44",
      "note": "8 comments on PubPeer (by Anolis jacare, Lydia M. Maniatis, Jose D. Perezgonzalez, Celmisia mackaui, Exobasidium ferrugineae, Spilogona novemmaculata, Digitivalva pappella)"
+    }
+   ]
+  },
+  {
+   "id": "g57pk_v1",
+   "title": "Making research more reproducible: eleven paths forward",
+   "url": "https://osf.io/preprints/metaarxiv/g57pk_v1/",
+   "published": "2026-07-30T21:48:56.979982",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 9 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Ioannidis JPA. Why Most Published Research Findings Are False. PLOS Med. 2005;2:e124. https://doi.org/10.1371/journal.pmed.0020124.",
+     "link": "https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9",
+     "note": "13 comments on PubPeer (by Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1)"
+    },
+    {
+     "reference": "Begley CG, Ellis LM. Raise standards for preclinical cancer research. Nature. 2012;483:531-3. https://doi.org/10.1038/483531a.",
+     "link": "https://pubpeer.com/publications/B8424FEEC8B75D44CAAB6F9B272982",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Hoya telosmoides)"
+    },
+    {
+     "reference": "Prinz F, Schlange T, Asadullah K. Believe it or not: how much can we rely on published data on potential drug targets? Nat Rev Drug Discov. 2011;10:712-712. https://doi.org/10.1038/nrd3439-c1.",
+     "link": "https://pubpeer.com/publications/49BF91B36D98802BE60769BB5B45E8",
+     "note": "1 comment on PubPeer (by Clarissa F. D. Carneiro)"
+    },
+    {
+     "reference": "Scott S, Kranz JE, Cole J, Lincecum JM, Thompson K, Kelly N, et al. Design, power, and interpretation of studies in the standard murine model of ALS. Amyotroph Lateral Scler. 2008;9:4-15. https://doi.org/10.1080/17482960701856300.",
+     "link": "https://pubpeer.com/publications/AECB51D9E985A2453CB2B70F976D31",
+     "note": "1 comment on PubPeer (by Clarissa F. D. Carneiro)"
+    },
+    {
+     "reference": "Open Science Collaboration. Estimating the reproducibility of psychological science. Science. 2015;349:aac4716. https://doi.org/10.1126/science.aac4716.",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro, Heterorhabditis megidis)"
+    },
+    {
+     "reference": "Wilkinson MD, Dumontier M, Aalbersberg IjJ, Appleton G, Axton M, Baak A, et al. The FAIR Guiding Principles for scientific data management and stewardship. Sci Data. 2016;3:160018. https://doi.org/10.1038/sdata.2016.18.",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    },
+    {
+     "reference": "Richardson RAK, Hong SS, Byrne JA, Stoeger T, Amaral LAN. The entities enabling scientific fraud at scale are large, resilient, and growing rapidly. Proc Natl Acad Sci. 2025;122:e2420092122. https://doi.org/10.1073/pnas.2420092122.",
+     "link": "https://pubpeer.com/publications/B7C27CAE45979E9FF512E216C2D8DB",
+     "note": "3 comments on PubPeer (by Reese Richardson, Herzogiella striatella, Cyclolabus nigricollis)"
+    },
+    {
+     "reference": "Cole NL, Kormann E, Klebel T, Apartis S, Ross-Hellauer T. The societal impact of Open Science: a scoping review. R Soc Open Sci. 2024;11:240286. https://doi.org/10.1098/rsos.240286.",
+     "link": "https://pubpeer.com/publications/800FF0C22822284F8EB445B3DE320E",
+     "note": "1 comment on PubPeer (by Uranophora lelex)"
+    },
+    {
+     "reference": "Munafò MR, Nosek BA, Bishop DVM, Button KS, Chambers CD, Percie du Sert N, et al. A manifesto for reproducible science. Nat Hum Behav. 2017;1:0021. https://doi.org/10.1038/s41562-016-0021.",
+     "link": "https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320",
+     "note": "3 comments on PubPeer (by Saara asmussi, Peer 1)"
     }
    ]
   }

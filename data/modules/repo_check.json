@@ -70,6 +70,7 @@
   "fjnd5_v1",
   "fqezp_v2",
   "fztqn_v1",
+  "g57pk_v1",
   "g95t8_v1",
   "gdx9b_v1",
   "gfe8s_v1",
@@ -753,6 +754,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 9 files in 1 repository. The paper cites https://osf.io/4fxaz only in its reference list; we checked it as the authors' deposit for this paper. Linking it in the data availability statement as well makes it easier to find.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 9 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "g57pk_v1",
+   "title": "Making research more reproducible: eleven paths forward",
+   "url": "https://osf.io/preprints/metaarxiv/g57pk_v1/",
+   "published": "2026-07-30T21:48:56.979982",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 2 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 2 file naming problems to fix.",
    "findings": []
   }
  ]

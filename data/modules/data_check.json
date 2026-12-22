@@ -70,6 +70,7 @@
   "fjnd5_v1",
   "fqezp_v2",
   "fztqn_v1",
+  "g57pk_v1",
   "g95t8_v1",
   "gdx9b_v1",
   "gfe8s_v1",
@@ -103561,6 +103562,89 @@
      "column": "Comment purpos(es)",
      "label": "Free-text (may hold PII)",
      "detail": "Free-text column (median 110 characters, 98% distinct, 35% written in the first person) may contain names or other personal detail. Review before sharing."
+    }
+   ]
+  },
+  {
+   "id": "g57pk_v1",
+   "title": "Making research more reproducible: eleven paths forward",
+   "url": "https://osf.io/preprints/metaarxiv/g57pk_v1/",
+   "published": "2026-07-30T21:48:56.979982",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 2 files: 2 data.\n-  We found 2 tabular data files and extracted 42 columns from 2 of them.\n-  We grouped the files into 1 study group (ex1). We ran automated data-quality checks on 42 columns; 5 columns have at least one potential issue (3 columns with leading/trailing whitespace; 2 columns with no observed values (entirely empty)). 2 of 2 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Recommendations - iterative versions.xlsx [v1.0 Initial consolidation]",
+     "column": "Description",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Develop targeted training and incentive structures for research leaders and supervisors to enhance awareness and accountability for reproducibility practices. Embedding such training within institutional frameworks ensures that awareness extends beyond ea…"
+    },
+    {
+     "file": "Recommendations - iterative versions.xlsx [v1.0 Initial consolidation]",
+     "column": "Justification",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Recommendations - iterative versions.xlsx [v1.3 Substantial consolidation]",
+     "column": "Description",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Develop targeted training and incentive structures for research leaders and supervisors to enhance awareness and accountability for reproducibility practices. Embedding such training within institutional frameworks ensures that awareness extends beyond ea…"
+    },
+    {
+     "file": "Recommendations - iterative versions.xlsx [v1.3 Substantial consolidation]",
+     "column": "Justification",
+     "label": "Empty column",
+     "detail": "Column is empty: all 12 values are missing."
+    },
+    {
+     "file": "First workshop - Padlet - 20250703 - Reproducibility recommendations - anonymised.xlsx [Posts]",
+     "column": "Body",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Audience. targetted at trainers and educators in reproducibility and more braodly. Embed reproducibility more deeply in differenct circumstances and scale capacity by training others - helps spread awarenss \", \" What alternative \"training\" or awarenss str…"
+    },
+    {
+     "file": "Recommendations - iterative versions.xlsx",
+     "column": null,
+     "label": "v1.0 Initial consolidation",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "Recommendations - iterative versions.xlsx",
+     "column": null,
+     "label": "v1.3 Substantial consolidation",
+     "detail": "120 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Recommendations - iterative versions.xlsx",
+     "column": null,
+     "label": "v1.3 Substantial consolidation",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "First workshop - Padlet - 20250703 - Reproducibility recommendations - anonymised.xlsx",
+     "column": null,
+     "label": "Posts",
+     "detail": "10 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "First workshop - Padlet - 20250703 - Reproducibility recommendations - anonymised.xlsx",
+     "column": null,
+     "label": "Comments",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "First workshop - Padlet - 20250703 - Reproducibility recommendations - anonymised.xlsx",
+     "column": null,
+     "label": "Reactions",
+     "detail": "3 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "First workshop - Padlet - 20250703 - Reproducibility recommendations - anonymised.xlsx",
+     "column": null,
+     "label": "Summary",
+     "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
     }
    ]
   }
