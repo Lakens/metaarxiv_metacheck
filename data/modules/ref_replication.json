@@ -108,6 +108,7 @@
   "s6tj8_v1",
   "s7xvj_v1",
   "s9fy5_v2",
+  "shpvu_v1",
   "smxe5_v3",
   "syfkn_v1",
   "szuh5_v1",
@@ -419,6 +420,22 @@
      "reference": "Smaldino, P. E., & McElreath, R. (2016). The natural selection of bad science. Royal Society Open Science, 3(9), Article 160384. https://doi.org/10.1098/rsos.160384",
      "link": "https://doi.org/10.1098/rsos.221306",
      "note": "Replication, outcome: successful. Kohrt, F., Smaldino, P. E., McElreath, R., & Schönbrodt, F. (2023). Replication of the natural selection of bad science. Royal Society Open Science, 10(2)."
+    }
+   ]
+  },
+  {
+   "id": "shpvu_v1",
+   "title": "Emotions in the Lab: An Umbrella Review of Emotion Inductions",
+   "url": "https://osf.io/preprints/metaarxiv/shpvu_v1/",
+   "published": "2026-08-10T12:05:37.010447",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Schwarz, N., & Clore, G. L. (1983). Mood, misattribution, and judgments of well-being: Informative and directive functions of affective states. Journal of Personality and Social Psychology, 45(3), 513.",
+     "link": "https://doi.org/10.1037/pspp0000115",
+     "note": "Replication, outcome: failed. Yap, S. C. Y., Wortman, J., Anusic, I., Baker, S. G., Scherer, L. D., Donnellan, M. B., & Lucas, R. E. (2017). The effect of mood on judgments of subjective well-being: Nine tests of the judgment model. Journal of Personality and Social Psychology, 113(6), 939–961."
     }
    ]
   }

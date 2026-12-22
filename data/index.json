@@ -4977,6 +4977,40 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "shpvu_v1",
+   "base_id": "shpvu",
+   "version": 1,
+   "title": "Emotions in the Lab: An Umbrella Review of Emotion Inductions",
+   "authors": [
+    "Amanda Kvarven",
+    "Anna Marie Connysdotter Karlsson",
+    "Daniel Västfjäll"
+   ],
+   "published": "2026-08-10T12:05:37.010447",
+   "url": "https://osf.io/preprints/metaarxiv/shpvu_v1/",
+   "checked": "2026-12-22T07:12:58+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }
