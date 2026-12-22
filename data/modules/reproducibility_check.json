@@ -26,6 +26,7 @@
   "5wrsm_v2",
   "63qwr_v1",
   "6ja2r_v1",
+  "6kx3w_v1",
   "6r24v_v1",
   "6sa5k_v1",
   "6wj82_v3",
@@ -5862,6 +5863,37 @@
     }
    ],
    "scripts": 4
+  },
+  {
+   "id": "6kx3w_v1",
+   "title": "Automated analysis of reviewer feedback to understand funding evaluation",
+   "url": "https://osf.io/preprints/metaarxiv/6kx3w_v1/",
+   "published": "2026-07-20T17:41:22.673059",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "classification_24_25.Rmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(ggradar) : there is no package called ‘ggradar’",
+     "missing_files": "dpr_funded2024.csv, dpr_classified_2024.csv, dpr_processed2025.csv, dpr_classified.csv"
+    },
+    {
+     "file": "DPR_data_prep2025.Rmd",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "Error: `path` does not exist: ‘disciplines_proposals_2025.xlsx’",
+     "missing_files": "disciplines_proposals_2025.xlsx, disciplines_applicants_2025.xlsx, reviewer_characteristics_2025.csv, expectations_2025.csv, review_data_2025.csv, ratings_selections_2025.csv, review_panel_2025.csv, discussed_panel_2025.csv, feedback_2025.csv"
+    },
+    {
+     "file": "snsf_classifiers.py",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "ModuleNotFoundError: No module named 'langdetect'",
+     "missing_files": "review_data.csv"
+    }
+   ],
+   "scripts": 3
   }
  ]
 }

@@ -26,6 +26,7 @@
   "5wrsm_v2",
   "63qwr_v1",
   "6ja2r_v1",
+  "6kx3w_v1",
   "6r24v_v1",
   "6sa5k_v1",
   "6wj82_v3",
@@ -790,6 +791,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 1243 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "6kx3w_v1",
+   "title": "Automated analysis of reviewer feedback to understand funding evaluation",
+   "url": "https://osf.io/preprints/metaarxiv/6kx3w_v1/",
+   "published": "2026-07-20T17:41:22.673059",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 156 extracted data columns.",
    "findings": []
   }
  ]

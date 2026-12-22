@@ -5354,6 +5354,41 @@
     "ref_retraction": "info",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "6kx3w_v1",
+   "base_id": "6kx3w",
+   "version": 1,
+   "title": "Automated analysis of reviewer feedback to understand funding evaluation",
+   "authors": [
+    "Anna Butters",
+    "Melanie Benson Marshall",
+    "Stephen Pinfield",
+    "Tom Stafford"
+   ],
+   "published": "2026-07-20T17:41:22.673059",
+   "url": "https://osf.io/preprints/metaarxiv/6kx3w_v1/",
+   "checked": "2026-12-22T22:26:47+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "red",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "green",
+    "codebook_check": "yellow",
+    "scale_check": "yellow",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

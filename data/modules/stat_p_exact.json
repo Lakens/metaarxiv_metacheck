@@ -26,6 +26,7 @@
   "5wrsm_v2",
   "63qwr_v1",
   "6ja2r_v1",
+  "6kx3w_v1",
   "6r24v_v1",
   "6sa5k_v1",
   "6wj82_v3",
@@ -822,6 +823,22 @@
     {
      "sentence": "Note also the marked discontinuity in the frequency of models reporting t-values just above conventional thresholds of statistical significance-at 1.96 (p<.05) and 1.645 (p<.10).",
      "mark": "p<.10",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "6kx3w_v1",
+   "title": "Automated analysis of reviewer feedback to understand funding evaluation",
+   "url": "https://osf.io/preprints/metaarxiv/6kx3w_v1/",
+   "published": "2026-07-20T17:41:22.673059",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 1 imprecise *p* value out of 6 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Table 4: Correlation between funding criteria scores, overall score, and category prevalence for DPR 2025 p<.05 ** p<.01 *** p<.001",
+     "mark": "p<.05",
      "note": "imprecise"
     }
    ]

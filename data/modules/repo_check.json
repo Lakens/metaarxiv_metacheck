@@ -26,6 +26,7 @@
   "5wrsm_v2",
   "63qwr_v1",
   "6ja2r_v1",
+  "6kx3w_v1",
   "6r24v_v1",
   "6sa5k_v1",
   "6wj82_v3",
@@ -820,6 +821,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 4 files in 1 repository.\n-  The paper links to or names a repository registered at re3data.org (UK Data Service), which we list but cannot read.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/9q4pw.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 3 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "6kx3w_v1",
+   "title": "Automated analysis of reviewer feedback to understand funding evaluation",
+   "url": "https://osf.io/preprints/metaarxiv/6kx3w_v1/",
+   "published": "2026-07-20T17:41:22.673059",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 31 files in 2 repositories.\n-  We found 0 README files and 2 repositories without READMEs.",
    "findings": []
   }
  ]
