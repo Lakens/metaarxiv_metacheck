@@ -1,14 +1,8 @@
 {
  "newest": "2026-12-16T17:58:49.874146",
  "backfill_day": "2026-07-30",
- "backfill_sent": 114,
- "queue": [
-  {
-   "id": "tvekx_v1",
-   "published": "2026-07-31T19:49:26.790353",
-   "source": "older"
-  }
- ],
+ "backfill_sent": 115,
+ "queue": [],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
@@ -25,7 +19,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-22T07:12:55+00:00",
+ "older_sent_at": "2026-12-22T08:15:19+00:00",
  "not_stored": {},
  "restarts": {},
  "source_down": {}
