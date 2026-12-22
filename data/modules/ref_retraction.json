@@ -31,6 +31,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "72hjr_v1",
+  "7djhq_v2",
   "7fh5y_v1",
   "7judp_v2",
   "7rcn2_v1",
@@ -302,6 +303,21 @@
     {
      "reference": "Kallmes KM, Thurnham J, Sauca M, Tarchand R, Kallmes KR, Holub KJ. RETRACTED: Human-in-the-Loop Artificial Intelligence System for Systematic Literature Review: Methods and Validations for the AutoLit Review Software. Cochrane Evidence Synthesis and Methods. 2025;3(6). doi:10.1002/cesm.70059",
      "note": "In the RetractionWatch database: Retraction"
+    }
+   ]
+  },
+  {
+   "id": "7djhq_v2",
+   "title": "Open Data in Autism Research: The Views of Autistic People and Parents of Autistic Children",
+   "url": "https://osf.io/preprints/metaarxiv/7djhq_v2/",
+   "published": "2026-07-20T17:42:13.576164",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 article in the RetractionWatch database.",
+   "findings": [
+    {
+     "reference": "M. R. Mehra, S. S. Desai, F. Ruschitzka, A. N. Patel. (2020). Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: A multinational registry analysis. The Lancet. https://doi.org/10.1016/S0140-6736(20)31290-3​",
+     "note": "In the RetractionWatch database: Correction;Expression of concern;Retraction"
     }
    ]
   }

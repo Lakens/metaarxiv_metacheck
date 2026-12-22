@@ -31,6 +31,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "72hjr_v1",
+  "7djhq_v2",
   "7fh5y_v1",
   "7judp_v2",
   "7rcn2_v1",
@@ -389,6 +390,16 @@
    "report_page": true,
    "light": "info",
    "summary": "No preregistration links were found.",
+   "findings": []
+  },
+  {
+   "id": "7djhq_v2",
+   "title": "Open Data in Autism Research: The Views of Autistic People and Parents of Autistic Children",
+   "url": "https://osf.io/preprints/metaarxiv/7djhq_v2/",
+   "published": "2026-07-20T17:42:13.576164",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 preregistration.",
    "findings": []
   }
  ]

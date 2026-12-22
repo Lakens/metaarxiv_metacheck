@@ -31,6 +31,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "72hjr_v1",
+  "7djhq_v2",
   "7fh5y_v1",
   "7judp_v2",
   "7rcn2_v1",
@@ -2186,6 +2187,42 @@
      "reference": "Avenell A, Stewart F, Grey A, et al. An investigation into the impact and implications of published papers from retracted research: systematic search of affected literature. BMJ Open. 2019;9:e031909. doi: 10.1136/bmjopen-2019-031909",
      "link": "https://pubpeer.com/publications/FA7235C0591D5DACC96525BFDEEE0C",
      "note": "1 comment on PubPeer (by Isothrix sinnamariensis)"
+    }
+   ]
+  },
+  {
+   "id": "7djhq_v2",
+   "title": "Open Data in Autism Research: The Views of Autistic People and Parents of Autistic Children",
+   "url": "https://osf.io/preprints/metaarxiv/7djhq_v2/",
+   "published": "2026-07-20T17:42:13.576164",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 5 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "J. Anaya, T. van der Zee, N. Brown. (2017). Statistical infarction: A postmortem of the Cornell Food and Brand Lab pizza publications. PeerJ Preprints, 5, e3025v1. https://doi.org/10.7287/peerj.preprints.3025v1",
+     "link": "https://pubpeer.com/publications/0FC89156123AA0EBE62FE54598D7BE",
+     "note": "1 comment on PubPeer (by Jordan Anaya)"
+    },
+    {
+     "reference": "M. R. Mehra, S. S. Desai, F. Ruschitzka, A. N. Patel. (2020). Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: A multinational registry analysis. The Lancet. https://doi.org/10.1016/S0140-6736(20)31290-3​",
+     "link": "https://pubpeer.com/publications/71DA593B9943638F1ADE6F80696914",
+     "note": "34 comments on PubPeer (by Andrew Gelman, Habenaria heyneana, Labourdonnaisia calophylloides, Anthony O. Etyang, Mallotus cumingii, Nicholas J. L. Brown, Rhithrogena tetrapunctigera, Andy Wang, Eleutherodactylus toa, Colletotrichum annellatum, Hirtodrosophila sexvittata, Bondarzewia montana, Calodecaryia crassifolia, Cyrtodactylus tuberculatus, D. Costagliola, Sparus aurata, Leucopogon extremus, Amauroderma partitum, Leptographium pini-densiflorae, Actinopolyspora biskrensis, Thomas Anthony Munro, Evandromyia brachyphalla, Elisabeth M Bik, Condylocarpon amazonicum, Ormocarpopsis calcicola, Jacobaea vulgaris, Mostapha Benhenda, Lutzomyia longipalpis)"
+    },
+    {
+     "reference": "M. R. Munafò, B. A. Nosek, D. V. Bishop, K. S. Button, C. D. Chambers, N. Percie du Sert, ..., J. Ioannidis. (2017). A manifesto for reproducible science. Nature human behaviour, 1(1), 1-9",
+     "link": "https://pubpeer.com/publications/068E22FEE3975294619F4A3525E320",
+     "note": "3 comments on PubPeer (by Saara asmussi, Peer 1)"
+    },
+    {
+     "reference": "R. A. Poldrack. (2019). The costs of reproducibility. Neuron, 101(1), 11-14",
+     "link": "https://pubpeer.com/publications/144FFF7C653F3E11741A28157CEFC9",
+     "note": "2 comments on PubPeer (by Lydia M. Maniatis, Mitracarpus capitatus)"
+    },
+    {
+     "reference": "M. D. Wilkinson, M. Dumontier, I. J. Aalbersberg, G. Appleton, M. Axton, A. Baak, ..., B. Mons. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3(1), 1-9",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   }

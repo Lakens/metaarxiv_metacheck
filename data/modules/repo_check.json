@@ -31,6 +31,7 @@
   "6wj82_v3",
   "6xuhr_v1",
   "72hjr_v1",
+  "7djhq_v2",
   "7fh5y_v1",
   "7judp_v2",
   "7rcn2_v1",
@@ -809,6 +810,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 54 files in 3 repositories.\n-  We found 1 README file and 2 repositories without READMEs.\n-  We found 2 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "7djhq_v2",
+   "title": "Open Data in Autism Research: The Views of Autistic People and Parents of Autistic Children",
+   "url": "https://osf.io/preprints/metaarxiv/7djhq_v2/",
+   "published": "2026-07-20T17:42:13.576164",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 4 files in 1 repository.\n-  The paper links to or names a repository registered at re3data.org (UK Data Service), which we list but cannot read.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/9q4pw.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 3 file naming problems to fix.",
    "findings": []
   }
  ]
