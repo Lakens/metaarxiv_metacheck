@@ -1,14 +1,8 @@
 {
  "newest": "2026-12-16T17:58:49.874146",
  "backfill_day": "2026-07-22",
- "backfill_sent": 120,
- "queue": [
-  {
-   "id": "r5h3j_v1",
-   "published": "2026-07-23T17:52:06.675857",
-   "source": "older"
-  }
- ],
+ "backfill_sent": 121,
+ "queue": [],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
@@ -25,7 +19,7 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-22T17:19:36+00:00",
+ "older_sent_at": "2026-12-22T18:24:17+00:00",
  "not_stored": {},
  "restarts": {},
  "source_down": {}

@@ -105,6 +105,7 @@
   "qf9ze_v1",
   "qg5x6_v5",
   "qhy74_v2",
+  "r5h3j_v1",
   "re49n_v1",
   "rhvqk_v3",
   "rk2up_v1",
@@ -798,6 +799,27 @@
     {
      "sentence": "AME is average marginal effect as reported by the teams in the original study, pos10s and neg10s are dichotomous variables that indicate if a team's AME were in the top 10 or bottom 10 th percentile of the distribution and statistically significant at p < 0.05. group1/3 are majority anti-or pro-immigration in team, p12/56 are percentage of team that are anti-(answered 1 or 2 to the survey question) or pro-immigration (answered 5 or 6 to the question) and proindex is the mean of the team's individual immigration ideologies.",
      "mark": "p < 0.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "r5h3j_v1",
+   "title": "Model Spaces in Crossnational Research: The Case of Democracy and Growth",
+   "url": "https://osf.io/preprints/metaarxiv/r5h3j_v1/",
+   "published": "2026-07-23T17:52:06.675857",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 3 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "Note also the marked discontinuity in the frequency of models reporting t-values just above conventional thresholds of statistical significance-at 1.96 (p<.05) and 1.645 (p<.10).",
+     "mark": "p<.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "Note also the marked discontinuity in the frequency of models reporting t-values just above conventional thresholds of statistical significance-at 1.96 (p<.05) and 1.645 (p<.10).",
+     "mark": "p<.10",
      "note": "imprecise"
     }
    ]

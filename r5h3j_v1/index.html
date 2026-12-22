@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<meta charset="utf-8" />
+<meta name="generator" content="pandoc" />
+<meta http-equiv="X-UA-Compatible" content="IE=EDGE" />
+
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+
+
+<title>MetaCheck Report: Model Spaces in Crossnational Research: The
+Case of Democracy and Growth</title>
+
+<script>// Pandoc 2.9 adds attributes on both header and div. We remove the former (to
+// be compatible with the behavior of Pandoc < 2.8).
+document.addEventListener('DOMContentLoaded', function(e) {
+  var hs = document.querySelectorAll("div.section[class*='level'] > :first-child");
+  var i, h, a;
+  for (i = 0; i < hs.length; i++) {
+    h = hs[i];
+    if (!/^h[1-6]$/i.test(h.tagName)) continue;  // it should be a header h1-h6
+    a = h.attributes;
+    while (a.length > 0) h.removeAttribute(a[0].name);
+  }
+});
+</script>
+
+<style type="text/css">
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+span.underline{text-decoration: underline;}
+div.column{display: inline-block; vertical-align: top; width: 50%;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+</style>
+
+
+
+
+
+
+
+
+
+
+
+<style>.back-to-main{display:inline-block;padding:4px 12px;border:1px solid var(--green,#2F6F1C);border-radius:3px;background:#fff;color:var(--green,#2F6F1C);font-size:0.9rem;font-weight:600;text-decoration:none}.back-to-main:hover{background:var(--green,#2F6F1C);color:#fff}.back-bar{max-width:900px;margin:14px auto 0;padding:0 16px}@media print{.back-bar{display:none}}</style><meta property="og:type" content="article">
+<meta property="og:site_name" content="Metacheck">
+<meta property="og:title" content="MetaCheck Report: Model Spaces in Crossnational Research: The Case of Democracy and Growth">
+<meta property="og:description" content="These reports are used to improve and validate Metacheck.">
+<meta property="og:url" content="https://lakens.github.io/psyarxiv_metacheck/r5h3j_v1/">
+<meta property="og:image" content="https://lakens.github.io/psyarxiv_metacheck/r5h3j_v1/card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MetaCheck Report: Model Spaces in Crossnational Research: The Case of Democracy and Growth">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+
+<body><p class="back-bar"><a class="back-to-main" id="back-to-main" href="../">← Back to the main page</a></p>
+
+
+
+
+
+
+
+<style>
+
+@font-face {
+font-family: "Cabin";
+src: url("../fonts/Cabin.ttf") format("truetype");
+font-weight: 400 700;
+font-stretch: 75% 100%;
+font-style: normal;
+}
+:root {
+color-scheme: light;
+--green: #2F6F1C;
+--green-dark: #1E4A10;
+--green-tint: #E3ECDF;
+--bg: #E9E8E5;
+--card: #F4F3F1;
+--line: #CFCDC8;
+--text: #262624;
+--muted: #5E5C58;
+--fix: #9B2C1F;
+--fix-tint: #F6E3DF;
+--improve: #7A4F00;
+--improve-tint: #F4E7C9;
+--improve-line: #C08A1E;
+--decide: #2C5577;
+--decide-tint: #DFE8EF;
+--na-tint: #E4E2DE;
+}
+* { box-sizing: border-box; }
+html, body { background: var(--bg); }
+body {
+margin: 0;
+color: var(--text);
+font-family: "Cabin", "Segoe UI", sans-serif;
+font-size: 17px;
+line-height: 1.55;
+-webkit-font-smoothing: antialiased;
+}
+a { color: var(--green); text-underline-offset: 2px; }
+a:hover { color: var(--green-dark); }
+code, pre { font-family: "Cascadia Mono", Consolas, "DejaVu Sans Mono", monospace; font-size: 0.84em; }
+code { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 0 4px; overflow-wrap: anywhere; }
+pre { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow: auto; }
+pre code { background: none; border: 0; padding: 0; font-size: 1em; }
+
+.masthead { text-align: center; max-width: 900px; margin: 0 auto; padding: 32px 16px 0; }
+.logos { display: flex; justify-content: center; align-items: center; gap: 28px; margin-bottom: 8px; }
+.logos img { height: 64px; width: auto; }
+.masthead h1 { margin: 0; font-size: 2.2rem; font-weight: 700; line-height: 1.2; }
+.masthead .subtitle { margin: 2px 0 0; font-size: 1.15rem; color: var(--muted); overflow-wrap: anywhere; }
+.masthead .meta { margin: 6px 0 0; padding-bottom: 16px; font-size: 0.88rem; color: var(--muted);
+border-bottom: 1px solid var(--green); }
+.mc-main { max-width: 900px; margin: 0 auto; padding: 0 16px 48px; }
+.mc-intro { margin: 22px 0 18px; }
+
+.counts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 22px 0 32px; }
+.count { display: block; background: var(--card); border: 1px solid var(--line); border-top: 4px solid var(--line);
+border-radius: 4px; padding: 10px 12px; text-decoration: none; color: var(--text); }
+a.count:hover { color: var(--text); background: #fff; }
+.count b { display: block; font-size: 1.9rem; line-height: 1.1; }
+.count span { font-size: 0.92rem; color: var(--muted); }
+.count.fix { border-top-color: var(--fix); } .count.fix b { color: var(--fix); }
+.count.improve { border-top-color: var(--improve-line); } .count.improve b { color: var(--improve); }
+.count.decide { border-top-color: var(--decide); } .count.decide b { color: var(--decide); }
+.count.fine { border-top-color: var(--green); } .count.fine b { color: var(--green); }
+.count.zero { opacity: 0.55; }
+@media (max-width: 640px) { .counts { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+h2 { font-size: 1.35rem; margin: 36px 0 12px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
+h2 .n { color: var(--muted); font-weight: 400; }
+
+.check { background: var(--card); border: 1px solid var(--line); border-left: 5px solid var(--line);
+border-radius: 4px; padding: 14px 18px 12px; margin: 0 0 14px; }
+.check.fix { border-left-color: var(--fix); }
+.check.improve { border-left-color: var(--improve-line); }
+.check.decide { border-left-color: var(--decide); }
+.check-head p { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px; margin: 0 0 10px; }
+.check-title { font-weight: 700; font-size: 1.12rem; }
+.where { font-size: 0.82rem; color: var(--muted); margin-left: auto; }
+.tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.03em; line-height: 1.6;
+text-transform: uppercase; padding: 0 8px; border-radius: 3px; white-space: nowrap; }
+.tag.fix { color: var(--fix); background: var(--fix-tint); }
+.tag.improve { color: var(--improve); background: var(--improve-tint); }
+.tag.decide { color: var(--decide); background: var(--decide-tint); }
+.tag.fine { color: var(--green); background: var(--green-tint); }
+.tag.info, .tag.na { color: var(--muted); background: var(--na-tint); }
+.rows { display: grid; grid-template-columns: 8.5em minmax(0, 1fr); gap: 6px 14px; }
+.rows > .label { font-weight: 700; font-size: 0.92rem; color: var(--muted); padding-top: 1px; }
+.rows > .text { min-width: 0; }
+.rows > .text.todo { font-weight: 600; }
+.rows p { margin: 0 0 4px; }
+.rows ul, .rows ol { margin: 0 0 4px; padding-left: 1.1em; }
+@media (max-width: 640px) {
+.rows { grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.rows > .label { padding-top: 6px; }
+}
+details { margin-top: 10px; }
+details > summary { cursor: pointer; color: var(--green); font-weight: 600; font-size: 0.95rem; }
+details > summary:hover { color: var(--green-dark); }
+details[open] > summary { margin-bottom: 8px; }
+.fold { background: #fff; border: 1px solid var(--line); border-radius: 3px; padding: 10px 12px; overflow-x: auto; }
+.fold > p:first-child { margin-top: 0; }
+table { border-collapse: collapse; width: 100%; font-size: 0.88rem; }
+th { text-align: left; background: var(--green-tint); color: var(--text); font-weight: 700; }
+th, td { padding: 5px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th.dt-right, td.dt-right { text-align: right; }
+table strong { color: var(--fix); }
+
+.done { background: var(--card); border: 1px solid var(--line); border-radius: 4px; }
+.done-row { display: grid; grid-template-columns: 7.5em 15em minmax(0, 1fr); gap: 4px 12px;
+padding: 8px 14px; border-bottom: 1px solid var(--line); font-size: 0.95rem; }
+.done-row:last-child { border-bottom: 0; }
+.done-row > div { min-width: 0; }
+.done-row .tag { justify-self: start; align-self: start; margin-top: 2px; }
+.done-row .t { font-weight: 600; }
+.done-row .d { color: var(--muted); }
+.done-row p { margin: 0 0 4px; }
+@media (max-width: 720px) { .done-row { grid-template-columns: minmax(0, 1fr); } }
+.more > details { background: var(--card); border: 1px solid var(--line); border-radius: 4px; padding: 10px 14px; margin: 0 0 10px; }
+.more > details > summary { font-size: 1rem; }
+footer { max-width: 900px; margin: 0 auto; padding: 16px 16px 40px; border-top: 1px solid var(--green);
+text-align: center; font-size: 0.88rem; color: var(--muted); }
+@media print {
+html, body { background: #fff; }
+.check, .done-row, .count { break-inside: avoid; }
+}
+</style>
+<header class="masthead">
+<div class="logos">
+<a class="logo-home" href="../" aria-label="Back to the main page"><img role="img" aria-label="logo" src="../images/logo.png" alt="logo"></a>
+</div>
+<h1>
+MetaCheck Report
+</h1>
+<p class="subtitle">
+Model Spaces in Crossnational Research: The Case of Democracy and Growth
+</p>
+<p class="meta">
+2026-12-22 · Metacheck 0.6.1.16
+</p>
+</header>
+<div class="mc-main">
+<nav class="counts" aria-label="Results">
+<a class="count fix" href="#fix"><b>1</b><span>to
+fix</span></a><a class="count improve" href="#improve"><b>1</b><span>to
+check</span></a><span class="count decide zero"><b>0</b><span>to decide
+by hand</span></span><span class="count fine zero"><b>0</b><span>fine</span></span><a class="count na" href="#na"><b>14</b><span>not
+applicable</span></a>
+</nav>
+<h2 id="fix">To fix <span class="n">(1)</span></h2>
+<div class="check fix">
+<div class="check-head">
+<p><span class="tag fix">To fix</span> <span class="check-title">Exact
+P-Values</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 2 imprecise <em>p</em> values out of 3 detected <em>p</em>
+values.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Reporting <em>p</em> values imprecisely (e.g., <em>p</em> &lt; .05)
+reduces transparency, reproducibility, and re-use (e.g., in <em>p</em>
+value meta-analyses). Best practice is to report exact p-values with
+three decimal places (e.g., <em>p</em> = .032) unless <em>p</em> values
+are smaller than 0.001, in which case you can use <em>p</em> &lt;
+.001.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (e.g., “decreased at the <em>p</em>
+&lt; .05 significance threshold”).</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>P-Value</th><th>Text</th></tr></thead><tbody><tr><td>p&lt;.05</td><td>Note also the marked discontinuity in the frequency of models reporting t-values just above conventional thresholds of statistical significance-at 1.96 (p&lt;.05) and 1.645 (p&lt;.10).</td></tr><tr><td>p&lt;.10</td><td>Note also the marked discontinuity in the frequency of models reporting t-values just above conventional thresholds of statistical significance-at 1.96 (p&lt;.05) and 1.645 (p&lt;.10).</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>The APA manual states: Report exact <em>p</em> values (e.g.,
+<em>p</em> = .031) to two or three decimal places. However, report
+<em>p</em> values less than .001 as <em>p</em> &lt; .001. However, 2
+decimals is too imprecise for many use-cases (e.g., a <em>p</em> value
+meta-analysis), so report <em>p</em> values with three digits.</p>
+<p>American Psychological Association (2020). <em>Publication manual of
+the American Psychological Association</em>, 7 edition. American
+Psychological Association.</p>
+</details>
+</div>
+</details>
+</div>
+<h2 id="improve">To check <span class="n">(1)</span></h2>
+<div class="check improve">
+<div class="check-head">
+<p><span class="tag improve">To check</span> <span class="check-title">Non-Significant P Value Check</span></p>
+</div>
+<div class="rows">
+<div class="label">
+<p>What we found</p>
+</div>
+<div class="text">
+<p>We found 2 non-significant p values that should be checked for
+appropriate interpretation.</p>
+</div>
+</div>
+<details>
+<summary>
+Show details
+</summary>
+<div class="fold">
+<p>Meta-scientific research has shown nonsignificant p values are
+commonly misinterpreted. It is incorrect to infer that there is ‘no
+effect’, ‘no difference’, or that groups are ‘the same’ after p &gt;
+0.05.</p>
+<p>It is possible that there is a true non-zero effect, but that the
+study did not detect it. Make sure your inference acknowledges that it
+is possible that there is a non-zero effect. It is correct to include
+the effect is ‘not significantly’ different, although this just restates
+that p &gt; 0.05.</p>
+<p>Metacheck does not yet analyze automatically whether sentences which
+include non-significant p-values are correct, but we recommend manually
+checking the sentences below for possible misinterpreted non-significant
+p values.</p>
+<div class="dt-static-wrap"><table class="dt-static"><colgroup><col style="width:10%" /><col style="width:90%" /></colgroup><thead><tr><th>Text</th><th>Sentence</th></tr></thead><tbody><tr><td>p&lt;.10</td><td>Note also the marked discontinuity in the frequency of models reporting t-values just above conventional thresholds of statistical significance-at 1.96 (p&lt;.05) and 1.645 (p&lt;.10).</td></tr><tr><td>p &lt; 0.10</td><td>Benchmark studies and 1.645 threshold (p &lt; 0.10) 46% above 1.645 0 3 6 9 -10 -5 0 5 10 15 20 t-value Frequency</td></tr></tbody></table></div>
+<details>
+<summary>
+Learn More
+</summary>
+<p>For metascientific articles demonstrating the rate of
+misinterpretations of non-significant results is high, see:</p>
+<p>Aczel B, Palfi B, Szollosi A, Kovacs M, Szaszi B, Szecsi P, Zrubka M,
+Gronau Q, van den Bergh D, Wagenmakers E (2018). “Quantifying Support
+for the Null Hypothesis in Psychology: An Empirical Investigation.”
+<em>Advances in Methods and Practices in Psychological Science</em>,
+<b>1</b>(3), 357–366.
+<a href="https://doi.org/10.1177/2515245918773742">doi:10.1177/2515245918773742</a>.</p>
+<p>Murphy S, Merz R, Reimann L, Fernández A (2025). “Nonsignificance
+misinterpreted as an effect’s absence in psychology: Prevalence and
+temporal analyses.” <em>Royal Society Open Science</em>, <b>12</b>(3),
+242167.
+<a href="https://doi.org/10.1098/rsos.242167">doi:10.1098/rsos.242167</a>.</p>
+<p>For educational material on preventing the misinterpretation of p
+values, see <a href="https://lakens.github.io/statistical_inferences/01-pvalue.html#sec-misconception1">Improving
+Your Statistical Inferences</a>.</p>
+</details>
+</div>
+</details>
+</div>
+<h2 id="info">For information <span class="n">(1)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag info">Info</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-15">PubPeer Comments</a></p>
+</div>
+<div class="d">
+<p>You cited 3 references with comments in PubPeer.</p>
+</div>
+</div>
+</div>
+<h2 id="na">Not applicable <span class="n">(14)</span></h2>
+<div class="done">
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-1">Ethics Approval Check</a></p>
+</div>
+<div class="d">
+<p>No papers appeared to report data about people or animals that need
+an ethics statement.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-2">Power Analysis Check</a></p>
+</div>
+<div class="d">
+<p>No power analyses were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Preregistration Check</p>
+</div>
+<div class="d">
+<p>No preregistration links were found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Marginal Significance</p>
+</div>
+<div class="d">
+<p>No effects were described with terms related to ‘marginally
+significant’.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>StatCheck</p>
+</div>
+<div class="d">
+<p>No detectable t- or F-tests. StatCheck currently only detects
+statistics written in APA format.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Effect Sizes in t-tests and F-tests</p>
+</div>
+<div class="d">
+<p>No t-tests or F-tests were detected.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-9">Repository Check</a></p>
+</div>
+<div class="d">
+<ul>
+<li>We found 0 files in 0 repositories.</li>
+<li>We did not check 4 linked deposits that are not this paper’s own: <a href="https://doi.org/10.34894/KV6ASD" class="uri">https://doi.org/10.34894/KV6ASD</a> (others’ data); <a href="https://doi.org/10.34894/ZWKAH6" class="uri">https://doi.org/10.34894/ZWKAH6</a> (others’ data); <a href="https://doi.org/10.34894/KEBYOQ" class="uri">https://doi.org/10.34894/KEBYOQ</a> (others’ data); <a href="https://doi.org/10.34894/H4HNSX" class="uri">https://doi.org/10.34894/H4HNSX</a> (others’ data).</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Code Check</p>
+</div>
+<div class="d">
+<p>We found 0 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB,
+and 0 JASP code files.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Data Check</p>
+</div>
+<div class="d">
+<p>We found no files to analyse.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Codebook Check</p>
+</div>
+<div class="d">
+<p>We found no extracted data columns to check against a codebook.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Scale Check</p>
+</div>
+<div class="d">
+<p>We found no columns in the shared data that could be the items of a
+scale.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p>Reproducibility Check</p>
+</div>
+<div class="d">
+<ul>
+<li>We found no R or Python code files to assess for
+reproducibility.</li>
+</ul>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-16">RetractionWatch</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the RetractionWatch database were
+found.</p>
+</div>
+</div>
+<div class="done-row">
+<div class="tagcell">
+<p><span class="tag na">N/A</span></p>
+</div>
+<div class="t">
+<p><a href="#detail-17">Replication Check</a></p>
+</div>
+<div class="d">
+<p>No citations to articles in the FLoRA database were found.</p>
+</div>
+</div>
+</div>
+<h2 id="more-detail">More detail</h2>
+<div class="more">
+<details id="detail-1">
+<summary>
+Ethics Approval Check
+</summary>
+<div class="fold">
+<p>The paper does not appear to report data about individual people or
+animals (we found: a review or meta-analysis named in the title or
+abstract; figures about groups or things), so we do not expect an ethics
+statement.</p>
+<p>We based this on:</p>
+<blockquote>
+<p>Attempts to learn directly from published estimates-as in
+metaanalysis-must grapple with publication bias, p-hacking, disparate
+methodologies, and overlapping samples.</p>
+</blockquote>
+<blockquote>
+<p>Growth, democracy, state capacity, inequality, and warto mention a
+few examples-are usually understood as national-level phenomena, as are
+thousands of other inputs and outputs.</p>
+</blockquote>
+<blockquote>
+<p>While our primary focus has been on country-level relationships, the
+same general approach could be adopted for any setting in which the same
+units provide the data for numerous studies.</p>
+</blockquote>
+</div>
+</details>
+<details id="detail-2">
+<summary>
+Power Analysis Check
+</summary>
+<div class="fold">
+<p>No power analyses were detected.</p>
+<details>
+<summary>
+Learn More
+</summary>
+<p>Power analyses need to contain the following information to be
+interpretable: the type of power analysis, the statistical test, the
+software used, sample size, critical alpha criterion, power level,
+effect size, and an effect size metric. In addition, it is recommended
+to make sure the power analysis is reproducible (by sharing the code, or
+a screenshot, of the power analysis), and to provide good arguments for
+why the study was designed to detect an effect of this size.</p>
+<p>For an a-priori power analysis, where the sample size is determined,
+reporting all information would look like:</p>
+<blockquote>
+<p>An a priori power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that for a Cohen’s d = 0.5, an alpha level of 0.05, and a
+desired power level of 80% required at least 64 participants in each
+group.</p>
+</blockquote>
+<p>For a sensitivity power analysis, this sentence would look like:</p>
+<blockquote>
+<p>A sensitivity power analysis for an independent samples t-test,
+conducted using the pwr.t.test function from pwr (Champely, 2020),
+indicated that with 64 participants in each group, and an alpha level of
+0.05, a desired power level of 80% was reached for an effect size of d =
+0.5.</p>
+</blockquote>
+</details>
+</div>
+</details>
+<details id="detail-9">
+<summary>
+Repository Check
+</summary>
+<div class="fold">
+<h4 id="deposits-we-did-not-check">Deposits we did not check</h4>
+<p>The paper links these deposits, but the paper or the deposit itself
+shows that they hold other people’s work or the authors’ earlier work,
+so we did not check them as the data and code of this paper (the table
+Whose Deposits gives the reason for each). If one of them is where you
+shared the data or code of this paper, name this paper in it: its title
+or DOI in the deposit’s description or README. Metacheck then checks
+it.</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.34894/KV6ASD" target="_blank">doi.org/10.34894/KV6ASD</a></td><td>others&#39; data</td><td>made by others, and not presented as the paper&#39;s own</td></tr><tr><td><a href="https://doi.org/10.34894/ZWKAH6" target="_blank">doi.org/10.34894/ZWKAH6</a></td><td>others&#39; data</td><td>made by others, and not presented as the paper&#39;s own</td></tr><tr><td><a href="https://doi.org/10.34894/KEBYOQ" target="_blank">doi.org/10.34894/KEBYOQ</a></td><td>others&#39; data</td><td>made by others, and not presented as the paper&#39;s own</td></tr><tr><td><a href="https://doi.org/10.34894/H4HNSX" target="_blank">doi.org/10.34894/H4HNSX</a></td><td>others&#39; data</td><td>made by others, and not presented as the paper&#39;s own</td></tr></tbody></table></div>
+<h4 id="whose-deposits">Whose Deposits</h4>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Repository</th><th>Cited in</th><th>Whose</th><th>Why</th></tr></thead><tbody><tr><td><a href="https://doi.org/10.34894/KV6ASD" target="_blank">doi.org/10.34894/KV6ASD</a></td><td>text</td><td>others&#39; data</td><td>made by others, and not presented as the paper&#39;s own</td></tr><tr><td><a href="https://doi.org/10.34894/ZWKAH6" target="_blank">doi.org/10.34894/ZWKAH6</a></td><td>text</td><td>others&#39; data</td><td>made by others, and not presented as the paper&#39;s own</td></tr><tr><td><a href="https://doi.org/10.34894/KEBYOQ" target="_blank">doi.org/10.34894/KEBYOQ</a></td><td>text</td><td>others&#39; data</td><td>made by others, and not presented as the paper&#39;s own</td></tr><tr><td><a href="https://doi.org/10.34894/H4HNSX" target="_blank">doi.org/10.34894/H4HNSX</a></td><td>text</td><td>others&#39; data</td><td>made by others, and not presented as the paper&#39;s own</td></tr></tbody></table></div>
+<p>README files were found in all repositories.</p>
+</div>
+</details>
+<details id="detail-15">
+<summary>
+PubPeer Comments
+</summary>
+<div class="fold">
+<p>We checked 65 of 82 references; 17 had no DOI. You cited 3 references
+with comments in PubPeer.</p>
+<p>Pubpeer is a platform for post-publication peer review. We have
+filtered out Pubpeer comments by ‘Statcheck’. You can check out the
+comments by visiting the URLs below:</p>
+<div class="dt-static-wrap"><table class="dt-static"><thead><tr><th>Reference</th><th class="dt-right">Comments</th><th>Commenters</th><th>PubPeer Link</th></tr></thead><tbody><tr><td>Gelman, A. and Loken, E. (2014). The Statistical Crisis in Science. American Scientist, 102(6):460-465.</td><td class="dt-right">1</td><td>Kleber Neves</td><td><a href="https://pubpeer.com/publications/675F7FA05CCEA5E476322986A9B932" target="_blank">link</a></td></tr><tr><td>Ioannidis, J. P. (2005). Why Most Published Research Findings are False. PLoS Medicine, 2(8):e124.</td><td class="dt-right">13</td><td>Ulrich Schimmack, Matthias Wjst, Matthew Elvey, Phoma destructiva, Dunaliella minuta, Elattoneura vittata, Peer 1</td><td><a href="https://pubpeer.com/publications/14B6D332F814462D2673B6E9EF9AF9" target="_blank">link</a></td></tr><tr><td>Simonsohn, U., Simmons, J. P., and Nelson, L. D. (2020). Specification Curve Analysis. Nature Human Behaviour, 4(11):1208-1214.</td><td class="dt-right">1</td><td>Anemia elaphoglossoides</td><td><a href="https://pubpeer.com/publications/AE9D07D2DB42CDDECCF0A66A0A882B" target="_blank">link</a></td></tr></tbody></table></div>
+</div>
+</details>
+<details id="detail-16">
+<summary>
+RetractionWatch
+</summary>
+<div class="fold">
+<p>We checked 65 of 82 references; 17 had no DOI. No citations to
+articles in the RetractionWatch database were found.</p>
+</div>
+</details>
+<details id="detail-17">
+<summary>
+Replication Check
+</summary>
+<div class="fold">
+<p>We checked 65 of 82 references; 17 had no DOI. No citations to
+articles in the FLoRA database were found.</p>
+</div>
+</details>
+<details>
+<summary>
+How Ethics Approval Check works
+</summary>
+<div class="fold">
+<p>This module searches for statements of ethics approval, IRB approval,
+institutional review board approval, and related terms.</p>
+<p>Patterns are designed to capture:</p>
+<p><strong>Human research committee names</strong> -
+<code>Institutional Review Board</code> / IRB (US standard), also
+<code>Internal Review Board</code> -
+<code>Independent Ethics Committee</code> / IEC (ICH-GCP international
+clinical trial term); not <code>IEC</code> followed by a number, which
+is a technical standard - <code>Ethical/Ethics Review Board</code>
+(generic) -
+<code>Ethics (Advisory/Review) Committee/Board/Panel/Sub-committee/Commission</code>,
+in the singular or plural -
+<code>Research Ethics Committee/Board/Panel</code> (UK/Canada/Australia)
+- <code>Medical Ethics Committee</code>,
+<code>Bioethics Committee/Commission</code>,
+<code>Ethikkommission</code> -
+<code>Ethical Review Authority/Unit/Office/Agency</code> -
+<code>Human Subjects/Research Committee</code> /
+<code>Human Research Ethics (Advisory) Panel</code> -
+<code>Human Research Protection Office/Program</code>,
+<code>Office for Human Subjects Protection</code> -
+<code>Committee for/on the Protection of Human Subjects</code> -
+<code>Committee(s) on/for (Medical and Health) Research Ethics</code> -
+<code>Office of Research Ethics</code> - Abbreviations: IEC, REC, REB,
+ERB, METC, DEC. REC/REB/ERB/DEC are short enough to collide with
+unrelated jargon (e.g. <code>REC</code> as a recognition-heuristic model
+abbreviation, <code>DEC</code> as a decision-task label,
+<code>Reb</code> as an author surname), so these four require an
+ethics/approval/committee/board/panel/institutional/ protocol word
+within ~30 characters in the same sentence. IRB and IEC are kept
+unconstrained as they are not observed to collide in practice. - Dutch:
+<code>Medisch-ethische toetsingscommissie</code> (METC) - French:
+<code>Comité d&#39;éthique</code> / <code>Comité d&#39;Ethique</code></p>
+<p><strong>Animal research committee names</strong> -
+<code>Institutional Animal Care and Use Committee</code> / IACUC (US
+standard) - Any sentence containing <code>animal(s)</code> and
+<code>committee</code> (or <code>board</code>/<code>panel</code>) within
+~5 words of each other — catches
+<code>Experimental Animal Care and Use Committee</code>,
+<code>Animal Ethics Committee</code>, <code>Animal Welfare Board</code>,
+<code>Animal Welfare Ethical Review Body</code>, etc. - UK:
+<code>Animal Welfare Ethical Review Body</code> / AWERB - Dutch:
+<code>Dierexperimentencommissie</code> / DEC (see DEC constraint above);
+<code>Instantie voor Dierenwelzijn</code> / IvD - German:
+<code>Tierversuchskommission</code> / TvK (advisory committee under §15
+Tierschutzgesetz) - French:
+<code>Comité d&#39;éthique en expérimentation animale</code> / CEEA;
+<code>Comité d&#39;éthique animale</code> - Spanish:
+<code>Comité de ética en experimentación animal</code> / CEEA</p>
+<p><strong>Approval phrasing</strong> -
+<code>Ethics/Ethical (approval|clearance) [was] (granted|obtained|received|given|secured)</code>
+- <code>Ethically approved</code> -
+<code>Approved by the (ethics|irb|institutional|independent|local|review|research) ...</code>
+-
+<code>This/The study/protocol/experiment/procedures/methods/research [was] (approved|reviewed) by</code>
+- <code>Study was ethically approved</code> -
+<code>(Followed|met|follow) the ethical (guidelines|standards|requirements)</code>
+- <code>In accordance with ... ethical (guidelines|standards)</code> -
+<code>Ethics protocol</code> -
+<code>Approved under (protocol|reference|number)</code></p>
+<p><strong>Waiver / exemption</strong> -
+<code>Ethics/Ethical (waiver|exemption)</code> -
+<code>IRB (waiver|exemption|exempt)</code> -
+<code>Exempted from (ethics|irb|institutional review)</code> -
+<code>Waived by the (ethics|irb|institutional|review) (committee|board)</code>
+- <code>Deemed exempt</code> - Ethics review that was not needed:
+<code>Ethics review was not required</code>,
+<code>did not require further ethical review</code>,
+<code>exempt from formal human   research ethics review</code>,
+<code>no new institutional ethics review</code></p>
+<p>A template line the authors have not filled in (“[Add ethics approval
+… here.]”) is not a statement.</p>
+<p><strong>Declaration of Helsinki</strong> -
+<code>Declaration of Helsinki</code> /
+<code>Helsinki Declaration</code></p>
+<p>Patterns are NOT designed to capture: - General ethical
+considerations or ethical dilemmas in study content - Mentions of
+“ethics” in theoretical or philosophical contexts - Author approval of a
+manuscript (e.g. “all authors approved the final version”) - Ethical
+behaviour as a measured variable (e.g. “ethical decision-making”) - URLs
+containing “ethics” in path components</p>
+<p><strong>When a statement is expected</strong></p>
+<p>The module sorts each paper by where its data came from (the internal
+<code>.data_source()</code>; the signs and how the rule was tested are
+described in <code>R/data-source.R</code>): - <code>own</code>: the
+authors collected data from people or animals, for this paper, in an
+earlier study of their own, or (a protocol) will collect them; -
+<code>existing_records</code>: records about individual people that the
+authors obtained for this study, such as hospital records or a cohort; -
+<code>existing_unclear</code>: existing data about people from a source
+the module could not identify; - <code>open_resource</code>: an open
+resource any researcher can use, such as UK Biobank or NHANES; -
+<code>none</code>: no data about people or animals (a review,
+simulation, commentary, theory, tutorial, coding of published papers, or
+figures about groups); - <code>uncertain</code>: the signs were missing
+or pointed both ways; - <code>no_text</code>: the paper has no text.</p>
+<p>A statement is expected for <code>own</code>,
+<code>existing_records</code> and <code>existing_unclear</code>. A paper
+without a statement in these classes, or in <code>uncertain</code>, is
+flagged. The module reads the text, and the results of
+<code>power</code>, <code>stat_p_exact</code>, <code>stat_check</code>,
+<code>repo_check</code>, <code>data_check</code> and
+<code>prereg_check</code> when they ran before it (run it after them);
+without <code>stat_p_exact</code>, it finds the p-values in the
+text.</p>
+<p>On 199 PsyArXiv and medRxiv preprints labelled after the rule was
+fixed, the module decided right whether a statement is needed for 86.9%
+(the earlier live-data search: 83.4%). Its main errors: other people’s
+studies described in the words of a new study, records and specimens
+described only as counts, and open resources the paper does not call
+open.</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ethics-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Power Analysis Check works
+</summary>
+<div class="fold">
+<p>This module uses regular expressions to identify sentences that
+contain a statistical power analysis. If specified by the user, it also
+uses a large language model (LLM) to extract information reported in
+power analyses, including the statistical test, sample size, alpha
+level, desired level of power, and magnitude and type of effect
+size.</p>
+<p>The Power Analysis Check module uses regular expressions to identify
+sentences that contain a statistical power analysis. Without the use of
+an LLM, the module uses regular expressions to classify the power
+analysis as a-priori, sensitivity or post-hoc. With the use of an LLM,
+it checks if the power analysis is reported with all required
+information.</p>
+<p>The regular expressions can miss power analyses, or fail to classify
+them correctly. The type of power analysis is often difficult to
+classify, which can easily be solved by explicitly specifying the type
+of power analysis as ‘a-priori’, ‘sensitivity’, or ‘post-hoc’. Note that
+‘post-hoc’ or ‘observed’ power is rarely useful. The LLM can fail to
+identify information in the paper, and will not have access to
+information in paragraphs in the paper other than those that contain the
+word ‘power’. This package was validated by the Metacheck team on
+articles in Psychological Science.</p>
+<p>This module was developed by Lisa DeBruine, Daniel Lakens and
+Cristian Mesquida</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-power.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 128 papers with 246 instances of power
+statements, 203 were correctly detected (true positives), 22 were missed
+(false negatives) and 21 were incorrectly detected (false positives).
+Overall, among all instances flagged as power statements, 90.6% were
+correct (positive predictive value).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Preregistration Check works
+</summary>
+<div class="fold">
+<p>Retrieve information from preregistrations in a standardised way, and
+make them easier to check.</p>
+<p>The Preregistration Check module identifies preregistrations on the
+OSF and AsPredicted based on links in the manuscript, retrieves the
+preregistration text, and organizes the information into a template. The
+module retrieves text from the OSF with its API, and from AsPredicted
+with ResearchBox’s API when a ResearchBox key is set (see
+<code>rbox_token()</code>), or else from the preregistration’s web page.
+The information in the preregistration is returned. An AsPredicted link
+that could not be read is named in the report, with the reason.</p>
+<p>The module can’t extract information from non-structured
+preregistration templates (i.e., where the preregistration is uploaded
+in a single text field) and it can’t retrieve information in
+preregistrations that are stored as text documents on the OSF.</p>
+<p>When the article links an OSF project and not the registration, the
+registrations made from that project are read, and the report says that
+the article links the project. When the sentence with the link says the
+study was registered, and no registration was made from the project, the
+report says so and the check is yellow: a project can be changed after
+the fact. An Open-Ended Registration, the OSF’s free-text template that
+is also used to store a fixed copy of files, counts as a preregistration
+only when the article says, without denying it, that the study was
+preregistered, or the sentence with the link says it was registered;
+otherwise it is named in the report and not counted
+(<code>open_ended_not_counted</code>). The OSF is asked once per linked
+id, and the answers are kept for the session
+(<code>osf_cache_clear()</code>).</p>
+<p>The module also finds the registration numbers of other study
+registries in the text and links of the article
+(<code>registration_ids()</code>): ClinicalTrials.gov, ISRCTN, the EU
+registers (EudraCT, CTIS), the WHO’s primary clinical trial registries
+(ANZCTR, ChiCTR, DRKS, CTRI, jRCT and UMIN, PACTR, IRCT, the Netherlands
+Trial Register, ReBEC, CRiS, TCTR and others), PROSPERO and INPLASY, the
+AEA RCT Registry, EGAP, RIDIE, PreclinicalTrials.eu and the Animal Study
+Registry. These are named in the report with a link to the record where
+one can be made, and returned as <code>registrations</code>; they are
+not counted in <code>preregistration</code>. The summary table gives
+their number (<code>registrations_other</code>) and the numbers
+themselves (<code>registration_ids</code>). The study’s own
+registrations on ClinicalTrials.gov (<code>ctgov_info()</code>, up to
+100 in one request), ISRCTN (<code>isrctn_info()</code>, up to 40 in one
+request), DRKS (<code>drks_info()</code>, one request every 10 seconds),
+the EU Clinical Trials Register (<code>euctr_info()</code>, up to 5 in
+one request), CTIS (<code>ctis_info()</code>, one request each), the AEA
+RCT Registry (<code>aea_info()</code>, one request each),
+PreclinicalTrials.eu (<code>pcte_info()</code>, all in one request), the
+Animal Study Registry (<code>asr_info()</code>, its DataCite metadata),
+INPLASY (<code>inplasy_info()</code>, the protocol’s PDF) , PROSPERO
+(<code>prospero_info()</code>, one request each) and, from a snapshot of
+the WHO ICTRP when there is one (<code>ictrp_info()</code>, no
+requests), the other registries of the WHO network (ANZCTR, ChiCTR,
+CRiS, CTRI, jRCT and UMIN, IRCT, PACTR, the Dutch register and others)
+are read. For ClinicalTrials.gov the report gives when each was
+registered and the study started, the sample size and the primary
+outcomes; ClinicalTrials.gov gives the current version of a
+registration, which may have been changed since the study started. For
+ISRCTN, which keeps the earlier text of a changed item, it gives when
+the trial was registered and recruitment started, which items have
+changed, and the primary outcomes as registered. For PROSPERO, which
+keeps every version, it gives when the review was registered and
+started, how far the review was when it was registered, which items have
+changed since, and the main outcomes as registered. They are returned as
+<code>registration_info</code>, and <code>registered_after_start</code>
+in the summary table counts those registered after the study started
+(for a review on PROSPERO: after data extraction had started), which
+makes the check yellow. The content of the other registries is not read
+yet.</p>
+<p>The summary table also says what the article itself states:
+<code>not_preregistered</code> (with the sentence in
+<code>not_preregistered_statement</code>) when it says the study was not
+preregistered, and <code>registered_report</code> when the article type
+or the title names a Registered Report.</p>
+<p>In the table, <code>sample_size_text</code> is the answer about the
+sample size as it was written, and <code>sample_size</code> the sample
+size as a whole number only when the whole answer is one (“120”,
+“1,200”; not “14 people”), as the other registries give it.</p>
+<p>If you want to extend the package to be able to download information
+from other registries, reach out to the Metacheck development team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-prereg-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Marginal Significance works
+</summary>
+<div class="fold">
+<p>List all sentences that describe an effect as ‘marginally
+significant’.</p>
+<p>The marginal module searches for regular expressions that match a
+predefined pattern. The list of terms is a subset of those listed in a
+<a href="https://web.archive.org/web/20251001114321/https://mchankins.wordpress.com/2013/04/21/still-not-significant-2/">blog
+post by Matthew Hankins</a>. The module returns all sentences that match
+terms describing ‘marginally significant’ results.</p>
+<p>Some of the terms identified might not be problematic in some
+contexts, and there are ways to describe ‘marginal significance’ that
+are not detected by the module.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-marginal.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 51 papers with 87 statements, this module
+correctly identified 38 statements (true positives) and incorrectly
+flagged 22 statements (false positives). It failed to detect 27
+statements. Thus, among all statements flagged by the module, 63% were
+genuine cases (positive predictive value). However, the module missed
+42% of all true statements (false negative rate). This validation was
+made with an earlier, looser pattern; the pattern now requires
+“significant” or “significance” to follow the trigger word closely
+(#695).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How StatCheck works
+</summary>
+<div class="fold">
+<p>Check consistency of p-values and test statistics</p>
+<p>The Statcheck module runs Statcheck. Statcheck searches for regular
+expressions that match a predefined pattern, and identifies APA reported
+statistical tests. More information on the package can be found at <a href="https://github.com/cran/statcheck" class="uri">https://github.com/cran/statcheck</a>. The module only
+returns Statcheck results for t-tests and F-tests, as these are the only
+tests which have been validated, see <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a>.</p>
+<p>Statcheck was developed by Michèle Nuijten and Sascha Epskamp.</p>
+<p>Statcheck considers p = 0.000 an error, as you should report p &lt;
+0.001. Furthermore, p &lt; 0.03 is an error if the p-value was 0.031,
+and one should simply report exact p-values (p = 0.031). When the
+sentence of a test says it is one-sided (“one-tailed”, “one-sided” or
+“directional”), a p-value that fits a one-sided test counts as
+consistent (statcheck’s <code>OneTailedTxt</code> setting; #695). When
+the paper says anywhere that its tests are one-sided, a p-value that
+fits a one-sided test in either direction counts as consistent too: half
+the two-sided p, or 1 minus that half for an effect against the
+predicted direction. Equivalence tests (TOST) are left out, as their
+p-values do not test the difference. A statistic written with “&lt;” or
+“&gt;” is read as a bound, and in a sentence about equal variances an
+F-test’s two-sided p (twice the one-tailed p) counts as consistent. For
+more information, see <a href="https://statcheck.io/">StatCheck</a>.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 685 tests with 34 instances of
+inconsistent reporting, Statcheck correctly detected 34 of them, and
+incorrectly identified 26. Therefore 0% of true instances were missed,
+and 43% of detections were false positives. See <a href="https://osf.io/preprints/psyarxiv/tcxaj_v1/" class="uri">https://osf.io/preprints/psyarxiv/tcxaj_v1/</a> for more
+details of the validation.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Exact P-Values works
+</summary>
+<div class="fold">
+<p>List any p-values reported with insufficient precision (e.g., p &lt;
+.05 or p = n.s.), reported as exactly zero (e.g., p = .000), or
+impossible (below 0 or above 1, e.g., p = -.22).</p>
+<p>This module uses regular expressions to identify p-values. It will
+flag any values reported as p &gt; ? or p &lt; numbers greater than
+.001. It will also flag p-values reported as exactly zero (e.g., p =
+.000, p = 0.00), which are mathematically impossible — p-values are
+never exactly zero and should instead be reported as p &lt; .001.</p>
+<p>A p-value that is not the result of a test is not flagged: a table
+note (“* p &lt; .05, ** p &lt; .01”), a figure legend (“Asterisks
+indicate significant differences (p &lt; .05)”, “Values in bold are
+significant at p &lt; .05”) or a stated threshold (“p &lt; .05 was
+considered significant”, “thresholded at p &lt; .001”). GROBID often
+puts such notes into the running text, so each p-value is judged by the
+words in its own clause (the text up to a “;” or a full stop), and never
+left out when a test statistic belongs to it (“F(1, 7) = 8.03, # p &lt;
+.05”). The column <code>not_a_test</code> of the table says why a
+p-value was left out (“marker”, “threshold”, “legend” or “named”).</p>
+<p>A p-value with the name of a correction or a test after the p (“pFWE
+&lt; .05”, “padj &lt; 0.05”, “p Wilcoxon = .02”) is flagged only when a
+test statistic comes before it in its clause (“t(37) = 7.17, p FWE &lt;
+.05”). Without one it is mostly the rule that decided what was
+significant (“genes with padj &lt; 0.05 were selected”); such a p-value
+is “named” in <code>not_a_test</code>. Notes in other forms, such as a
+marker after the p-value (“p &lt; .05 (*)“), are still flagged.</p>
+<p>A p-value below 0 or above 1 is impossible; it is listed apart and
+not also as imprecise. Often the statistic before it, or its minus sign,
+was copied into it (“t(134) = -2.32, p = -.13”, “Z = 3.091, P = 3.091”).
+A value above 1 is listed only after a test statistic in its clause:
+without one, a “P” above 1 was nearly always another quantity (a
+proportion, pH, a group’s mean, a model parameter). A number in
+scientific notation whose power of ten was lost when the PDF was read
+(“p = 2.4 x 10 -9” read as 2.4) is not listed. A “p” that is the
+subscript of another symbol (“r p = .64”, “²p = .02” for partial eta
+squared, “Δp = .33”), or a quantity with a unit, a logarithm or a ratio
+(“P = 2.9 µm”, “-log10 P = 7.5”, “Ca/P = 1.67”), is not read as a
+p-value at all (see <code>extract_p_values()</code>). Each p-value has
+its own row, also when the same one is written twice in a sentence.</p>
+<p>This module sometimes flags false positives when sentences discuss
+how p-value thresholds were set. It can also miss an imprecise p-value
+that is reported against a threshold (“decreased at the p &lt; .05
+significance threshold”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped. The notes below a table are read as well;
+the module tries to leave them out (see above).</p>
+<p>This module was developed by Lisa DeBruine and Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-exact.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on 226 Psychological Science papers with 5,019
+hand-coded p-values, 438 of them imprecise (scienceverse/validation,
+branch stat_p_exact). Version 0.4.4.3 reported 419 p-values as
+imprecise, 388 of them correctly (93%), and missed 50 (89% found). Of
+the misses, 13 are starred table notes (“*p &lt; .05”) that the module
+leaves out on purpose and 11 are p-values it did not find; of the wrong
+reports, 20 are p-values the ground truth does not contain (such as “ps
+&lt; .05”) and 6 use ≤ or ≥. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Non-Significant P Value Check works
+</summary>
+<div class="fold">
+<p>This module checks for imprecisely reported p values. If p &gt; .05
+is detected, it warns for misinterpretations.</p>
+<p>The nonsignificant p-value check searches for regular expressions
+that match a predefined pattern. The module identifies all p-values in a
+manuscript and selects those that are not reported to be smaller than or
+equal to 0.05. It returns all sentences containing non-significant
+p-values.</p>
+<p>In the future, the Metacheck team aims to incorporate a machine
+learning classifier to only return sentences likely to contain
+misinterpretations. If you want to help to improve the module, reach out
+to the Metacheck development team.</p>
+<p>A p-value in a table note (“† p &lt; .10, * p &lt; .05”) or a figure
+legend (“dashed lines indicate non-significant paths (p &gt; .05)”) is
+left out, as in stat_p_exact; the column <code>not_a_test</code> says
+why. A p-value next to words that state a threshold is kept, because
+such sentences often report a result against that level (“not
+significant at the conventional threshold (p = .054)”).</p>
+<p>This module checks the p-values in the running text of the manuscript
+and in the cells of its tables: a p-value written out in a cell, and the
+values in a column whose heading names a p-value. Tables for which no
+caption was found are skipped.</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-p-nonsig.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: Validated on three hand-coded sets of papers
+(scienceverse/validation: 249 Psychological Science, 250 Economics and
+250 MDPI papers). Of 1,783 non-significant p-values in the ground truth,
+version 0.4.4.3 found 1,719 (3.6% missed), and 94.8% of its 1,814
+detections were in the ground truth. Some differences come from the
+ground truth: it lacks p-values with a correction name (“p Bonf =
+.061”), and counts partial eta squared written with its subscript after
+it (“η 2 p = .05”), “p = .05”, and some table notes and figure legends
+(“† p &lt; .10, *p &lt; .05”), which this module leaves out, as
+non-significant p-values. These figures measure agreement with the
+hand-coding, which has known errors in both directions
+(scienceverse/validation#48).</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Effect Sizes in t-tests and F-tests works
+</summary>
+<div class="fold">
+<p>The Effect Size module checks if effect sizes are correctly reported
+in t-tests and F-tests.</p>
+<p>The Effect Size check searches for regular expressions that match
+typical ways in which effect sizes are reported. It subsequently checks
+different ways in which Cohen’s d, g, and ηp2 can be computed against
+the reported value, and the R² of a regression model against its F test.
+Omega squared (ω2, ωp2) is found but not checked, because it depends on
+the total sample size. R² (or “42% of the variance”) counts as the
+effect size of an F test only, not of a t test in the same sentence; an
+adjusted R² or a change in R² is not checked. Partial eta-squared is
+also read when it is written with a letter that looks like η (ƞ, Ƞ, ɳ)
+or as “np2” or “n2p”. If effects are missing, or might be incorrect, you
+the module provides a warning. The module was validated on APA reported
+statistical tests, and might miss effect sizes that were reported in
+other reporting styles. It was validated by the Metacheck team on papers
+published in Psychological Science.</p>
+<p>This module only checks statistical results reported in the running
+text of the manuscript. It cannot (yet) process statistics reported only
+in tables.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-stat-effect-size.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: In a sample of 161 papers with 1469 tests, this module
+correctly detected 1106 reported effect sizes (true positives) and
+correctly identified 295 cases where no effect size was present (true
+negatives). However, it missed 23 that were reported (false negatives),
+and incorrectly identified 45 effect sizes when none were reported
+(false positives). Among all instances detected by the module, 96% were
+true cases (positive predictive value). In a validation against 221
+reported Cohen’s d effect sizes, it correctly indicated coherence in 218
+cases (99%). In a validation against 485 partial eta-squared effect
+sizes, it correctly indicated coherence in 480 (99%)</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Repository Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories.</p>
+<p>The Repository Check module lists files on the OSF, GitHub,
+ResearchBox, DSpace (PsychArchives and other legacy- and DSpace 7-based
+installations), Zenodo, Dataverse, Figshare, Dryad, ReShare,
+4TU.ResearchData, Mendeley Data, DataONE (Arctic Data Center, KNB, and
+other member nodes), and LDbase based on links in the manuscript.</p>
+<p>A link to a file-sharing service (Google Drive, Dropbox, OneDrive,
+Box, WeTransfer, MEGA, iCloud Drive, Baidu Netdisk, SURFdrive; see
+[file_share_links()]) gets a warning and makes the light yellow: such
+services are not repositories, as files can be changed or deleted at any
+time, get no DOI, and the link stops working when the account is closed.
+The report advises a stable repository such as Zenodo instead. Their
+files are not read, and <code>summary_table$file_share_n</code> counts
+the links. A link that stands only in the reference list is a source the
+paper cites and gets no warning, unless a sentence citing that reference
+says data or code are available there.</p>
+<p>The supplementary files a publisher hosts with the article, which a
+paper read from the publisher’s XML lists ([supplement_links()],
+[supplement_files()]), are listed in a section of their own, and counted
+in <code>summary_table$supplement_n</code>. A publisher’s page is not a
+repository: the files are not counted among the repositories’ files, get
+no advice about READMEs, zip files or file names, and do not change the
+traffic light. A supplementary file that is also in a repository the
+paper links to (the same name and size) is marked as a copy. The others
+that can be downloaded (a file with its own DOI, or Europe PMC’s zip of
+the supplementary files of an article in PubMed Central) are added to
+<code>table</code>, so that data_check and code_check read them; all are
+in <code>supplement_files</code>. Wiley and SAGE refuse automatic
+downloads: their files are listed with the page a reader can get them
+from.</p>
+<p>Deposits in archives for sequence and expression data (GEO, the INSDC
+archives BioProject, SRA, ENA and DDBJ, and ArrayExpress; see
+[seq_archive_links()]), mostly named by accession number, are read for
+whose deposit they are. The authors’ own are listed with what they hold
+([seq_archive_size()]) and are not downloaded or checked as data and
+code; <code>summary_table$archive_own_n</code> counts them.</p>
+<p>R packages on CRAN ([cran_links()], [cran_info()]) are the paper’s
+own when a paper author is a package author and the paper presents the
+package; the paper’s own are listed with their version and not checked
+(<code>summary_table$cran_own_n</code>). A Handle link
+(<code>hdl.handle.net/...</code>) that leads to a repository read here
+is checked as a link to that repository ([handle_links()]).</p>
+<p>Listing a repository’s files never requires an API key, but some
+hosts answer faster or more completely with one: OSF allows 100
+requests/hour unauthenticated versus 10,000/day with a token (see
+[osf_pat()]), and Dryad enforces a strict per-IP daily quota on repeated
+listing (see <code>cache</code> below). Dryad is a special case beyond
+rate limits: listing a Dryad dataset’s files works without a key, but
+actually downloading file CONTENTS from Dryad fails with HTTP 401 unless
+a key is set, even for a fully public dataset (see [dryad_pat()] or
+[dryad_auth()]). Since this module only lists files and never downloads
+their contents itself, that limitation applies to
+<code>data_check</code> and <code>code_check</code> (which do download
+content), not here – see their own documentation.</p>
+<p>When a linked OSF page is a registration, its
+<code>registered_from</code> project (the one it was registered from,
+which the manuscript itself may never link directly) is also checked: if
+that project is public its files are listed under its own URL, and if it
+is closed or otherwise inaccessible the report flags it explicitly,
+since some registrations only describe their content rather than
+mirroring it.</p>
+<p>Whose deposit is each link? The <code>ownership</code> table gives,
+for every repository linked in the text and (with
+<code>references = TRUE</code>) every deposit cited in the reference
+list, one of seven labels: <code>own_this</code> (made by the authors
+for this paper), <code>own_earlier_data</code> or
+<code>own_earlier_code</code> (the authors’ own, from earlier work),
+<code>others_data</code> or <code>others_code</code> (made by other
+people, reused here), <code>not_data</code> (a publication such as a
+preprint, not a deposit), or <code>preregistration</code> (an OSF page
+of the paper’s own that is its preregistration or protocol, see below),
+with <code>ownership_group</code> (“own”, “others”, “not_data”; a
+preregistration is “not_data”) and the reason. It is decided without a
+language model, from the sentence or reference that cites the link, the
+paper’s authors (names, ORCID iDs, affiliations), and what the deposit’s
+own record and files say (who made it, what it names, when, whether it
+is a software package; for an OSF project cited only in the reference
+list, its record alone). On a round of labelled links the rules had not
+been written from, the three groups were right for 98% of links in the
+main text (93 of 95) and 90% in reference lists (74 of 82); the labels
+were made by Claude agents from each link’s evidence, and disputed ones
+checked against the deposits. Telling this paper’s own deposit from the
+authors’ earlier one is less certain.</p>
+<p>Only the deposits that are this paper’s own are checked. A deposit
+linked in the text that holds other people’s work
+(<code>others_data</code>, <code>others_code</code>) or the authors’
+earlier work (<code>own_earlier_data</code>,
+<code>own_earlier_code</code>) is listed in the report, with the reason,
+but its files are left out of <code>table</code> and kept in
+<code>table_not_checked</code>: they count toward nothing here (files
+that do not belong in a repository, naming, READMEs, studies, the
+traffic light), and code_check, data_check and reproducibility_check,
+which read <code>table</code>, do not check them either.
+reproducibility_check still puts the files of theirs that the paper’s
+code names in the folder the code runs in, as a re-analysis needs the
+data it re-analyses. An OSF link of the paper’s own through which no
+data or code file was reached is a preregistration or protocol
+(<code>preregistration</code>), not a deposit, when it is a registration
+under a preregistration template, or when the sentence that links it
+calls it a preregistration, registration or protocol and names no data,
+code or materials; it is listed in the report and set aside in the same
+way, and prereg_check reads it. A registration through which data or
+code were reached stays a deposit, whatever its template, and so does an
+Open-Ended Registration, which is also used to keep a fixed copy of
+files, unless the sentence calls it a preregistration. When every linked
+deposit is set aside, the traffic light is “na”. A deposit that is the
+paper’s own is counted as such when its README, title or description
+names the paper (its title or DOI).</p>
+<p>If you want to extend the package to be able to download files from
+additional data repositories reach out to the Metacheck development
+team.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-repo-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+repo_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Code Check works
+</summary>
+<div class="fold">
+<p>This module retrieves information from repositories checked by
+repo_check about code files (R, Python, SAS, SPSS, Stata, Mplus,
+MATLAB).</p>
+<p>The Code Check module checks R (also R Markdown and Quarto), Python
+(also Jupyter notebooks), SAS, SPSS, Stata, Mplus, and MATLAB files,
+using regular expressions to check the code; JASP files are listed but
+not read. The language of a Quarto document or a notebook is read from
+the file itself (its engine or kernel), not from its extension. The
+regular expression search will detect the number of comments, the lines
+at which libraries/imports are loaded, attempts to detect absolute paths
+to files, <code>setwd()</code> and <code>install.packages()</code>
+calls, and lists files that are loaded, and checks if these files are in
+the repository; R code is also parsed. The module will return
+suggestions to improve the code if there are no comments, if
+libraries/imports are loaded in lines further than 4 lines apart, if
+files that are loaded are not in the repository, if absolute file paths,
+<code>setwd()</code> or <code>install.packages()</code> are found, and
+if R code cannot be parsed.</p>
+<p>The regular expressions can miss information in code files, or
+falsely detect parts of the code as a fixed file path. Libraries/imports
+might be loaded in one block, even if there are more than 3 intermittent
+lines. The module was tried out internally on papers published in
+Psychological Science, but has not been formally validated. There might
+be valid reasons why some loaded files can’t be shared, but the module
+can’t evaluate these reasons, and always gives a warning.</p>
+<p>The module also checks whether the repository pins the R/package
+versions the analysis actually depended on: an <code>renv.lock</code>
+file (parsed for the R version and every locked package + its
+version/source), a
+<code>sessionInfo()</code>/<code>sessioninfo::session_info()</code> text
+dump (matched by filename —
+<code>sessionInfo.txt</code>/<code>session_info.txt</code> and similar,
+or embedded in a README), or a
+<code>groundhog::groundhog.library()</code>/<code>checkpoint::checkpoint()</code>
+date-pin call in the code (a bare
+<code>library(groundhog)</code>/<code>library(checkpoint)</code> does
+not count — the pinning call itself must be present). When none of these
+is found, the report flags it as a reproducibility gap: package versions
+may drift between when the analysis was run and any later reproduction
+attempt.</p>
+<p>If you want to extend the package to perform additional checks on
+code files, or make the checks work on other types of code files, reach
+out to the Metacheck development team.</p>
+<p>Checking code requires downloading its file contents. For a paper
+whose repository is on Dryad, this never succeeds unless a Dryad API key
+is set: Dryad requires one to download file bytes, even from a fully
+public dataset (listing the repository’s files does not need one).
+Without a key, every Dryad-hosted code file is listed but unchecked, and
+a warning naming Dryad and
+<code>?dryad_pat</code>/<code>?dryad_auth</code> is included among the
+download failures recorded in the manifest.</p>
+<p>This module was developed by Daniel Lakens and Raphael Merz</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-code-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+code_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Data Check works
+</summary>
+<div class="fold">
+<p>This module classifies the files in a repository into semantic types
+(data, codebook, code, software, output, supplemental, readme, asset,
+other) and, for tabular data files, extracts each column’s type and
+summary statistics.</p>
+<p>The Data Check module consumes the file list produced by
+<code>repo_check</code> (or any files added via
+<code>local_path</code>). Each file is classified with rule-based
+heuristics layered over metacheck’s <code>file_category()</code> and
+<code>file_types</code>: file names matching README / codebook patterns
+win first, then an extension crosswalk, then format-locked extension
+overrides. For every file classified as tabular <code>data</code> that
+is available locally, the module reads the file head, describes each
+column with <code>data_col_facets()</code> and computes summary
+statistics for numeric columns. Every sheet of a spreadsheet that holds
+a table is read: a file with several such sheets has its columns under
+<code>source_file = &quot;file.xlsx [sheet]&quot;</code>, and the
+<code>sheet</code> column names the sheet of any spreadsheet with
+several sheets; a sheet of notes or a codebook is treated as
+documentation when the file has another table. Following DDI, a column
+is described by orthogonal facets rather than a single type:
+<code>representation</code> (numeric/text/datetime/code — how it is
+stored), <code>measurement_level</code> (nominal/ordinal/interval/ratio,
+“continuous” for interval or ratio, “empty”, “constant” and “unknown”),
+<code>concept</code> (what it measures:
+reaction_time/age/gender/likert/id/…), <code>role</code>
+(identifier/measure/condition/timestamp), <code>unit</code>, and a
+<code>quality</code> state (ok/empty/constant). Concepts are detected by
+name+value rules (the demographic concepts via
+<code>data_check_demographic()</code>); when <code>llm_use(TRUE)</code>
+the model fills concepts and measurement levels the rules left blank.
+Qualtrics survey exports are recognised
+(<code>data_check_is_qualtrics()</code>): their extra header rows are
+stripped so columns type correctly, and the reserved response-metadata
+columns (StartDate, Duration, Finished, …) are tagged.</p>
+<p>The module’s language model steps (file types, column concepts and
+measurement levels, study groups) are blocked for now, whatever
+<code>llm_use()</code> or the <code>llm</code> argument says: they do
+not add enough to run them currently (#893), so everything described
+below as done with <code>llm_use(TRUE)</code> is done by the rules
+alone.</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>: columns the rules cannot resolve (ambiguous
+3–20-unique integers, ambiguous character columns) fall back to
+<code>continuous</code> / <code>text</code> respectively. When
+<code>llm_use(TRUE)</code>, ambiguous columns and unresolved file types
+(<code>other</code>) are sent to <code>llm()</code> for optional
+refinement, and every file is assigned a study group (<code>ex1</code>,
+<code>pilot2</code>, <code>shared</code>, …) so that multi-study
+repositories can be recognised (used by <code>psychds_check</code>).
+Without an LLM the study <code>group</code> is left <code>NA</code>
+(unknown).</p>
+<p>Column extraction requires files to be readable from disk. Files
+fetched by <code>repo_check</code> from OSF/GitHub/etc. without a local
+copy (<code>file_location</code> is <code>NA</code>) are classified but
+not column-extracted; pass <code>local_path</code> to point at a
+downloaded copy of the repository.</p>
+<p>For a paper whose repository is on Dryad, this means column
+extraction never happens unless a Dryad API key is set: Dryad requires
+one to download file bytes, even from a fully public dataset (dataset
+listing and metadata do not need one). Without a key, every Dryad file
+stays classified but un-downloaded, column_n is 0, and a warning naming
+Dryad and <code>?dryad_pat</code>/<code>?dryad_auth</code> is included
+among the download failures. A one-time session message is also shown
+(see repo_check) the first time a Dryad dataset is encountered with no
+key set.</p>
+<p>Every downloaded text file the authors wrote (code, settings, survey
+definitions such as Qualtrics <code>.qsf</code> files, documentation,
+outputs) is searched for keys: API keys, access tokens and private keys,
+which let anyone who downloads the file use a paid service at the
+authors’ cost. Of a tabular data file only the column names and first 3
+rows of the table as read are searched: its values come from
+participants, but a key the authors set for a whole survey (as embedded
+data in a Qualtrics survey flow) is exported in every response. The
+search uses the rules of the secret scanner betterleaks (<a href="https://github.com/betterleaks/betterleaks" class="uri">https://github.com/betterleaks/betterleaks</a>, MIT licence)
+of high and medium confidence. A key found turns the traffic light red;
+the report and the <code>keys</code> table give its file, line and type,
+and only its beginning. Other files over 25 MB and binary files are not
+searched. A key is never tested with its provider. Every module’s result
+has any whole key replaced by “<span class="math display"><em>k</em><em>e</em><em>y</em><em>r</em><em>e</em><em>m</em><em>o</em><em>v</em><em>e</em><em>d</em></span>”
+(see <code>module_run()</code>).</p>
+<p>This module was developed by Daniel Lakens and Levi Baruch</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-data-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+data_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Codebook Check works
+</summary>
+<div class="fold">
+<p>This module checks whether the data columns in a repository are
+documented in a codebook or README. It locates codebook/readme files,
+extracts the variable definitions they contain, matches those
+definitions against the data columns extracted by
+<code>data_check</code>, and reports documentation coverage: how many
+data columns are documented, and which documented variables are never
+used.</p>
+<p>The Codebook Check module consumes the columns and file
+classification produced by <code>data_check</code> (and, transitively,
+<code>repo_check</code>). Files classified as <code>codebook</code> or
+<code>readme</code> are parsed with <code>parse_codebook()</code>, which
+reads structured tables (CSV/TSV/Excel with a variable-name column and a
+label column), embedded labels in haven files (SPSS/Stata/SAS), and
+plain text from rich-text formats (docx/pdf/rtf/odt). Embedded haven
+labels from data files are also harvested directly.</p>
+<p>Each data column is then matched against the parsed variable
+definitions with <code>match_column_labels()</code>, using
+normalised-name matching with experiment-group scoping, haven-label
+priority, and rule-based label-equivalence merging.</p>
+<p>Beyond the variable label, the module harvests the DDI-style
+per-variable properties a source supplies: the <strong>value labels /
+code list</strong> (the 1=“Strongly disagree”…5=“Strongly agree” mapping
+— from SPSS/Stata value labels and from a codebook “values”/“coding”
+column), the <strong>missing-value scheme</strong> (which codes denote
+missingness, from haven declared missings and labels that read as
+“refused”/“n/a”), and <strong>question text</strong> and columns when
+present. These are carried onto the matched data columns and exported
+into the Psych-DS <code>variableMeasured</code> (as a schema.org code
+list plus namespaced <code>metacheck:</code> fields).</p>
+<p>The module defaults to <strong>rules-only</strong> when
+<code>llm_use(FALSE)</code>. When <code>llm_use(TRUE)</code>, three
+optional LLM tiers run: parsing unstructured codebook text that the
+rules could not handle, fuzzy-matching still-unlabelled columns to
+still-unmatched codebook variables, and merging conflicting label
+definitions into a single canonical label.</p>
+<p>The language model steps that FIND scales (the instruments the paper
+names, matching groups of columns to them, and scales the model makes up
+from the columns) are blocked for now, whatever <code>llm_use()</code>
+or the <code>llm</code> argument says: measured on 2026-12-13, the model
+found scales no better than the rules. Naming the scales the rules found
+still uses the model, with <code>llm_use(TRUE)</code>,
+<code>llm = TRUE</code> or <code>llm_scale_names = TRUE</code>.</p>
+<p><strong>Finding and naming scales: what works.</strong> What authors
+can do so that the scales in their data are found and named
+(<code>extract_scales = TRUE</code>), with how often each worked on
+1,361 scales labelled by hand in 303 shared data files (measured
+2026-12-13 with <code>scale_method = &quot;rule&quot;</code> and no LLM; the
+selection rule’s weights were fitted on these files, so the rates are
+somewhat optimistic; scienceverse-database,
+work/scale_eval/35_best_practices.R):</p>
+<ul>
+<li>Name the item columns of a scale with one shared start and the item
+number (<code>DASS_1</code> to <code>DASS_21</code>, <code>pi1</code> to
+<code>pi7</code>). Such scales were found 84% of the time, other scales
+43%.</li>
+<li>Give the wording of each item: as variable labels in the data file
+(SPSS .sav, Stata .dta, jamovi .omv, JASP .jasp), in a codebook, or in
+the Qualtrics .qsf file. With numbered columns, 94% of the scales were
+found, against 78% without the wording.</li>
+<li>Define the instrument in the paper with its abbreviation (“the
+Depression Anxiety Stress Scales (DASS-21)”), and begin the item columns
+with that same abbreviation. Only then does metacheck name a scale
+without an LLM: 81% of such scales with numbered columns were found and
+named correctly, 25% of those without numbered columns (16 scales), and
+1% or less of the scales the paper gives no abbreviation for. With the
+item wording as well, 10 of 10 scales (in 4 data files) were found and
+named, too few to promise it.</li>
+<li>A subscale’s columns can add its name after the abbreviation
+(<code>DASS_Stress_1</code>): an English word there is added to the
+scale’s name (“Depression Anxiety Stress Scales: Stress”). Not measured
+yet.</li>
+<li>Without the paper’s abbreviation, a scale is named, with low
+confidence, by the English words its column names begin with
+(<code>National_Identification_1</code>: “National Identification”); 9%
+of all scales were found and named correctly that way.</li>
+</ul>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-codebook-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+codebook_check module have unknown error rates. Carefully evaluate the
+output of this module. You can help improve this module by reporting an
+issue on GitHub.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Scale Check works
+</summary>
+<div class="fold">
+<p>This module reports the scales in the shared data: the sets of
+columns that are the items of one questionnaire. It lists the scales it
+recognised, and the columns that could be a scale but that it could not
+recognise as one, with what the authors can do so that they are
+recognised. When the data files hold columns but no scale and no
+experimental task was found, it gives general advice on how to make
+scales and tasks findable. It says nothing when there are no data
+files.</p>
+<p>The scales are found by <code>codebook_check</code> (its
+<code>extract_scales = TRUE</code>), from the columns and files of
+<code>data_check</code>: the names of the columns, their answers, the
+labels of a codebook, the authors’ scripts and stored scores propose
+sets of columns, and a selection rule keeps the likely scales (see
+<code>codebook_check</code> for what makes a scale easy to find and
+name). When <code>codebook_check</code> ran with
+<code>extract_scales = TRUE</code> before this module in the same run
+(<code>report()</code>, <code>report_module_run()</code>), its results
+are used and nothing is read again; give it
+<code>scale_report = FALSE</code> there, so that the scales are reported
+once, by this module. Otherwise this module runs
+<code>codebook_check</code> itself, which reads the data again.</p>
+<p>The result is “na” when no set of columns could be a scale (“info”,
+with the general advice, when the data files hold columns and
+<code>codebook_check</code> also saw no file with the columns of an
+experimental task), green when every scale found was matched with high
+confidence to a named instrument and no file has rating columns left
+over, and yellow when something could be a scale but was not recognised
+as one: a set of columns without a name or with a name of medium or low
+confidence, a set named after what the paper says it measures and not
+after an instrument (scale_source “topic”), a score without its items,
+or a file with five or more rating columns that are in no scale.</p>
+<p>Returns the scales as <code>scales_osd</code> (OpenScales records,
+OSD 1.1.0), which [repo_file_metadata()] writes into the RO-Crate,
+<code>table</code> (one row per scale), <code>scale_unassigned</code>
+(per data file, the rating columns in no scale) and
+<code>scale_groups_dropped</code> (sets of columns proposed and
+rejected).</p>
+<p>Under the scales, the module reports the experimental tasks that
+<code>codebook_check</code> found in the trial-level data files (its
+<code>extract_tasks</code>): the name of each task and where it comes
+from, its files, its response-time and accuracy columns and its phases,
+and feedback on the names of the files: files that do not say which task
+they hold, files of one folder that only their names keep apart
+(possibly one task), files with the same trials as another (raw and
+processed versions), and files in which only a column tells tasks or
+experiments apart. The first two make the result yellow. No numbers of
+participants or trials are given, as a report does not download every
+file of a task. The tasks are returned as <code>tasks</code> (one row
+per task) and <code>task_feedback</code> (one row per finding).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-scale-check.html">metacheck
+manual</a>.</p>
+<div class="validation">
+<p>Validation: This module has not been validated. All checks in the
+scale_check module have unknown error rates. Carefully evaluate the
+output of this module.</p>
+</div>
+</div>
+</details>
+<details>
+<summary>
+How Reproducibility Check works
+</summary>
+<div class="fold">
+<p>This module assesses whether a paper’s R and Python code can be run
+on its data. It works in two phases. The <strong>static</strong> phase
+(always run) collects the package dependencies the code declares,
+rewrites the data-file paths that do not work in the repository as the
+authors organised it, works out the order the scripts must run in, and
+diagnoses why any referenced input file is unavailable — reporting what
+a reproduction attempt would involve and where it is likely to break.
+The <strong>execution</strong> phase (opt-in,
+<code>execute = TRUE</code>) then actually runs the code: it copies the
+repository into a throwaway directory, optionally installs the declared
+dependencies into a throwaway library, runs each script in order in an
+isolated subprocess with a per-script timeout, and captures the outcome
+and full output of each run.</p>
+<p>By default (<code>execute = FALSE</code>) the module does <strong>not
+run any code</strong> — it performs only static analysis: reading
+dependencies with the same extractors as <code>code_check</code>,
+finding the files the code references in the repository, and building a
+run-order dependency graph. It reports what <em>would</em> be installed
+and run rather than doing it.</p>
+<p>When <code>execute = TRUE</code>, the module additionally
+<strong>runs the downloaded code on your machine</strong> — a
+deliberate, opt-in action gated behind that argument (<code>callr</code>
+is required for R code). Each script runs in an isolated subprocess so a
+crash cannot take down the R session; note this isolates crashes,
+<strong>not</strong> the filesystem or network. Installs (when
+<code>install_missing = TRUE</code>) and the throwaway run library never
+touch your main R library. Each script’s outcome is one of
+<code>ran_ok</code>, <code>errored</code>, <code>timed_out</code>,
+<code>dependency_unavailable</code>, <code>not_parsed</code>,
+<code>run_by_source</code> (an R script another script runs with
+<code>source()</code>, which is run only inside that script, since on
+its own it lacks the packages and objects the sourcing script sets up
+first), <code>run_by_import</code> (a Python file other files import, a
+module rather than a script, unless it has an
+<code>if __name__ == &quot;__main__&quot;:</code> block), <code>jags_model</code>
+(a JAGS or BUGS model saved with an R extension, which another script
+reads) or <code>not_r_content</code> (a file that is not R at all, such
+as a JSON or HTML dump); these last two are not run and are not
+failures. <code>python2</code> marks Python 2 code that was not run.
+With <code>sandbox = &quot;docker&quot;</code> such code runs with Python 2.7
+(option <code>metacheck.docker_image_py2</code>; FALSE turns this off),
+which <code>modifications</code> records; it is never converted, since
+that can change results. <code>defines_functions</code> is a file that
+only defines functions, which is used, not run
+(<code>table$used_by</code> names the scripts that use it), and
+<code>not_analysis</code> is a file of software rather than of the
+analysis: a package’s code, tests, documentation or
+<code>setup.py</code>, a copy of a tool, a web application, a script a
+program wrote (<code>table$not_analysis_why</code> says which); neither
+is run or counted as a script. <code>docker_failed</code> means the
+container never started, which says nothing about the script, so it
+keeps the light from being green but does not make it red.
+<code>needs_a_person</code> is a script that stopped because it asks a
+person to choose a file or answer a question, or that starts an app, and
+<code>needs_internet</code> one that stopped because the network is off
+in a Docker run, or, with <code>internet = TRUE</code>, could not reach
+what it asked for; <code>download_too_large</code> is a script stopped
+for downloading more than the limits allow (see <code>internet</code>),
+and <code>out_of_memory</code> one that, or a program it started (such
+as a compiler), ran out of the memory each script may use. All four are
+treated the same way. <code>not_downloaded</code> is a script that
+stopped on a file the repository lists but that was not downloaded, such
+as one over <code>max_file_size</code>: it could not be tried, so it is
+not counted as a script that did not reproduce
+(<code>summary_table$repro_not_downloaded_n</code> counts them apart).
+<code>not_read</code> is a file metacheck could not read, so it was not
+run; the light is then not green, as the file may read and run on
+another computer, and <code>table$error_message</code> says why, naming
+a package that is installed but cannot be loaded on the computer that
+ran the check. <code>empty</code> is a file with nothing in it, which is
+not run or counted as a script. For a script that did not run through,
+<code>table$error_message</code> is its error, short (at most 300
+characters): the error line of its output, which names a package that is
+not there, with the address it asked for when it needed the internet, or
+the time limit it reached; <code>table$reason</code> sorts it into a
+kind. A timeout means “still running at the cutoff”, not a failure, so
+raise <code>timeout</code> for legitimately long-running (e.g. Bayesian)
+scripts. <code>dependency_unavailable</code> means the script’s own
+package could not be installed from live CRAN, the CRAN Archive, or a
+named GitHub/URL source — an infrastructure limitation, not a defect in
+the paper’s code. The full stdout/stderr of every run is kept in the
+result’s <code>run_results</code> (the report shows it in per-script
+dropdowns, capped for readability).</p>
+<p>Provenance, kept so that a TRACE Research Object (TRO) declaration of
+the run can be written later from a stored result (metacheck #404; the
+helpers are in R/provenance.R). Only when code was run
+(<code>execute = TRUE</code>): * <code>run_results$started_at</code>,
+<code>run_results$ended_at</code>: when each run of a script started and
+ended (ISO 8601, UTC, milliseconds); NA for a script that was not
+started. A script run again in a later pass has the times of its last
+run. A TRO uses them for each trov:TransparentResearchPerformance. *
+<code>run_results$exit_status</code>: the exit status of the process
+that ran the script (0 = ended normally); NA when the process did not
+report one (a time limit, or Docker failing to start the container). *
+<code>artifacts</code>: one row per file, with <code>stage</code>
+(<code>deposit</code>: as downloaded from the repository, hashed from
+the downloaded file; <code>before_run</code>: the run folder just before
+the first script ran, after metacheck’s own changes, such as rewritten
+paths and unpacked archives; <code>after_run</code>: only the files the
+scripts made (<code>status</code> <code>new</code>), changed
+(<code>changed</code>) or removed (<code>removed</code>), as an
+unchanged file is the one listed before the run), <code>path</code>
+(relative to the run folder, as valid UTF-8, a byte of another encoding
+written as <code>&lt;xx&gt;</code>), <code>size</code> (bytes),
+<code>sha256</code>, <code>mime_type</code> (by extension, NA when
+unknown), <code>source</code> (the file’s address in the repository, for
+<code>deposit</code>). The package libraries metacheck installs in the
+run folder are left out, as are metacheck’s own files there (a script’s
+runner, and the statistical output it writes in
+<code>statistical_output/</code>). Files metacheck itself copied or made
+between passes (see <code>modifications</code>,
+<code>output_copied</code>, <code>file_placed</code>) show in
+<code>after_run</code> too. A TRO uses the rows as
+trov:ResearchArtifacts and each stage as a trov:ArtifactArrangement. *
+<code>modifications$sha256_before</code>,
+<code>modifications$sha256_after</code>: the hash of the changed script
+as downloaded and as it ran; NA when the script is not at the same path
+in both (a script made from an R Markdown file). *
+<code>environment</code>: the system that ran the code
+(trov:TransparentResearchSystem in a TRO):
+<code>metacheck_version</code>, <code>started_at</code>,
+<code>ended_at</code>, <code>host</code> (R version, platform, operating
+system), <code>sandbox</code>, <code>network_isolated</code> (TRUE only
+when every Docker run had <code>--network none</code>; the process
+sandbox does not stop the network), <code>internet</code>,
+<code>timeout_per_script</code>, <code>total_timeout</code>,
+<code>python_local</code> (the Python run outside Docker and its
+version), and <code>docker</code>: <code>runs</code> (for each kind of
+run, <code>r_run</code>, <code>r_install</code>,
+<code>python_run</code>, <code>python_install</code>, the image and the
+<code>docker run</code> arguments, such as <code>--network none</code>,
+<code>--read-only</code>, <code>--cap-drop ALL</code>,
+<code>no-new-privileges</code>, the process limit and the memory and
+processor limits) and <code>images</code> (for each image, its ID and
+digests from <code>docker image inspect</code>, its creation time and
+the R and Python versions its environment declares).</p>
+<p><code>run_results$checked</code> says what the run of each script
+shows about the code, in five groups, so that a script that does not
+reproduce is kept apart from one the check could not test:
+<code>ran</code> (it ran to the end); <code>code_error</code> (it did
+not reproduce: it stopped with an error of the code or the deposit,
+could not be read, or needs a file the deposit does not hold);
+<code>dependency</code> (a package or program was not available: a
+package that could not be installed or was not loaded, a program outside
+R and Python, a system library, or R crashing in a package’s compiled
+code); <code>time</code> (it did not finish within the time limit for
+one script, or was not started because the time for all scripts had run
+out); and <code>not_checkable</code> (it could not be checked
+automatically: it needs a person, the internet, a key or another setting
+of the authors’ computer, one platform such as Google Colab, Windows or
+OpenSAFELY, more memory than the run allows, a file that was not
+downloaded, a screen, or a program that runs it, or it is a file of a
+package of the code that Python runs only as a module of that package).
+It is NA for files run inside another script, files that are not an
+analysis, files not read, and a Docker failure.
+<code>summary_table</code> counts each group (<code>repro_ran_n</code>,
+<code>repro_code_error_n</code>, <code>repro_dependency_n</code>,
+<code>repro_time_n</code>, <code>repro_not_checkable_n</code>), and the
+report’s first sentence gives them. The traffic light reflects the
+static readiness signals by default; a script in <code>code_error</code>
+that stopped with an error makes it red, as a script that crashes on its
+own analysis is a genuine reproduction failure, and a script in one of
+the other three groups keeps it from being green. Calls that need a
+screen, which the run does not have (<code>dev.print()</code>,
+<code>dev.copy2pdf()</code>, <code>dev.copy2eps()</code>,
+<code>savePlot()</code>, <code>windows()</code>,
+<code>win.graph()</code>, <code>x11()</code>, <code>quartz()</code>,
+<code>View()</code>), are replaced before the run by calls that need
+none, which <code>modifications</code> records as
+<code>screen_call_replaced</code>. A script that fails with
+<code>could not find function</code> is run once more with the
+<code>library()</code> calls the project’s other scripts make added at
+its top (or the one package that exports the function, or magrittr for
+<code>%&gt;%</code>), and a script that then runs is reported as
+reproducible only after that repair.</p>
+<p>Dependencies are reported name-only, with the source (CRAN, GitHub,
+or a base package already shipped with R) — static analysis of the code
+cannot know which <em>version</em> was used, and running against current
+package versions is itself informative: a break argues the authors
+should have pinned versions. When the repository does record versions, a
+run with <code>recorded_versions = TRUE</code> installs the packages the
+scripts load at those versions, but it does not change the R version,
+which remains a limitation of the check.</p>
+<p>Run order is derived from read-after-write data dependencies (a
+script writing a file another reads must run first),
+<code>source()</code> edges, and numeric filename prefixes as a weak
+tie-breaker. Ambiguous orderings, dependency cycles, and inputs a script
+reads but that no earlier script produces (and that are not in the
+repository) are surfaced as warnings, since these are the situations
+most likely to make an otherwise-correct reproduction fail.</p>
+<p>Python code (<code>.py</code> files, and notebooks and Quarto
+documents whose code is Python, from which the code is extracted first)
+goes through the same two phases, reported in its own “Python code”
+section. Each file is checked for syntax errors with Python’s own parser
+when a Python interpreter (<code>python</code>, or else
+<code>python3</code>) is available; dependencies are read from the
+<code>import</code> statements, with versions from a
+<code>requirements.txt</code> or <code>pyproject.toml</code> when there
+is one, and installed with <code>pip</code>; each script runs as its own
+<code>python</code> process (<code>processx</code> is required), so
+unlike R scripts, a name one script defines is not available to another.
+When no Python interpreter is available, the Python files are reported
+as not run and the R results are still returned. Statistics the Python
+scripts print are compared with the paper together with the R output and
+any self-reproducible output (JASP/jamovi, SPSS-Viewer, notebook
+outputs).</p>
+<p>This module was developed by Daniel Lakens</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-reproducibility-check.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How PubPeer Comments works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations that have
+comments on pubpeer (excluding Statcheck comments).</p>
+<p>The PubPeer module uses the PubPeer API to check for each reference
+that has a DOI whether there are comments on the post-publication peer
+review platform. If comments are found, a link to the comments is
+provided. Comments by ‘Statcheck’ on PubPeer are ignored, see <a href="https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/" class="uri">https://retractionwatch.com/2016/09/02/heres-why-more-than-50000-psychology-studies-are-about-to-have-pubpeer-entries/</a>.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>For more information, see <a href="https://www.pubpeer.com/static/about">PubPeer</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-pubpeer.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How RetractionWatch works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations in the
+RetractionWatch Database.</p>
+<p>The RetractionWatch Check module compares the reference list against
+studies in the RetractionWatch database based on the DOI. If a study in
+the database is found, a reminder is provided that the study was
+retracted, has an expression of concern, or a correction.</p>
+<p>The module requires that the reference has a DOI: the DOI in the
+paper’s reference list, or one looked up with
+<code>add_bib_match()</code> before the module runs (see
+<code>ref_table()</code>). References without a DOI are not checked.</p>
+<p>It is possible the authors are already aware that a study was
+retracted, but the module can’t evaluate this.</p>
+<p>The table gives the date of each notice
+(<code>retraction_date</code>, in the order of the notices in
+<code>retractionwatch</code>). For a paper with a publication date
+(<code>published_date</code> in <code>info</code>),
+<code>notice_after_paper</code> says whether every notice of a reference
+is dated after it: the authors could not have known of such a notice
+when they wrote the paper.</p>
+<p>The database can be manually updated with the rw_update function. For
+more information, see <a href="https://gitlab.com/crossref/retraction-watch-data" class="uri">https://gitlab.com/crossref/retraction-watch-data</a>.</p>
+<p>This module was developed by Daniel Lakens and Lisa DeBruine</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-retraction.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details>
+<summary>
+How Replication Check works
+</summary>
+<div class="fold">
+<p>This module checks references and warns for citations of original
+studies for which replication or reproduction studies exist in the FLoRA
+database.</p>
+<p>The Replication Check module compares the reference list against
+original studies in the FLoRA (FORRT Library of Reproduction and
+Replication Attempts) database based on the DOI. If a study in the
+database is found, a reminder is provided that a replication or
+reproduction of the original study exists, and should be cited.</p>
+<p>No reminder is given when the paper already cites that replication or
+reproduction, or is that replication. A reference matches when it has
+the replication’s DOI or another DOI FLoRA gives for it (a preprint, the
+individual report of a study in a project paper, or that project paper),
+or when its text contains both the replication’s title (of at least 20
+characters, compared as words in lower case) and the surname of its
+first author. The title and surname also find a replication cited
+without a DOI or as another version, and keep apart replications with
+the same title by different authors. The paper itself counts as the
+replication when it has the replication’s DOI or its title.</p>
+<p>No reminder is given either for a replication or reproduction
+published more than a year after the paper, which the authors could not
+have cited: the year in brackets in FLoRA’s reference is compared with
+the year of the paper’s publication date (<code>published_date</code> in
+<code>info</code>). A paper without a publication date, such as a
+manuscript, gets every reminder.</p>
+<p>Original studies are found only by DOI: the DOI in the paper’s
+reference list, or one looked up with <code>add_bib_match()</code>
+before the module runs (see <code>ref_table()</code>). A cited original
+without a DOI is not checked.</p>
+<p>It is possible the original study was cited for other reasons than
+the empirical claim tested, or that the replication/reproduction in the
+FLoRA database is for only one of the studies in the paper, and not the
+study the authors discuss.</p>
+<p>metacheck looks for a newer FLoRA once a day (see
+<code>FLoRA()</code>), and <code>FLoRA_update()</code> looks at once.
+For more information, see <a href="https://forrt.org/replication-hub/flora/" class="uri">https://forrt.org/replication-hub/flora/</a>.</p>
+<p>This module was developed by Daniel Lakens, Lisa DeBruine and Lukas
+Wallrich</p>
+<p>Read more in the <a href="https://www.scienceverse.org/metacheck_book/chapters/mod-ref-replication.html">metacheck
+manual</a>.</p>
+</div>
+</details>
+<details id="full-text">
+<summary>
+Full text
+</summary>
+<div class="fold">
+<h3>Abstract</h3>
+<p>Knowledge cumulation is notoriously hard in crossnational research. Despite mostly sharing observational units and data sources, studies differ in myriad details that hinder comparability. Attempts to learn directly from published estimates-as in metaanalysis-must grapple with publication bias, p-hacking, disparate methodologies, and overlapping samples. We propose to construct and analyze model spaces: combinations of design choices appearing in published baseline or robustness-check models. Analyzing a literature&#x27;s model space identifies the design choices that most strongly drive results, narrowing the range of potential disagreements and focusing discussions on what is most consequential. As an illustration, we present and analyze model spaces for the democracygrowth literature, showcasing the importance of (some) design choices and suggesting new research avenues.</p>
+<h3>1 Introduction</h3>
+<p>Individual studies can be misleading. This is evident in difficulties often encountered when replicating published work and in the diversity of findings that multiple published studies of the same research question often reveal (Ioannidis, 2005). Accordingly, one is welladvised to canvas the literature on a subject rather than rely on individual studies before drawing conclusions. Trust literatures, not papers, goes the adage. What, then, is the best way to learn from a literature? How can studies with diverging findings, but also modeling strategies, be synthesized in a parsimonious and useful fashion? How can (often contentious) debates be resolved and knowledge cumulation facilitated?</p>
+<p>The approach taken to this essential task depends, in part, on the sort of data upon which the literature is based. Here, we focus on studies using observational evidence where countries (or country-periods) form the units of analysis. Although crossnational data offers an especially hard case for causal inference (Kittel, 2006; Rodrik, 2012; Seawright, 2007), these ungainly units of analysis are indispensable for addressing many core questions in the social sciences. Growth, democracy, state capacity, inequality, and warto mention a few examples-are usually understood as national-level phenomena, as are thousands of other inputs and outputs.</p>
+<p>The theoretical and substantive importance of country units, coupled with their apparent difficulty as objects of study, make this a critical setting for methodological reflection.</p>
+<p>A case in point is the relationship between democracy and growth, which has attracted considerable scholarly attention over the years and exemplifies many characteristic features of crossnational analysis, including diverse modeling choices (Gerring et al., 2022), generally low-powered tests (Doucette, 2025), and divergent findings (Colagrossi et al., 2020).</p>
+<p>To achieve cumulation on such questions, scholars usually rely on literature reviews or meta-analyses. However, these approaches face several well-known obstacles. Published studies are prone to p-hacking and publication bias (Brodeur et al., 2020), and pre-analysis plans offer little deliverance because the relevant data are generally already in the public domain and hence cannot be credibly pre-registered. Accordingly, published studies offer what is, in all likelihood, a biased sample of all analyses that have been conducted, or might be conducted.</p>
+<p>Complicating matters, crossnational studies often employ bespoke methodologies and involve numerous choices at the researcher&#x27;s discretion-sometimes explicitly documented, sometimes not. Variation in estimands, measurements of key concepts, background covariates, samples, and estimators make it difficult to compare results across studies. Finally, because samples overlap, analyses are not independent and cannot be profitably combined (at least not without additional fixes) in standard meta-analysis. Given these caveats, it is not entirely clear how much one learns from surveys of published findings on questions such as democracy and growth.</p>
+<p>Our approach to this problem begins with a canvas of the literature that focuses on design choices appearing in either baseline or robustness models. We define a model space as all possible combinations of such design choices. By estimating the models in this combinatorial space, and carefully observing patterns in the results, we hope to gain a more complete picture of how design choices relate to empirical results-sidestepping concerns that pertain to published models and their corresponding estimates. In other words, rather than viewing published models as settled destinations, we view them as clues to paths that were, and were not, taken-sometimes referred to as the &quot;garden of forking paths&quot; (Gelman and Loken, 2014).</p>
+<p>Our focus on model spaces follows a longstanding tradition in social science methodology that examines design choices in a combinatorial manner. 1 Crossnational research is fertile ground for such examinations, precisely because of the myriad analytical decisions that define the literature. Our study is most similar to concurrent work by Ganslmeier and Vlandas (2025a), who take the combinatorial approach to analyze the impact of five common design choices across four political science questions (two using crossnational data). 2 Instead of assessing overall robustness or uncertainty, our aim is to improve understanding of the literature and its patterns of findings, and to facilitate knowledge cumulation. We therefore construct model spaces in a meta-analytic fashion by closely examining published work.</p>
+<p>Model spaces are not intended to solve all the knotty problems of causal inference faced with observational data nor to replace the crucial role of theorizing and careful design.</p>
+<p>Yet our template (and the accompanying open-source R package, modelspaces) provides researchers with a powerful tool to better summarize and understand the literature on a subject, revealing which concatenations of modeling choices have been employed and which have been largely ignored, and systematically comparing results across these subsets. In so doing, model spaces may also offer clues to instances where modeling strategies might have been chosen strategically, i.e., to obtain a publishable or normatively desirable result. We anticipate that the adoption of model spaces in crossnational research may contribute to the cumulation of knowledge, narrowing the range of potential disagreements and focusing discussion on design choices that are most consequential.</p>
+<p>The article is organized according to our protocol for constructing and analyzing model spaces for crossnational research. In Section 2 (&quot;Constructing Model Spaces&quot;), we discuss identifying a research question, conducting a literature review, defining the model space, and assuring data coverage. In Section 3 (&quot;Analyzing Model Spaces&quot;), we discuss estimating the models in the combinatorial space, describing the results in univariate fashion, and analyzing results via flexible machine learning methods. Throughout our exposition, we illustrate model spaces-and how they may be used to achieve new insights into even widely studied questions-by applying them to the literature on democracy&#x27;s impact on economic growth. In Section 4, we present a brief model-space replication exercise centered on an influential recent study in this literature, further illustrating how our protocol can be adapted and used to different ends. Finally, in Section 5 we conclude by discussing broader implications and scopes of deployment beyond crossnational designs.</p>
+<h3>2 Constructing Model Spaces</h3>
+<h3>2.1 Research Question</h3>
+<p>Our protocol begins by identifying a research question centered on the impact of a presumed causal factor (X) on an outcome (Y). 3 Since the goal is to represent the scholarly literature on a topic, one must be attentive to how a question has been approached by previous studies.</p>
+<p>One must consider how narrowly or broadly to frame the research question, as this determines the scope-conditions of the analysis. An extremely narrow scope might be limited to two variables, e.g., &quot;Does democracy, measured by the Democracy-Dictatorship index, affect the first-difference of per capita log GDP, as measured by Penn World Tables?&quot; An extremely broad scope might encompass more diffuse concepts, e.g., &quot;Do political institutions affect development?&quot; When framing a question, one frequently encounters tradeoffs between narrow and broad conceptualizations. Small, tightly bounded research questions are more tractable, but also less helpful if the goal is to cumulate knowledge across many studies. Large, diffusely bounded research questions are harder to implement and more difficult to interpret, but-if successful-may be immensely valuable in cumulating results across a large field.</p>
+<p>For this initial foray, we choose a middle path-large enough to encompass a sizeable literature but small enough to yield comparable results: Does democracy cause economic growth?</p>
+<h3>2.2 Literature Review</h3>
+<p>Having identified a research question, it is important to canvas the literature to see how that question has been addressed by previous studies. The goal, more specifically, is to identify alternate design choices, that is, measures of X and Y , their functional forms, potential confounders, estimators, scope-conditions, and so forth. Researchers should also take note of the frequency of these elements in the set of previous studies, distinguishing those that are widely embraced from those that are idiosyncratic.</p>
+<p>To canvas these studies, we draw on one recent comprehensive survey of democracy and various outcomes (Gerring et al., 2022) and a recent meta-study of democracy and growth (Colagrossi et al., 2020). Detailed appendices, including myriad robustness checks, and accompanying datasets capture the methodological features of each study included in these compendiums, allowing us to gauge the frequency of each design choice.</p>
+<h3>2.3 Model Space</h3>
+<p>Scholars embedded in a particular research question often disagree about what choices are most appropriate, and about how to combine said choices. This is especially true for the analysis of observational, crossnational data, where there are usually many ways to estimate the impact of X on Y and many potential threats to inference.</p>
+<p>Given this disagreement, it seems-at least for our purposes, which include assessing how design choices affect results-appropriate to adopt an ecumenical perspective.</p>
+<p>Rather than imposing one&#x27;s own judgments, and thus restricting choices by fiat, the metaresearcher should allow the model space to reflect the judgments of experts, whose (often differing) decisions have made it to the published record.</p>
+<p>However, we cannot simply regurgitate the designs produced in published work without falling prey to the problems of publication bias. Instead, we reverse-engineer the research process, treating published work as the residue of sets of decisions that are encoded in the eventual design. If a design choice is common among work published in peer review studies, we assume it is a variation worth investigating. Idiosyncratic choices, especially if largely redundant, may be ignored.</p>
+<p>The resulting design choices must then be assembled into a combinatorial model space, with each recorded choice representing one dimension. These dimensions are aggregated by taking their Cartesian product, i.e., all possible combinations of measures of X, measures of Y , background covariates, samples, estimators, etc. Each element of the resulting Cartesian product is thus a model that combines design choices available in the literature.</p>
+<p>The resulting model space is apt to be extremely large. Our model space for the democracy-growth literature, for example, contains almost 200 million models. To reduce computational demands, one may apply a sampling approach. For example, where background covariates are extensive, they may be randomly assigned into groups of three or four. By randomizing group assignments with each iteration, one can still arrive at assessments of each variable&#x27;s impact on the estimation of the coefficient of interest, while vastly reducing computational demands. Likewise, where samples vary in minute ways across studies, it makes no sense to treat each sample as a separate model choice. Instead, one must distinguish among sample types that have some theoretical rationale or resonance in the literature (e.g., OECD/non-OECD countries, 19th century/20th century).</p>
+<p>Each of these sample-types may be treated as a separate modeling choice without undue redundancy.</p>
+<p>More substantive restrictions of the model space can be incorporated at a later stage.</p>
+<p>For example, meta-researchers may want to exclude research design choices, or combinations thereof, that they deem indefensible. (In this spirit, we present a restricted version of the democracy-growth model space below.) Importantly, such exercises can easily steer away from an ecumenical representation of the literature and toward a sui generis model space built from the researcher&#x27;s preferred design choices. We therefore advocate for being explicit and clearly separating the two approaches when &quot;pruning&quot; a model space.</p>
+<h3>2.3.1 A Model Space for the Democracy-Growth Literature</h3>
+<p>Following these general guidelines, we arrive at a model space for the democracy-growth literature, summarized in Table 1.</p>
+<p>Time-frames are divided into two periods: historical (1800-2019) and contemporary . This distinction is important not only because it characterizes the field of study but also because many background covariates commonly included in crossnational regressions are available only for the contemporary period.</p>
+<p>Three country samples are recognized: (a) global, (b) developing world, and (c) nonmicro states (at least one million inhabitants). This follows the literature, where distinctions are often drawn among these sub-samples. In addition, we include versions of all three samples where missing observations are imputed (see Section 2.4).</p>
+<p>Economic growth is measured in various ways in the literature. We consider four common indicators: (a) a latent variable measure of GDP that draws information from the most widely used indicators (Fariss et al., 2022), (b) an updated version of the historical (Feenstra et al., 2015). The first two offer long time series, enabling us to use them both for historical and contemporary samples, whereas the latter two are available only for recent decades. Following the literature, growth is operationalized either as a level variable, i.e., per capita GDP log (accompanied by a lagged dependent variable on the right side) or as a first-difference variable (percentage change in per capita GDP). These outcomes are (a) measured in the same year, or forward-lagged by (b) one, (c) five, or (d) ten years.</p>
+<p>Democracy is measured by several widely used indices, namely Polity2 from the Polity V dataset (Marshall and Gurr, 2020), the Electoral democracy index (or Polyarchy) from V-Dem (Coppedge, 2024), a version of the same index constructed from observables (Weitzel et al., 2025), V-Dem&#x27;s Liberal democracy index, the Lexical index of electoral democracy (Skaaning et al., 2015), the Unified Democracy Score (Pemstein et al., 2010), BMR (Boix et al., 2012), Democracy-Dictatorship with newly expanded coverage (Bjørnskov and Rode, 2019) and ANRR (Acemoglu et al., 2019). 4 Each index is also calculated as a stock variable (Gerring et al., 2005) with a five percent annual depreciation rate. Eighteen background covariates (see Appendix Table A3), are tested in combinations of three, generating 816 combinations. By grouping the covariates, we reduce computational time while still obtaining information about which variables, or combinations of variables, impact the estimate of democracy on growth, as discussed. We also add one model with no covariates. Static covariates are excluded from models with country dummies.</p>
+<p>The model space that results from this set of combinations is extensive, though cer-tainly not exhaustive. For instance, this version Recall that this model space is intended to represent the most commonly employed models in this wide-ranging literature as well as many other hitherto unreported designs that arise from combining design choices employed in published work.</p>
+<h3>2.4 Data Coverage</h3>
+<p>In a research setting with a modest number of units (e.g., countries), data coverage is critical. More specifically, recent studies on democracy and growth highlight how limited cross-country-and time-series coverage may exacerbate issues of low-powered tests (Doucette, 2025) and bias results due to systematic patterns of missingness (Knutsen, 2021). We propose several strategies to mitigate the problem of limited coverage.</p>
+<p>First, wherever possible, coverage for included variables is extended by choosing updated sources. For instance, we opt for a new dataset (Bjørnskov and Rode, 2019) that extends the coverage of the original Democracy-Dictatorship index (Cheibub et al., 2010).</p>
+<p>Second, if two or more background variables are highly correlated and conceptually similar, we retain the variable with greatest coverage. For example, education (or human capital) is the most common covariate in the literature (see Appendix Table A3). To measure this concept, some studies employ complex indices such as the World Bank&#x27;s Human Capital Index (The World Bank, 2023), which are limited to recent years or a modest subset of countries. We employ average years of schooling for citizens 15 and over from Clio Infra (van Leeuwen and van Leeuwen-Li, 2015), which is widely used in previous studies and highly correlated with the Human Capital Index (Pearson&#x27;s r=0.87). This source provides historical coverage back to 1820 and extensive cross-country coverage. Similar judgments are made when operationalizing other covariates.</p>
+<p>Even so, coverage is likely to be uneven across the chosen variables, and the democracygrowth setting is no exception. If uncorrected, this will truncate the dataset in potentially severe or idiosyncratic ways due to list-wise deletion, reducing statistical power and likely introducing bias. Accordingly, the &quot;natural dataset&quot; is subjected to multiple imputation with Amelia II (Honaker et al., 2011), generating ten complete datasets. Imputation extends to all country-years for which there is at least one measure of X (democracy) and one measure of Y (GDP) in the natural dataset. Following standard procedures, estimates are averaged across these datasets and standard errors are imputation-corrected to reflect variability across imputed observations.</p>
+<h3>3 Analyzing Model Spaces</h3>
+<h3>3.1 Computation</h3>
+<p>The combinatorial nature of model spaces calls for the estimation of many models. For democracy and growth, the above-described model space implies 194,711,040 separate models. Fortunately, we need not estimate every possible model to recover the information contained in that full set. Following prior work (Neumayer and Plümper, 2017; Rød et al., 2020; Steel, 2020, pp. 673-5), we choose a random subset of analyses comprising approximately two percent of the model space for subsequent analyses, amounting to 3,895,976 models. The choice of two percent is informed by early tests and compar-isons of how results change when we expand the percentage share of randomly sampled models.foot_4</p>
+<h3>3.2 Univariate Analysis: Description</h3>
+<p>After estimating the constituent models, we turn to describing the results. While different quantities of interest can be mapped and described, we focus on t-values, which are easy to compare across disparate models. T-values are especially relevant for the democracygrowth literature, where debates have largely centered on whether or not democracy has a clear relationship to growth rather than on the substantive size of that (putative) effect.</p>
+<p>The first panel in Figure 1 reports the t-values for our two-percent random sample of the democracy-growth model space. The distribution extends across a wide range of tvalues-from a minimum of -18.9 to a maximum of 31.5, with a standard deviation of 3.3-confirming that design choices matter. The estimates for the mean (1.3) and median (0.9) t-values are positive, but below conventional thresholds of statistical significance. About 33% of the models yield a t-value that is positive and statistically significant at the conventional 5% level.</p>
+<p>One may suspect that the dispersion of results in Panel (a) hinges excessively on our ecumenical approach to constructing the literature&#x27;s model space. To probe into this possibility, we generate a restricted model space, where we set a higher bar for what we consider to be reasonable modeling choices. Here, we exclude models that (a) omit country-fixed effects, (b) use classical standard errors, (c) measure democracy and growth simultaneously 33% above 1.96 0 K 140 K 280 K -10 -5 0 5 10 15 20 t-value (99.5% winsorized) Frequency (a) Literature Model Space N: 3,895,976 models (random 2%) Min: -18.9; Mean: 1.3; Median: 0.9; Max: 31.5; SD: 3.3 33% above 1.96 0 50 100 150 -10 -5 0 5 10 15 20 t-value Frequency (b) Published research: all models</p>
+<p>N: 1,323 models in 91 studies Min: -12.6; Mean: 1.0; Median: 1.3; Max: 17.0; SD: 2.2 41% above 1.96 0 3 6 9 -10 -5 0 5 10 15 20 t-value Frequency (c) Published research: benchmark models N: 91 benchmark models Min: -3.9; Mean: 1.2; Median: 1.1; Max: 14.0; SD: 2.6 (without any lags), or (d) are restricted to developing countries (see Appendix Section C.1).</p>
+<p>These exclusions render a distribution (see Appendix Figure C1) that is remarkably similar to the unrestricted model space-albeit slightly more concentrated around the mean (standard deviation=2.7) and slightly more optimistic about the impact of democ-racy on growth judging by measures of central tendency (mean=1.7; median=1.2). To further investigate the stability of the model space, we probe leave-one-out versions by dropping one design choice at a time-results of this exercise are presented in Appendix Section D.2 A natural extension is to compare the model space with results emanating from published work. To do so, we return to the two recent compilations of studies described above (Colagrossi et al., 2020; Gerring et al., 2022), supplemented by our own coding. This provides a sample of 91 studies focused on democracy and growth published between 2000 and 2019. Panel (b) in Figure 1 includes results from all tests reported in the text or appendices of these studies (n=1,323). Panel (c) includes only one benchmark model per study (n=91).</p>
+<p>Across these three distributions, the literature&#x27;s model space exhibits the highest variancea reflection of our ecumenical representation of the literature. By design, findings from published work fit within the encompassing bounds of the model space. Measures of central tendency from all three distributions are positive and remarkably close, with means lying between 1.0 and 1.3 and medians between 0.9 and 1.3. Likewise, roughly one-third of the models in both the model space and all published models (panels a and b) lie above the 1.96 threshold.</p>
+<p>Interestingly, 41% of benchmark models (panel c) lie above the 1.96 threshold-a slight increase compared to the model space and all published models. Note also the marked discontinuity in the frequency of models reporting t-values just above conventional thresholds of statistical significance-at 1.96 (p&lt;.05) and 1.645 (p&lt;.10). (See Appendix Figure D1 for the latter). This suggests a pattern of bias resulting from p-hacking, file-drawer effects, or reviews that cull &quot;non-significant&quot; results (see also Gerring et al., 2022). Also notable is the sharp drop in frequency at 0 among published research-panels (b) and (c). One likely interpretation is that negative findings are under-reported in the literature.</p>
+<p>Although the central tendencies in Figure 1 are very close, the discontinuities and asymmetries noted above indicate that estimates reported in individual studies, or even in broader literature sweeps, are often misleading.</p>
+<p>The question naturally arises: In which set of results in Figure 1 should we have the greatest faith? If we want to know whether democracy causes growth, and we are willing to believe that something can be learned from crossnational regression analyses, how should we cumulate results from this expansive body of research? Traditional literature reviews typically focus on the benchmark models that form the punchline for each published study-panel (c). Occasionally, authors extend their analysis to robustness tests reported in extra tables and online appendices-panel (b).</p>
+<p>We propose that a literature&#x27;s model space may be a more reliable guide than either of these hallowed approaches. It is not prone to various biases associated with statistical significance or normative import. The smooth distribution of panel (a) shows no dramatic jumps at points that would indicate outcome-based biases in design choices. And, by virtue of the enormous sample, it is considerably more stable than distributions based on published research, where the inclusion or exclusion of individual studies or small groups of studies may jostle results. Note also that most scholarly literatures are quite small, rendering a sample of studies that is likely to be even more unstable than our sample of 91 studies on democracy and growth.</p>
+<h3>3.3 Multivariate Analysis: Which Choices are Most Consequential?</h3>
+<p>Perhaps even more important for facilitating informed interpretation, resolving debates, and guiding future theorizing, the model-space approach offers an opportunity to probe the repercussions of specific design features on a literature&#x27;s estimates. How do various design choices affect estimates of democracy&#x27;s impact on growth?</p>
+<p>Outcomes of interest are the model-space t-values, displayed in the top panel of Figure 1 (n=3,895,976). Two analyses are summarized in Table 2. Both employ the same set of regressors, composed of dummies representing each design choice in the model space (see Table 1). 6 Our analyses focus on point estimates (due to the extremely large sample, nearly all relationships are highly significant). 6 Despite the many right-side variables, there is little threat of collinearity; the sample is extremely large and the data evenly distributed across strata, minimizing correlations among predictors (see Appendix Section A.4). fixed effects (ref: none) 1.14 6.27 Democracy index source (ref: Polity V) 5.68 UDS 0.01 0.99 V-Dem Liberal Dem 0.48 0.91 DD (Expanded) 0.25 0.81 ANRR 0.35 0.66 Lexical 0.35 0.64 Polyarchy (V-Dem) 0.12 0.60 Polyarchy (From Observables) 0.28 0.57 BMR 0.18 0.50 Democracy stock (ref: level) -0.66 5.09 Countries (ref: all) 4.64 Developing -0.44 4.02 Pop Over 1 Mil. -0.02 0.63 Time-frame: Contemporary (ref: Historical) -0.77 3.86 Trend correction: Annual trend (ref: FEs) 0.90 3.38 Lags of GDP (ref: 1-year lag) 1.49 1-, 2-, And 3-Year Lag -0.09 0.79 1-And 2-Year Lag -0.05 0.71 Out-of-sample RMSE 2.67 0.53 Adjusted R² 0.33 Num. obs. 3,116,780 3,116,780 Note: Both models use a random 80-20 data split for training and validation.</p>
+<p>The first model in Table 2 is a linear regression estimated by OLS. Because all right-side variables are dummies, coefficients are directly comparable; reference categories are listed in parentheses. The coefficient sign indicates the direction of a factor&#x27;s impact, aggregated across all models in the model space. If positive (negative), the design choice enhances (diminishes) the estimated impact of democracy on growth as measured by t-values. The model fit statistic shows that less than a third of the variability in results is accountable to model choices in the simple additive model. This suggests that there may be important interactions among design choices that the linear specification is unable to capture.</p>
+<p>To pick up such interactions, the second model in Table 2 shows the importance of each variable in a boosted decision tree approach, specifically, Extreme Gradient Boosting or XGBoost (Chen and Guestrin, 2016). XGBoost operates with a tree structure, allowing it to test across possible factor combinations. Unlike the parallel decision trees in a random forest, XGBoost generates trees sequentially, gradually improving over preceding iterations. Previous research in political science has demonstrated that tree-based methods can detect complex non-linearities and interactions in applied settings (Montgomery and Olivella, 2018; Weitzel et al., 2025). XGBoost remains a state-of-the-art model for machine learning tasks in tabular data, regularly outperforming more complex and time-consuming algorithms (Borisov et al., 2024). As described in Appendix Section B, we use Bayesian optimization to tune the algorithm&#x27;s hyperparameters.</p>
+<p>We report the XGBoost results in terms of variable importance, i.e., the share of total fit gain that each variable offers across all decision-tree splits. By design, percentages add up to 100%, making interpretation straightforward. To assess model performance, we also report root mean squared error (RMSE) in a 20% holdout set. In this out-of-sample validation exercise, OLS obtains an RMSE of 2.67, while XGBoost is at 0.53-a substantial improvement in model fit. This corroborates our expectation that the more flexible tree-based method is capturing something beyond what is possible with a simple additive model.</p>
+<h3>3.3.1 Which Choices are Most Consequential?</h3>
+<p>In Table 2, variables are analyzed separately and then aggregated into categories to offer a sense of how much of the variability each category explains in the XGBoost model. More consequential categories are listed first. The first one is missing-data imputation, accounting for around 18% of the total model gain across all folds. Imputed samples generally show a stronger (positive) relationship between democracy and growth.</p>
+<p>Two complementary explanations help account for the substantial effect of using imputed samples. First, the larger sample afforded by imputation reduces standard errors in a mechanical fashion, all things equal. Second, imputation corrects for systematic selection biases stemming from which countries report data. In particular, prior work suggests that low-growth autocracies are less likely to report data than fast-growth autocracies (Knutsen, 2021). Since countries without data on any covariate are excluded, this bias would account for the more optimistic assessment of democracy and growth rendered by the imputed sample.</p>
+<p>Second, the collective inclusion or exclusion of the eighteen covariates accounts for around 15% of total gain in the XGBoost model. Considered individually, several covariates typically reduce the estimated relationship between democracy and growth while others have no clear impact. Some of the covariates with the strongest impact-fertility (Przeworski et al., 2000), economic freedom (Knutsen, 2011), and education (Baum and Lake, 2003)-may reasonably be considered post-treatment; controlling for them might therefore bias the estimated (total) effect of democracy downwards by blocking off relevant indirect effects (see, e.g., Doucouliagos and Ulubaşoglu, 2008; Knutsen, 2021). Not surprisingly, specification issues concerning background covariates have received extensive attention in the literature, though without conclusive results.</p>
+<p>The third-most important feature is the outcome measure and its data source. Model estimates reveal a more pessimistic picture of democracy&#x27;s effect on economic growth when using the Maddison measure (Bolt and van Zanden, 2020), compared to measures from other data sources -Fariss et al. (2022), WDI (The World Bank, 2023), and PWT (Feenstra et al., 2015). This is partly but not entirely a product of sample coverage-in Appendix Table C2, we restrict the analysis to a modern and imputed sample and find similar results.</p>
+<p>Further assessments indicate that this is not a product of how GDP is operationalized (local currency or US dollars, current exchange rates or purchasing power parity, natural or inflation-adjusted values). Hence, it appears that the choice of data source, as such, influences results-an impactful choice that has received limited attention in the literature on democracy and growth. 7To our surprise, the functional form of the outcome has a substantial impact on democracy&#x27;s estimated relationship to growth. This decision alone accounts for around 11% of the of the total model gain across folds in the XGBoost model. Moreover, its impact is A fifth design feature concerns the choice of lags. This feature accounts for just under 8% of the total model gain across all folds in the XGBoost model. Interestingly, a longer lag of ten years generates a more optimistic picture of democracy&#x27;s impact on growth than shorter lags of one or five years, or no lags at all (the reference category). Since longer lags also reduce threats from simultaneity, we are inclined to regard this result as informative.</p>
+<p>Perhaps, democratic institutions take time to register their impact on growth. By the same token, stock measures of democracy are not very impactful and seem to diminish estimates of democracy on growth. This question clearly deserves more research.</p>
+<p>Later in terms of importance come choices related to standard errors, country fixed effects, and trend correction. The more stringent variance-covariance and time corrections lead to average decreases in t-values, while the addition of country fixed effects lead to average increases in t-values. While there is nothing particularly surprising about these estimates, they provide a useful benchmark to compare against design choices for which priors are less clear.</p>
+<p>Other design choices have less impact on the estimated effect of democracy on growth across the model space, whether understood in an additive model (OLS) or in a branching model (XGBoost). This includes: the measure of democracy, where we compare eight widely used indices; the treatment of democracy as a &quot;level&quot; or &quot;stock&quot; measure (incorporating a country&#x27;s regime history); the country sample, where we compared a global (unrestricted) sample to samples focused on the developing world or sizeable countries (excluding countries with &lt;1 million people); the sample time-frame, where we compare the contemporary era to the entire modern era (1800-2020); and right-side lags of per capita GDP.</p>
+<p>Taken as a whole, the analyses reported in Table 2 are immensely informative insofar as they summarize at a glance the practical impact of the design choices that inform the decades-old scholarly literature on the topic of democracy&#x27;s impact on economic development. Specifically, they allow us to distinguish high-impact design choices from low-impact design choices, which one may regard (individually) as relatively trivial.</p>
+<h3>4 Model-Space Replication</h3>
+<p>Model spaces may also be enlisted for purposes of replication-where a single study is assessed. 8 As our example, we choose a recent and extraordinarily influential study in the democracy-growth genre by Acemoglu, Naidu, Restrepo, Robinson (2019), which may be regarded as state of the art.</p>
+<p>&quot;ANRR&quot; report a strong and positive relationship between democracy and growth. To reconstruct the study&#x27;s model space we record design choices as they appear in the main text and online appendix. Appendix Table D1 lists these choices, which pertain to identification strategy, functional form, covariates, and data sources for democracy and GDP. 9 Next, we take the Cartesian product of the research choices recorded in Appendix Table D1 and estimate the 36,480 models that form ANRR&#x27;s model space. 10 Figure 2 plots the t-values in ANRR&#x27;s model spaces. Identification strategies-dynamic linear panel and instrumental variables-are separated. Unsurprisingly, the distributions are less variable than for the model space in Figure 1, which draws on our review of the entire literature. In contrast, a single study&#x27;s selection of robustness checks is a product of what one set of authors, along with the editors and reviewers for that paper, consider reasonable variations of the baseline design choices (Neumayer and Plümper, 2017). Benchmark models for each identification strategy are marked with black vertical lines.</p>
+<p>The dynamic panel benchmark has a t-value of 3.48, while the IV benchmark has a t-value of 2.07. These are relatively high values within their model spaces; both sit at roughly the 90% percentile of their respective distributions. Within ANRR&#x27;s model space, benchmark results thus represent an optimistic picture of democracy&#x27;s impact on growth.</p>
+<p>Following common practice, ANRR&#x27;s robustness checks induce deviations from baseline models, modifying one or at most two design choices concomitantly. In Figure 3, we 9 Some choices are excluded due to computational constraints. For example, we omit an alternative identification strategy that is non-parametric and does inference via bootstrapping.</p>
+<p>10 Some IV models with spatial lags (˜6.4% of the model space) encountered execution errors. 43% above 1.96 Benchmark: 3.48 0 20 40 60 -3 -2 -1 0 1 2 3 4 5 t-value Frequency Model space: Dynamic linear panel N: 1,920 models Min: -1.16; Mean: 1.79; Median: 1.76; Max: 5.23; SD: 1.22 13% above 1.96 Benchmark: 2.07 0 350 700 1050 1400 -3 -2 -1 0 1 2 3 4 5 t-value Frequency Model space: Instrumental variables N: 34,132 models Min: -2.83; Mean: 0.86; Median: 0.90; Max: 4.37; SD: 0.99 graph how estimates change as one introduces multiple deviations from the benchmark.</p>
+<p>Models with only one or two deviations offer a fairly stable-and positive-result, in accordance with the reported robustness checks. However, as one moves further away from the benchmark, t-values more often lie below the conventional 1.96 threshold, even for the more &quot;optimistic&quot; dynamic linear panel models. For the IV regressions, estimates are pulled even closer to zero-for example, more than 75% of models that deviate in three research choices from the benchmark have t-values below 1.96. We next probe into the impact of design choices in ANRR&#x27;s model space. We repeat our previous multivariate analysis, with both linear regression and XGBoost, with results displayed in Table 3.</p>
+<p>Surprisingly, the authors&#x27; bespoke measure of democracy turns out to be the most con- 5 4 3 2 1 0 -1.96 0.00 1.96 3.92 t-values Number of deviations from benchmark model Model space: Dynamic linear panel N: 1,920 models 8 7 6 5 4 3 2 1 0 -1.96 0.00 1.96 3.92 t-values Number of deviations from benchmark model Model space: Instrumental variables N: 34,132 models sequential choice.</p>
+<p>Relative to all other democracy measures, it offers a more optimistic picture of the democracy-growth relationship. This choice accounts for more than one fifth of total gain across folds in the XGBoost model. On average, changing from the benchmark measure to more conventional democracy measures reduces t-values by around 0.7-0.8, according to the linear regression model.</p>
+<p>The relative importance of some design choices (source of GDP, choice of covariates) compared to others (various specifications of lags) echoes some of our findings in the literature&#x27;s model space. One difference is the negligible impact of the decision to measure the outcome as a first-difference or level variable. This reflects the considerable interactions that occur among design choices within a given study. An implication of this finding is that conventional robustness testing-where most features are held constant, varying only one factor at a time-is insufficient for assessing overall sensitivity to a particular research choice within a broader literature.</p>
+<p>More generally, we contend that the wide-angle approach of a model space is well-suited for replication. First, it integrates all possible combinations implicit in a published article, thus probing a more complete set of robustness tests than those typically reported in published work. In this instance, we identified a model space including over thirty thousand models (Figure 2). In contrast, we count 199 alternative models reported in ANRR&#x27;s main text and appendix, most of which are one-off deviations from baseline models. So long as these design choices are individually reasonable, something is gained by considering this more comprehensive set of results.</p>
+<p>Second, we have shown what we suspect is a common phenomenon: the more deviations one makes to a benchmark model, the more results deviate from the benchmark.</p>
+<p>Simple robustness tests that change only one factor, seriatim, can be misleading insofar as they offer a limited and possibly unrepresentative portion of the broader model space.</p>
+<p>If the benchmark model is optimistic, small departures from the benchmark are likely to replicate that optimism.</p>
+<p>Finally, the model-space approach identifies those particular model choices (within the author&#x27;s own model space) that are most consequential. This should help to focus discussions of the validity of reported results and the plausibility of a study&#x27;s conclusions.</p>
+<p>In this particular example, future discussions of ANRR would benefit from paying close attention to the validity of their preferred democracy measure.</p>
+<p>None of this is to say that ANRR have got it wrong. It could be that their design choices are a better approximation of the true data generating process than any of the alternatives, and the set of robustness tests implemented in the study could include the most reasonable alternatives. The trouble is that it is difficult to be sure, or even to figure out how to adjudicate such debates. In such a situation of high uncertainty, the model-space approach offers to make design choices-and their consequences-transparent.</p>
+<h3>5 Discussion</h3>
+<p>We have outlined an approach to meta-research for observational data in which countryyears are the principal units of analysis. To achieve this, we highlight model spacesexpansive combinations of design choices embedded in the benchmark and robustness models of published research. By way of conclusion, we discuss several important issues of interpretation and scope.</p>
+<p>First, it is important to emphasize that our approach in this study is self-consciously ecumenical with respect to the construction of a literature&#x27;s model space. The goal is to represent all design choices inferable from the published record, regardless of how plausible or defensible they seem to us. We have argued that this agnostic approach is warranted when the objective is to learn about the state of a literature.</p>
+<p>Subsequent analyses may introduce greater refinements. The point to note is that each refinement requires a judgment about what is or is not a plausible or &quot;best&quot; research design. In this vein, we briefly presented a restricted version of the democracy-growth model space, excluding design choices that we deemed hard to defend (see Appendix Section C.1). In future work, we plan to consider alternate weighting schemes, where the ecumenical model space serves as an unweighted baseline. Following common protocols in meta-analysis, one could upweight design choices that are more prevalent overall, that characterize baseline models, or that are evident in high-quality journals.</p>
+<p>Another approach is to separate methodological judgments from substantive findings.</p>
+<p>This might be accomplished by posing questions about research design to experts who are familiar with the substantive research question along with methodologists familiar with the methodology. Bypassing design choices that have minimal impact on the results (as revealed by our multivariate analysis in Table 2), such an expert survey can home in efficiently on a small handful of choices that are most consequential, using expert responses to construct a weighting scheme.</p>
+<p>A second point to consider are the broader implications of incorporating model spaces into the practice of crossnational research. At first sight, our approach may seem to further scatter an already fragmented scholarly landscape, emphasizing the considerable variability in results that stem from different design choices. Skeptics of crossnational research may view this as fodder for their critique.</p>
+<p>Nonetheless, we view our efforts as conducive to progress. Systematically cataloging a literature&#x27;s model space delineates a playing field for new studies. Rather than starting from a blank slate, new studies can adopt existing design choices and vary only what is critical to their contribution (e.g., a revised measure of the key input or output), examining its implications across the model-space results. Likewise, distinguishing the impact (on estimates across the model space) of each design choice can help us to distinguish consequential choices from trivial choices, and thus what is worth arguing over. All in all, we envision model spaces as a tool for &quot;standardization&quot; in crossnational research, allowing for more focused discussion across studies (Gerring, 2024).</p>
+<p>To facilitate the use of model spaces in meta-research, we produce an open-source R package, modelspaces, which guides researchers through the steps of defining, computing, and analyzing a model space. First, analysts define the design choices in their model space and the code templates needed to implement them. Second, the package generates the relevant Cartesian product of choices, including user-provided restrictions and drawing random samples of models if needed. Third, the package can either estimate the models locally or generate code to estimate them in a cloud environment. Finally, the package produces both univariate and multivariate analyses, as the ones presented above.</p>
+<p>Finally, let us consider the scope-conditions of the model-space methodology. While our primary focus has been on country-level relationships, the same general approach could be adopted for any setting in which the same units provide the data for numerous studies. This includes subnational units such as states or municipalities. It includes studies of individual respondents when the data is provided by a single dataset or a small set of authoritative datasets such as the National Election Studies or the World Values Survey.</p>
+<p>Wherever numerous studies of the same (or closely related) subjects rest their conclusions on the same data, constructing the model space may be informative.</p>
+<p>Our hope, therefore, is that model spaces provide a helpful tool for knowledge cumulation across a wide range of research questions. van Leeuwen, B. and van Leeuwen-Li, J. (2015). Clio Infra / IISH Dataverse: Average Years of Education. http://hdl.handle.net/10622/KCBMKI. Weitzel, D., Gerring, J., Pemstein, D., and Skaaning, S. (2025). Measuring electoral democracy with observables. American Journal of Political Science, 70(2):606622. Young, C. and Holsteen, K. (2017). Model Uncertainty and Robustness: A Computational Framework for Multimodel Analysis. Sociological Methods &amp; Research, 46(1):3-40. Education Average years of schooling, 15 and over 1820-2019 Clio Infra (van Leeuwen and van Leeuwen-Li, 2015) drawn from V-Dem (Coppedge et al., 2024) Investment Share of gross capital formation at current PPPs 1960-2019 PWT (Feenstra et al., 2015) Trade (Exports + Imports) / GDP PPP 1870-2014 COW (Barbieri and Keshk, 2016; Barbieri et al., 2009) for exports and imports; Fariss et al. (2022) for GDP Government spending Government consumption as share of GDP at current PPP 1960-2019 PWT (Feenstra et al., 2015) Population (and Growth) Population 1800-2019 Fariss et al. (2022) FractionalizationEthnic + Language Fractionalization (PCA 1st component) 1800-2019 (static) Alesina et al. (2003) Life expectancy Life Expectancy at Birth 1800-2019 Gapminder (2023) drawn from V-Dem (Coppedge et al., 2024) Fertility Babies per woman (total fertility rate) 1800-2019 Gapminder (2023) Tropical climate Absolute latitude (capital) 1800-2019 (static) ⟨Redacted⟩ Economic freedom Property rights -Do citizens enjoy the right to private property? 1800-2019 V-Dem (Coppedge et al., 2024) Inflation Inflation, annual percentage change 1800-2010 Clio Infra (de Zwart, 2015) Inflation, consumer prices (%) 1960-2019 The World Bank (2023) Inequality Gini index of inequality, equivalized, household disposable 1960-2019 Solt (2020) Gross household income Gini 1820-2000 Clio Infra (Moatsos et al., 2015) International conflict Armed conflict, international 1800-2000 Clio Infra (Brecke, 2015b) A-3 Armed conflict (extrasystemic, interstate) 1960-2019 UCDP (Pettersson, 2023; Harbom et al., 2008; Davies et al., 2023) Internal conflict Armed conflict, internal 1800-2000 Clio Infra Brecke (2015a) Armed conflict (intrastate, internationalized intrastate) 1960-2019 UCDP (Pettersson, 2023; Harbom et al., 2008; Davies et al., 2023) Resource wealth Petroleum, coal, natural gas, and metals production per capita 1900-2006 Haber and Menaldo (2011) Total natural resources rents (% of GDP) 1970-2019 The World Bank (2023) Terms of trade Net barter terms of trade index 1980-2019 The World Bank (2023) Legal Origin Legal origin, five traditions (dummies) 1800-2019 (static) La Porta et al. (2008)</p>
+<p>Next, we include references to ANRR&#x27;s (Acemoglu et al., 2019) data sources, which are abbreviated in Tables D1 and 3.</p>
+<p>For economic development, the authors employ both the World Development Indicators (WDI; The World Bank, 2023) and the Penn World Tables (PWT; Feenstra et al., 2015).</p>
+<p>For democracy, ANRR use binarized versions of Freedom House (Freedom House, 2024) and Polity (Marshall and Gurr, 2020), as well as the already dichotomous CGV (Cheibub et al., 2010), BMR (Boix et al., 2012), and Papaioannou and Siourounis (2008).</p>
+<p>The authors&#x27; own version is a composite of these five sources (see A1 in their online appendix; Acemoglu et al., 2019).</p>
+<h3>A.2 Descriptive statistics</h3>
+<p>Appendix Table A2: Descriptive statistics (before imputation).</p>
+<p>Growth: GDP PC (Fariss et al.; logged) 222 1800-2019 93.4% 8.21 1.24 5.67 14.25 Growth: GDP PC (Maddison; logged) 168 1800-2018 80.0% 15.09 1.12 12.59 18.87 Growth: GDP PC (PWT; logged) 174 1960-2019 33.5% 8.76 1.22 5.50 12.56 Growth: GDP PC (WDI; logged) 197 1960-2019 37.9% 7.66 1.72 2.47 12.39 Growth: first difference of GDP PC (Fariss et al.) 222 1801-2019 92.6% 1.29 3.35 -51.46 67.00 Growth: first difference of GDP PC (Maddison) 168 1801-2018 79.4% 1.26 6.06 -72.95 173.89 Growth: first difference of GDP PC (PWT) 174 1961-2019 32.8% 2.58 8.62 -80.97 142.63 Growth: first difference of GDP PC (WDI) 197 1961-2019 37.2% 6.53 16.61 -99.78 398.70 Democracy: V-Dem Electoral democracy 192 1800-2019 81.0% 0.30 0.27 0.01 0.92 Democracy: V-Dem Liberal democracy 191 1800-2019 78.8% 0.24 0.24 0.01 0.90 Democracy: Lexical scores 191 1800-2019 80.2% 2.49 2.31 0.00 6.00 Democracy: PolityV 179 1800-2019 62.3% -0.46 6.97 -10.00 10.00 Democracy: Electoral democracy from observables 214 1800-2019 91.6% 0.28 0.25 0.02 0.92 Democracy: Unified Democracy Scores (UDS) 226 1800-2019 95.6% 0.20 0.92 -1.76 3.13 Democracy: BMR (dichotomous) 186 1800-2019 65.9% 0.33 0.47 0.00 1.00 Democracy: DD (dichotomous) 195 1950-2019 49.9% 0.44 0.50 0.00 1.00 Democracy: ANRR (dichotomous) 181 1960-2019 39.0% 0.48 0.50 0.00 1.00 Education: Average years of schooling, 15 and over 131 1820-2019 49.6% 4.88 3.51 0.04 13.30 Countries Range Non-missing Mean SD Min Max Continued on next page A-5 Appendix Table A2: Descriptive statistics (before imputation). (Continued) Investment: Share of gross capital formation at current PPPs (logged) 174 1960-2019 33.5% 3.42 0.34 0.00 5.79 Trade: (Exports + Imports) / GDP PPP (logged) 177 1870-2014 45.3% 1.95 1.20 0.00 7.17 Gov. spending: gov. consumption as share of GDP at current PPP (logged) 174 1960-2019 33.5% 2.90 0.50 0.42 5.36 Population (logged) 222 1800-2019 93.4% 15.16 1.96 7.73 21.12 Population growth 222 1801-2019 92.6% 1.31 1.62 -25.44 59.87 Ethnic + Language Fractionalization (PCA 1st component) 194 1800-2019 94.1% -0.04 0.33 -0.58 0.73 Life Expectancy at Birth 174 1800-2019 78.7% 51.49 16.93 1.50 85.30 Fertility: Babies per woman 188 1800-2019 87.8% 4.86 1.86 0.83 8.87 Absolute latitude (capital) 227 1800-2019 100.0% 0.32 0.19 0.00 0.72 Property rights: Do citizens enjoy the right to private property? 192 1800-2019 82.5% 0.50 0.29 0.00 0.97 Inequality: Gini 188 1820-2019 43.1% 40.79 8.65 17.90 67.30 International conflict 185 1800-2019 80.9% 0.10 0.31 0.00 1.00 Internal conflict 185 1800-2019 80.9% 0.11 0.31 0.00 1.00 Nat res: Total natural resources rents (% of GDP; logged) 197 1970-2019 31.8% 1.38 1.18 0.00 4.50 Nat res: Petroleum, coal, natural gas, and metals production PC (logged) 163 1900-2006 38.6% 3.26 2.56 0.00 11.30 Terms of trade: Net barter terms of trade index (logged) 188 1980-2019 20.4% 4.60 0.29 2.93 6.77 Inflation (asinh) 189 1800-2019 50.6% 1.65 2.08 -5.99 26.77 Countries Range Non-missing Mean SD Min Max</p>
+<p>T im e -f r a m e : C o n t e m p o r a r y ( r e f : H is t o r ic a l) I m p u t e d s a m p le ( r e f : n o ) D V : f ir s t -d if fe r e n c e ( r e f : lo g g e d ) D e m o c r a c y s t o c k ( r e f : le v e l) C o u n t r y f ix e d e f fe c t s ( r e f : n o n e ) C o v a r ia t e s : in e q u a li t y ( r e f : n o n e ) C o v a r ia t e s : li fe e x p e c t a n c y ( r e f : n o n e ) C o v a r ia t e s : in t e r n a l c o n f li c t ( r e f : n o n e ) C o v a r ia t e s : n a t u r a l r e s o u r c e s , lo g g e d ( r e f : n o n e ) C o v a r ia t e s : e c o n o m ic f r e e d o m ( r e f : n o n e ) C o v a r ia t e s : t e r m s o f t r a d e , lo g g e d ( r e f : n o n e ) C o v a r ia t e s : in t e r n a t io n a l c o n f li c t ( r e f : n o n e ) C o v a r ia t e s : fe r t il it y ( r e f : n o n e ) C o v a r ia t e s : in f la t io n , a s in h ( r e f : n o n e ) C o v a r ia t e s : le g a l o r ig in ( r e f : n o n e ) C o v a r ia t e s : e t h n o li n g u is t ic f r a c . ( r e f : n o n e ) C o v a r ia t e s : p o p u la t io n , lo g g e d ( r e f : n o n e ) C o v a r ia t e s : la t it u d e ( r e f : n o n e ) C o v a r ia t e s : g o v . s p e n d in g , lo g g e d ( r e f : n o n e ) C o v a r ia t e s : p o p u la t io n g r o w t h ( r e f : n o n e ) C o v a r ia t e s : t r a d e o p e n n e s s , lo g g e d ( r e f : n o n e ) C o v a r ia t e s : in v e s t m e n t , lo g g e d ( r e f : n o n e ) C o v a r ia t e s : e d u c a t io n ( r e f : n o n e ) C o u n t r ie s : D e v e lo p in g ( r e f : a ll ) C o u n t r ie s : P o p o v e r 1 m il . ( r e f : a ll ) D e m o c r a c y in d e x s o u r c e : A N R R ( r e f : P o li t y V ) D e m o c r a c y in d e x s o u r c e : B M R ( r e f : P o li t y V ) D e m o c r a c y in d e x s o u r c e : D D ( e x p a n d e d ) ( r e f : P o li t y V ) D e m o c r a c y in d e x s o u r c e : L e x ic a l ( r e f : P o li t y V ) D e m o c r a c y in d e x s o u r c e : V -D e m L ib e r a l D e m ( r e f : P o li t y V ) D e m o c r a c y in d e x s o u r c e : P o ly a r c h y ( f r o m o b s e r v a b le s ) ( r e f : P o li t y V ) D e m o c r a c y in d e x s o u r c e : P o ly a r c h y ( V -D e m ) ( r e f : P o li t y V ) D e m o c r a c y in d e x s o u r c e : U D S ( r e f : P o li t y V ) S t a n d a r d e r r o r s : H e t e r o ( r e f : ii d ) S t a n d a r d e r r o r s : C lu s t e r ( r e f : ii d ) S t a n d a r d e r r o r s : T w o w a y ( r e f : ii d ) T r e n d c o r r e c t io n : A n n u a l t r e n d ( r e f : F E s ) G D P d a t a s o u r c e : M a d d is o n ( r e f : F a r is s e t a l. ) G D P d a t a s o u r c e : P W T ( e x p e n d it u r e ) ( r e f : F a r is s e t a l. ) G D P d a t a s o u r c e : W D I n o n -P P P ( r e f : F a r is s e t a l. ) L a g s t r u c t u r e : 1 y e a r ( r e f : n o n e ) L a g s t r u c t u r e : 5 y e a r s ( r e f : n o n e ) L a g s t r u c t u r e : 1 0 y e a r s ( r e f : n o n e ) L a g s o f G D P : 1 -a n d 2 -y e a r la g ( r e f : 1 -y e a r la g ) as well as participants at the 2023 APSA Meeting, the 2023 SPSA Meeting, the Tuesday Seminar at the Department of Political Science, University of Oslo, the IPERG Research Seminar, University of Barcelona, the 2024 QoG Internal Conference in Oslo, and the 2024 CIR Conference in Oslo for helpful comments and suggestions. Ansh Samdaria provided superb research assistance.</p>
+<p>We also thank Pascual Restrepo and coauthors for help with their replication code. Carl Henrik Knutsen&#x27;s time allocated to writing of this study was partially funded by Research Council Norway&#x27;s grant pnr 300777. This work used Jetstream2 at Indiana University through allocation SOC250020 from the Advanced Cyberinfrastructure Coordination Ecosystem: Services &amp; Support (ACCESS) program, which is supported by National Science Foundation grants</p>
+<p>Covariates: investment, logged (ref: none) Covariates: education (ref: none) Countries: Developing (ref: all) Countries: Pop over 1 mil. (ref: all) Democracy index source: ANRR (ref: Polity V) Democracy index source: BMR (ref: Polity V) Democracy index source: DD (expanded) (ref: Polity V) Democracy index source: Lexical (ref: Polity V) Democracy index source: V-Dem Liberal Dem (ref: Polity V) Democracy index source: Polyarchy (from observables) (ref: Polity V) Democracy index source: Polyarchy (V-Dem) (ref: Polity V) Democracy index source: UDS (ref: Polity V) Standard errors: Hetero (ref: iid) Standard errors: Cluster (ref: iid) Standard errors: Twoway (ref: iid) Trend correction: Annual trend (ref: FEs) GDP data source: Maddison (ref: Fariss et al.) GDP data source: PWT (expenditure) (ref: Fariss et al.) GDP data source: WDI non-PPP (ref: Fariss et al.) Lag structure: 1 year (ref: none) Lag structure: 5 years (ref: none) Lag structure: 10 years (ref: none) Lags of GDP: 1-and 2-year lag (ref: 1-year lag) Lags of GDP: 1-, 2-, and 3-year lag (ref: 1-year lag)</p>
+<h3>Online Appendix</h3>
+<p>Model Spaces in Crossnational Research:</p>
+<p>The Case of Democracy and Growth</p>
+<p>Table of Contents A Variables and Data Sources A-2 A.1 Data sources . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A-2 A.2 Descriptive statistics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A-5 A.3 Choice of covariates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . A-7 A.4 Correlations among design choices . . . . . . . . . . . . . . . . . . . . . A-8 B XGBoost Hyperparameter Tuning A-9 C Model Space Variations A-10 C.1 Restricted Model Space . . . . . . . . . . . . . . . . . . . . . . . . . . . . A-10 C.2 Model Space, Modern and Imputed Sample Only . . . . . . . . . . . . . A-13 D Additional analyses A-15 D.1 Benchmark Studies at a Different Threshold . . . . . . . . . . . . . . . . A-15 D.2 Leave-One-Out Exercise . . . . . . . . . . . . . . . . . . . . . . . . . . . A-15 E Additional Information: Model-Space Replication A-17 F Computational details A-18 References (Online Appendix) A-19 A Variables and Data Sources A.1 Data sources Appendix Table A1. Data sources Variable Indicator Coverage Source Economic Development (and Growth) Gross Domestic Product (per capita) 1800-2019 Fariss et al. (2022), latent version Gross Domestic Product (per capita) 1800-2018 Maddison (Bolt and van Zanden, 2020) Gross Domestic Product, PPP (per capita) (output-side) 1960-2019 PWT 10.01 (Feenstra et al., 2015) Gross Domestic Product (per capita) 1960-2019 WDI (The World Bank, 2023) Democracy Electoral democracy index 1800-2019 V-Dem (Coppedge et al., 2024) Liberal democracy index 1800-2019 V-Dem (Coppedge et al., 2024) Polity V, revised combined score 1800-2018 Marshall and Gurr (2020) drawn from V-Dem (Coppedge et al., 2024) Lexical Index of Electoral Democracy 1800-2019 Skaaning et al. (2015) drawn from V-Dem (Coppedge et al., 2024) Unified Democracy Score (UDS) 1800-2019 Marquez (2016)&#x27;s update of Pemstein et al. (2010) Electoral democracy (predicted from observables) 1800-2019 Weitzel et al. (2025) BMR index (dichotomous) 1800-2015 Boix et al. (2012) drawn from V-Dem (Coppedge et al., 2024) Democracy-Dictatorship (dichotomous) 1960-2019 Bjørnskov and Rode (2019)&#x27;s update of Cheibub et al. (2010) ANRR index (dichotomous) 1960-2019 Acemoglu et al. (2019)</p>
+<h3>A.3 Choice of covariates</h3>
+<p>In order to select the covariates in the democracy-growth literature&#x27;s model space, we examined 80 articles which test for the relationship between democracy and economic growth, as identified by Gerring et al. (2022). Table A3 shows the 22 control variables that appear in at least three of these articles. We do not include data for currency exchange or regime durability.</p>
+<p>Appendix</p>
+<p>Table A3. Appearances of controls in the literature Control variable Appearances (out of 80) Education and Human Capital 34 Investment 22 Trade 15 Government Spending 14 Population Growth 12 Ethnic Fractionalization 9 Life Expectancy 9 Population 7 Fertility 6 Tropical Climate 6 Economic Freedom 6 Inflation 5 Currency Exchange 5 Property Rights 4 Inequality 4 International Conflict 4 Resource Wealth 4 Terms of Trade 4 Institutional Quality 3 Political Instability 3 Regime Durability 3 Legal Origin 3 A-7</p>
+<h3>A.4 Correlations among design choices</h3>
+<p>Appendix Figure A1. Correlation matrix for design choices 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.3-0.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.3-0.3 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.5 Imputed sample (ref: no) DV: first-difference (ref: logged) Democracy stock (ref: level) Country fixed effects (ref: none) Covariates: inequality (ref: none) Covariates: life expectancy (ref: none) Covariates: internal conflict (ref: none) Covariates: natural resources, logged (ref: none) Covariates: economic freedom (ref: none) Covariates: terms of trade, logged (ref: none) Covariates: international conflict (ref: none) Covariates: fertility (ref: none) Covariates: inflation, asinh (ref: none) Covariates: legal origin (ref: none) Covariates: ethnolinguistic frac. (ref: none) Covariates: population, logged (ref: none) Covariates: latitude (ref: none) Covariates: gov. spending, logged (ref: none) Covariates: population growth (ref: none) Covariates: trade openness, logged (ref: none)</p>
+<h3>B XGBoost Hyperparameter Tuning</h3>
+<p>Machine learning algorithms often require the ex-ante setting of some hyperparameters that control the procedure&#x27;s execution. Arnold et al. (2024) describe how this issue has largely been ignored in political science applications of machine learning, with only 20.3% of reviewed papers including any mention of hyperparameters. As the authors document, some results can be highly sensitive to alternative selections of hyperparameters.</p>
+<p>In our implementation of XGBoost, we choose hyperparameters following a Bayesian optimization procedure (Snoek et al., 2012). Instead of going through a full grid search (i.e., myriad hyperparameter configurations), Bayesian optimization sequentially selects more promising combinations of hyperparameters. We tune six of the most relevant hyperparameters in the XGBoost implementation.</p>
+<p>Table B1 presents the search space and the chosen hyperparameter for our main analysis. Appendix Table B1. Bayesian hyperparameter optimization of main XGBoost model Hyperparameter Search space Selected value Max. tree depth (max_depth) 2-20 20 Min. child weight (min_child_weight) 0.1-25 17.1 Subsample prop. (subsample) 0.5-1 0.5 Variable prop. per tree (colsample_bytree) 0.5-1 1 Min. loss reduction γ (gamma) 0-10 10 Learning rate η (eta) 0.1-0.9 0.1 Notes: Hyperparameter optimization conducted on top of XGBoost&#x27;s five-fold crossvalidation for the number of rounds (100). 13 models were fitted during the optimization procedure.</p>
+<p>We separately tune the XGBoost model used in our ANRR replication analysis for the model presented in Table 3. First, we omit specifications without country-fixed effects. We believe there are very strong reasons to expect that our list of covariates (and especially specifications including only a few at the time) accounts for all relevant country-specific confounders that are fairly stable over time, for instance related to geography, political histories, or certain cultural traits.</p>
+<h3>C Model Space Variations</h3>
+<p>Second, we omit specifications using classical standard errors without any correction.</p>
+<p>Due to the time-series nature of our data and substantial cross-country heterogeneity, we do not believe that errors are independent and identically distributed (iid).</p>
+<p>Third, we exclude specifications without any forward-lag on the DV, as we find it unlikely that any effect of regime type on growth would manifest in less than a year.</p>
+<p>Fourth, we exclude the sample specification with developing countries only, as this throws out relevant information-especially in the long time series specifications, but also for countries such as Spain, Portugal and Greece in the short time series specificationfrom countries having undergone regime changes in currently developed countries, which A-10 are typically democratic at present. This is especially important if there are systematic selection biases, for instance from economically successful countries having more stable regimes (perhaps especially democracies; Przeworski et al., 2000) and being more likely to exit the developing countries only sample.</p>
+<p>Results for this restricted model space are presented in Figure C1 and Table C1.</p>
+<p>Appendix Figure C1. Distribution of t-values, restricted model space 35% above 1.96 0 K 25 K 50 K 75 K -10 -5 0 5 10 15 20 t-value (99.5% winsorized) Frequency Literature Model Space, restricted N: 699,518 models (random 2%) Min: -14.7; Mean: 1.7; Median: 1.2; Max: 29.3; SD: 2.7 Appendix Table C1.</p>
+<p>Multivariate Analysis for the Literature Model Space, Restricted OLS Coef. XGBoost Imp. (%) DV: first-difference (ref: logged) -1.70 17.70 GDP data source (ref: Fariss et al.) 13.51 WDI Non-PPP 0.26 6.10 PWT (Expenditure) 0.33 4.22 Maddison -0.69 3.20 Imputed sample (ref: no) 1.64 12.26 Covariates (ref: none) 10.16 Terms Of Trade, Logged -0.26 1.99 Inequality -0.30 1.64 Economic Freedom -0.48 1.43 Population, Logged -0.32 1.21 Education 0.11 1.12 Fertility -0.05 0.86 Natural Resources, Logged -0.37 0.58 Inflation, Asinh 0.01 0.50 Investment, Logged 0.01 0.26 Gov. Spending, Logged -0.06 0.22 Trade Openness, Logged -0.09 0.18 Life Expectancy -0.03 0.10 Population Growth -0.02 0.04 Internal Conflict -0.01 0.02 Ethnolinguistic Frac. 0.01 0.02 International Conflict 0.00 0.01 Standard errors (ref: iid) 9.97 Hetero 1.09 9.96 Cluster 0.02 0.01 Time-frame: Contemporary (ref: Historical) -0.95 8.50 Democracy stock (ref: level) -0.37 6.62 Lag structure (ref: none) 6.49 1 Year -0.36 5.40 5 Years -0.22 1.08 Democracy index source (ref: Polity V) 5.43 V-Dem Liberal Dem -0.15 0.93 DD (Expanded) -0.36 0.87 ANRR -0.03 0.67 BMR -0.36 0.63 Lexical -0.03 0.60 Polyarchy (From Observables) -0.13 0.59 Polyarchy (V-Dem) -0.32 0.58 UDS -0.01 0.56 Trend correction: Annual trend (ref: FEs) 0.86 4.51 Lags of GDP (ref: 1-year lag) 1.78 1-, 2-, And 3-Year Lag -0.12 0.96 1-And 2-Year Lag -0.09 0.82 Countries: Pop over 1 mil. (ref: all) -0.13 0.63 Country fixed effects (ref: none) -5.76 Out-of-sample RMSE 13.23 0.43 Adjusted R² -23.12 Num. obs. 559,708 559,708 Note: Both models use a random 80-20 data split for training and validation. A-12 37% above 1.96 0 K 40 K 80 K -10 -5 0 5 10 15 20 t-value (99.5% winsorized) Frequency Literature Model Space, modern and imputed sample only N: 974,268 models (random 2%) Min: -9.5; Mean: 1.7; Median: 1.1; Max: 31.0; SD: 3.2 Appendix Table C2. Multivariate Analysis for the Literature Model Space, Modern and Imputed Sample Only OLS Coef. XGBoost Imp. (%) DV: first-difference (ref: logged) -3.34 27.76 Lag structure (ref: none) 12.87 10 Years 1.50 8.08 5 Years 0.86 4.22 1 Year 0.30 0.57 GDP data source (ref: Fariss et al.) 10.39 WDI Non-PPP 0.45 8.12 Maddison -0.47 1.83 PWT (Expenditure) -0.11 0.45 Country fixed effects (ref: none) 0.28 9.41 Standard errors (ref: iid) 8.74 Cluster -0.93 6.06 Twoway -1.02 2.49 Hetero -0.11 0.19 Covariates (ref: none) 8.72 Economic Freedom -0.87 3.29 Education -0.72 1.79 Fertility -0.60 1.57 Life Expectancy -0.48 1.19 Ethnolinguistic Frac. -0.27 0.20 Population, Logged -0.04 0.12 Latitude 0.09 0.11 Investment, Logged 0.11 0.11 Legal Origin -0.03 0.08 Inequality -0.05 0.05 Gov. Spending, Logged -0.09 0.04 Trade Openness, Logged -0.03 0.04 Internal Conflict -0.04 0.03 International Conflict -0.01 0.03 Population Growth -0.02 0.03 Inflation, Asinh -0.01 0.02 Terms Of Trade, Logged -0.03 0.02 Democracy stock (ref: level) 0.44 6.71 Countries (ref: all) 5.92 Developing -0.77 5.14 Pop Over 1 Mil. -0.22 0.78 Democracy index source (ref: Polity V) 5.55 UDS 0.02 1.08 V-Dem Liberal Dem 0.40 0.95 DD (Expanded) 0.43 0.71 Lexical 0.04 0.64 BMR 0.20 0.61 Polyarchy (V-Dem) -0.04 0.58 Polyarchy (From Observables) 0.09 0.50 ANRR 0.34 0.49 Trend correction: Annual trend (ref: FEs) 0.61 3.41 Lags of GDP (ref: 1-year lag) 0.52 1-And 2-Year Lag -0.19 0.27 1-, 2-, And 3-Year Lag -0.21 0.25 Out-of-sample RMSE 2.50 0.38 Adjusted R² 0.38 Num. obs. 779,707 779,707 Note: Both models use a random 80-20 data split for training and validation.</p>
+<h3>C.2 Model Space, Modern and Imputed Sample Only</h3>
+<p>D Additional analyses D.1 Benchmark Studies at a Different Threshold Appendix Figure D1. Benchmark studies and 1.645 threshold (p &lt; 0.10) 46% above 1.645 0 3 6 9 -10 -5 0 5 10 15 20 t-value Frequency</p>
+<p>Published research: benchmark models N: 91 benchmark models Min: -3.9; Mean: 1.2; Median: 1.1; Max: 14.0; SD: 2.6</p>
+<h3>D.2 Leave-One-Out Exercise</h3>
+<p>Here we describe leave-one-out versions of the model space, dropping one design choice at a time. (A design choice is one of the forty-five features listed in Table 1.) A few model choices turn out to be highly impactful. Appendix Figure D2 shows jacknife means after removing choices one at a time. In particular, removing the decision on whether or not to include imputed data and the specification of the outcome variable (growth vs level) lead to considerable changes in the overall mean of estimates. (We explore these relations, and how these choices influence results, in more detail in Section 3.3). However, the omission of most features has minimal impact, suggesting that the democracy and growth model space is generally stable. Lag structure: 1 year Democracy source: UDS Covariates: inequality Covariates: life expectancy Covariates: terms of trade, logged GDP data source: PWT (expenditure) Covariates: education Covariates: economic freedom Covariates: fertility Lag structure: 5 years Standard errors: Twoway GDP data source: Maddison Trend correction: Annual trend Countries: Developing Time-frame: Contemporary Standard errors: Cluster Lag structure: 10 years Democracy stock GDP data source: WDI non-PPP Country fixed effects DV: first-difference Imputed sample 0.00 0.05 0.10 0.15 0.20 Leave-One-Out XGBoost Feature Importance Variable A-16 E Additional Information: Model-Space Replication Appendix Table D1. ANRR&#x27;s Model Space Research choice Options Identification strategy Strategy (2) Dynamic linear panel / Instrumental variables (IV) Dependent variable Source (4) World Bank (PC PPP) / WDI (PC local currency) / PWT9 PC (PC local currency) / PWT7 (PC PPP) Functional form (2) GDP PC log / First-difference GDP PC log Independent variable Source (6) Own / Binarized Freedom House / Binarized Polity / Papaioannou and Siourounis / BMR (Boix, Miller, and Rosato) / CGV (Cheibub, Gandhi, and Vreeland) Model design Lags of GDP PC (5) 1 / 1+2 / 1+2+3 / 1+... +4 / 1+... +8 Instrument Formula (2) Jacknifed / Bartik-like Instrument lags (2) 1 / 1+... +4 Definition of initial region (4) At independence / In 1960s / Strict / Always democratic Spatial lags (3) None / GDP / GDP and Democracy Covariates Covariates (11) None / GDP in 1960 + Quantiles x Year / Soviet dummies / Financial flows (DP) / Trade (DP) / Unrest</p>
+<p>DP) / Demographics (DP) / Regional dummies (DP) / Regional trends (IV) / Regional GDP + Trade (IV) / Regional GDP + Trade + Unrest (IV)</p>
+<p>Notes: Controls only in (DP) dynamic panel or (IV) specifications. &quot;Instrument&quot; choices only in IV identification strategy. See Appendix Section A for references.</p>
+<h3>F Computational details</h3>
+<p>Since models are independent from each other, computation can be made arbitrarily fast by spreading the computations across threads or cloud instances. To generate the results in the paper, we utilized both commercial and open-source cloud infrastructure, namely, AWS EC2 c6a.48xlarge (https://aws.amazon.com/ec2/) and Jetstream2 (Hancock et al., 2021; Boerner et al., 2023).</p>
+<h3>References</h3>
+<p>Acemoglu, D., Naidu, S., Restrepo, P., and Robinson, J. A. (2019). Democracy Does Cause Growth. Journal of Political Economy, 127(1):47-100.</p>
+<p>Auspurg, K. (2025). Robustness is Better Assessed With a Few Thoughtful Models Than With Billions of Regressions. Proceedings of the National Academy of Sciences, 122(43).</p>
+<p>Baum, M. A. and Lake, D. A. (2003). The Political Economy of Growth: Democracy and Human Capital. American Journal of Political Science, 47(2):333-347.</p>
+<p>Bjørnskov, C. and Rode, M. (2019). Regime Types and Regime Change: A New Dataset on Democracy, Coups, and Political Institutions. The Review of International Organizations, 15(2):531-551.</p>
+<p>Boix, C., Miller, M., and Rosato, S. (2012). A Complete Data Set of Political Regimes, 1800-2007. Comparative Political Studies, 46(12):1523-1554.</p>
+<p>Bolt, J. and van Zanden, J. L. (2020). Maddison Style Estimates of the Evolu- tion of the World Economy. A New 2020 Update. https://www.rug.nl/ggdc/ historicaldevelopment/maddison/releases/maddison-project-database-2020.</p>
+<p>Borisov, V., Leemann, T., SeSSler, K., Haug, J., Pawelczyk, M., and Kasneci, G. (2024). Deep Neural Networks and Tabular Data: A Survey. IEEE Transactions on Neural Net- works and Learning Systems, 35(6):74997519.</p>
+<p>Brodeur, A., Cook, N., and Heyes, A. (2020). Methods Matter: P-Hacking and Publication Bias in Causal Analysis in Economics. American Economic Review, 110(11):3634-60.</p>
+<p>Cheibub, J. A., Gandhi, J., and Vreeland, J. R. (2010). Democracy and Dictatorship Revis- ited. Public Choice, 143(1-2):67-101.</p>
+<p>Chen, T. and Guestrin, C. (2016). XGBoost: A Scalable Tree Boosting System. In Proceed- ings of the 22nd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining, pages 785-794.</p>
+<p>Colagrossi, M., Rossignoli, D., and Maggioni, M. A. (2020). Does Democracy Cause Growth? A Meta-Analysis (of 2000 Regressions). European Journal of Political Econ- omy, 61:101824.</p>
+<p>Coppedge, M. e. a. (2024). V-Dem Codebook v14. https://v-dem.net/data/ the-v-dem-dataset/.</p>
+<p>Doucette, J. S. (2025). What Can We Learn about the Effects of Democracy Using Cross- National Data? American Political Science Review, 119(3):1549-1558.</p>
+<p>Doucouliagos, H. and Ulubaşoglu, M. A. (2008). Democracy and Economic Growth: A Meta-Analysis. American Journal of Political Science, 52(1):61-81.</p>
+<p>Fariss, C. J., Anders, T., Markowitz, J. N., and Barnum, M. (2022). New Estimates of Over 500 Years of Historic GDP and Population Data. Journal of Conflict Resolution, 66(3):553-591.</p>
+<p>Feenstra, R. C., Inklaar, R., and Timmer, M. P. (2015). The Next Generation of the Penn World Table. American Economic Review, 105(10):3150-3182. Dataset Version 10.01.</p>
+<p>Freedom House (2024). Freedom in the World. https://freedomhouse.org/countries/ freedom-world/scores.</p>
+<p>Ganslmeier, M. and Vlandas, T. (2025a). Estimating the Extent and Sources of Model Uncertainty in Political Science. Proceedings of the National Academy of Sciences, 122(25).</p>
+<p>Ganslmeier, M. and Vlandas, T. (2025b). Reply to Auspurg: On the Limits of &quot;Justified&quot; Model Spaces. Proceedings of the National Academy of Sciences, 122(43).</p>
+<p>Gelman, A. and Loken, E. (2014). The Statistical Crisis in Science. American Scientist, 102(6):460-465.</p>
+<p>Gerring, J. (2024). The Cumulation Problem in Political Science: Toward Standardiza- tion. In Box-Steffensmeier, J., Christenson, D., and Sinclair-Chapman, V., editors, Ox- ford Handbook of Engaged Methodological Pluralism in Political Science. Oxford University Press.</p>
+<p>Gerring, J., Bond, P., Barndt, W. T., and Moreno, C. (2005). Democracy and Economic Growth: A Historical Perspective. World Politics, 57:323-364.</p>
+<p>Gerring, J., Knutsen, C. H., and Berge, J. (2022). Does Democracy Matter? Annual Review of Political Science, 25:357-375.</p>
+<p>Goes, I. (2023). New Data, New Results? How Data Sources and Vintages Affect the Replicability of Research. Research &amp; Politics, 10(2):1-13.</p>
+<p>Honaker, J., King, G., and Blackwell, M. (2011). Amelia II: A Program for Missing Data. Journal of Statistical Software, 45(7):1-47.</p>
+<p>Ioannidis, J. P. (2005). Why Most Published Research Findings are False. PLoS Medicine, 2(8):e124.</p>
+<p>Jerven, M. (2016). Discrepancies: Why Do GDP Growth Rates Differ? Review of Agrarian Studies, 6(1).</p>
+<p>Kittel, B. (2006). A Crazy Methodology? On the Limits of Macro-Quantitative Social Science Research. International Sociology, 21(5):647-677.</p>
+<p>Knutsen, C. H. (2011). Democracy, Dictatorship and Protection of Property Rights. Journal of Development Studies, 47(1):164-182.</p>
+<p>Knutsen, C. H. (2021). A Business Case for Democracy: Regime Type, Growth, and Growth Volatility. Democratization, 28(8):1505-1524.</p>
+<p>Leamer, E. E. (1983). Let&#x27;s Take the Con Out of Econometrics. The American Economic Review, 73(1):31-43.</p>
+<p>Marshall, M. G. and Gurr, T. R. (2020). Polity5 Project: Political Regime Characteristics and Transitions, 1800-2018. http://www.systemicpeace.org/inscrdata.html.</p>
+<p>Montgomery, J. M. and Olivella, S. (2018). Tree-Based Models for Political Science Data. American Journal of Political Science, 62(3):729-744.</p>
+<p>Neumayer, E. and Plümper, T. (2017). Robustness Tests for Quantitative Research. Cam- bridge University Press.</p>
+<p>Pemstein, D., Meserve, S. A., and Melton, J. (2010). Democratic Compromise: A Latent Variable Analysis of Ten Measures of Regime Type. Political Analysis, 18(4):426-449.</p>
+<p>Przeworski, A., Alvares, M. E., Cheibub, J. A., and Limongi, F. (2000). Democracy and Development: Political Institutions and Well-Being in the World, 1950-1990. Cambridge University Press.</p>
+<p>Rodrik, D. (2012). Why We Learn Nothing from Regressing Economic Growth on Policies. Seoul Journal of Economics, 25(2):137-151.</p>
+<p>Rød, E. G., Knutsen, C. H., and Hegre, H. (2020). The Determinants of Democracy: A Sensitivity Analysis. Public Choice, 185(1):87-111.</p>
+<p>Seawright, J. (2007). Democracy and Growth: A Case Study in Failed Causal Inference. In Munck, G., editor, Regimes and Democracy in Latin America: Theories and Methods, pages 179-98. Oxford University Press.</p>
+<p>Simonsohn, U., Simmons, J. P., and Nelson, L. D. (2020). Specification Curve Analysis. Nature Human Behaviour, 4(11):1208-1214.</p>
+<p>Skaaning, S.-E., Gerring, J., and Bartusevičius, H. (2015). A Lexical Index of Electoral Democracy. Comparative Political Studies, 48(12):1491-1525.</p>
+<p>Steegen, S., Tuerlinckx, F., Gelman, A., and Vanpaemel, W. (2016). Increasing Trans- parency Through a Multiverse Analysis. Perspectives on Psychological Science, 11(5):702- 712.</p>
+<p>Steel, M. F. (2020). Model Averaging and Its Use in Economics. Journal of Economic Literature, 58(3):644-719.</p>
+<p>The World Bank (2023). World Development Indicators. https://data.worldbank.org/. References (Online Appendix)</p>
+<p>Acemoglu, D., Naidu, S., Restrepo, P., and Robinson, J. A. (2019). Democracy Does Cause Growth. Journal of Political Economy, 127(1):47-100.</p>
+<p>Alesina, A., Devleeschauwer, A., Easterly, W., Kurlat, S., and Wacziarg, R. (2003). Frac- tionalization. Journal of Economic Growth, 8(2):155-194.</p>
+<p>Arnold, C., Biedebach, L., Küpfer, A., and Neunhoeffer, M. (2024). The Role of Hyperpa- rameters in Machine Learning Models and How to Tune Them. Political Science Research and Methods, 12(4):841-848.</p>
+<p>Barbieri, K., Keshk, O. M., and Pollins, B. M. (2009). Trading Data. Conflict Management and Peace Science, 26(5):471-491.</p>
+<p>Barbieri, K. and Keshk, O. M. G. (2016). Correlates of War Project Trade Data Set Code- book, Version 4.0. https://correlatesofwar.org/data-sets/bilateral-trade/.</p>
+<p>Bjørnskov, C. and Rode, M. (2019). Regime Types and Regime Change: A New Dataset on Democracy, Coups, and Political Institutions. The Review of International Organizations, 15(2):531-551.</p>
+<p>Boerner, T. J., Deems, S., Furlani, T. R., Knuth, S. L., and Towns, J. (2023). ACCESS: Advancing Innovation: NSF&#x27;s Advanced Cyberinfrastructure Coordination Ecosystem: Services &amp; Support. In Practice and Experience in Advanced Research Computing, PEARC 23, pages 173-176. ACM.</p>
+<p>Boix, C., Miller, M., and Rosato, S. (2012). A Complete Data Set of Political Regimes, 1800-2007. Comparative Political Studies, 46(12):1523-1554.</p>
+<p>Bolt, J. and van Zanden, J. L. (2020). Maddison Style Estimates of the Evolu- tion of the World Economy. A New 2020 Update. https://www.rug.nl/ggdc/ historicaldevelopment/maddison/releases/maddison-project-database-2020.</p>
+<p>Brecke, P. (2015a). Clio Infra / IISH Dataverse: Armed Conflicts (Internal). http://hdl.handle.net/10622/ORW1HI.</p>
+<p>Brecke, P. (2015b). Clio Infra / IISH Dataverse: Armed Conflicts (International). http://hdl.handle.net/10622/JQJIP6.</p>
+<p>Cheibub, J. A., Gandhi, J., and Vreeland, J. R. (2010). Democracy and Dictatorship Revis- ited. Public Choice, 143(1-2):67-101.</p>
+<p>Coppedge, M., Gerring, J., Knutsen, C. H., Lindberg, S. I., Teorell, J., Altman, D., Angiolillo, F., Bernhard, M., Borella, C., Cornell, A., Fish, M. S., Fox, L., Gastaldi, L., Gjerløw, H., Glynn, A., Good God, A., Grahn, S., Hicken, A., Kinzelbach, K., Marquardt, K. L., McMann, K., Mechkova, V., Neundorf, A., Paxton, P., Pemstein, D., Rydén, O., von Römer, J., Seim, B., Sigman, R., Skaaning, S.-E., Staton, J., Sundström, A., Tzelgov, E., Uberti, L., Wang, Y.-t., Wig, T., and Ziblatt, D. (2024). V-Dem Codebook v14. https://v-dem. net/data/the-v-dem-dataset/.</p>
+<p>Davies, S., Pettersson, T., and Öberg, M. (2023). Organized violence 19892022, and the return of conflict between states. Journal of Peace Research, 60(4):691708.</p>
+<p>A-20 de Zwart, P. (2015). Clio Infra / IISH Dataverse: Inflation. http://hdl.handle.net/ 10622/UJ3H1Q.</p>
+<p>Fariss, C. J., Anders, T., Markowitz, J. N., and Barnum, M. (2022). New Estimates of Over 500 Years of Historic GDP and Population Data. Journal of Conflict Resolution, 66(3):553-591.</p>
+<p>Feenstra, R. C., Inklaar, R., and Timmer, M. P. (2015). The Next Generation of the Penn World Table. American Economic Review, 105(10):3150-3182. Dataset Version 10.01.</p>
+<p>Freedom House (2024). Freedom in the World. https://freedomhouse.org/countries/ freedom-world/scores.</p>
+<p>Gapminder (2023). Gapminder Data. https://www.gapminder.org/data/ documentation/.</p>
+<p>Gerring, J., Knutsen, C. H., and Berge, J. (2022). Does Democracy Matter? Annual Review of Political Science, 25:357-375.</p>
+<p>Haber, S. and Menaldo, V. (2011). Do Natural Resources Fuel Authoritarianism? A Reap- praisal of the Resource Curse. American Political Science Review, 105(1):1-26.</p>
+<p>Hancock, D. Y., Fischer, J., Lowe, J. M., Snapp-Childs, W., Pierce, M., Marru, S., Coulter, J. E., Vaughn, M., Beck, B., Merchant, N., Skidmore, E., and Jacobs, G. (2021). Jet- stream2: Accelerating Cloud Computing via Jetstream. In Practice and Experience in Advanced Research Computing, PEARC 21, pages 1-8. ACM.</p>
+<p>Harbom, L., Melander, E., and Wallensteen, P. (2008). Dyadic Dimensions of Armed Con- flict, 1946-2007. Journal of Peace Research, 45(5):697-710.</p>
+<p>La Porta, R., Lopez-de Silanes, F., and Shleifer, A. (2008). The Economic Consequences of Legal Origins. Journal of Economic Literature, 46(2):285-332.</p>
+<p>Marquez, X. (2016). A Quick Method for Extending the Unified Democracy Scores. SSRN Scholarly Paper. https://papers.ssrn.com/abstract=2753830.</p>
+<p>Marshall, M. G. and Gurr, T. R. (2020). Polity5 Project: Political Regime Characteristics and Transitions, 1800-2018. http://www.systemicpeace.org/inscrdata.html.</p>
+<p>Moatsos, M., van Zanden, J. L., Baten, J., Foldvari, P., and van Leeuwen, B. (2015). Clio Infra / IISH Dataverse: Income Inequality. http://hdl.handle.net/10622/6OHMDS.</p>
+<p>Papaioannou, E. and Siourounis, G. (2008). Democratisation and Growth. The Economic Journal, 118(532):1520-1551.</p>
+<p>Pemstein, D., Meserve, S. A., and Melton, J. (2010). Democratic Compromise: A Latent Variable Analysis of Ten Measures of Regime Type. Political Analysis, 18(4):426-449.</p>
+<p>Pettersson, T. (2023). UCDP Dyadic Dataset Codebook v23.1. https://ucdp.uu.se/ downloads/.</p>
+<p>Przeworski, A., Alvares, M. E., Cheibub, J. A., and Limongi, F. (2000). Democracy and Development: Political Institutions and Well-Being in the World, 1950-1990. Cambridge University Press.</p>
+<p>A-22</p>
+<p>Skaaning, S.-E., Gerring, J., and Bartusevičius, H. (2015). A Lexical Index of Electoral Democracy. Comparative Political Studies, 48(12):1491-1525.</p>
+<p>Snoek, J., Larochelle, H., and Adams, R. P. (2012). Practical Bayesian Optimization of Machine Learning Algorithms. Advances in Neural Information Processing Systems, 25.</p>
+<p>Solt, F. (2020). Measuring Income Inequality Across Countries and Over Time: The Stan- dardized World Income Inequality Database. Social Science Quarterly, 101(3):1183- 1199.</p>
+<p>The World Bank (2023). World Development Indicators. https://data.worldbank.org/.</p>
+<p>van Leeuwen, B. and van Leeuwen-Li, J. (2015). Clio Infra / IISH Dataverse: Average Years of Education. http://hdl.handle.net/10622/KCBMKI.</p>
+<p>Weitzel, D., Gerring, J., Pemstein, D., and Skaaning, S. (2025). Measuring electoral democ- racy with observables. American Journal of Political Science, 70(2):606622.</p>
+<p>Per capita GDP (log) is introduced as a covariate on the right side with (a) one lag, (b) one and two lags, or (c) one, two, and three lags. Time-trend controls include either annual dummies or a linear time trend. Models may, or may not, include country dummies. Standard errors are calculated as (a) IID, (b) heteroskedastic, (c) clustered by country, or (d) two-way (clustered by country and year; only when country FEs are included).</p>
+<p>Figure 1. Distributions of t-values in Model Space and Published Research</p>
+<p>markedly unidirectional. When economic performance is measured as (percentage GDP) growth, the average t-value diminishes by 2.11 points relative to the (log GDP) &quot;level&quot; baseline. (All specifications include lagged per capita GDP (log) as a covariate on the right side of the model.) This design choice has received very little attention in the democracy-growth literature, and has not been at the center of any high-profile debates. Proponents of level specifications may point out that the higher average t-values could reflect lower average standard errors stemming from the much lower variance (and related measurement error) for GDP per capita levels. Proponents of first-difference specifications may point out that level measures enhance the possibility that autocorrelation will artificially inflate t-values (though we should note all specifications include a control for time). In any case, this modeling choice clearly deserves more attention in the democracy-growth literature.</p>
+<p>Figure 2. Distributions of t-values in ANRR&#x27;s Model Spaces</p>
+<p>Figure 3. Deviations from the ANRR Benchmark: Distributions of t-values</p>
+<p>Table 1. Model Space for the Democracy-Growth Literature</p>
+<p>Table 2. Multivariate Analysis for the Literature Model Space OLS Coef. XGBoost Imp. (%)</p>
+<p>Table 3. Multivariate Analysis, ANRR&#x27;s Model Space</p>
+<p>0.1-0.1-0.1 0 -0.1-0.1-0.1-0.1-0.1 0 -0.1-0.1 0 0 0 0 0 0 -0.1-0.1-0.1 0 -0.1-0.1-0.1-0.1-0.1 0 -0.1-0.1 0 -0.1 0 0 0 0 0 -0.1-0.1-0.1 0 -0.1-0.1-0.1-0.1-0.1 0 -0.1-0.1 0 -0.1-0.1 0 0 0 0 0 -0.1-0.1-0.1 0 -0.1-0.1-0.1-0.1-0.1 0 -0.1-0.1 0 -0.1-0.1-0.1 0 0 0 0 0 -0.1-0.1-0.1 0 -0.1-0.1-0.1-0.1-0.1 0 -0.1-0.1 0 -0.1-0.1-0.1-0.1</p>
+<p>C. 1 Restricted Model SpaceWhile our main-text literature model space takes an ecumenical perspective to research synthesis, some meta-researchers might be interested in imposing further restrictions on the set of included models. Here we re-constitute a more restrictive model space after making several extra restrictions by excluding what we consider less defensible design choices.</p>
+<p>Figure C2 and TableC2display another model space in which the sample has been imputed and restricted to the modern period, with the intention of balancing out the coverage of different data sources.Appendix Figure C2. Distribution of t-values, imputed and modern sample only</p>
+<p>Appendix Figure D2. Distribution of mean, leaving one research choice out at a time -Out Mean t-value of Model Space Frequency Appendix Figure D3. Distribution of XGBoost feature importances for each variable, leaving other research choices out one at a time</p>
+<p>This line of work goes back to at leastLeamer&#x27;s (1983) &quot;extreme bound analysis&quot; of alternative covariates and combinations thereof. More recent contributions-including the &quot;multiverse,&quot; &quot;multimodel,&quot; and &quot;specification curve&quot; analyses(Steegen et al.,</p>
+<p>2016;Young and Holsteen, 2017;Simonsohn et al., 2020)expand the purview to include combinations of more mundane design choices, such as sample selection, functional form, and so forth. We build upon these approaches, which generally focus on a single study, for the purposes of meta-research.2 See alsoAuspurg (2025) andGanslmeier and Vlandas (2025b). The discussion around said study has focused on which models to include or exclude from the combinatorial space. Our meta-research approach provides guidance on this decision, which we discuss in detail in Section 2.3.</p>
+<p>Note, however, that model spaces may also be used to assess different descriptive research questions.</p>
+<p>The one notable exclusion from our canvas of commonly used indices is Freedom House (2024), which has been used in several studies on democracy and growth but only extends back to the 1970s and thus truncates our contemporary sample.</p>
+<p>When estimating our main specification in Table2with two separate one-percent samples of the model space, the resulting coefficients correlate at 0.9999.</p>
+<p>Future inquiries might draw on insights from scholars working on GDP measurement, who have documented substantial discrepancies across and within data sources. For example, while PWT tends to update historical growth levels when altering GDP and price measures, WDI typically updates only current GDP levels, skewing growth estimates(Jerven, 2016). Significant variation exists even within data sources over time, as documented byGoes (2023) for WDI.</p>
+<p>This narrower application is similar to &quot;multiverse&quot;(Steegen et al., 2016), &quot;specification curve&quot;(Simonsohn et al., 2020), or &quot;multimodel&quot; (Young and Holsteen, 2017) analyses discussed above.</p>
+</div>
+</details>
+</div>
+</div>
+<footer>
+<p>
+If there are things we can improve, please email us at
+<a href="mailto:metacheck@scienceverse.org">metacheck@scienceverse.org</a>
+or leave an issue at
+<a href="https://github.com/scienceverse/metacheck/issues">github.com/scienceverse/metacheck/issues</a>.
+</p>
+</footer>
+
+
+
+<!-- code folding -->
+
+
+
+</body>
+</html>
