@@ -30,6 +30,7 @@
   "6xuhr_v1",
   "7fh5y_v1",
   "7judp_v2",
+  "7rcn2_v1",
   "7rgsw_v1",
   "7rgsw_v2",
   "7vsbw_v1",
@@ -1911,6 +1912,27 @@
      "reference": "Kidwell, M. C., Lazarević, L. B., Baranski, E., et al. (2016). Badges to acknowledge open practices: A simple, low-cost, effective method for increasing transparency. PLOS Biology, 14(5), e1002456. https://doi.org/10.1371/journal.pbio.1002456",
      "link": "https://pubpeer.com/publications/077F99ECB8E095A704A3D2428A6475",
      "note": "3 comments on PubPeer (by Jason M. T. Roos, Unregistered Submission, Trachelus iudaicus)"
+    }
+   ]
+  },
+  {
+   "id": "7rcn2_v1",
+   "title": "Researcher Preferences and Research Findings",
+   "url": "https://osf.io/preprints/metaarxiv/7rcn2_v1/",
+   "published": "2026-08-11T19:49:53.824914",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Botvinik-Nezer, R. et al. Variability in the analysis of a single neuroimaging dataset by many teams. Nature 582, 84-88 (2020).",
+     "link": "https://pubpeer.com/publications/D1246331D6EC4D9512721DC707125C",
+     "note": "2 comments on PubPeer (by Stephen José Hanson, Russell A. Poldrack)"
+    },
+    {
+     "reference": "Gelman, A. & Loken, E. The Statistical Crisis in Science. American Scientist 102, 460 (2014).",
+     "link": "https://pubpeer.com/publications/675F7FA05CCEA5E476322986A9B932",
+     "note": "1 comment on PubPeer (by Kleber Neves)"
     }
    ]
   }
