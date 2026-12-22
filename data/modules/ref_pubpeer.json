@@ -6,6 +6,7 @@
   "2b7z5_v2",
   "2wq3b_v1",
   "3gd2x_v1",
+  "3nwcq_v1",
   "3x2zw_v1",
   "3zm5r_v2",
   "43r8z_v1",
@@ -2089,6 +2090,42 @@
      "reference": "Reinhart, C. M., & Rogoff, K. S. (2010). Growth in a Time of Debt. American Economic Review, 100(2), 573-578. https://doi.org/10.1257/aer.100.2.573",
      "link": "https://pubpeer.com/publications/F2CE103997226362B302431A1B53D5",
      "note": "2 comments on PubPeer (by Guillaume Cabanac, Unregistered Submission)"
+    }
+   ]
+  },
+  {
+   "id": "3nwcq_v1",
+   "title": "A scoping review of Open Science practices in corpus linguistics research",
+   "url": "https://osf.io/preprints/metaarxiv/3nwcq_v1/",
+   "published": "2026-07-30T21:28:35.043444",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 5 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Aczel, Balazs, Barnabas Szaszi, Harry T. Clelland, Marton Kovacs, Felix Holzmeister, Don van Ravenzwaaij, Hannah Schulz-Kümpel, et al. 2026. Investigating the analytical robustness of the social and behavioural sciences. Nature. Nature Publishing Group 652(8108). 135-142. https://doi.org/10.1038/s41586-025-09844-9.",
+     "link": "https://pubpeer.com/publications/ADDAE4607AA786192D783B14B63CBC",
+     "note": "1 comment on PubPeer (by Pleurotaenium ovatum)"
+    },
+    {
+     "reference": "Collaboration, Open Science. 2015. Estimating the reproducibility of psychological science. Science. American Association for the Advancement of Science 349(6251). aac4716. https://doi.org/10.1126/science.aac4716. Corporation for Digital Scholarship. 2026. Zotero. https://www.zotero.org/.",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro, Heterorhabditis megidis)"
+    },
+    {
+     "reference": "Kidwell, Mallory C., Ljiljana B. Lazarević, Erica Baranski, Tom E. Hardwicke, Sarah Piechowski, Lina-Sophia Falkenberg, Curtis Kennett, et al. 2016. Badges to acknowledge open practices: A simple, low-cost, effective method for increasing transparency. PLOS Biology 14(5). e1002456. https://doi.org/10.1371/journal.pbio.1002456.",
+     "link": "https://pubpeer.com/publications/077F99ECB8E095A704A3D2428A6475",
+     "note": "3 comments on PubPeer (by Jason M. T. Roos, Unregistered Submission, Trachelus iudaicus)"
+    },
+    {
+     "reference": "Nosek, Brian A., Charles R. Ebersole, Alexander C. DeHaven & David T. Mellor. 2018. The preregistration revolution. Proceedings of the National Academy of Sciences. Proceedings of the National Academy of Sciences 115(11). 2600-2606. https://doi.org/10.1073/pnas.1708274114.",
+     "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
+     "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    },
+    {
+     "reference": "Wilkinson, Mark D., Michel Dumontier, IJsbrand Jan Aalbersberg, Gabrielle Appleton, Myles Axton, Arie Baak, Niklas Blomberg, et al. 2016. The FAIR guiding principles for scientific data management and stewardship. Scientific Data 3(1). 160018. https://doi.org/10.1038/sdata.2016.18.",
+     "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
+     "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
     }
    ]
   },

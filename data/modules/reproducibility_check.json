@@ -6,6 +6,7 @@
   "2b7z5_v2",
   "2wq3b_v1",
   "3gd2x_v1",
+  "3nwcq_v1",
   "3x2zw_v1",
   "3zm5r_v2",
   "43r8z_v1",
@@ -5702,6 +5703,37 @@
     }
    ],
    "scripts": 21
+  },
+  {
+   "id": "3nwcq_v1",
+   "title": "A scoping review of Open Science practices in corpus linguistics research",
+   "url": "https://osf.io/preprints/metaarxiv/3nwcq_v1/",
+   "published": "2026-07-30T21:28:35.043444",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "2_Unpaywall.qmd",
+     "outcome": "needs_internet",
+     "reason": "internet",
+     "message": "Error in curl::curl_fetch_memory(url, handle = handle): Couldn't resolve host name [api.unpaywall.org]: Could not resolve host: api.unpaywall.org Request failed [ERROR]. Retrying in 1.8 seconds... Error in curl::curl_fetch_memory(url, handle = handle): Couldn't resolve host name [api.unpaywall.org]…",
+     "missing_files": null
+    },
+    {
+     "file": "3_Metacheck.qmd",
+     "outcome": "dependency_unavailable",
+     "reason": "package",
+     "message": "Error in library(metacheck) : there is no package called ‘metacheck’",
+     "missing_files": "cl2020-2025_papers_metacheck.rds, cl2025_metacheck_op.rds"
+    },
+    {
+     "file": "1_Crossref.qmd",
+     "outcome": "errored",
+     "reason": "undefined",
+     "message": "Error in eval(e, envir = env) : object 'ACL.20.25' not found",
+     "missing_files": null
+    }
+   ],
+   "scripts": 3
   },
   {
    "id": "8y4pn_v1",

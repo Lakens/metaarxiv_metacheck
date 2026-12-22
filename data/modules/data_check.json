@@ -6,6 +6,7 @@
   "2b7z5_v2",
   "2wq3b_v1",
   "3gd2x_v1",
+  "3nwcq_v1",
   "3x2zw_v1",
   "3zm5r_v2",
   "43r8z_v1",
@@ -103647,6 +103648,695 @@
      "column": null,
      "label": "Summary",
      "detail": "4 cells use fill colour to encode information; colour is lost on CSV export."
+    }
+   ]
+  },
+  {
+   "id": "3nwcq_v1",
+   "title": "A scoping review of Open Science practices in corpus linguistics research",
+   "url": "https://osf.io/preprints/metaarxiv/3nwcq_v1/",
+   "published": "2026-07-30T21:28:35.043444",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 19 files: 14 data, 3 code, 2 documentation.\n-  We found 14 tabular data files and extracted 535 columns from 14 of them.\n-  We grouped the files into 2 study groups (ex1, ex2). We ran automated data-quality checks on 535 columns; 81 columns have at least one potential issue (47 columns with no observed values (entirely empty); 15 columns with inconsistent category casing; 10 columns of free text that may contain personal detail; 8 columns with leading/trailing whitespace; 6 columns with numeric values stored as text; 6 columns whose values look like personal information; 1 column whose name suggests personal information). 3 of 3 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "top-factor.csv",
+     "column": "Journal",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"International Journal of Environmental Research and Public Health \""
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Issn",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: ssn). Review before sharing."
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Description",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"\"\"Since 1977 Capital & Class has been the main independent source for a Marxist critique of global capitalism. Pioneering key debates on value theory, domestic labour, and the state, it reaches out into the labour, trade union, anti-racist, feminist, envi…"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Description",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 404 characters, 100% distinct, 10% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Data citation justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: \"\"Subject to appropriate ethical and legal considerations, authors are encouraged to: cite this data in your research\"\"/\"\"Subject to appropriate ethical and legal considerations, authors are encouraged to: Cite this data in your research\"\"; \"\"This journal encourag…"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Data transparency justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: \"\"All original research must include a data availability statement.\"\"/\"\"All original research must include a Data Availability Statement.\"\"; \"\"The journal encourages authors to provide a statement of Data availability in their article.\"\"/\"\"The journal encourages a…"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Data transparency justification",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"\"\"Data Note submissions must include a data availability statement and describe data available via a repository.\"\" \"\"Authors are further encouraged to cite any data sets referenced in the article and provide a Data Availability Statement.\"\" DAS and data d…"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Data transparency justification",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Analysis code transparency justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No mention/No Mention"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Analysis code transparency justification",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \"\"\"The manuscript should include a description in the Availability of Data and Materials section of how the reviewers can access the unreported software application or custom code.\"\" Unclear if required. \", \" \"\"If analysis code is included, it should be pl…"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Materials transparency justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No mention/No Mention/no mention; No mention./no mention.; \"\"DisclosureArticle states whether materials described in the method section are available and, if so, where to access them.\"\"/\"\"DisclosureArticle states whether materials described in the Method section a…"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Materials transparency justification",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"\"\"All manuscripts must contain the following sections under the heading 'Declarations', to be placed before ‘References’. ... Availability of data and material (data transparency).\"\" \""
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Design & analysis reporting guidelines justification",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"\"\"Authors of diagnostic accuracy papers must also provide a STARD 2015 checklist, completed as fully as possible, when uploading their manuscript via the journal’s submission system. The STARD 2015 checklist is available for download at: STARD 2015 checkli…"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Study preregistration justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No mention/no mention"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Study preregistration justification",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"\"\"ensure the integrity of the reporting of patient-centered trials, authors must register prospective clinical trials (phase II to IV trials) in suitable publicly available repositories. \"\" Policy only applies to clinical trials. \""
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Analysis plan preregistration justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: \"\"If the analysis plan was preregistered in an independent institutional registry, authors should provide a link to the registration of the analysis plan upon submission of the paper to a Science Journal.\"\"/\"\"If the analysis plan was preregistered in an independen…"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Replication justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No mention/No Mention; Registered Reports are accepted \"\"High-value replication studies are welcome in addition to novel studies.\"\"/Registered reports are accepted \"\"High-value replication studies are welcome in addition to novel studies.\"\""
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Registered reports & publication bias justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Registered Reports are accepted \"\"High-value replication studies are welcome in addition to novel studies.\"\"/Registered reports are accepted \"\"High-value replication studies are welcome in addition to novel studies.\"\"; Journal accepts Registered Reports./Journal a…"
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Registered reports & publication bias justification",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Primenjena psiholgija will enable the publication of adequately preregistered studies, regardless of their results.\""
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Registered reports & publication bias justification",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "top-factor.csv",
+     "column": "Open science badges justification",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: No mention/No Mention; \"\"Open science badges: Offered\"\"/\"\"Open Science badges: Offered\"\""
+    },
+    {
+     "file": "metaanalyses.csv",
+     "column": "assertion",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "metaanalyses.csv",
+     "column": "author",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "metaanalyses.csv",
+     "column": "link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "metaanalyses.csv",
+     "column": "license",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "metaanalyses.csv",
+     "column": "reference",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "metaanalyses.csv",
+     "column": "funder",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "metaanalyses.csv",
+     "column": "update_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 3 values are missing."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "text",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Data availability/Data Availability; Data availability statement/Data Availability Statement; Code Availability/Code availability"
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "text",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 124 characters, 84% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "header",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Data availability/Data Availability; Data availability statement/Data Availability Statement; Code Availability/Code availability"
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "p",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "issue",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "volume",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"NA\""
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "assertion",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "author",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "license",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "reference",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "funder",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": "update_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "text",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Data availability/Data Availability; Data availability statement/Data Availability Statement; Code Availability/Code availability"
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "text",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 124 characters, 84% distinct, 19% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "header",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Data availability/Data Availability; Data availability statement/Data Availability Statement; Code Availability/Code availability"
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "assertion",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "author",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "license",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "reference",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "funder",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "dataavail.csv",
+     "column": "update_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 249 values are missing."
+    },
+    {
+     "file": "COIs.csv",
+     "column": "text",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Conflict of interest/Conflict of Interest; Conflict of Interest There is no conflict of interest./Conflict of interest There is no conflict of interest.; Competing Interests The authors declare no competing interests./Competing interests The authors declare no com…"
+    },
+    {
+     "file": "COIs.csv",
+     "column": "header",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Conflict of interest/Conflict of Interest; Declaration of Competing Interest/Declaration of competing interest; Competing Interests/Competing interests"
+    },
+    {
+     "file": "COIs.csv",
+     "column": "assertion",
+     "label": "Empty column",
+     "detail": "Column is empty: all 611 values are missing."
+    },
+    {
+     "file": "COIs.csv",
+     "column": "author",
+     "label": "Empty column",
+     "detail": "Column is empty: all 611 values are missing."
+    },
+    {
+     "file": "COIs.csv",
+     "column": "link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 611 values are missing."
+    },
+    {
+     "file": "COIs.csv",
+     "column": "license",
+     "label": "Empty column",
+     "detail": "Column is empty: all 611 values are missing."
+    },
+    {
+     "file": "COIs.csv",
+     "column": "reference",
+     "label": "Empty column",
+     "detail": "Column is empty: all 611 values are missing."
+    },
+    {
+     "file": "COIs.csv",
+     "column": "funder",
+     "label": "Empty column",
+     "detail": "Column is empty: all 611 values are missing."
+    },
+    {
+     "file": "COIs.csv",
+     "column": "update_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 611 values are missing."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods [RiCL]",
+     "column": "Comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 16 values are missing."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods [Corpora]",
+     "column": "Comment",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 129 characters, 100% distinct, 40% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods [CP]",
+     "column": "Comment",
+     "label": "Empty column",
+     "detail": "Column is empty: all 16 values are missing."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods [JCDS]",
+     "column": "Comments",
+     "label": "Empty column",
+     "detail": "Column is empty: all 14 values are missing."
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 155 characters, 100% distinct, 22% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "page",
+     "label": "Numeric as text",
+     "detail": "Column is 98% numeric but 2 values cannot be parsed: \"234-260\", \"401-432\""
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "assertion",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "author",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "license",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "reference",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "funder",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "update_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "preregistration.csv",
+     "column": "subtitle",
+     "label": "Empty column",
+     "detail": "Column is empty: all 81 values are missing."
+    },
+    {
+     "file": "replications.csv",
+     "column": "text",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 211 characters, 100% distinct, 22% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "replications.csv",
+     "column": "assertion",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "replications.csv",
+     "column": "author",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "replications.csv",
+     "column": "link",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "replications.csv",
+     "column": "license",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "replications.csv",
+     "column": "reference",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "replications.csv",
+     "column": "funder",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "replications.csv",
+     "column": "update_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 18 values are missing."
+    },
+    {
+     "file": "replications.csv",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1223 characters, 92% distinct, 58% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "CL.20.25.filtered.rds",
+     "column": "issue",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Supplement\""
+    },
+    {
+     "file": "CL.20.25.filtered.rds",
+     "column": "author",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (9 values, 1%). Review before sharing."
+    },
+    {
+     "file": "CL.20.25.filtered.rds",
+     "column": "update_to",
+     "label": "Empty column",
+     "detail": "Column is empty: all 911 values are missing."
+    },
+    {
+     "file": "CL.20.25.filtered.rds",
+     "column": "subtitle",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 53 characters, 99% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "CL.20.25.filtered.rds",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1183 characters, 100% distinct, 59% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "CL.20.25.rds",
+     "column": "issue",
+     "label": "Numeric as text",
+     "detail": "Column is 99% numeric but 1 value cannot be parsed: \"Supplement\""
+    },
+    {
+     "file": "CL.20.25.rds",
+     "column": "author",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (12 values, 1%). Review before sharing."
+    },
+    {
+     "file": "CL.20.25.rds",
+     "column": "abstract",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1182 characters, 100% distinct, 58% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "CL_jounals.ods",
+     "column": null,
+     "label": "Sheet1",
+     "detail": "3164 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": null,
+     "label": "dataavail",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "dataavail_annotated.ods",
+     "column": null,
+     "label": "counts",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "journals",
+     "detail": "1 cell uses fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "journals",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "ACL",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "IJLCR",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "CLLT",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "RiCL",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "RiCL",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "Corpora",
+     "detail": "2 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "Corpora",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "IJCL",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "CP",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "CP",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "CSH",
+     "detail": "4 fully empty rows inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "Corpus",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "JCDS",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "JCDS",
+     "detail": "1 column is empty or has a blank header."
+    },
+    {
+     "file": "TOP_Analysis_JournalGuidelines.ods",
+     "column": null,
+     "label": "Stats",
+     "detail": "1 fully empty row inside the data range."
     }
    ]
   },

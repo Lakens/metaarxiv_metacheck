@@ -6,6 +6,7 @@
   "2b7z5_v2",
   "2wq3b_v1",
   "3gd2x_v1",
+  "3nwcq_v1",
   "3x2zw_v1",
   "3zm5r_v2",
   "43r8z_v1",
@@ -776,6 +777,16 @@
    "report_page": true,
    "light": "red",
    "summary": "-  We found 49 files in 1 repository.\n-  We found 2 README files and 0 repositories without READMEs.\n-  We found 1 file naming problem to fix.\n-  We left out 4 files that do not belong in a repository: operating system (4). Remove them from the repository.",
+   "findings": []
+  },
+  {
+   "id": "3nwcq_v1",
+   "title": "A scoping review of Open Science practices in corpus linguistics research",
+   "url": "https://osf.io/preprints/metaarxiv/3nwcq_v1/",
+   "published": "2026-07-30T21:28:35.043444",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 19 files in 2 repositories.\n-  We did not check 3 linked deposits that are not this paper's own: https://osf.io/nhw2y (others' data); https://osf.io/c4qde (others' data); https://osf.io/kgnva (others' data).\n-  We found 0 README files and 2 repositories without READMEs.",
    "findings": []
   },
   {

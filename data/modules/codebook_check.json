@@ -6,6 +6,7 @@
   "2b7z5_v2",
   "2wq3b_v1",
   "3gd2x_v1",
+  "3nwcq_v1",
   "3x2zw_v1",
   "3zm5r_v2",
   "43r8z_v1",
@@ -756,6 +757,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 12 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "3nwcq_v1",
+   "title": "A scoping review of Open Science practices in corpus linguistics research",
+   "url": "https://osf.io/preprints/metaarxiv/3nwcq_v1/",
+   "published": "2026-07-30T21:28:35.043444",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 535 extracted data columns.",
    "findings": []
   },
   {
