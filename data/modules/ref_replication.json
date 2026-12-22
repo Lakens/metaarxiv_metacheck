@@ -113,6 +113,7 @@
   "szuh5_v1",
   "t2p56_v5",
   "t3nmr_v1",
+  "t4rvd_v2",
   "t8cm5_v1",
   "tj9n5_v1",
   "tvxc5_v1",
@@ -402,6 +403,22 @@
      "reference": "Pigott TD, Valentine JC, Polanin JR, Williams RT, Canada DD. Outcome-reporting bias in education research. Educational Researcher. 2013;42(8):424-432.",
      "link": "https://doi.org/10.1177/07419325241240067",
      "note": "Replication, outcome: mixed. Talbott, E., Maggin, D. M., Chua, M., Ashley, L., Chen, X., Chin, P. A., & Curry, M. K. (2024). Outcome-Reporting Bias in Special Education Intervention Research Using Experimental and Quasi-Experimental Group Designs: A Conceptual Replication. Remedial and Special Education."
+    }
+   ]
+  },
+  {
+   "id": "t4rvd_v2",
+   "title": "Scientific Misconduct and the Neo-Feudalisation of Knowledge: A Conceptual Analysis of a Mutually Reinforcing Relationship",
+   "url": "https://osf.io/preprints/metaarxiv/t4rvd_v2/",
+   "published": "2026-08-10T12:11:21.839966",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Smaldino, P. E., & McElreath, R. (2016). The natural selection of bad science. Royal Society Open Science, 3(9), Article 160384. https://doi.org/10.1098/rsos.160384",
+     "link": "https://doi.org/10.1098/rsos.221306",
+     "note": "Replication, outcome: successful. Kohrt, F., Smaldino, P. E., McElreath, R., & Schönbrodt, F. (2023). Replication of the natural selection of bad science. Royal Society Open Science, 10(2)."
     }
    ]
   }

@@ -4944,6 +4944,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "t4rvd_v2",
+   "base_id": "t4rvd",
+   "version": 2,
+   "title": "Scientific Misconduct and the Neo-Feudalisation of Knowledge: A Conceptual Analysis of a Mutually Reinforcing Relationship",
+   "authors": [
+    "Kris A. Willems",
+    "Wynand van der Walt"
+   ],
+   "published": "2026-08-10T12:11:21.839966",
+   "url": "https://osf.io/preprints/metaarxiv/t4rvd_v2/",
+   "checked": "2026-12-22T05:15:40+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

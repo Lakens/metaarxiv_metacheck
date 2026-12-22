@@ -113,6 +113,7 @@
   "szuh5_v1",
   "t2p56_v5",
   "t3nmr_v1",
+  "t4rvd_v2",
   "t8cm5_v1",
   "tj9n5_v1",
   "tvxc5_v1",
@@ -1989,6 +1990,27 @@
      "reference": "Khanna, Saurabh, Jon Ball, Juan Pablo Alperin, and John Willinsky. 2022. \"Recalibrating the Scope of Scholarly Publishing: A Modest Step in a Vast Decolonization Process.\" Quantitative Science Studies 3 (4): 912-30. https://doi.org/10.1162/qss_a_00228.",
      "link": "https://pubpeer.com/publications/3F6D90BE9A678C01FB700E084E8B7F",
      "note": "2 comments on PubPeer (by Corylopsis omeiensis, John Willinsky)"
+    }
+   ]
+  },
+  {
+   "id": "t4rvd_v2",
+   "title": "Scientific Misconduct and the Neo-Feudalisation of Knowledge: A Conceptual Analysis of a Mutually Reinforcing Relationship",
+   "url": "https://osf.io/preprints/metaarxiv/t4rvd_v2/",
+   "published": "2026-08-10T12:11:21.839966",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Fanelli, D. (2009). How many scientists fabricate and falsify research? A systematic review and meta-analysis of survey data. PLOS ONE, 4(5), e5738. https://doi.org/10.1371/journal.pone.0005738",
+     "link": "https://pubpeer.com/publications/313C0742F3E5A34D7DF1B638EEC328",
+     "note": "1 comment on PubPeer (by Gerben ter Riet)"
+    },
+    {
+     "reference": "Smaldino, P. E., & McElreath, R. (2016). The natural selection of bad science. Royal Society Open Science, 3(9), Article 160384. https://doi.org/10.1098/rsos.160384",
+     "link": "https://pubpeer.com/publications/75CF8A1B2CE4E6B4BE2C97436CFD44",
+     "note": "8 comments on PubPeer (by Anolis jacare, Lydia M. Maniatis, Jose D. Perezgonzalez, Celmisia mackaui, Exobasidium ferrugineae, Spilogona novemmaculata, Digitivalva pappella)"
     }
    ]
   }
