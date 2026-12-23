@@ -142,6 +142,7 @@
   "wd7r5_v1",
   "wfbd9_v2",
   "whm6a_v1",
+  "wjpxk_v1",
   "wvx48_v3",
   "x64tn_v2",
   "x7n9h_v1",
@@ -867,6 +868,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 226 files in 1 repository.\n-  We found 14 README files and 0 repositories without READMEs.\n-  The manuscript's studies and the repository's file groups do not match.\n-  We found 23 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "wjpxk_v1",
+   "title": "Estimating beta-function selection models in meta-analysis with dependent effects",
+   "url": "https://osf.io/preprints/metaarxiv/wjpxk_v1/",
+   "published": "2026-06-30T20:29:23.126775",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 16 files in 1 repository.\n-  We found 0 README files and 1 repository without READMEs.\n-  We found 2 files with a naming suggestion.",
    "findings": []
   }
  ]

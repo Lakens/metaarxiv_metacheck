@@ -5634,6 +5634,40 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "wjpxk_v1",
+   "base_id": "wjpxk",
+   "version": 1,
+   "title": "Estimating beta-function selection models in meta-analysis with dependent effects",
+   "authors": [
+    "Martyna Citkowicz",
+    "James E Pustejovsky",
+    "Megha Joshi"
+   ],
+   "published": "2026-06-30T20:29:23.126775",
+   "url": "https://osf.io/preprints/metaarxiv/wjpxk_v1/",
+   "checked": "2026-12-23T09:54:29+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "green",
+    "codebook_check": "yellow",
+    "scale_check": "info",
+    "reproducibility_check": "red",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

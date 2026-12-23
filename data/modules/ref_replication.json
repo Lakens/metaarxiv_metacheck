@@ -142,6 +142,7 @@
   "wd7r5_v1",
   "wfbd9_v2",
   "whm6a_v1",
+  "wjpxk_v1",
   "wvx48_v3",
   "x64tn_v2",
   "x7n9h_v1",
@@ -489,6 +490,22 @@
      "reference": "Haley, K. J., & Fessler, D. M. T. (2005). Nobody's watching? Evolution and Human Behavior, 26(3), 245-256. https://doi.org/10.1016/j.evolhumbehav.2005.01.002",
      "link": "https://research.rug.nl/en/publications/159c0c41-58c5-4907-ab7f-79d9675d9d21",
      "note": "Replication, outcome: failed. Jolij, J., & Haan, T. d. (2014). Failure to replicate increasing generosity by eyes. University of Groningen research database (University of Groningen / Centre for Information Technology)."
+    }
+   ]
+  },
+  {
+   "id": "wjpxk_v1",
+   "title": "Estimating beta-function selection models in meta-analysis with dependent effects",
+   "url": "https://osf.io/preprints/metaarxiv/wjpxk_v1/",
+   "published": "2026-06-30T20:29:23.126775",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Pigott, T. D., Valentine, J. C., Polanin, J. R., Williams, R. T., & Canada, D. D. (2013). Outcome-reporting bias in education research. Educational Researcher, 42 (8), 424-432.",
+     "link": "https://doi.org/10.1177/07419325241240067",
+     "note": "Replication, outcome: mixed. Talbott, E., Maggin, D. M., Chua, M., Ashley, L., Chen, X., Chin, P. A., & Curry, M. K. (2024). Outcome-Reporting Bias in Special Education Intervention Research Using Experimental and Quasi-Experimental Group Designs: A Conceptual Replication. Remedial and Special Education."
     }
    ]
   }

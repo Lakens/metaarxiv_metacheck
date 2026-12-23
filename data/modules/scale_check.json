@@ -142,6 +142,7 @@
   "wd7r5_v1",
   "wfbd9_v2",
   "whm6a_v1",
+  "wjpxk_v1",
   "wvx48_v3",
   "x64tn_v2",
   "x7n9h_v1",
@@ -357,6 +358,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 0 scales in the shared data, and columns that could be a scale but were not recognised as one: 3 sets of columns that we could not name.",
+   "findings": []
+  },
+  {
+   "id": "wjpxk_v1",
+   "title": "Estimating beta-function selection models in meta-analysis with dependent effects",
+   "url": "https://osf.io/preprints/metaarxiv/wjpxk_v1/",
+   "published": "2026-06-30T20:29:23.126775",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found no scales and no experimental tasks in the shared data. If the data hold them, the report says how to make them findable.",
    "findings": []
   }
  ]
