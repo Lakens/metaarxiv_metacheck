@@ -150,6 +150,7 @@
   "ydnt7_v1",
   "yqxmf_v1",
   "z2uxb_v1",
+  "z3fke_v3",
   "z5v2s_v5",
   "z9kjf_v4",
   "zctw7_v1",
@@ -844,6 +845,27 @@
     {
      "sentence": "Table 4: Correlation between funding criteria scores, overall score, and category prevalence for DPR 2025 p<.05 ** p<.01 *** p<.001",
      "mark": "p<.05",
+     "note": "imprecise"
+    }
+   ]
+  },
+  {
+   "id": "z3fke_v3",
+   "title": "ECLIPSE v2.0: A Reproducible Scaffold for Severe Confirmatory Testing through Preregistration, Single-Shot Validation, and Static-Analysis Screening",
+   "url": "https://osf.io/preprints/metaarxiv/z3fke_v3/",
+   "published": "2026-06-30T23:41:04.979833",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 imprecise *p* values out of 2 detected *p* values.",
+   "findings": [
+    {
+     "sentence": "A large positive z indicates a holdout result that is statistically unusual relative to the development folds (|z| > 2 ≈ p < 0.05, |z| > 3 ≈ p < 0.003 under approximate normality); it does not, by itself, constitute evidence of misconduct.",
+     "mark": "p < 0.05",
+     "note": "imprecise"
+    },
+    {
+     "sentence": "A large positive z indicates a holdout result that is statistically unusual relative to the development folds (|z| > 2 ≈ p < 0.05, |z| > 3 ≈ p < 0.003 under approximate normality); it does not, by itself, constitute evidence of misconduct.",
+     "mark": "p < 0.003",
      "note": "imprecise"
     }
    ]

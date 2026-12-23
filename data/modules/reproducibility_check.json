@@ -150,6 +150,7 @@
   "ydnt7_v1",
   "yqxmf_v1",
   "z2uxb_v1",
+  "z3fke_v3",
   "z5v2s_v5",
   "z9kjf_v4",
   "zctw7_v1",
@@ -5933,6 +5934,261 @@
     }
    ],
    "scripts": 2
+  },
+  {
+   "id": "z3fke_v3",
+   "title": "ECLIPSE v2.0: A Reproducible Scaffold for Severe Confirmatory Testing through Preregistration, Single-Shot Validation, and Static-Analysis Screening",
+   "url": "https://osf.io/preprints/metaarxiv/z3fke_v3/",
+   "published": "2026-06-30T23:41:04.979833",
+   "report_page": true,
+   "findings": [
+    {
+     "file": "run_chain.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "run_outcomes.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "run_sweep.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "run_thresh.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "IndexError: list index out of range",
+     "missing_files": null
+    },
+    {
+     "file": "FOLD ECLIPSE.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "eclipse_v3.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "EOFError: EOF when reading a line",
+     "missing_files": "data.csv"
+    },
+    {
+     "file": "ONLY N3.py",
+     "outcome": "empty",
+     "reason": "other",
+     "message": null,
+     "missing_files": null
+    },
+    {
+     "file": "1.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "1.py: error: the following arguments are required: --sleep-edf-path",
+     "missing_files": null
+    },
+    {
+     "file": "Lab/AFH vs ECLIPSE/FOLD/NIVEL 4/2.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "Lab/AFH vs ECLIPSE/FOLD/NIVEL 4/3.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "4.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "CASCADA 2.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "CASCADA 3.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "CASCADA 4.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "CASCADA.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "Lab/AFH vs ECLIPSE/NEW/2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Data path not found: G:/Mi unidad/NEUROCIENCIA/AFH/EXPERIMENTO/FASE 2/SLEEP-EDF/SLEEPEDF/sleep-cassette",
+     "missing_files": null
+    },
+    {
+     "file": "3.2.1.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "3.2.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: 'subject'",
+     "missing_files": null
+    },
+    {
+     "file": "3.3.2.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'G:\\\\Mi unidad\\\\AFH\\\\PILOT_BETA\\\\HOLDOUT/holdout_results_base.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "3.3.3.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'G:\\\\Mi unidad\\\\AFH\\\\PILOT_BETA\\\\HOLDOUT/holdout_results_base.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "3.3.4.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'G:\\\\Mi unidad\\\\AFH\\\\PILOT_BETA\\\\HOLDOUT/holdout_results_base.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "3.3.PY",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'G:\\\\Mi unidad\\\\AFH\\\\PILOT_BETA\\\\HOLDOUT/holdout_results_base.csv'",
+     "missing_files": null
+    },
+    {
+     "file": "Lab/AFH vs ECLIPSE/NEW/3.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: No EDF encontrados en: G:\\Mi unidad\\NEUROCIENCIA\\AFH\\EXPERIMENTO\\FASE 2\\SLEEP-EDF\\SLEEPEDF\\sleep-cassette",
+     "missing_files": null
+    },
+    {
+     "file": "HOLD OUT VALIDATION V2.2.1.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "KeyError: 'subject'",
+     "missing_files": null
+    },
+    {
+     "file": "V2.2.1.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: No EDF encontrados en: G:\\Mi unidad\\NEUROCIENCIA\\AFH\\EXPERIMENTO\\FASE 2\\SLEEP-EDF\\SLEEPEDF\\sleep-cassette",
+     "missing_files": null
+    },
+    {
+     "file": "afh_experiment_complete.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: Data path not found: G:/Mi unidad/NEUROCIENCIA/AFH/EXPERIMENTO/FASE 2/SLEEP-EDF/SLEEPEDF/sleep-cassette",
+     "missing_files": null
+    },
+    {
+     "file": "Lab/AFH vs ECLIPSE/NEW/figures.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "Lab/HORIZON/Exploratory/HCTSA 2.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "HCTSA like exploration.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "catch22_analysis_v3.1.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "the script stopped without a message",
+     "missing_files": null
+    },
+    {
+     "file": "Filter1 binary wake n3.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: No Wake/N3 epochs found in checkpoints!",
+     "missing_files": null
+    },
+    {
+     "file": "filter1_spectral_baseline.py",
+     "outcome": "errored",
+     "reason": "other",
+     "message": "ValueError: No epochs loaded!",
+     "missing_files": null
+    },
+    {
+     "file": "verify_results.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'G:\\\\Mi unidad\\\\AFH\\\\GITHUB\\\\AFH-MODEL\\\\Experimentation\\\\IIT vs ECLIPSE\\\\V3.2\\\\processing_v3_2_2ch_fast_natural.pkl'",
+     "missing_files": null
+    },
+    {
+     "file": "analisis.py",
+     "outcome": "errored",
+     "reason": "file",
+     "message": "FileNotFoundError: [Errno 2] No such file or directory: 'G:\\\\Mi unidad\\\\NEUROCIENCIA\\\\AFH\\\\EXPERIMENTO\\\\REGISTERED REPORT\\\\TSUCHIYA\\\\S1_Data.xlsx'",
+     "missing_files": "s1_data.xlsx"
+    },
+    {
+     "file": "eclipse_core.py",
+     "outcome": "needs_a_person",
+     "reason": "interactive",
+     "message": "EOFError: EOF when reading a line",
+     "missing_files": "data.csv"
+    }
+   ],
+   "scripts": 83
   }
  ]
 }

@@ -150,6 +150,7 @@
   "ydnt7_v1",
   "yqxmf_v1",
   "z2uxb_v1",
+  "z3fke_v3",
   "z5v2s_v5",
   "z9kjf_v4",
   "zctw7_v1",
@@ -856,6 +857,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 42 files in 5 repositories.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/6hqys.\n-  We found 1 README file and 4 repositories without READMEs.\n-  We could not classify 1 file.\n-  We found 41 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "z3fke_v3",
+   "title": "ECLIPSE v2.0: A Reproducible Scaffold for Severe Confirmatory Testing through Preregistration, Single-Shot Validation, and Static-Analysis Screening",
+   "url": "https://osf.io/preprints/metaarxiv/z3fke_v3/",
+   "published": "2026-06-30T23:41:04.979833",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 226 files in 1 repository.\n-  We found 14 README files and 0 repositories without READMEs.\n-  The manuscript's studies and the repository's file groups do not match.\n-  We found 23 file naming problems to fix.",
    "findings": []
   }
  ]

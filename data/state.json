@@ -1,18 +1,8 @@
 {
  "newest": "2026-12-16T17:58:49.874146",
  "backfill_day": "2026-06-29",
- "backfill_sent": 130,
+ "backfill_sent": 131,
  "queue": [
-  {
-   "id": "ytcun_v2",
-   "published": "2026-06-30T23:43:45.413714",
-   "source": "older"
-  },
-  {
-   "id": "z3fke_v3",
-   "published": "2026-06-30T23:41:04.979833",
-   "source": "older"
-  },
   {
    "id": "wjpxk_v1",
    "published": "2026-06-30T20:29:23.126775",
@@ -26,6 +16,11 @@
   {
    "id": "xsn6r_v1",
    "published": "2026-06-30T18:47:58.678238",
+   "source": "older"
+  },
+  {
+   "id": "ytcun_v2",
+   "published": "2026-06-30T23:43:45.413714",
    "source": "older"
   }
  ],
@@ -50,8 +45,13 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-23T07:19:54+00:00",
+ "older_sent_at": "2026-12-23T08:39:49+00:00",
  "not_stored": {},
  "restarts": {},
- "source_down": {}
+ "source_down": {
+  "ytcun_v2": {
+   "n": 1,
+   "first": "2026-12-23T08:23:56+00:00"
+  }
+ }
 }

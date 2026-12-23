@@ -150,6 +150,7 @@
   "ydnt7_v1",
   "yqxmf_v1",
   "z2uxb_v1",
+  "z3fke_v3",
   "z5v2s_v5",
   "z9kjf_v4",
   "zctw7_v1",
@@ -826,6 +827,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found no codebook or README documentation for the 635 extracted data columns.",
+   "findings": []
+  },
+  {
+   "id": "z3fke_v3",
+   "title": "ECLIPSE v2.0: A Reproducible Scaffold for Severe Confirmatory Testing through Preregistration, Single-Shot Validation, and Static-Analysis Screening",
+   "url": "https://osf.io/preprints/metaarxiv/z3fke_v3/",
+   "published": "2026-06-30T23:41:04.979833",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found no codebook or README documentation for the 164 extracted data columns.",
    "findings": []
   }
  ]

@@ -150,6 +150,7 @@
   "ydnt7_v1",
   "yqxmf_v1",
   "z2uxb_v1",
+  "z3fke_v3",
   "z5v2s_v5",
   "z9kjf_v4",
   "zctw7_v1",
@@ -886,6 +887,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 2 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "z3fke_v3",
+   "title": "ECLIPSE v2.0: A Reproducible Scaffold for Severe Confirmatory Testing through Preregistration, Single-Shot Validation, and Static-Analysis Screening",
+   "url": "https://osf.io/preprints/metaarxiv/z3fke_v3/",
+   "published": "2026-06-30T23:41:04.979833",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 0 R, 91 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  5 code files (make_fig3.py, run_thresh.py, test_api.py, analisis.py, auditor_wrapper.py) had no comments.\n-  Libraries/imports were loaded in multiple places in chain_return.py, FOLD ECLIPSE.py, PAC AFH NIVEL 1.py, eclipse_v3.py, PAC AFH NIVEL 2.py, eclipse_v3.py, HCTSA 2.py, HCTSA 3.py, OJITO.py, OJITO_2.py, hctsa discovery.py, 1.py, 2.py, 3.py, 4.py, CASCADA 2.py, CASCADA 3.py, CASCADA 4.py, CASCADA.py, f.py, 2.py, ada.py, afh_experiment_complete.py, eclipse_v4.py, ECLIPSE 3.7.py, ECLIPSE 4.1.py, HCTSA 2.py, HCTSA like exploration.py, catch22_analysis_v3.1.py, Filter1 binary wake n3.py, filter1_spectral_baseline.py, IIT vs ECLIPSE v2.py, IIT vs ECLIPSE v3.2.py, audit_eclipse.py, test_api.py, verify_results.py, f.py, simulate_afh_predictions.py, simulate_afh_predictions.py, ECLIPSE 3.7.py, ECLIPSE 4.1.py, 01_study1_eis_coherence.py, 02_study2_stds_characterization.py, 03_study3_code_auditor_benchmark.py, 04_stds_screening_cutoffs.py, 05_figures.py, eclipse_core.py, eis_wrapper.py.\n-  A list of Python packages was found (requirements.txt, requirements.txt, requirements_frozen.txt, requirements.txt).",
    "findings": []
   }
  ]
