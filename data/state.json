@@ -1,14 +1,8 @@
 {
  "newest": "2026-12-16T17:58:49.874146",
  "backfill_day": "2026-07-01",
- "backfill_sent": 129,
- "queue": [
-  {
-   "id": "ukq73_v1",
-   "published": "2026-07-02T22:58:34.603775",
-   "source": "older"
-  }
- ],
+ "backfill_sent": 130,
+ "queue": [],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
@@ -30,13 +24,8 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-23T06:15:57+00:00",
+ "older_sent_at": "2026-12-23T07:19:54+00:00",
  "not_stored": {},
  "restarts": {},
- "source_down": {
-  "ukq73_v1": {
-   "n": 1,
-   "first": "2026-12-23T06:17:32+00:00"
-  }
- }
+ "source_down": {}
 }

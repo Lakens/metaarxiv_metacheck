@@ -132,6 +132,7 @@
   "tvekx_v1",
   "tvxc5_v1",
   "u2pb9_v1",
+  "ukq73_v1",
   "uwqxa_v1",
   "vdzwg_v1",
   "vfw57_v1",
@@ -112088,6 +112089,1277 @@
      "column": null,
      "label": "excluded",
      "detail": "16 columns are empty or have a blank header."
+    }
+   ]
+  },
+  {
+   "id": "ukq73_v1",
+   "title": "Mapping Cross-Disciplinary Perspectives on Responsible Conduct of Research:  A Delphi Study",
+   "url": "https://osf.io/preprints/metaarxiv/ukq73_v1/",
+   "published": "2026-07-02T22:58:34.603775",
+   "report_page": true,
+   "light": "red",
+   "summary": "-  We classified 42 files: 7 data, 2 code, 29 documentation, 3 materials, 1 unknown.\n-  We found 6 tabular data files and extracted 635 columns from 6 of them.\n-  We grouped the files into 5 study groups (ex1, ex2, ex3, ex4, ex5), plus 1 collection-level file (README/ro-crate metadata). We ran automated data-quality checks on 635 columns; 190 columns have at least one potential issue (167 columns whose name contains file-illegal characters or is excessively long; 11 columns whose names become identical when special characters are removed; 5 columns with inconsistent category casing; 3 columns whose name suggests personal information; 3 columns with leading/trailing whitespace; 2 columns with no observed values (entirely empty); 2 columns of free text that may contain personal detail; 1 column with numeric values stored as text). We detected demographic columns for Age, Gender.",
+   "findings": [
+    {
+     "file": "Phase2Round2Ratings.csv",
+     "column": "Discipline",
+     "label": "Whitespace",
+     "detail": "4 values with leading/trailing whitespace: \"Art And Design \", \"Performing Arts \", \"Political Psychology \", \"Psychology \""
+    },
+    {
+     "file": "Phase2Round2Ratings.csv",
+     "column": "Reproducibility/replicability/repeatability",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round2Ratings.csv",
+     "column": "Accurate representation of source material/data",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round2Ratings.csv",
+     "column": "Openness to new approaches/epistemic diversity",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round2Ratings.csv",
+     "column": "Ethical treatment of/care for research, objects, subjects & participants",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Phase2Round2Ratings.csv",
+     "column": "Open & accessible dissemination of insights/findings",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round2Ratings.csv",
+     "column": "Collaboration/division of labour",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round2Ratings.csv",
+     "column": "Responsible management of research data/evidence",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round1Ratings.csv",
+     "column": "Discipline",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \"The intersection of Biological Anthropology (Human Genetics/mics) and Law \""
+    },
+    {
+     "file": "Phase2Round1Ratings.csv",
+     "column": "Reproducibility/replicability/repeatability",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round1Ratings.csv",
+     "column": "Accurate representation of source material/data",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round1Ratings.csv",
+     "column": "Openness to new approaches/epistemic diversity",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round1Ratings.csv",
+     "column": "Ethical treatment of/care for research, objects, subjects & participants",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Phase2Round1Ratings.csv",
+     "column": "Open & accessible dissemination of insights/findings",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round1Ratings.csv",
+     "column": "Collaboration/division of labour",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round1Ratings.csv",
+     "column": "Responsible management of research data/evidence",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Phase2Round3Ratings.csv",
+     "column": "Discipline",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \"Art And Design \", \"Political Psychology \", \"Psychology \""
+    },
+    {
+     "file": "Full_Text_Screen_RRP_SR.xlsx",
+     "column": "Include",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Y/y"
+    },
+    {
+     "file": "Full_Text_Screen_RRP_SR.xlsx",
+     "column": "Publication Year",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 12 values cannot be parsed: \"Bolton, Ruth N.\", \"Bramstedt, KA\", \"Brennan, Maurice\", \"Elliott, Tracey; Fazeen, Bisma; Asrat, Asfawossen; Cetto, Ana María; Eriksson, Stefan; Looi, Lai Meng; Negra, Diane\", \"Holbrook, A; Dally, K; Avery, C; Lovat, T; Fairbairn, H\", \"Kretser, A…"
+    },
+    {
+     "file": "Full_Text_Screen_RRP_SR.xlsx",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Science and Engineering Ethics/SCIENCE AND ENGINEERING ETHICS; Journal of Clinical Epidemiology/JOURNAL OF CLINICAL EPIDEMIOLOGY; Journal of Empirical Research on Human Research Ethics/JOURNAL OF EMPIRICAL RESEARCH ON HUMAN RESEARCH ETHICS; Science and Public Poli…"
+    },
+    {
+     "file": "Full_Text_Screen_RRP_SR.xlsx",
+     "column": "Abstract Note",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1236 characters, 100% distinct, 61% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "RRP_SR_AbstractScreen.xlsx",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: RESPONSIBLE RESEARCH PUBLICATION: INTERNATIONAL STANDARDS FOR AUTHORS/Responsible Research Publication: International Standards for Authors"
+    },
+    {
+     "file": "RRP_SR_AbstractScreen.xlsx",
+     "column": "Publication Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Qualitative Research/QUALITATIVE RESEARCH; NATURE/Nature; SCIENCE AND ENGINEERING ETHICS/Science and Engineering Ethics; JOURNAL OF CLINICAL EPIDEMIOLOGY/Journal of Clinical Epidemiology; Ethics & Behavior/ETHICS & BEHAVIOR; Journal of Empirical Research on Human …"
+    },
+    {
+     "file": "RRP_SR_AbstractScreen.xlsx",
+     "column": "Abstract Note",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 1290 characters, 100% distinct, 57% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "Document Name",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: De Saille/de Saille"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "start_time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 469 values are missing."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "end_time",
+     "label": "Empty column",
+     "detail": "Column is empty: all 469 values are missing."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "Accountability - core principal of good gov., together w openness (i.e., institutional transparency)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 100 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "COI",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"COI\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "COI",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"COI\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "CoC can set RR approach to sharing genomic/clinical data",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "IP issues",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"IP_issues\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "IP issues",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"IP_issues\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "Look beyond RCTs to other methods that acknowledge community complexity",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 71 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: beneficence",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: collect minimal desired by users",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: design devices to protect privacy as defaulty",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: design for unobtrusiveness in devices",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: embed D&I in design",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: ensure data processing protocols transparent/accountable",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: establish/maintain trust between health tech users and providers",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"); a length of 70 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: give users control over data",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: inform users about risks of data collection",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: non-maleficience",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: provide usable/accessible data to users",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: respect pop. and indiv. privacy",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: respect user autonomy",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: use alt consent mechanisms when sharing data",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "R HT: use robust transparency mechanisms in data protocols",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RBBM: both create fundamental knowledge and address pressing issues",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RBBM: both create fundamental knowledge and address pressing issues",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RBBM: develop knowledge that benefits society",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RBBM: diversify knowledge dissemination",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RBBM: diversity in res. themes, methods, contributorship",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RBBM: engage different stakeholders",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RBBM: prioritize engaging different stakeholders",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RBBM: research should implement sound methods and processes",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RBBM: reward res. that impacts diverse stakeholders",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - assessment: acknowledge diversity in research activities",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - assessment: assess research practices",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - assessment: rewards OS",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - assessment: value non-pub contributions",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - effect of education/training on RR needs further study",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - involvement of others in community in presenting study information",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 71 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - involvement such that RR can be implemented in design/development of new things",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 84 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - involvement such that stakeholders can eval outcomes/options in terms of societal needs/values",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 99 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - involvement such that stakeholders can obtain info on consequences, outcomes and options",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 93 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - open reflection to collective deliberation among diverse stakeholders",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 74 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - open up to other voices in discourse, such as stakeholders/public",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 70 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - purpose to democratically open and realize new areas of public value for science",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 85 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - rapidly evolving, ambiguous in motivation, conceptualization/translation into practice",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 91 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR - responsible peer review?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR about engaging with stakeholders, and IPs are stakeholders - recognize their right to participation/inclusion",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 112 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR can learn from tools in genomics res governance to steer sharing/stewardship",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 79 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR fieldwork - build recip. relationships attentive to social context of research, situatedness in context, responsibilities between res. and part.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 147 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR indig guiding Qs:  ICM authority in analysing res?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR indig guiding Qs:  ICM authority in implementation of design?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR indig guiding Qs:  are ICMs included in study initiation?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR indig guiding Qs:  are findings reported in context of interests of ICMs?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 76 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR indig guiding Qs:  findings accessible to ICMs?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR indig guiding Qs:  study report IPRs/risks for ICMs?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR indig guiding Qs:  study report ethics?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR indig guiding Qs:  study report outputs for ICM?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR indig guiding Qs:  to what level do ICMs have authority in the res design?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"?\"); a length of 77 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "RR means ethical engagement with all stakeholders. working with IC food items requires respecting rights of ICM.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 112 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "Who ensures respect maintained?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "a multispecies existence requires RR that recognizes nonhuman participation",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 75 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "access - are findings accessible to indig comm. members?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "accountability",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"accountability\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "accountability",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"accountability\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "address cultural/ethical",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "address cultural/ethical",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "adherence to rules/regs/protocols",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "adopting res codes/policies at institutional level",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "all coauthors have the responsibility to ensure proper data use/interpretation",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 78 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "apply innovative particip. models that link community with clin. prac",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 69 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "aspirational values",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"aspirational_values\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "aspirational values",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"aspirational_values\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "capacity building - make people aware of responsibilites - training and mentoring",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 81 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "collab with non-nationals should have local researcher as co-investigator with equal responsibility",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 99 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "communicating about procedures, policies etc is as important as development (if no one knows they're there they won't be used)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 126 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "consider children's right to know/privacy, versus parents' need to know",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 71 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "consider implications for all stakeholders, harm at every level should be assessed",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 82 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "credit - how indig. comm. members credited for contributions?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "current polict aims at improving responsiveness but fails because its reactive and exclusionary, rather than responsive and inclusive",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 133 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "define who community/stakeholders are, adequately represent them",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "describe methods clearly and unambiguously so as to be confirmed by others",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 74 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "disclose all COI/funding sources",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "disparity bet. tech advances and governance systems stresses society's ability to act responsibly",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 97 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "durable, communal CoC within a human rights framework that realises sharing of science for all while providing attribution",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 122 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "embed SS/SH scholars in animal facilities",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "emerging technologies (e.g., NT) outpacing regulatory structures, pol responses, ed systems etc",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 95 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "enabling nonhuman participation leads to reconsidering RR in a multispecies light",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 81 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "enlarge sphere of ethics - e.g.,  fish/animals require permission like people",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 77 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "establish meaningful research aim/hypotheses",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "establish responsibilities and accountabilities at outset of project",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "ethical payment policies encourage equity and nonfinancial strategies",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 69 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "ethicists - ability to challenge, explain, motivate arguments - bioethics",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 73 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "ethics - did study report ethics?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "ethics training stand-alone, not with other courses, generic, apply broadly",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 75 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "facilitate public health/user engagement w research via health-tech",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 67 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "facilities/support for RR urgently needed",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "focus on protecting against harm rather than on promoting good development",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 74 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "food samples must be collected and analysed responsibly, legally and with permission of ICM.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 92 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "formation of a comm. advisory/aboriginal reference group essential to governance/efficacy in res process, and upholding indig. knowledge etc",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 140 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "freedom of research/teaching (15)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "good institutional culture of support can develop decentralised and less bureaucrative trust-based systems",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 106 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "guidelines in place in advance of research to clarify roles of all PIs",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 70 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "honesty",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"honesty\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "honesty",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"honesty\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "honour indig sovereignty/rights",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "how will the project proceed correctly?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "implementation of RRI should involve concrete elements (e.g., deliverables, milestones)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 87 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "important that institutions have clear written policy/procedure so that plagiarism is managed and appropriately handled",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 119 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "important to create awareness of publication QRPs within the context of planning a res career and pub strategy",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 110 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "inclusion of ICM in the res respectfully, reciprocally, preserving self-determinism",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 83 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "information on stem cell shouldn't be too tech, communicated in understandable form, give insights into risks and effects, and easily accessible",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 144 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "institutionalise nanotech governance in res, ed, manufacturing and med for societal benefit",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 91 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "institutionalized assessment doesn't provide all res necessary for RR development",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 81 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "institutions need to promote culture that encourages res to consider the ethics of their research",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 97 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "integrity",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"integrity\" when special characters are replaced, the same as 3 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "integrity",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"integrity\" when special characters are replaced, the same as 3 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "integrity",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"integrity\" when special characters are replaced, the same as 3 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "integrity",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"integrity\" when special characters are replaced, the same as 3 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "leaders should engender culture that welcomes questions and openness",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 68 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "minimum risk defined in relation to average children - greater risk not permitted if a child is sicker or less safe than average",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 128 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "monitor/investigate misconduct",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "moral progress (how can nanotech create cog, social and environm. value)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "national and individual level factors for RR engagement and contentment",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 71 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "need to better support and train supervisors to mentor responsibly (and to even evaluate that guidance)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 103 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "non-inclusive political culture major barrior to democratic governance",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 70 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "non-maleficence - did study address intel. property rights or risks for indig?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 78 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "non-maleficence - did study address intel. property rights or risks for indig?",
+     "label": "Personal info (column name)",
+     "detail": "Column name suggests personal information (matched: address). Review before sharing."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "org. stress time management skills can alleviate pressure leading to corner-cutting",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 83 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "outputs - did study report any outputs for indig. comm?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "patients help dissem information - function as a bridge to other patients",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 73 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "periodic red teaming to ensure understanding of performance of DNA sequence screening systems",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 93 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "preventing conduct problems by ed, training, mentoring and policy is better than trying to resolve problems.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 108 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "principle: Broad dissemination",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "principle: impact on stakeholders",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "principle: reliable knowledge",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "principle: value of plurality/multidisc. collab",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "principle: valuing basic/applied",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "principles: service to society",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "principles: stakeholder involvement",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "prioritizing fairness/equity beyond immediate impacts",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "projects should consider integrating all aspects of RRI - picking one is fragmenting the framework.",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 99 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "proportionate review of indig research (not perpetuate vulnerable label)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 72 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "questionnaire for field researchers - power imbalance, vulnerable participants",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 78 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "reflexivity",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"reflexivity\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "reflexivity",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"reflexivity\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "reflexivity",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"reflexivity\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "relevance - are findings reported in the context of concerns, issues, interests defined by indig?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"); a length of 97 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "report clear about limitations and deviations from protocol\\",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\\\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "report results balanced and modest/don't overinflate importance esp. wrt media/journalists",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 90 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A n…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "reporting of animal/human res",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "res ethics",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"res_ethics\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "res ethics",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"res_ethics\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "res. climate = shared perceptions of research culture\\",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\\\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "respect/care for indig interests and benefits",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "respectfulness/respect",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "responsiveness",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"responsiveness\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "responsiveness",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"responsiveness\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "results need to be concrete, practical, and in-depth and at individual, local, discipline- and institutional levels",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 115 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "seeing microorgs as participants can lead to more effective and responsible res design",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 86 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "seek/support collab with indig students",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "selection/eval of proposals",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "should build in reflection and deliberation in design of products",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 65 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "should develop/communicate clear specific formal procedures to translate guidelines into good reactions to reports of misconduct",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"); a length of 128 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "should publish public reports about RI investigations, including results and measures against WB retaliation",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 108 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "sources of harm early warnings - to be overconfident is to miss warnings and lead to error",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 90 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "supervision/mentoring",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "tension: OA ideal but not at the expense of peer review",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "tension: data sharing a virtue but not at the expense of privacy/protection of participants",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\":\", \"/\"); a length of 91 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "to regulate adverse tech effects, regulation should be sufficiently sustainable and tech neutral",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 96 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "training and mentorship - moral training, teaching ethical conduct",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 66 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "training done properly - multiple guidelines (experts, interactive, frequent, spaced out, not mandatory)",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 104 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "transparency",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"transparency\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "transparency",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"transparency\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "transparency",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"transparency\" when special characters are replaced, the same as 2 other identically named columns: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "updating/implementing RI policy",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "updating/implementing RI policy",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"updating_implementing_RI_policy\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "updating/implementing RI policy",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "updating/implementing RI policy",
+     "label": "Colliding column names",
+     "detail": "Column name becomes \"updating_implementing_RI_policy\" when special characters are replaced, the same as 1 other identically named column: tools that sanitize names (R's make.names(), SPSS/SAS/Stata import, codebook section links) cannot tell these columns apart."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "use metaphor to become more responsible wrt nonhuman participants",
+     "label": "Problematic column name",
+     "detail": "Column name has a length of 65 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "value indig participation/intellectual labour",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "what are the origins of the res.?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "who approves research in indig communities?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "who has control?",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Scoping Review – statistical data.csv",
+     "column": "CG_Fairness/credit",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"/\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
     }
    ]
   }

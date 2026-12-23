@@ -132,6 +132,7 @@
   "tvekx_v1",
   "tvxc5_v1",
   "u2pb9_v1",
+  "ukq73_v1",
   "uwqxa_v1",
   "vdzwg_v1",
   "vfw57_v1",
@@ -845,6 +846,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 18 files in 2 repositories.\n-  We found 0 README files and 2 repositories without READMEs.\n-  We found 7 file naming problems to fix.",
+   "findings": []
+  },
+  {
+   "id": "ukq73_v1",
+   "title": "Mapping Cross-Disciplinary Perspectives on Responsible Conduct of Research:  A Delphi Study",
+   "url": "https://osf.io/preprints/metaarxiv/ukq73_v1/",
+   "published": "2026-07-02T22:58:34.603775",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 42 files in 5 repositories.\n-  We did not check 1 linked preregistration or protocol as a deposit of data and code: https://osf.io/6hqys.\n-  We found 1 README file and 4 repositories without READMEs.\n-  We could not classify 1 file.\n-  We found 41 file naming problems to fix.",
    "findings": []
   }
  ]

@@ -132,6 +132,7 @@
   "tvekx_v1",
   "tvxc5_v1",
   "u2pb9_v1",
+  "ukq73_v1",
   "uwqxa_v1",
   "vdzwg_v1",
   "vfw57_v1",
@@ -875,6 +876,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "-  We found 1 R, 0 Python, 0 SAS, 0 SPSS, 2 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
+   "findings": []
+  },
+  {
+   "id": "ukq73_v1",
+   "title": "Mapping Cross-Disciplinary Perspectives on Responsible Conduct of Research:  A Delphi Study",
+   "url": "https://osf.io/preprints/metaarxiv/ukq73_v1/",
+   "published": "2026-07-02T22:58:34.603775",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We found 2 R, 0 Python, 0 SAS, 0 SPSS, 0 Stata, 0 Mplus, 0 MATLAB, and 0 JASP code files.\n-  All your code files had comments.\n-  All libraries/imports were loaded in one block.\n-  No pinned R/package environment (renv.lock, sessionInfo(), or groundhog/checkpoint) was found. Consider adding a solution to improve computational reproducibility.",
    "findings": []
   }
  ]
