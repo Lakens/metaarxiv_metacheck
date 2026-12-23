@@ -12,6 +12,7 @@
   "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
+  "4epm5_v1",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -2251,6 +2252,52 @@
      "reference": "Nosek, Brian A., Timothy M. Errington, Noah Haber, Theresa Stankov, and An- drew H. Tyner. 2026. \"A Brief Glossary of Terms about Repeatability: Replicability, Robust- ness, and Reproducibility. \" MetaArXiv. https://doi.org/10.31222/osf.io/mqfp4 _ v1. Open Science Collaboration. 2015. \"Estimating the Reproducibility of Psychological Sci- ence. \" Science, 349(6251): aac4716. https://doi.org/10.1126/science.aac4716.",
      "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
      "note": "4 comments on PubPeer (by Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro, Heterorhabditis megidis)"
+    }
+   ]
+  },
+  {
+   "id": "4epm5_v1",
+   "title": "The Science of Philanthropy Cleanup",
+   "url": "https://osf.io/preprints/metaarxiv/4epm5_v1/",
+   "published": "2026-07-10T20:31:55.603786",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 7 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Camerer, C. F., Dreber, A., Holzmeister, F., Ho, T. H., Huber, J., Johannesson, M., … & Wu, H. (2018). Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour, 2(9), 637-644. https://doi.org/10.1038/s41562-018-0399-z",
+     "link": "https://pubpeer.com/publications/897A318DA219E2FBB083E2CEF9B334",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Lydia M. Maniatis)"
+    },
+    {
+     "reference": "Chatterjee, P., Rose, R. L., & Sinha, J. (2013). RETRACTED ARTICLE: Why money meanings matter in decisions to donate time and money. Marketing Letters, 24, 109-118. https://doi.org/10.1007/s11002-012-9215-0",
+     "link": "https://pubpeer.com/publications/783BAA1E1350C7870863AF70C4A79B",
+     "note": "4 comments on PubPeer (by Unregistered Submission, Coprinopsis laanii, Schisandra viridis)"
+    },
+    {
+     "reference": "Gelman, A., & Loken, E. (2014). The statistical crisis in science data-dependent analysis-a \"garden of forking paths\"-explains why many statistically significant comparisons don't hold up. American Scientist, 102(6), 460-465. https://www.jstor.org/stable/43707868",
+     "link": "https://pubpeer.com/publications/675F7FA05CCEA5E476322986A9B932",
+     "note": "1 comment on PubPeer (by Kleber Neves)"
+    },
+    {
+     "reference": "Nuijten, M. B., Hartgerink, C. H., Van Assen, M. A., Epskamp, S., & Wicherts, J. M. (2016). The prevalence of statistical reporting errors in psychology (1985-2013). Behavior Research Methods, 48(4), 1205-1226. https://doi.org/10.3758/s13428-015-0664-2",
+     "link": "https://pubpeer.com/publications/2B9320F0BCF7929F575AA29450599F",
+     "note": "31 comments on PubPeer (by Peer 1, Thomas Schmidt, Michèle B. Nuijten, Chris H. J. Hartgerink, Nicholas J. L. Brown, Unregistered Submission, Peer 7, Peer 8, Peer 9, Peer 10)"
+    },
+    {
+     "reference": "Open Science Collaboration. (2015). Estimating the reproducibility of psychological science. Science, 349(6251). https://doi.org/10.1126/science.aac4716",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro, Heterorhabditis megidis)"
+    },
+    {
+     "reference": "Youyou, W., Yang, Y., & Uzzi, B. (2023). A discipline-wide investigation of the replicability of Psychology papers over the past two decades. Proceedings of the National Academy of Sciences, 120(6), e2208863120. https://doi.org/10.1073/pnas.2208863120",
+     "link": "https://pubpeer.com/publications/2EFEEFD89C7465A82D25F668A00732",
+     "note": "1 comment on PubPeer (by Tsaiorchis neottianthoides)"
+    },
+    {
+     "reference": "Serra-Garcia, M., & Gneezy, U. (2021). Nonreplicable publications are cited more than replicable ones. Science Advances, 7(21), eabd1705. https://doi.org/10.1126/sciadv.abd1705",
+     "link": "https://pubpeer.com/publications/ECEA0C3C17023D07ACBCE492ADBEE4",
+     "note": "2 comments on PubPeer (by Teia anartoides, Zygiella x-notata)"
     }
    ]
   }

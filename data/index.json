@@ -5422,6 +5422,43 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "4epm5_v1",
+   "base_id": "4epm5",
+   "version": 1,
+   "title": "The Science of Philanthropy Cleanup",
+   "authors": [
+    "Rene Bekkers",
+    "Max Littel",
+    "Stephanie Koolen-Maas",
+    "Hoda Fahimpour",
+    "Arthur Gautier",
+    "Wahideh Achbari"
+   ],
+   "published": "2026-07-10T20:31:55.603786",
+   "url": "https://osf.io/preprints/metaarxiv/4epm5_v1/",
+   "checked": "2026-12-23T01:27:41+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "green",
+    "stat_p_nonsig": "yellow",
+    "stat_effect_size": "red",
+    "repo_check": "yellow",
+    "code_check": "yellow",
+    "data_check": "yellow",
+    "codebook_check": "yellow",
+    "scale_check": "na",
+    "reproducibility_check": "yellow",
+    "ref_pubpeer": "info",
+    "ref_retraction": "info",
+    "ref_replication": "info"
+   }
   }
  ]
 }

@@ -1,13 +1,8 @@
 {
  "newest": "2026-12-16T17:58:49.874146",
  "backfill_day": "2026-07-09",
- "backfill_sent": 125,
+ "backfill_sent": 126,
  "queue": [
-  {
-   "id": "4epm5_v1",
-   "published": "2026-07-10T20:31:55.603786",
-   "source": "older"
-  },
   {
    "id": "wd7r5_v1",
    "published": "2026-07-10T20:28:48.215100",
@@ -27,10 +22,15 @@
    "tries": 2,
    "checked": "2026-12-12T06:33:27+00:00",
    "why": "We could not check 17 repositories: https://doi.org/10.17605/OSF.IO/GMCU7 (API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/2w4pq (API rate limit exhausted: Your OSF key has reached OSF's limit. Check "
+  },
+  "4epm5_v1": {
+   "tries": 0,
+   "checked": "2026-12-23T01:27:41+00:00",
+   "why": "We found 22 OSF links, but no accessible registrations. 10 OSF links could not be checked, because the OSF did not answer."
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-23T00:05:54+00:00",
+ "older_sent_at": "2026-12-23T01:27:27+00:00",
  "not_stored": {},
  "restarts": {},
  "source_down": {}

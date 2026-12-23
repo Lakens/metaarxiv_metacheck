@@ -12,6 +12,7 @@
   "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
+  "4epm5_v1",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -463,6 +464,27 @@
      "reference": "Camerer, Colin F., Anna Dreber, Felix Holzmeister, Teck-Hua Ho, Jürgen Huber, Magnus Johannesson, Michael Kirchler, Gideon Nave, Brian A. Nosek, Thomas Pfeiffer, et al. 2018. \"Evaluating the Replicability of Social Science Experiments in Na- ture and Science between 2010 and 2015. \" Nature Human Behaviour, 2(9): 637-644. https://doi.org/10.1038/s41562-018-0399-z.",
      "link": "https://doi.org/10.1073/pnas.2103313118",
      "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
+    }
+   ]
+  },
+  {
+   "id": "4epm5_v1",
+   "title": "The Science of Philanthropy Cleanup",
+   "url": "https://osf.io/preprints/metaarxiv/4epm5_v1/",
+   "published": "2026-07-10T20:31:55.603786",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 2 replications for 2 originals you cited.",
+   "findings": [
+    {
+     "reference": "Camerer, C. F., Dreber, A., Holzmeister, F., Ho, T. H., Huber, J., Johannesson, M., … & Wu, H. (2018). Evaluating the replicability of social science experiments in Nature and Science between 2010 and 2015. Nature Human Behaviour, 2(9), 637-644. https://doi.org/10.1038/s41562-018-0399-z",
+     "link": "https://doi.org/10.1073/pnas.2103313118",
+     "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
+    },
+    {
+     "reference": "Haley, K. J., & Fessler, D. M. T. (2005). Nobody's watching? Evolution and Human Behavior, 26(3), 245-256. https://doi.org/10.1016/j.evolhumbehav.2005.01.002",
+     "link": "https://research.rug.nl/en/publications/159c0c41-58c5-4907-ab7f-79d9675d9d21",
+     "note": "Replication, outcome: failed. Jolij, J., & Haan, T. d. (2014). Failure to replicate increasing generosity by eyes. University of Groningen research database (University of Groningen / Centre for Information Technology)."
     }
    ]
   }

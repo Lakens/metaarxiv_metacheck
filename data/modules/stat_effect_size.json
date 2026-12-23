@@ -12,6 +12,7 @@
   "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
+  "4epm5_v1",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -403,6 +404,27 @@
     {
      "sentence": "Consider, for instance, the result, t(48) = 1.43, p = .158.",
      "mark": "t(48) = 1.43",
+     "note": "No effect size reported with this test."
+    }
+   ]
+  },
+  {
+   "id": "4epm5_v1",
+   "title": "The Science of Philanthropy Cleanup",
+   "url": "https://osf.io/preprints/metaarxiv/4epm5_v1/",
+   "published": "2026-07-10T20:31:55.603786",
+   "report_page": true,
+   "light": "red",
+   "summary": "We found 2 t-tests and/or F-tests where effect sizes are not reported. Check these tests in the table below, and consider adding effect sizes.",
+   "findings": [
+    {
+     "sentence": "Median regression indicates that the number of observations in replicated studies are not associated with results of replications having similar or different results, when the difference in study designs is taken into account (coefficient: -117 (SE: 1410.279), t = -0.08, p = .934).",
+     "mark": "t = -0.08",
+     "note": "No effect size reported with this test."
+    },
+    {
+     "sentence": "Median regression indicates that the number of citations for replicated studies is not different for replications having similar or different results, when the difference in study designs is taken into account (coefficient: 8 (SE: 16.570), t = 0.48, p = .630).",
+     "mark": "t = 0.48",
      "note": "No effect size reported with this test."
     }
    ]

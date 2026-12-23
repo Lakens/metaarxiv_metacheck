@@ -12,6 +12,7 @@
   "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
+  "4epm5_v1",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -462,6 +463,16 @@
    "report_page": true,
    "light": "yellow",
    "summary": "We found 2 non-significant p values that should be checked for appropriate interpretation.",
+   "findings": []
+  },
+  {
+   "id": "4epm5_v1",
+   "title": "The Science of Philanthropy Cleanup",
+   "url": "https://osf.io/preprints/metaarxiv/4epm5_v1/",
+   "published": "2026-07-10T20:31:55.603786",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "We found 4 non-significant p values that should be checked for appropriate interpretation.",
    "findings": []
   }
  ]

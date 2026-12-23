@@ -12,6 +12,7 @@
   "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
+  "4epm5_v1",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -320,6 +321,25 @@
     {
      "reference": "M. R. Mehra, S. S. Desai, F. Ruschitzka, A. N. Patel. (2020). Hydroxychloroquine or chloroquine with or without a macrolide for treatment of COVID-19: A multinational registry analysis. The Lancet. https://doi.org/10.1016/S0140-6736(20)31290-3​",
      "note": "In the RetractionWatch database: Correction;Expression of concern;Retraction"
+    }
+   ]
+  },
+  {
+   "id": "4epm5_v1",
+   "title": "The Science of Philanthropy Cleanup",
+   "url": "https://osf.io/preprints/metaarxiv/4epm5_v1/",
+   "published": "2026-07-10T20:31:55.603786",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 2 articles in the RetractionWatch database.",
+   "findings": [
+    {
+     "reference": "Chatterjee, P., Rose, R. L., & Sinha, J. (2013). RETRACTED ARTICLE: Why money meanings matter in decisions to donate time and money. Marketing Letters, 24, 109-118. https://doi.org/10.1007/s11002-012-9215-0",
+     "note": "In the RetractionWatch database: Retraction"
+    },
+    {
+     "reference": "Sanna, L. J., Chang, E. C., Miceli, P. M., & Lundberg, K. B. (2011). RETRACTED: Rising up to higher virtues: Experiencing elevated physical height uplifts prosocial actions. Journal of Experimental Social Psychology, 47, 472-476. https://doi.org/10.1016/j.jesp.2010.12.013",
+     "note": "In the RetractionWatch database: Retraction"
     }
    ]
   }

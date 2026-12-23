@@ -12,6 +12,7 @@
   "43r8z_v1",
   "468vt_v1",
   "4e3ps_v3",
+  "4epm5_v1",
   "4qmua_v4",
   "4vsny_v1",
   "4wdg8_v1",
@@ -111486,6 +111487,605 @@
      "column": null,
      "label": "Table inside an R object",
      "detail": "This file holds an R object, not a table that can be read without R. It is an R list. metacheck read the table at `[[1199]]` (one of 1896 tables found in the file); nothing else in the file was checked. Share the data in an open format such as CSV."
+    }
+   ]
+  },
+  {
+   "id": "4epm5_v1",
+   "title": "The Science of Philanthropy Cleanup",
+   "url": "https://osf.io/preprints/metaarxiv/4epm5_v1/",
+   "published": "2026-07-10T20:31:55.603786",
+   "report_page": true,
+   "light": "yellow",
+   "summary": "-  We classified 18 files: 7 data, 3 code, 8 documentation.\n-  We found 7 tabular data files and extracted 428 columns from 7 of them.\n-  We grouped the files into 2 study groups (ex1, ex2). We ran automated data-quality checks on 428 columns; 77 columns have at least one potential issue (38 columns with no observed values (entirely empty); 12 columns with numeric values stored as text; 11 columns with leading/trailing whitespace; 9 columns with inconsistent category casing; 5 columns of free text that may contain personal detail; 4 columns whose name contains file-illegal characters or is excessively long; 3 columns whose values look like personal information). 3 of 4 spreadsheet files have at least one formatting issue (colour coding, merged cells, empty rows/columns, or an offset header).",
+   "findings": [
+    {
+     "file": "Cleanup_Retractions.xlsx [GS retraction philanthropy]",
+     "column": "studyID",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"Retracted\""
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx [GS retraction philanthropy]",
+     "column": "GSresult",
+     "label": "Numeric as text",
+     "detail": "Column is 92% numeric but 1 value cannot be parsed: \"Source\""
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx [GS retraction charitable giving]",
+     "column": "studyID",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"Retracted\""
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx [GS retraction charitable giving]",
+     "column": "GSresult",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"Source\""
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx [GS retraction donations]",
+     "column": "studyID",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"Retracted\""
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx [GS retraction donations]",
+     "column": "GSresult",
+     "label": "Numeric as text",
+     "detail": "Column is 89% numeric but 1 value cannot be parsed: \"Source\""
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx [GS retraction charitable behavi]",
+     "column": "studyID",
+     "label": "Numeric as text",
+     "detail": "Column is 96% numeric but 1 value cannot be parsed: \"Retracted\""
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx [GS retraction charitable behavi]",
+     "column": "GSresult",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"Source\""
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "Title",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Part II: a step-by-step guide to latent class analysis/Part II: A Step-by-Step Guide to Latent Class Analysis; Sachregister/SACHREGISTER; Vorwort/VORWORT; INHALTSVERZEICHNIS/Inhaltsverzeichnis; Register/REGISTER; EINLEITUNG/Einleitung; Personenregister/PERSONENREG…"
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "Institution",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Aix-Marseille Université, URMITE, UM63, CNRS7278, IRD198, INSERM 1095, Institut Hospitalo-Universitaire Méditerranée-Infection, Faculté de médecine, Marseille, France; Special Infectious Agents Unit, King Fahd Medical Research Center, King Abdulaziz University, Je…"
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "Institution",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (56 values, 0%). Review before sharing."
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "Journal",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: NeuroToxicology/Neurotoxicology; The Journal of Urology/The journal of Urology; 2011 International Conference on Electric Information and Control Engineering/2011 international Conference on Electric Information and Control Engineering/2011 International Conferenc…"
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "Publisher",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Springer/springer; PLoS/plos/PLos; Elsevier/elsevier"
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "Author",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: QunXue Su;Hao Shen;Bei Gu;Ning Zhu/Qunxue Su;Hao Shen;Bei Gu;Ning Zhu; Pouya Ghamari kargar;Ghodsieh Bagherzade;Hossein Eshghi/Pouya Ghamari Kargar;Ghodsieh Bagherzade;Hossein Eshghi; Pouya Ghamari Kargar;Ghodsieh Bagherzade/Pouya Ghamari kargar;Ghodsieh Bagherzad…"
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "URLS",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: https://retractionwatch.com/?s=jose+calvo-guirado/https://retractionwatch.com/?s=Jose+Calvo-Guirado; https://retractionwatch.com/?s=Augustine+Choi/https://retractionwatch.com/?s=augustine+choi; https://retractionwatch.com/?s=Ahmed+Badawy/https://retractionwatch.co…"
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "RetractionDOI",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: unavailable/Unavailable"
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "RetractionDOI",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: ip_address (1 value, 0%). Review before sharing."
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "OriginalPaperDOI",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: unavailable/Unavailable; 10.1212/wnl.57.3.445/10.1212/WNL.57.3.445"
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "Notes",
+     "label": "Case issues",
+     "detail": "Categories differing only by case: Date of retraction unknown, html page overwrite, date estimated from notifications;/date of retraction unknown, html page overwrite, date estimated from notifications;; See also: https://pubpeer.com/publications/FB3D3ADE7ECF065501454E95905736/see also: https://pub…"
+    },
+    {
+     "file": "241104_retraction_watch.csv",
+     "column": "Notes",
+     "label": "Personal info (values)",
+     "detail": "Values look like personal information: email (10 values, 0%). Review before sharing."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx [Retractions]",
+     "column": "H1n",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"?\""
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx [Retractions]",
+     "column": "preregdev",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx [Retractions]",
+     "column": "dataURL",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx [Retractions]",
+     "column": "dataref",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx [Retractions]",
+     "column": "datadesc",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx [Retractions]",
+     "column": "dataname",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx [Retractions]",
+     "column": "codeshared",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx [Retractions]",
+     "column": "coderuns",
+     "label": "Empty column",
+     "detail": "Column is empty: all 39 values are missing."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx [trends]",
+     "column": "share of studies \"charitable behavior\" (right axis)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A name like this can also mean the file's header was not parsed as intended."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [replications charitable behavio]",
+     "column": "Record ID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [replications charitable behavio]",
+     "column": "notinfrag",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [replications charitable behavio]",
+     "column": "preregdev",
+     "label": "Empty column",
+     "detail": "Column is empty: all 34 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [replications charitable giving]",
+     "column": "Record ID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 44 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [replications charitable giving]",
+     "column": "reference",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 223 characters, 100% distinct, 11% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [replications charitable giving]",
+     "column": "whichstudy",
+     "label": "Numeric as text",
+     "detail": "Column is 93% numeric but 1 value cannot be parsed: \"2,3,4\""
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [replications charitable giving]",
+     "column": "coderuns",
+     "label": "Empty column",
+     "detail": "Column is empty: all 44 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [replications charitable giving]",
+     "column": "reasonretrac",
+     "label": "Empty column",
+     "detail": "Column is empty: all 44 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "Record ID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "reference",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 224 characters, 100% distinct, 20% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "hypo",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "hypo1text",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "H1stats",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "H1n",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "targetref",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 203 characters, 85% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "preregdev",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "coderuns",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "pubversion",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [morereplications]",
+     "column": "remark",
+     "label": "Empty column",
+     "detail": "Column is empty: all 36 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [all]",
+     "column": "Record ID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 66 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [all]",
+     "column": "whichstudy",
+     "label": "Numeric as text",
+     "detail": "Column is 94% numeric but 1 value cannot be parsed: \"2,3,4\""
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [all]",
+     "column": "dataURL",
+     "label": "Numeric as text",
+     "detail": "Column is 97% numeric but 1 value cannot be parsed: \"https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-019-11852-z/MediaObjects/41467_2019_11852_MOESM4_ESM.csv\""
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "stID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "Record ID",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "reference",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 230 characters, 95% distinct, 33% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "targetref",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "targetDOI",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "targetcit",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "targetn",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "notinfrag",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "preregdev",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "datashared",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "dataURL",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "dataref",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "datadesc",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "dataname",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "codeshared",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx [excluded]",
+     "column": "coderuns",
+     "label": "Empty column",
+     "detail": "Column is empty: all 21 values are missing."
+    },
+    {
+     "file": "mechanisms.csv",
+     "column": "1986,communication,1,survey,need,Adams,WC,,Testing,Geographical,Bias,in,International,News,Whose,Lives,Count?:,TV,Coverage,of,Natural,Disasters.,Journal,of,Communication,(1986-1998)",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"?\", \":\"); a length of 181 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscore…"
+    },
+    {
+     "file": "mechanisms.csv",
+     "column": ",\"\"36,\"\",2,36:113-23,,,,,,,,,,,,,,1985-1989,1,smaller disciplines,smaller disciplines",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\", \":\"); a length of 85 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": ",\"\"file\"\",\"\"class\"\",\"\"table.test_type\"\",\"\"table.df1\"\",\"\"table.df2\"\",\"\"table.test_comp\"\",\"\"table.test_value\"\",\"\"table.p_comp\"\",\"\"table.reported_p\"\",\"\"table.computed_p\"\",\"\"table.raw\"\",\"\"table.error\"\",\"\"table.decision_error\"\",\"\"table.one_tailed_in_txt\"\",\"\"table.apa_factor\"\",\"\"table.text\"\",\"\"table.section\"\",\"\"table.header\"\",\"\"table.div\"\",\"\"table.p\"\",\"\"table.s\"\",\"\"table.id\"\"",
+     "label": "Whitespace",
+     "detail": "16 values with leading/trailing whitespace: \"532,\"\"Browning et al. - 2019 - Do Ethics Matter Investigating Donor Responses to Primary and Tertiary Ethical Violations.xml\"\",\"\"red\"\",\"\"F\"\",1,507,\"\"=\"\",0.04,\"\"=\"\",0.84,0.84156077460707,\"\"F(1, 507) = .04, p = .84\"\",FALSE,FALSE,FALSE,1,\"\"However, the inte…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": ",\"\"file\"\",\"\"class\"\",\"\"table.test_type\"\",\"\"table.df1\"\",\"\"table.df2\"\",\"\"table.test_comp\"\",\"\"table.test_value\"\",\"\"table.p_comp\"\",\"\"table.reported_p\"\",\"\"table.computed_p\"\",\"\"table.raw\"\",\"\"table.error\"\",\"\"table.decision_error\"\",\"\"table.one_tailed_in_txt\"\",\"\"table.apa_factor\"\",\"\"table.text\"\",\"\"table.section\"\",\"\"table.header\"\",\"\"table.div\"\",\"\"table.p\"\",\"\"table.s\"\",\"\"table.id\"\"",
+     "label": "Problematic column name",
+     "detail": "Column name has characters not allowed in file names (\"\"\"); a length of 372 characters (SPSS allows at most 64, SAS and Stata 32, so this name cannot be imported there without renaming). Such names break when reused as file names or in code; prefer short names of letters, digits and underscores. A …"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": ",\"\"file\"\",\"\"class\"\",\"\"table.test_type\"\",\"\"table.df1\"\",\"\"table.df2\"\",\"\"table.test_comp\"\",\"\"table.test_value\"\",\"\"table.p_comp\"\",\"\"table.reported_p\"\",\"\"table.computed_p\"\",\"\"table.raw\"\",\"\"table.error\"\",\"\"table.decision_error\"\",\"\"table.one_tailed_in_txt\"\",\"\"table.apa_factor\"\",\"\"table.text\"\",\"\"table.section\"\",\"\"table.header\"\",\"\"table.div\"\",\"\"table.p\"\",\"\"table.s\"\",\"\"table.id\"\"",
+     "label": "Free-text (may hold PII)",
+     "detail": "Free-text column (median 557 characters, 100% distinct, 15% written in the first person) may contain names or other personal detail. Review before sharing."
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V2",
+     "label": "Whitespace",
+     "detail": "948 values with leading/trailing whitespace: \" Pearson  2 (2) = 9.16, p = .0100).\"\",\"\"intro\"\",\"\"Alternative Explanations and Study 1c\"\",8,2,6,\"\"Acquisti et al. - 2012 - The Impact of Relative Standards on the Propensity to Disclose.xml\"\"\", \" IBP: M = 4.69, SD = 0.97).\"\",\"\"results\"\",\"\"Results\"\",14,…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V3",
+     "label": "Whitespace",
+     "detail": "286 values with leading/trailing whitespace: \" 21 out of 49), χ 2 (1, N = 97) = 4.60, p < .05.\"\",\"\"results\"\",\"\"Results and discussion\"\",10,1,2,\"\"Ahn et al. - 2014 - Helping Fellow Beings Anthropomorphized Social Causes and the Role of Anticipatory Guilt.xml\"\"\", \" t(372) = 2.361, p = .019).\"\",\"\"resu…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V4",
+     "label": "Whitespace",
+     "detail": "63 values with leading/trailing whitespace: \" results reveal significant differences among the experimental conditions.\"\",\"\"results\"\",\"\"Results\"\",10,2,2,\"\"Becker - 2018 - An Experimental Study of Voluntary Nonprofit Accou.xml\"\"\", \" and the lack of desire to give, intercept = .68, b = -.10, SE = .04…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V5",
+     "label": "Whitespace",
+     "detail": "47 values with leading/trailing whitespace: \" School E: z = 6.05, p < .05).\"\",\"\"results\"\",\"\"Results\"\",20,2,5,\"\"Bradley et al. - 2019 - When the Relatively Poor Prosper The Underdog Effect on Charitable Donations.xml\"\"\", \" t(159) = 2.478, p = 0.014).\"\",\"\"results\"\",\"\"Results and discussion\"\",15,2,2,\"…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V6",
+     "label": "Whitespace",
+     "detail": "22 values with leading/trailing whitespace: \" F(1, 598) = 5.33, p = .02).\"\",\"\"results\"\",\"\"Donation amount\"\",33,2,2,\"\"Chen and Gao - 2022 - The Identified Donor Effect Disclosure of the Donor’s Name Shapes the Recipient’s Behavior.xml\"\"\", \" F(1, 398) = 0.001, p = .97).\"\",\"\"results\"\",\"\"The feeling of…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V7",
+     "label": "Whitespace",
+     "detail": "6 values with leading/trailing whitespace: \" CFI = comparative fit index. χ 2 (32, N = 399) = 173.15, p < .001, SRMR = .090, RMSEA = .105 (90% CI: .090, .121), CFI = .962. ***p < .001.\"\",\"\"results\"\",\"\"Moderating and Mediating Effects\"\",17,3,6,\"\"Browning et al. - 2019 - Do Ethics Matter Investigatin…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V8",
+     "label": "Whitespace",
+     "detail": "2 values with leading/trailing whitespace: \" giving: M = 4.60, SD = 1.82), t(90) = 0.28, p = .781, d = 0.06, 95% CI for the mean difference = [-0.61, 0.81].\"\",\"\"results\"\",\"\"Results\"\",3,8,2,\"\"O’Brien and Kassirer - 2019 - People Are Slow to Adapt to the Warm Glow of Giving.xml\"\"\", \" SD = 1.80).\"\",\"\"…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V9",
+     "label": "Whitespace",
+     "detail": "3 values with leading/trailing whitespace: \" China, x 2 (7) = 49.79, p < 0.001).\"\",\"\"results\"\",\"\"Values-Donation Relations\"\",12,2,2,\"\"Sneddon et al. - 2021 - Giving to Animal Charities A Nine-Country Study.xml\"\"\", \" SD = 1.75).\"\",\"\"results\"\",\"\"Manipulation Checks and Control Variables\"\",46,1,5,\"\"Th…"
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V10",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" and \"\"\"\"When considering climate change: Human health and infrastructure needs are more important than the need for wildlife and biodiversity management\"\"\"\" F(3, 190) = 6.86, p < .001, R 2 = .10\""
+    },
+    {
+     "file": "full_statcheck.csv",
+     "column": "V13",
+     "label": "Whitespace",
+     "detail": "1 value with leading/trailing whitespace: \" Age: β = -.03, t = -.99, p = .324).\"\",\"\"results\"\",\"\"Attitude toward pets and support of wildlife management\"\",6,4,2,\"\"Shuttlewood et al. - 2016 - Pet Ownership, Attitude Toward Pets, and Support for Wildlife Management Strategies.xml\"\"\""
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx",
+     "column": null,
+     "label": "GS retraction philanthropy",
+     "detail": "6 fully empty rows inside the data range."
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx",
+     "column": null,
+     "label": "GS retraction charitable giving",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx",
+     "column": null,
+     "label": "GS retraction donations",
+     "detail": "3 fully empty rows inside the data range."
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx",
+     "column": null,
+     "label": "GS retraction charitable behavi",
+     "detail": "2 fully empty rows inside the data range."
+    },
+    {
+     "file": "Cleanup_Retractions.xlsx",
+     "column": null,
+     "label": "GS retraction altruism",
+     "detail": "1 fully empty row inside the data range."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx",
+     "column": null,
+     "label": "Retractions",
+     "detail": "7 columns are empty or have a blank header."
+    },
+    {
+     "file": "Retracted papers coded SKM RB.xlsx",
+     "column": null,
+     "label": "trends",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx",
+     "column": null,
+     "label": "coding",
+     "detail": "390 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx",
+     "column": null,
+     "label": "coding",
+     "detail": "23 columns are empty or have a blank header."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx",
+     "column": null,
+     "label": "replications charitable behavio",
+     "detail": "3 columns are empty or have a blank header."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx",
+     "column": null,
+     "label": "replications charitable giving",
+     "detail": "17835 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx",
+     "column": null,
+     "label": "replications charitable giving",
+     "detail": "4 columns are empty or have a blank header."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx",
+     "column": null,
+     "label": "morereplications",
+     "detail": "9 columns are empty or have a blank header."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx",
+     "column": null,
+     "label": "all",
+     "detail": "16 cells use fill colour to encode information; colour is lost on CSV export."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx",
+     "column": null,
+     "label": "all",
+     "detail": "2 columns are empty or have a blank header."
+    },
+    {
+     "file": "Replications coded RB AG HF.xlsx",
+     "column": null,
+     "label": "excluded",
+     "detail": "16 columns are empty or have a blank header."
     }
    ]
   }
