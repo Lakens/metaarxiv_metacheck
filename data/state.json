@@ -1,7 +1,7 @@
 {
  "newest": "2026-12-16T17:58:49.874146",
  "backfill_day": "2026-07-01",
- "backfill_sent": 128,
+ "backfill_sent": 129,
  "queue": [
   {
    "id": "ukq73_v1",
@@ -30,8 +30,13 @@
   }
  },
  "again_search": 2,
- "older_sent_at": "2026-12-23T04:47:17+00:00",
+ "older_sent_at": "2026-12-23T06:15:57+00:00",
  "not_stored": {},
  "restarts": {},
- "source_down": {}
+ "source_down": {
+  "ukq73_v1": {
+   "n": 1,
+   "first": "2026-12-23T06:17:32+00:00"
+  }
+ }
 }
