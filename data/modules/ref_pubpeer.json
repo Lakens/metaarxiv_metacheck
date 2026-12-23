@@ -27,6 +27,7 @@
   "5sz8u_v1",
   "5wrsm_v2",
   "63qwr_v1",
+  "649bq_v1",
   "6ja2r_v1",
   "6kx3w_v1",
   "6r24v_v1",
@@ -2299,6 +2300,22 @@
      "reference": "Serra-Garcia, M., & Gneezy, U. (2021). Nonreplicable publications are cited more than replicable ones. Science Advances, 7(21), eabd1705. https://doi.org/10.1126/sciadv.abd1705",
      "link": "https://pubpeer.com/publications/ECEA0C3C17023D07ACBCE492ADBEE4",
      "note": "2 comments on PubPeer (by Teia anartoides, Zygiella x-notata)"
+    }
+   ]
+  },
+  {
+   "id": "649bq_v1",
+   "title": "Same evidence, different methodological choices: how six regulators dealt with paraquat and its links to Parkinson's disease",
+   "url": "https://osf.io/preprints/metaarxiv/649bq_v1/",
+   "published": "2026-07-07T17:26:45.451252",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Berry C, La Vecchia C, Nicotera P. Paraquat and Parkinson's disease. Cell Death Differ. 2010;17(7):1115- 1125. https://doi.org/10.1038/cdd.2009.217",
+     "link": "https://pubpeer.com/publications/E3C61580C8B1A5CDEE8146C66E78AA",
+     "note": "1 comment on PubPeer (by Potamogeton bicupulatus)"
     }
    ]
   }
