@@ -5459,6 +5459,43 @@
     "ref_retraction": "info",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "wd7r5_v1",
+   "base_id": "wd7r5",
+   "version": 1,
+   "title": "Evaluating configurational comparative methods for analysing complex causal relationships in implementation science",
+   "authors": [
+    "Jeffery CH Chan",
+    "Jiarui Hou",
+    "Shuang Liang",
+    "Janna Hastings",
+    "Guillaume Fontaine",
+    "Natalie Taylor"
+   ],
+   "published": "2026-07-10T20:28:48.215100",
+   "url": "https://osf.io/preprints/metaarxiv/wd7r5_v1/",
+   "checked": "2026-12-23T03:42:34+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "na",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "na",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }
