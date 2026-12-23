@@ -44,9 +44,9 @@
    "why": "We could not check 17 repositories: https://doi.org/10.17605/OSF.IO/GMCU7 (API rate limit exhausted: Your OSF key has reached OSF's limit. Check the key, or make a new one at https://osf.io/settings/tokens); https://osf.io/2w4pq (API rate limit exhausted: Your OSF key has reached OSF's limit. Check "
   },
   "4epm5_v1": {
-   "tries": 0,
-   "checked": "2026-12-23T01:27:41+00:00",
-   "why": "We found 22 OSF links, but no accessible registrations. 10 OSF links could not be checked, because the OSF did not answer."
+   "tries": 1,
+   "checked": "2026-12-23T08:14:59+00:00",
+   "why": "We found 22 OSF links, but no accessible registrations. 9 OSF links could not be checked, because the OSF did not answer."
   }
  },
  "again_search": 2,
