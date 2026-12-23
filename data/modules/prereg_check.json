@@ -45,6 +45,7 @@
   "8cws4_v1",
   "8g7ja_v1",
   "8y4pn_v1",
+  "8zxfy_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -408,6 +409,16 @@
    "report_page": true,
    "light": "info",
    "summary": "We found 1 preregistration.",
+   "findings": []
+  },
+  {
+   "id": "8zxfy_v1",
+   "title": "The SUCCEED reporting guideline: explanations and examples",
+   "url": "https://osf.io/preprints/metaarxiv/8zxfy_v1/",
+   "published": "2026-06-30T19:26:05.555766",
+   "report_page": true,
+   "light": "info",
+   "summary": "No OSF or AsPredicted preregistration links were found. We found 1 registration in other registries (UMIN Clinical Trials Registry (UMIN-CTR)).",
    "findings": []
   }
  ]

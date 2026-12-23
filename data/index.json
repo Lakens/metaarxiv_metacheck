@@ -5668,6 +5668,49 @@
     "ref_retraction": "na",
     "ref_replication": "info"
    }
+  },
+  {
+   "id": "8zxfy_v1",
+   "base_id": "8zxfy",
+   "version": 1,
+   "title": "The SUCCEED reporting guideline: explanations and examples",
+   "authors": [
+    "Amédé Gogovor",
+    "France Legare",
+    "David Moher",
+    "Hervé Tchala Vignon Zomahoun",
+    "Ali Ben Charif",
+    "Giraud Ekanmian",
+    "Robert KD McLean",
+    "Andrew Milat",
+    "Luke Wolfenden",
+    "Karina Prévost",
+    "Emmanuelle Aubin",
+    "Paula Rochon"
+   ],
+   "published": "2026-06-30T19:26:05.555766",
+   "url": "https://osf.io/preprints/metaarxiv/8zxfy_v1/",
+   "checked": "2026-12-23T13:55:04+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "info",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "na"
+   }
   }
  ]
 }

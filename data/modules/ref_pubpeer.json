@@ -45,6 +45,7 @@
   "8cws4_v1",
   "8g7ja_v1",
   "8y4pn_v1",
+  "8zxfy_v1",
   "94a6f_v2",
   "96hcu_v1",
   "9kwnq_v2",
@@ -2355,6 +2356,22 @@
      "reference": "B. A. [25] Nosek, C. R. Ebersole, A. C. DeHaven, D. T. Mellor. (2018). The preregistration revolution. Proceedings of the National Academy of Sciences, 115(11), 2600-2606. https://doi.org/10.1073/pnas.1708274114",
      "link": "https://pubpeer.com/publications/E96C39735908C94D88D0481220182A",
      "note": "1 comment on PubPeer (by Jose D. Perezgonzalez)"
+    }
+   ]
+  },
+  {
+   "id": "8zxfy_v1",
+   "title": "The SUCCEED reporting guideline: explanations and examples",
+   "url": "https://osf.io/preprints/metaarxiv/8zxfy_v1/",
+   "published": "2026-06-30T19:26:05.555766",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 1 reference with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Heidari S, Babor TF, De Castro P, et al. Sex and Gender Equity in Research: rationale for the SAGER guidelines and recommended use. Research integrity and peer review. 2016;1:2.",
+     "link": "https://pubpeer.com/publications/0649C73AFE3F184747FC7C1FE772E5",
+     "note": "4 comments on PubPeer (by Unregistered Submission, Paola De Castro, Pheidole araneoides)"
     }
    ]
   }
