@@ -1,8 +1,14 @@
 {
  "newest": "2026-12-16T17:58:49.874146",
- "backfill_day": "2026-07-06",
+ "backfill_day": "2026-07-01",
  "backfill_sent": 128,
- "queue": [],
+ "queue": [
+  {
+   "id": "ukq73_v1",
+   "published": "2026-07-02T22:58:34.603775",
+   "source": "older"
+  }
+ ],
  "tries": {},
  "skipped": {
   "aryhx_v1": "withdrawn",
