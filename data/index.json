@@ -5389,6 +5389,39 @@
     "ref_retraction": "na",
     "ref_replication": "na"
    }
+  },
+  {
+   "id": "5cakq_v2",
+   "base_id": "5cakq",
+   "version": 2,
+   "title": "An Empirical Assessment of Data Sharing and Computational Reproducibility in Sociology",
+   "authors": [
+    "Rio Ikeuchi",
+    "Taisuke Imai"
+   ],
+   "published": "2026-07-20T17:38:46.069274",
+   "url": "https://osf.io/preprints/metaarxiv/5cakq_v2/",
+   "checked": "2026-12-23T00:05:58+00:00",
+   "report_page": true,
+   "lights": {
+    "ethics_check": "green",
+    "power": "na",
+    "prereg_check": "na",
+    "marginal": "na",
+    "stat_check": "na",
+    "stat_p_exact": "na",
+    "stat_p_nonsig": "na",
+    "stat_effect_size": "na",
+    "repo_check": "na",
+    "code_check": "na",
+    "data_check": "na",
+    "codebook_check": "na",
+    "scale_check": "na",
+    "reproducibility_check": "na",
+    "ref_pubpeer": "info",
+    "ref_retraction": "na",
+    "ref_replication": "info"
+   }
   }
  ]
 }

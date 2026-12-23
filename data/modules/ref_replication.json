@@ -17,6 +17,7 @@
   "4wdg8_v1",
   "5439n_v1",
   "58yda_v2",
+  "5cakq_v2",
   "5fjuh_v1",
   "5hk96_v1",
   "5nf6m_v1",
@@ -446,6 +447,22 @@
      "reference": "Schwarz, N., & Clore, G. L. (1983). Mood, misattribution, and judgments of well-being: Informative and directive functions of affective states. Journal of Personality and Social Psychology, 45(3), 513.",
      "link": "https://doi.org/10.1037/pspp0000115",
      "note": "Replication, outcome: failed. Yap, S. C. Y., Wortman, J., Anusic, I., Baker, S. G., Scherer, L. D., Donnellan, M. B., & Lucas, R. E. (2017). The effect of mood on judgments of subjective well-being: Nine tests of the judgment model. Journal of Personality and Social Psychology, 113(6), 939–961."
+    }
+   ]
+  },
+  {
+   "id": "5cakq_v2",
+   "title": "An Empirical Assessment of Data Sharing and Computational Reproducibility in Sociology",
+   "url": "https://osf.io/preprints/metaarxiv/5cakq_v2/",
+   "published": "2026-07-20T17:38:46.069274",
+   "report_page": true,
+   "light": "info",
+   "summary": "We found 1 replication for 1 original you cited.",
+   "findings": [
+    {
+     "reference": "Camerer, Colin F., Anna Dreber, Felix Holzmeister, Teck-Hua Ho, Jürgen Huber, Magnus Johannesson, Michael Kirchler, Gideon Nave, Brian A. Nosek, Thomas Pfeiffer, et al. 2018. \"Evaluating the Replicability of Social Science Experiments in Na- ture and Science between 2010 and 2015. \" Nature Human Behaviour, 2(9): 637-644. https://doi.org/10.1038/s41562-018-0399-z.",
+     "link": "https://doi.org/10.1073/pnas.2103313118",
+     "note": "Replication, outcome: failed. O’Donnell, M., Dev, A. S., Antonoplis, S., Baum, S. M., Benedetti, A. H., Brown, N. D., Carrillo, B., Choi, A. L., Connor, P., Donnelly, K., Ellwood-Lowe, M. E., Foushee, R., Jansen, R., Jarvis, S. N., Lundell-Creagh, R., Ocampo, J. M., Okafor, G. N., Azad, Z. R., Rosenblum, M., … Nelson, L. D. (2021). Empirical audit and review and an assessment of evidentiary value in research on the psychological consequences of scarcity. Proceedings of the National Academy of Sciences, 118(44)."
     }
    ]
   }

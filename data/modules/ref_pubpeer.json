@@ -17,6 +17,7 @@
   "4wdg8_v1",
   "5439n_v1",
   "58yda_v2",
+  "5cakq_v2",
   "5fjuh_v1",
   "5hk96_v1",
   "5nf6m_v1",
@@ -2224,6 +2225,32 @@
      "reference": "M. D. Wilkinson, M. Dumontier, I. J. Aalbersberg, G. Appleton, M. Axton, A. Baak, ..., B. Mons. (2016). The FAIR Guiding Principles for scientific data management and stewardship. Scientific Data, 3(1), 1-9",
      "link": "https://pubpeer.com/publications/F0481960C5C5A98F9CB1FF108E11D0",
      "note": "5 comments on PubPeer (by Peter R. Oxley, Apiosordaria yaeyamensis, Lepiota perplexa, Bunomys andrewsi, Carl Taswell)"
+    }
+   ]
+  },
+  {
+   "id": "5cakq_v2",
+   "title": "An Empirical Assessment of Data Sharing and Computational Reproducibility in Sociology",
+   "url": "https://osf.io/preprints/metaarxiv/5cakq_v2/",
+   "published": "2026-07-20T17:38:46.069274",
+   "report_page": true,
+   "light": "info",
+   "summary": "You cited 3 references with comments in PubPeer.",
+   "findings": [
+    {
+     "reference": "Camerer, Colin F., Anna Dreber, Felix Holzmeister, Teck-Hua Ho, Jürgen Huber, Magnus Johannesson, Michael Kirchler, Gideon Nave, Brian A. Nosek, Thomas Pfeiffer, et al. 2018. \"Evaluating the Replicability of Social Science Experiments in Na- ture and Science between 2010 and 2015. \" Nature Human Behaviour, 2(9): 637-644. https://doi.org/10.1038/s41562-018-0399-z.",
+     "link": "https://pubpeer.com/publications/897A318DA219E2FBB083E2CEF9B334",
+     "note": "2 comments on PubPeer (by Clarissa F. D. Carneiro, Lydia M. Maniatis)"
+    },
+    {
+     "reference": "Khan, Shamus, Jennifer S. Hirsch, and Ohad Zeltzer-Zubida. 2024. \"A Dataset Without a Code Book: Ethnography and Open Science. \" Frontiers in Sociology, 9: 1308029. https://doi.org/10.3389/fsoc.2024.1308029.",
+     "link": "https://pubpeer.com/publications/2772EBE0EFC99DD95C315D1CAF04ED",
+     "note": "1 comment on PubPeer (by Antoine Blanchard)"
+    },
+    {
+     "reference": "Nosek, Brian A., Timothy M. Errington, Noah Haber, Theresa Stankov, and An- drew H. Tyner. 2026. \"A Brief Glossary of Terms about Repeatability: Replicability, Robust- ness, and Reproducibility. \" MetaArXiv. https://doi.org/10.31222/osf.io/mqfp4 _ v1. Open Science Collaboration. 2015. \"Estimating the Reproducibility of Psychological Sci- ence. \" Science, 349(6251): aac4716. https://doi.org/10.1126/science.aac4716.",
+     "link": "https://pubpeer.com/publications/0115DF644CBF969779F00829E78A83",
+     "note": "4 comments on PubPeer (by Lycenchelys muraena, Alpinacris crassicauda, Clarissa F. D. Carneiro, Heterorhabditis megidis)"
     }
    ]
   }
